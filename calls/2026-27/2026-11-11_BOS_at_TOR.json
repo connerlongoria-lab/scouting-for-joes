@@ -1,0 +1,238 @@
+{
+  "slate_key": "2026-11-11_BOS_at_TOR",
+  "season": "2026-27",
+  "game_date": "2026-11-11",
+  "away": "BOS",
+  "home": "TOR",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-11T18:44:16+00:00",
+  "espn_event_id": "401909968",
+  "tip_utc": "2026-11-12T00:00Z",
+  "national": [],
+  "data_through": "2026-11-10",
+  "record": "preseason",
+  "minutes_missing": {
+    "BOS": 0.113,
+    "TOR": 0.161
+  },
+  "ruled_out": [
+    {
+      "team": "BOS",
+      "player": "Paul George",
+      "share": 0.113
+    },
+    {
+      "team": "TOR",
+      "player": "Kawhi Leonard",
+      "share": 0.022
+    },
+    {
+      "team": "TOR",
+      "player": "Scottie Barnes",
+      "share": 0.111
+    },
+    {
+      "team": "TOR",
+      "player": "Trayce Jackson-Davis",
+      "share": 0.028
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "BOS": 11,
+    "TOR": 10
+  },
+  "calls": [
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 99.5,
+      "statement": "The game is played slower than the league average of 99.5 possessions per 48 minutes.",
+      "probability": 0.601,
+      "basis": {
+        "BOS": {
+          "pace": 96.2
+        },
+        "TOR": {
+          "pace": 100.4
+        },
+        "expected": 98.3,
+        "league_average": 99.5,
+        "league_game_spread": 4.6,
+        "minutes_missing": {
+          "BOS": 0.113,
+          "TOR": 0.161
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": 93.0
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "TOR",
+      "line": null,
+      "statement": "TOR scores more fast break points than BOS.",
+      "probability": 0.566,
+      "basis": {
+        "BOS": {
+          "averages": 11.0,
+          "expected": 13.0
+        },
+        "TOR": {
+          "averages": 16.2,
+          "expected": 14.5
+        },
+        "TOR_allows": 11.6,
+        "BOS_allows": 13.5,
+        "league_game_spread": 9.2,
+        "minutes_missing": {
+          "BOS": 0.113,
+          "TOR": 0.161
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "BOS": 6,
+        "TOR": 18
+      }
+    },
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "BOS",
+      "line": null,
+      "statement": "BOS wins the first quarter.",
+      "probability": 0.563,
+      "basis": {
+        "BOS": {
+          "averages": 30.3,
+          "expected": 28.7
+        },
+        "TOR": {
+          "averages": 28.7,
+          "expected": 27.3
+        },
+        "TOR_allows": 28.8,
+        "BOS_allows": 24.3,
+        "league_game_spread": 8.9,
+        "minutes_missing": {
+          "BOS": 0.113,
+          "TOR": 0.161
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "BOS": 29,
+        "TOR": 38
+      }
+    },
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "TOR",
+      "line": null,
+      "statement": "TOR grabs more offensive rebounds than BOS.",
+      "probability": 0.547,
+      "basis": {
+        "BOS": {
+          "averages": 13.5,
+          "expected": 12.1
+        },
+        "TOR": {
+          "averages": 14.8,
+          "expected": 12.8
+        },
+        "TOR_allows": 10.6,
+        "BOS_allows": 12.8,
+        "league_game_spread": 6.1,
+        "minutes_missing": {
+          "BOS": 0.113,
+          "TOR": 0.161
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "BOS": 9,
+        "TOR": 12
+      }
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "TOR",
+      "line": null,
+      "statement": "TOR commits fewer turnovers than BOS.",
+      "probability": 0.545,
+      "basis": {
+        "BOS": {
+          "averages": 14.4,
+          "expected": 16.3
+        },
+        "TOR": {
+          "averages": 14.5,
+          "expected": 15.7
+        },
+        "TOR_allows": 20.0,
+        "BOS_allows": 16.8,
+        "league_game_spread": 5.1,
+        "minutes_missing": {
+          "BOS": 0.113,
+          "TOR": 0.161
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "BOS": 18,
+        "TOR": 15
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "free_throws",
+      "statement": "BOS attempts more free throws than TOR.",
+      "probability": 0.518,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "threes",
+      "statement": "TOR attempts more threes than BOS.",
+      "probability": 0.518,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "paint",
+      "statement": "BOS outscores TOR in the paint.",
+      "probability": 0.512,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "assists",
+      "statement": "TOR records more assists than BOS.",
+      "probability": 0.503,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-12T17:37:34+00:00",
+  "final_score": {
+    "BOS": 98,
+    "TOR": 93
+  }
+}

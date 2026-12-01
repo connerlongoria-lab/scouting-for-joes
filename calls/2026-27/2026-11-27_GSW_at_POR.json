@@ -1,0 +1,263 @@
+{
+  "slate_key": "2026-11-27_GSW_at_POR",
+  "season": "2026-27",
+  "game_date": "2026-11-27",
+  "away": "GSW",
+  "home": "POR",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-27T09:39:37+00:00",
+  "espn_event_id": "401909336",
+  "tip_utc": "2026-11-28T02:30Z",
+  "national": [],
+  "data_through": "2026-11-25",
+  "record": "preseason",
+  "minutes_missing": {
+    "GSW": 0.061,
+    "POR": 0.059
+  },
+  "ruled_out": [
+    {
+      "team": "GSW",
+      "player": "Jimmy Butler III",
+      "share": null
+    },
+    {
+      "team": "GSW",
+      "player": "Kristaps Porzingis",
+      "share": null
+    },
+    {
+      "team": "GSW",
+      "player": "Moses Moody",
+      "share": null
+    },
+    {
+      "team": "GSW",
+      "player": "Stephen Curry",
+      "share": 0.061
+    },
+    {
+      "team": "POR",
+      "player": "Chris Youngblood",
+      "share": 0.019
+    },
+    {
+      "team": "POR",
+      "player": "Ja Morant",
+      "share": 0.024
+    },
+    {
+      "team": "POR",
+      "player": "Shaedon Sharpe",
+      "share": null
+    },
+    {
+      "team": "POR",
+      "player": "Vit Krejci",
+      "share": 0.017
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "GSW": 18,
+    "POR": 18
+  },
+  "calls": [
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "POR",
+      "line": null,
+      "statement": "POR attempts more threes than GSW.",
+      "probability": 0.556,
+      "basis": {
+        "GSW": {
+          "averages": 41.3,
+          "expected": 38.4
+        },
+        "POR": {
+          "averages": 43.4,
+          "expected": 39.8
+        },
+        "POR_allows": 36.1,
+        "GSW_allows": 38.6,
+        "league_game_spread": 9.8,
+        "minutes_missing": {
+          "GSW": 0.061,
+          "POR": 0.059
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "GSW": 42,
+        "POR": 49
+      }
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "POR",
+      "line": null,
+      "statement": "POR records more assists than GSW.",
+      "probability": 0.545,
+      "basis": {
+        "GSW": {
+          "averages": 27.6,
+          "expected": 25.8
+        },
+        "POR": {
+          "averages": 25.3,
+          "expected": 26.6
+        },
+        "POR_allows": 23.2,
+        "GSW_allows": 28.1,
+        "league_game_spread": 7.1,
+        "minutes_missing": {
+          "GSW": 0.061,
+          "POR": 0.059
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "GSW": 23,
+        "POR": 26
+      }
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "POR",
+      "line": null,
+      "statement": "POR outscores GSW in the paint.",
+      "probability": 0.545,
+      "basis": {
+        "GSW": {
+          "averages": 43.7,
+          "expected": 44.8
+        },
+        "POR": {
+          "averages": 44.2,
+          "expected": 46.2
+        },
+        "POR_allows": 43.0,
+        "GSW_allows": 47.2,
+        "league_game_spread": 12.9,
+        "minutes_missing": {
+          "GSW": 0.061,
+          "POR": 0.059
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "GSW": 30,
+        "POR": 58
+      }
+    },
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "POR",
+      "line": null,
+      "statement": "POR wins the first quarter.",
+      "probability": 0.543,
+      "basis": {
+        "GSW": {
+          "averages": 26.1,
+          "expected": 27.4
+        },
+        "POR": {
+          "averages": 27.6,
+          "expected": 28.4
+        },
+        "POR_allows": 27.8,
+        "GSW_allows": 29.5,
+        "league_game_spread": 9.0,
+        "minutes_missing": {
+          "GSW": 0.061,
+          "POR": 0.059
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "GSW": 11,
+        "POR": 37
+      }
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "POR",
+      "line": null,
+      "statement": "POR scores more fast break points than GSW.",
+      "probability": 0.541,
+      "basis": {
+        "GSW": {
+          "averages": 11.1,
+          "expected": 12.7
+        },
+        "POR": {
+          "averages": 11.5,
+          "expected": 13.7
+        },
+        "POR_allows": 12.4,
+        "GSW_allows": 15.2,
+        "league_game_spread": 9.4,
+        "minutes_missing": {
+          "GSW": 0.061,
+          "POR": 0.059
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "GSW": 16,
+        "POR": 19
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "turnovers",
+      "statement": "GSW commits fewer turnovers than POR.",
+      "probability": 0.536,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "pace",
+      "statement": "The game is played slower than the league average of 98.7 possessions per 48 minutes.",
+      "probability": 0.518,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "POR grabs more offensive rebounds than GSW.",
+      "probability": 0.504,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "free_throws",
+      "statement": "GSW attempts more free throws than POR.",
+      "probability": 0.503,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-28T08:55:11+00:00",
+  "final_score": {
+    "GSW": 94,
+    "POR": 116
+  }
+}

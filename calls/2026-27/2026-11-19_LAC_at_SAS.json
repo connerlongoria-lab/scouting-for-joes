@@ -1,0 +1,253 @@
+{
+  "slate_key": "2026-11-19_LAC_at_SAS",
+  "season": "2026-27",
+  "game_date": "2026-11-19",
+  "away": "LAC",
+  "home": "SAS",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-19T08:44:58+00:00",
+  "espn_event_id": "401910022",
+  "tip_utc": "2026-11-20T01:00Z",
+  "national": [],
+  "data_through": "2026-11-18",
+  "record": "preseason",
+  "minutes_missing": {
+    "LAC": 0.033,
+    "SAS": 0.131
+  },
+  "ruled_out": [
+    {
+      "team": "LAC",
+      "player": "Bradley Beal",
+      "share": null
+    },
+    {
+      "team": "LAC",
+      "player": "Brandon Ingram",
+      "share": null
+    },
+    {
+      "team": "LAC",
+      "player": "Jordan Miller",
+      "share": 0.033
+    },
+    {
+      "team": "SAS",
+      "player": "Dylan Harper",
+      "share": 0.131
+    },
+    {
+      "team": "SAS",
+      "player": "Jayden Quaintance",
+      "share": null
+    },
+    {
+      "team": "SAS",
+      "player": "Tobias Harris",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "LAC": 13,
+    "SAS": 15
+  },
+  "calls": [
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "SAS",
+      "line": null,
+      "statement": "SAS outscores LAC in the paint.",
+      "probability": 0.636,
+      "basis": {
+        "LAC": {
+          "averages": 44.2,
+          "expected": 45.6
+        },
+        "SAS": {
+          "averages": 54.1,
+          "expected": 50.2
+        },
+        "SAS_allows": 44.9,
+        "LAC_allows": 52.2,
+        "league_game_spread": 13.2,
+        "minutes_missing": {
+          "LAC": 0.033,
+          "SAS": 0.131
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "LAC": 36,
+        "SAS": 54
+      }
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "SAS",
+      "line": null,
+      "statement": "SAS scores more fast break points than LAC.",
+      "probability": 0.576,
+      "basis": {
+        "LAC": {
+          "averages": 15.5,
+          "expected": 14.2
+        },
+        "SAS": {
+          "averages": 19.6,
+          "expected": 16.0
+        },
+        "SAS_allows": 12.6,
+        "LAC_allows": 15.4,
+        "league_game_spread": 9.5,
+        "minutes_missing": {
+          "LAC": 0.033,
+          "SAS": 0.131
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "LAC": 17,
+        "SAS": 19
+      }
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "SAS",
+      "line": null,
+      "statement": "SAS attempts more free throws than LAC.",
+      "probability": 0.57,
+      "basis": {
+        "LAC": {
+          "averages": 24.6,
+          "expected": 23.1
+        },
+        "SAS": {
+          "averages": 25.2,
+          "expected": 24.7
+        },
+        "SAS_allows": 18.7,
+        "LAC_allows": 24.2,
+        "league_game_spread": 8.9,
+        "minutes_missing": {
+          "LAC": 0.033,
+          "SAS": 0.131
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "LAC": 17,
+        "SAS": 23
+      }
+    },
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "SAS",
+      "line": null,
+      "statement": "SAS grabs more offensive rebounds than LAC.",
+      "probability": 0.568,
+      "basis": {
+        "LAC": {
+          "averages": 10.1,
+          "expected": 11.2
+        },
+        "SAS": {
+          "averages": 13.1,
+          "expected": 12.2
+        },
+        "SAS_allows": 11.1,
+        "LAC_allows": 11.8,
+        "league_game_spread": 5.9,
+        "minutes_missing": {
+          "LAC": 0.033,
+          "SAS": 0.131
+        }
+      },
+      "confidence": "lean",
+      "result": "push",
+      "actual": {
+        "LAC": 7,
+        "SAS": 7
+      }
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "SAS",
+      "line": null,
+      "statement": "SAS commits fewer turnovers than LAC.",
+      "probability": 0.562,
+      "basis": {
+        "LAC": {
+          "averages": 17.2,
+          "expected": 15.6
+        },
+        "SAS": {
+          "averages": 12.5,
+          "expected": 14.8
+        },
+        "SAS_allows": 14.3,
+        "LAC_allows": 16.1,
+        "league_game_spread": 5.1,
+        "minutes_missing": {
+          "LAC": 0.033,
+          "SAS": 0.131
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "LAC": 22,
+        "SAS": 21
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "pace",
+      "statement": "The game is played slower than the league average of 99.2 possessions per 48 minutes.",
+      "probability": 0.561,
+      "confidence": "lean"
+    },
+    {
+      "family": "assists",
+      "statement": "SAS records more assists than LAC.",
+      "probability": 0.544,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "SAS wins the first quarter.",
+      "probability": 0.535,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "threes",
+      "statement": "SAS attempts more threes than LAC.",
+      "probability": 0.527,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-20T08:30:20+00:00",
+  "final_score": {
+    "LAC": 112,
+    "SAS": 124
+  }
+}

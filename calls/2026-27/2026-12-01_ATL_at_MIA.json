@@ -1,0 +1,226 @@
+{
+  "slate_key": "2026-12-01_ATL_at_MIA",
+  "season": "2026-27",
+  "game_date": "2026-12-01",
+  "away": "ATL",
+  "home": "MIA",
+  "model": "calls-v2",
+  "frozen_at": "2026-12-01T17:30:00+00:00",
+  "espn_event_id": "401910070",
+  "tip_utc": "2026-12-02T00:30Z",
+  "national": [],
+  "data_through": "2026-11-30",
+  "record": "preseason",
+  "minutes_missing": {
+    "ATL": 0.123,
+    "MIA": 0.0
+  },
+  "ruled_out": [
+    {
+      "team": "ATL",
+      "player": "Asa Newell",
+      "share": 0.012
+    },
+    {
+      "team": "ATL",
+      "player": "CJ McCollum",
+      "share": 0.081
+    },
+    {
+      "team": "ATL",
+      "player": "Henri Veesaar",
+      "share": null
+    },
+    {
+      "team": "ATL",
+      "player": "Jock Landale",
+      "share": 0.03
+    },
+    {
+      "team": "ATL",
+      "player": "Mouhamed Gueye",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "ATL": 19,
+    "MIA": 19
+  },
+  "calls": [
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "FASTER",
+      "line": 98.4,
+      "statement": "The game is played faster than the league average of 98.4 possessions per 48 minutes.",
+      "probability": 0.784,
+      "basis": {
+        "ATL": {
+          "pace": 101.9
+        },
+        "MIA": {
+          "pace": 100.7
+        },
+        "expected": 101.9,
+        "league_average": 98.4,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "ATL": 0.123,
+          "MIA": 0.0
+        }
+      },
+      "confidence": "strong",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIA",
+      "line": null,
+      "statement": "MIA attempts more free throws than ATL.",
+      "probability": 0.6,
+      "basis": {
+        "ATL": {
+          "averages": 20.6,
+          "expected": 23.2
+        },
+        "MIA": {
+          "averages": 28.7,
+          "expected": 25.3
+        },
+        "MIA_allows": 24.4,
+        "ATL_allows": 23.3,
+        "league_game_spread": 8.7,
+        "minutes_missing": {
+          "ATL": 0.123,
+          "MIA": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIA",
+      "line": null,
+      "statement": "MIA wins the first quarter.",
+      "probability": 0.592,
+      "basis": {
+        "ATL": {
+          "averages": 26.7,
+          "expected": 27.9
+        },
+        "MIA": {
+          "averages": 31.8,
+          "expected": 30.0
+        },
+        "MIA_allows": 28.7,
+        "ATL_allows": 30.5,
+        "league_game_spread": 9.1,
+        "minutes_missing": {
+          "ATL": 0.123,
+          "MIA": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "ATL",
+      "line": null,
+      "statement": "ATL grabs more offensive rebounds than MIA.",
+      "probability": 0.57,
+      "basis": {
+        "ATL": {
+          "averages": 14.1,
+          "expected": 12.5
+        },
+        "MIA": {
+          "averages": 10.7,
+          "expected": 11.5
+        },
+        "MIA_allows": 11.6,
+        "ATL_allows": 11.6,
+        "league_game_spread": 5.7,
+        "minutes_missing": {
+          "ATL": 0.123,
+          "MIA": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "ATL",
+      "line": null,
+      "statement": "ATL attempts more threes than MIA.",
+      "probability": 0.567,
+      "basis": {
+        "ATL": {
+          "averages": 43.3,
+          "expected": 39.8
+        },
+        "MIA": {
+          "averages": 39.8,
+          "expected": 38.1
+        },
+        "MIA_allows": 38.9,
+        "ATL_allows": 36.6,
+        "league_game_spread": 9.8,
+        "minutes_missing": {
+          "ATL": 0.123,
+          "MIA": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": null,
+      "actual": null
+    }
+  ],
+  "not_made": [
+    {
+      "family": "assists",
+      "statement": "ATL records more assists than MIA.",
+      "probability": 0.551,
+      "confidence": "lean"
+    },
+    {
+      "family": "turnovers",
+      "statement": "ATL commits fewer turnovers than MIA.",
+      "probability": 0.536,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "fast_break",
+      "statement": "ATL scores more fast break points than MIA.",
+      "probability": 0.535,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "paint",
+      "statement": "MIA outscores ATL in the paint.",
+      "probability": 0.524,
+      "confidence": "toss-up"
+    }
+  ]
+}

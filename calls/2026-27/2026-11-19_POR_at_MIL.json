@@ -1,0 +1,243 @@
+{
+  "slate_key": "2026-11-19_POR_at_MIL",
+  "season": "2026-27",
+  "game_date": "2026-11-19",
+  "away": "POR",
+  "home": "MIL",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-19T08:44:55+00:00",
+  "espn_event_id": "401910020",
+  "tip_utc": "2026-11-20T01:00Z",
+  "national": [],
+  "data_through": "2026-11-18",
+  "record": "preseason",
+  "minutes_missing": {
+    "POR": 0.104,
+    "MIL": 0.119
+  },
+  "ruled_out": [
+    {
+      "team": "POR",
+      "player": "Chris Youngblood",
+      "share": 0.024
+    },
+    {
+      "team": "POR",
+      "player": "Robert Williams III",
+      "share": 0.058
+    },
+    {
+      "team": "POR",
+      "player": "Vit Krejci",
+      "share": 0.022
+    },
+    {
+      "team": "MIL",
+      "player": "Ousmane Dieng",
+      "share": 0.033
+    },
+    {
+      "team": "MIL",
+      "player": "Ryan Rollins",
+      "share": 0.086
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "POR": 14,
+    "MIL": 15
+  },
+  "calls": [
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "FASTER",
+      "line": 99.2,
+      "statement": "The game is played faster than the league average of 99.2 possessions per 48 minutes.",
+      "probability": 0.589,
+      "basis": {
+        "POR": {
+          "pace": 100.4
+        },
+        "MIL": {
+          "pace": 100.0
+        },
+        "expected": 100.2,
+        "league_average": 99.2,
+        "league_game_spread": 4.6,
+        "minutes_missing": {
+          "POR": 0.104,
+          "MIL": 0.119
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": 103.0
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "POR",
+      "line": null,
+      "statement": "POR records more assists than MIL.",
+      "probability": 0.574,
+      "basis": {
+        "POR": {
+          "averages": 25.1,
+          "expected": 26.5
+        },
+        "MIL": {
+          "averages": 24.8,
+          "expected": 25.2
+        },
+        "MIL_allows": 27.9,
+        "POR_allows": 23.2,
+        "league_game_spread": 7.1,
+        "minutes_missing": {
+          "POR": 0.104,
+          "MIL": 0.119
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "POR": 22,
+        "MIL": 21
+      }
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "POR",
+      "line": null,
+      "statement": "POR attempts more threes than MIL.",
+      "probability": 0.568,
+      "basis": {
+        "POR": {
+          "averages": 43.4,
+          "expected": 40.6
+        },
+        "MIL": {
+          "averages": 43.8,
+          "expected": 38.9
+        },
+        "MIL_allows": 42.3,
+        "POR_allows": 35.6,
+        "league_game_spread": 9.7,
+        "minutes_missing": {
+          "POR": 0.104,
+          "MIL": 0.119
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "POR": 43,
+        "MIL": 41
+      }
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "POR",
+      "line": null,
+      "statement": "POR attempts more free throws than MIL.",
+      "probability": 0.561,
+      "basis": {
+        "POR": {
+          "averages": 28.8,
+          "expected": 26.4
+        },
+        "MIL": {
+          "averages": 22.3,
+          "expected": 25.0
+        },
+        "MIL_allows": 26.9,
+        "POR_allows": 28.1,
+        "league_game_spread": 8.9,
+        "minutes_missing": {
+          "POR": 0.104,
+          "MIL": 0.119
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "POR": 32,
+        "MIL": 26
+      }
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "POR",
+      "line": null,
+      "statement": "POR outscores MIL in the paint.",
+      "probability": 0.537,
+      "basis": {
+        "POR": {
+          "averages": 44.4,
+          "expected": 46.0
+        },
+        "MIL": {
+          "averages": 41.9,
+          "expected": 44.8
+        },
+        "MIL_allows": 46.1,
+        "POR_allows": 44.0,
+        "league_game_spread": 13.2,
+        "minutes_missing": {
+          "POR": 0.104,
+          "MIL": 0.119
+        }
+      },
+      "confidence": "toss-up",
+      "result": "push",
+      "actual": {
+        "POR": 42,
+        "MIL": 42
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "turnovers",
+      "statement": "POR commits fewer turnovers than MIL.",
+      "probability": 0.528,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "POR wins the first quarter.",
+      "probability": 0.523,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "POR grabs more offensive rebounds than MIL.",
+      "probability": 0.519,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "fast_break",
+      "statement": "MIL scores more fast break points than POR.",
+      "probability": 0.512,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-20T12:48:55+00:00",
+  "final_score": {
+    "POR": 124,
+    "MIL": 114
+  }
+}

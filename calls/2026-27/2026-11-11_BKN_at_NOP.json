@@ -1,0 +1,238 @@
+{
+  "slate_key": "2026-11-11_BKN_at_NOP",
+  "season": "2026-27",
+  "game_date": "2026-11-11",
+  "away": "BKN",
+  "home": "NOP",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-11T18:44:22+00:00",
+  "espn_event_id": "401909972",
+  "tip_utc": "2026-11-12T01:00Z",
+  "national": [],
+  "data_through": "2026-11-10",
+  "record": "preseason",
+  "minutes_missing": {
+    "BKN": 0.067,
+    "NOP": 0.118
+  },
+  "ruled_out": [
+    {
+      "team": "BKN",
+      "player": "Mikel Brown Jr.",
+      "share": 0.067
+    },
+    {
+      "team": "NOP",
+      "player": "Bennedict Mathurin",
+      "share": 0.064
+    },
+    {
+      "team": "NOP",
+      "player": "Trendon Watford",
+      "share": 0.039
+    },
+    {
+      "team": "NOP",
+      "player": "Yves Missi",
+      "share": 0.014
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "BKN": 10,
+    "NOP": 11
+  },
+  "calls": [
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "BKN",
+      "line": null,
+      "statement": "BKN attempts more threes than NOP.",
+      "probability": 0.598,
+      "basis": {
+        "BKN": {
+          "averages": 40.1,
+          "expected": 38.7
+        },
+        "NOP": {
+          "averages": 28.0,
+          "expected": 36.3
+        },
+        "NOP_allows": 39.5,
+        "BKN_allows": 41.1,
+        "league_game_spread": 9.7,
+        "minutes_missing": {
+          "BKN": 0.067,
+          "NOP": 0.118
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "BKN": 41,
+        "NOP": 30
+      }
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "NOP",
+      "line": null,
+      "statement": "NOP outscores BKN in the paint.",
+      "probability": 0.587,
+      "basis": {
+        "BKN": {
+          "averages": 39.2,
+          "expected": 46.7
+        },
+        "NOP": {
+          "averages": 58.5,
+          "expected": 49.6
+        },
+        "NOP_allows": 54.0,
+        "BKN_allows": 46.8,
+        "league_game_spread": 12.9,
+        "minutes_missing": {
+          "BKN": 0.067,
+          "NOP": 0.118
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "BKN": 50,
+        "NOP": 38
+      }
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "NOP",
+      "line": null,
+      "statement": "NOP scores more fast break points than BKN.",
+      "probability": 0.564,
+      "basis": {
+        "BKN": {
+          "averages": 10.5,
+          "expected": 13.9
+        },
+        "NOP": {
+          "averages": 18.3,
+          "expected": 15.3
+        },
+        "NOP_allows": 16.0,
+        "BKN_allows": 14.6,
+        "league_game_spread": 9.2,
+        "minutes_missing": {
+          "BKN": 0.067,
+          "NOP": 0.118
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "BKN": 14,
+        "NOP": 17
+      }
+    },
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "FASTER",
+      "line": 99.5,
+      "statement": "The game is played faster than the league average of 99.5 possessions per 48 minutes.",
+      "probability": 0.544,
+      "basis": {
+        "BKN": {
+          "pace": 98.8
+        },
+        "NOP": {
+          "pace": 101.3
+        },
+        "expected": 100.0,
+        "league_average": 99.5,
+        "league_game_spread": 4.6,
+        "minutes_missing": {
+          "BKN": 0.067,
+          "NOP": 0.118
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": 98.5
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "NOP",
+      "line": null,
+      "statement": "NOP attempts more free throws than BKN.",
+      "probability": 0.529,
+      "basis": {
+        "BKN": {
+          "averages": 28.0,
+          "expected": 26.5
+        },
+        "NOP": {
+          "averages": 31.0,
+          "expected": 27.2
+        },
+        "NOP_allows": 28.5,
+        "BKN_allows": 28.3,
+        "league_game_spread": 8.9,
+        "minutes_missing": {
+          "BKN": 0.067,
+          "NOP": 0.118
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "BKN": 42,
+        "NOP": 38
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "offensive_boards",
+      "statement": "BKN grabs more offensive rebounds than NOP.",
+      "probability": 0.523,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "turnovers",
+      "statement": "NOP commits fewer turnovers than BKN.",
+      "probability": 0.522,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "BKN wins the first quarter.",
+      "probability": 0.512,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "assists",
+      "statement": "NOP records more assists than BKN.",
+      "probability": 0.502,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-12T17:37:34+00:00",
+  "final_score": {
+    "BKN": 145,
+    "NOP": 111
+  }
+}

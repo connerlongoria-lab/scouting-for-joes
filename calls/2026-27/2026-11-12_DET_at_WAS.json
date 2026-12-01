@@ -1,0 +1,253 @@
+{
+  "slate_key": "2026-11-12_DET_at_WAS",
+  "season": "2026-27",
+  "game_date": "2026-11-12",
+  "away": "DET",
+  "home": "WAS",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-12T17:37:38+00:00",
+  "espn_event_id": "401909977",
+  "tip_utc": "2026-11-13T00:00Z",
+  "national": [],
+  "data_through": "2026-11-11",
+  "record": "preseason",
+  "minutes_missing": {
+    "DET": 0.033,
+    "WAS": 0.026
+  },
+  "ruled_out": [
+    {
+      "team": "DET",
+      "player": "Isaiah Joe",
+      "share": 0.017
+    },
+    {
+      "team": "DET",
+      "player": "Jalen Duren",
+      "share": 0.016
+    },
+    {
+      "team": "WAS",
+      "player": "Jamir Watkins",
+      "share": null
+    },
+    {
+      "team": "WAS",
+      "player": "Justin Champagnie",
+      "share": 0.025
+    },
+    {
+      "team": "WAS",
+      "player": "Reece Beekman",
+      "share": 0.0
+    },
+    {
+      "team": "WAS",
+      "player": "Tristan Vukcevic",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "DET": 10,
+    "WAS": 12
+  },
+  "calls": [
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DET",
+      "line": null,
+      "statement": "DET records more assists than WAS.",
+      "probability": 0.643,
+      "basis": {
+        "DET": {
+          "averages": 27.3,
+          "expected": 26.8
+        },
+        "WAS": {
+          "averages": 22.8,
+          "expected": 24.2
+        },
+        "WAS_allows": 27.6,
+        "DET_allows": 21.6,
+        "league_game_spread": 7.2,
+        "minutes_missing": {
+          "DET": 0.033,
+          "WAS": 0.026
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "DET": 28,
+        "WAS": 33
+      }
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DET",
+      "line": null,
+      "statement": "DET scores more fast break points than WAS.",
+      "probability": 0.621,
+      "basis": {
+        "DET": {
+          "averages": 18.1,
+          "expected": 15.6
+        },
+        "WAS": {
+          "averages": 11.2,
+          "expected": 12.8
+        },
+        "WAS_allows": 15.9,
+        "DET_allows": 11.6,
+        "league_game_spread": 9.2,
+        "minutes_missing": {
+          "DET": 0.033,
+          "WAS": 0.026
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "DET": 26,
+        "WAS": 12
+      }
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "DET",
+      "line": null,
+      "statement": "DET commits fewer turnovers than WAS.",
+      "probability": 0.587,
+      "basis": {
+        "DET": {
+          "averages": 14.5,
+          "expected": 14.8
+        },
+        "WAS": {
+          "averages": 14.9,
+          "expected": 16.0
+        },
+        "WAS_allows": 13.8,
+        "DET_allows": 18.0,
+        "league_game_spread": 5.1,
+        "minutes_missing": {
+          "DET": 0.033,
+          "WAS": 0.026
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "DET": 12,
+        "WAS": 18
+      }
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DET",
+      "line": null,
+      "statement": "DET attempts more threes than WAS.",
+      "probability": 0.585,
+      "basis": {
+        "DET": {
+          "averages": 37.3,
+          "expected": 38.0
+        },
+        "WAS": {
+          "averages": 32.2,
+          "expected": 35.9
+        },
+        "WAS_allows": 38.8,
+        "DET_allows": 36.0,
+        "league_game_spread": 9.6,
+        "minutes_missing": {
+          "DET": 0.033,
+          "WAS": 0.026
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "DET": 35,
+        "WAS": 37
+      }
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "WAS",
+      "line": null,
+      "statement": "WAS attempts more free throws than DET.",
+      "probability": 0.573,
+      "basis": {
+        "DET": {
+          "averages": 23.8,
+          "expected": 23.4
+        },
+        "WAS": {
+          "averages": 24.9,
+          "expected": 25.1
+        },
+        "WAS_allows": 20.2,
+        "DET_allows": 25.3,
+        "league_game_spread": 8.8,
+        "minutes_missing": {
+          "DET": 0.033,
+          "WAS": 0.026
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "DET": 39,
+        "WAS": 29
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "offensive_boards",
+      "statement": "DET grabs more offensive rebounds than WAS.",
+      "probability": 0.536,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "paint",
+      "statement": "DET outscores WAS in the paint.",
+      "probability": 0.536,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "pace",
+      "statement": "The game is played slower than the league average of 99.3 possessions per 48 minutes.",
+      "probability": 0.532,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "DET wins the first quarter.",
+      "probability": 0.517,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-13T17:13:19+00:00",
+  "final_score": {
+    "DET": 144,
+    "WAS": 140
+  }
+}

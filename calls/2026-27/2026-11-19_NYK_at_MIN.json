@@ -1,0 +1,235 @@
+{
+  "slate_key": "2026-11-19_NYK_at_MIN",
+  "season": "2026-27",
+  "game_date": "2026-11-19",
+  "away": "NYK",
+  "home": "MIN",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-19T08:44:57+00:00",
+  "espn_event_id": "401910021",
+  "tip_utc": "2026-11-20T01:00Z",
+  "national": [
+    "NBA TV"
+  ],
+  "data_through": "2026-11-18",
+  "record": "preseason",
+  "minutes_missing": {
+    "NYK": 0.0,
+    "MIN": 0.082
+  },
+  "ruled_out": [
+    {
+      "team": "MIN",
+      "player": "Anthony Edwards",
+      "share": 0.037
+    },
+    {
+      "team": "MIN",
+      "player": "Donte DiVincenzo",
+      "share": null
+    },
+    {
+      "team": "MIN",
+      "player": "Jaylen Clark",
+      "share": 0.045
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "NYK": 14,
+    "MIN": 15
+  },
+  "calls": [
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 99.2,
+      "statement": "The game is played slower than the league average of 99.2 possessions per 48 minutes.",
+      "probability": 0.657,
+      "basis": {
+        "NYK": {
+          "pace": 94.6
+        },
+        "MIN": {
+          "pace": 100.7
+        },
+        "expected": 97.3,
+        "league_average": 99.2,
+        "league_game_spread": 4.6,
+        "minutes_missing": {
+          "NYK": 0.0,
+          "MIN": 0.082
+        }
+      },
+      "confidence": "strong",
+      "result": "hit",
+      "actual": 95.0
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "MIN",
+      "line": null,
+      "statement": "MIN commits fewer turnovers than NYK.",
+      "probability": 0.552,
+      "basis": {
+        "NYK": {
+          "averages": 14.6,
+          "expected": 15.5
+        },
+        "MIN": {
+          "averages": 16.1,
+          "expected": 14.8
+        },
+        "MIN_allows": 16.7,
+        "NYK_allows": 12.9,
+        "league_game_spread": 5.1,
+        "minutes_missing": {
+          "NYK": 0.0,
+          "MIN": 0.082
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "NYK": 16,
+        "MIN": 17
+      }
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIN",
+      "line": null,
+      "statement": "MIN attempts more free throws than NYK.",
+      "probability": 0.542,
+      "basis": {
+        "NYK": {
+          "averages": 22.1,
+          "expected": 23.4
+        },
+        "MIN": {
+          "averages": 26.3,
+          "expected": 24.3
+        },
+        "MIN_allows": 22.5,
+        "NYK_allows": 21.8,
+        "league_game_spread": 8.9,
+        "minutes_missing": {
+          "NYK": 0.0,
+          "MIN": 0.082
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "NYK": 11,
+        "MIN": 17
+      }
+    },
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "NYK",
+      "line": null,
+      "statement": "NYK grabs more offensive rebounds than MIN.",
+      "probability": 0.54,
+      "basis": {
+        "NYK": {
+          "averages": 13.5,
+          "expected": 12.5
+        },
+        "MIN": {
+          "averages": 13.5,
+          "expected": 12.0
+        },
+        "MIN_allows": 12.4,
+        "NYK_allows": 10.5,
+        "league_game_spread": 5.9,
+        "minutes_missing": {
+          "NYK": 0.0,
+          "MIN": 0.082
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "NYK": 7,
+        "MIN": 6
+      }
+    },
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIN",
+      "line": null,
+      "statement": "MIN wins the first quarter.",
+      "probability": 0.524,
+      "basis": {
+        "NYK": {
+          "averages": 27.0,
+          "expected": 27.2
+        },
+        "MIN": {
+          "averages": 28.7,
+          "expected": 27.7
+        },
+        "MIN_allows": 25.7,
+        "NYK_allows": 26.1,
+        "league_game_spread": 9.3,
+        "minutes_missing": {
+          "NYK": 0.0,
+          "MIN": 0.082
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "NYK": 33,
+        "MIN": 26
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "fast_break",
+      "statement": "MIN scores more fast break points than NYK.",
+      "probability": 0.523,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "paint",
+      "statement": "MIN outscores NYK in the paint.",
+      "probability": 0.519,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "assists",
+      "statement": "NYK records more assists than MIN.",
+      "probability": 0.512,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "threes",
+      "statement": "MIN attempts more threes than NYK.",
+      "probability": 0.507,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-20T17:48:31+00:00",
+  "final_score": {
+    "NYK": 102,
+    "MIN": 99
+  }
+}

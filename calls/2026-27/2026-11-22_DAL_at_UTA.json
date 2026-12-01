@@ -1,0 +1,258 @@
+{
+  "slate_key": "2026-11-22_DAL_at_UTA",
+  "season": "2026-27",
+  "game_date": "2026-11-22",
+  "away": "DAL",
+  "home": "UTA",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-22T12:32:02+00:00",
+  "espn_event_id": "401910033",
+  "tip_utc": "2026-11-23T00:00Z",
+  "national": [],
+  "data_through": "2026-11-21",
+  "record": "preseason",
+  "minutes_missing": {
+    "DAL": 0.142,
+    "UTA": 0.085
+  },
+  "ruled_out": [
+    {
+      "team": "DAL",
+      "player": "Dereck Lively II",
+      "share": null
+    },
+    {
+      "team": "DAL",
+      "player": "P.J. Washington",
+      "share": 0.12
+    },
+    {
+      "team": "DAL",
+      "player": "Sergio de Larrea",
+      "share": 0.012
+    },
+    {
+      "team": "DAL",
+      "player": "Tarik Biberovic",
+      "share": null
+    },
+    {
+      "team": "DAL",
+      "player": "Tobi Lawal",
+      "share": 0.009
+    },
+    {
+      "team": "UTA",
+      "player": "Jaren Jackson Jr.",
+      "share": 0.025
+    },
+    {
+      "team": "UTA",
+      "player": "Jusuf Nurkic",
+      "share": null
+    },
+    {
+      "team": "UTA",
+      "player": "Lauri Markkanen",
+      "share": 0.06
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "DAL": 16,
+    "UTA": 17
+  },
+  "calls": [
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DAL",
+      "line": null,
+      "statement": "DAL scores more fast break points than UTA.",
+      "probability": 0.623,
+      "basis": {
+        "DAL": {
+          "averages": 17.6,
+          "expected": 15.8
+        },
+        "UTA": {
+          "averages": 9.7,
+          "expected": 12.8
+        },
+        "UTA_allows": 16.4,
+        "DAL_allows": 13.6,
+        "league_game_spread": 9.4,
+        "minutes_missing": {
+          "DAL": 0.142,
+          "UTA": 0.085
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "DAL": 19,
+        "UTA": 18
+      }
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DAL",
+      "line": null,
+      "statement": "DAL attempts more free throws than UTA.",
+      "probability": 0.581,
+      "basis": {
+        "DAL": {
+          "averages": 23.5,
+          "expected": 26.0
+        },
+        "UTA": {
+          "averages": 24.7,
+          "expected": 24.2
+        },
+        "UTA_allows": 30.5,
+        "DAL_allows": 23.0,
+        "league_game_spread": 8.9,
+        "minutes_missing": {
+          "DAL": 0.142,
+          "UTA": 0.085
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "DAL": 17,
+        "UTA": 25
+      }
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "DAL",
+      "line": null,
+      "statement": "DAL commits fewer turnovers than UTA.",
+      "probability": 0.572,
+      "basis": {
+        "DAL": {
+          "averages": 15.8,
+          "expected": 15.0
+        },
+        "UTA": {
+          "averages": 16.8,
+          "expected": 15.9
+        },
+        "UTA_allows": 13.6,
+        "DAL_allows": 15.8,
+        "league_game_spread": 5.0,
+        "minutes_missing": {
+          "DAL": 0.142,
+          "UTA": 0.085
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "DAL": 13,
+        "UTA": 23
+      }
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "UTA",
+      "line": null,
+      "statement": "UTA records more assists than DAL.",
+      "probability": 0.539,
+      "basis": {
+        "DAL": {
+          "averages": 26.4,
+          "expected": 25.4
+        },
+        "UTA": {
+          "averages": 24.8,
+          "expected": 26.1
+        },
+        "UTA_allows": 23.2,
+        "DAL_allows": 27.3,
+        "league_game_spread": 7.1,
+        "minutes_missing": {
+          "DAL": 0.142,
+          "UTA": 0.085
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "DAL": 32,
+        "UTA": 31
+      }
+    },
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "FASTER",
+      "line": 98.9,
+      "statement": "The game is played faster than the league average of 98.9 possessions per 48 minutes.",
+      "probability": 0.535,
+      "basis": {
+        "DAL": {
+          "pace": 99.2
+        },
+        "UTA": {
+          "pace": 99.3
+        },
+        "expected": 99.3,
+        "league_average": 98.9,
+        "league_game_spread": 4.6,
+        "minutes_missing": {
+          "DAL": 0.142,
+          "UTA": 0.085
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": 97.5
+    }
+  ],
+  "not_made": [
+    {
+      "family": "threes",
+      "statement": "UTA attempts more threes than DAL.",
+      "probability": 0.528,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "UTA wins the first quarter.",
+      "probability": 0.521,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "UTA grabs more offensive rebounds than DAL.",
+      "probability": 0.508,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "paint",
+      "statement": "DAL outscores UTA in the paint.",
+      "probability": 0.505,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-23T14:31:33+00:00",
+  "final_score": {
+    "DAL": 116,
+    "UTA": 114
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "slate_key": "2026-11-27_PHI_at_IND",
+  "season": "2026-27",
+  "game_date": "2026-11-27",
+  "away": "PHI",
+  "home": "IND",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-27T09:39:25+00:00",
+  "espn_event_id": "401909328",
+  "tip_utc": "2026-11-28T00:30Z",
+  "national": [],
+  "data_through": "2026-11-25",
+  "record": "preseason",
+  "minutes_missing": {
+    "PHI": 0.117,
+    "IND": 0.033
+  },
+  "ruled_out": [
+    {
+      "team": "PHI",
+      "player": "Ariel Hukporti",
+      "share": null
+    },
+    {
+      "team": "PHI",
+      "player": "Jaylen Brown",
+      "share": 0.117
+    },
+    {
+      "team": "IND",
+      "player": "Ben Sheppard",
+      "share": 0.003
+    },
+    {
+      "team": "IND",
+      "player": "Tyrese Haliburton",
+      "share": 0.031
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "PHI": 19,
+    "IND": 18
+  },
+  "calls": [
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "FASTER",
+      "line": 98.7,
+      "statement": "The game is played faster than the league average of 98.7 possessions per 48 minutes.",
+      "probability": 0.62,
+      "basis": {
+        "PHI": {
+          "pace": 99.2
+        },
+        "IND": {
+          "pace": 100.5
+        },
+        "expected": 100.1,
+        "league_average": 98.7,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "PHI": 0.117,
+          "IND": 0.033
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": 101.0
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "IND",
+      "line": null,
+      "statement": "IND outscores PHI in the paint.",
+      "probability": 0.614,
+      "basis": {
+        "PHI": {
+          "averages": 46.4,
+          "expected": 46.2
+        },
+        "IND": {
+          "averages": 52.1,
+          "expected": 50.0
+        },
+        "IND_allows": 45.1,
+        "PHI_allows": 51.8,
+        "league_game_spread": 12.9,
+        "minutes_missing": {
+          "PHI": 0.117,
+          "IND": 0.033
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "PHI": 44,
+        "IND": 48
+      }
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "IND",
+      "line": null,
+      "statement": "IND scores more fast break points than PHI.",
+      "probability": 0.539,
+      "basis": {
+        "PHI": {
+          "averages": 16.7,
+          "expected": 14.1
+        },
+        "IND": {
+          "averages": 15.2,
+          "expected": 15.0
+        },
+        "IND_allows": 11.4,
+        "PHI_allows": 15.7,
+        "league_game_spread": 9.4,
+        "minutes_missing": {
+          "PHI": 0.117,
+          "IND": 0.033
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "PHI": 10,
+        "IND": 12
+      }
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "PHI",
+      "line": null,
+      "statement": "PHI commits fewer turnovers than IND.",
+      "probability": 0.531,
+      "basis": {
+        "PHI": {
+          "averages": 11.9,
+          "expected": 14.0
+        },
+        "IND": {
+          "averages": 13.9,
+          "expected": 14.4
+        },
+        "IND_allows": 14.6,
+        "PHI_allows": 13.9,
+        "league_game_spread": 5.0,
+        "minutes_missing": {
+          "PHI": 0.117,
+          "IND": 0.033
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "PHI": 18,
+        "IND": 19
+      }
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "PHI",
+      "line": null,
+      "statement": "PHI attempts more free throws than IND.",
+      "probability": 0.525,
+      "basis": {
+        "PHI": {
+          "averages": 26.5,
+          "expected": 24.5
+        },
+        "IND": {
+          "averages": 23.4,
+          "expected": 23.9
+        },
+        "IND_allows": 22.9,
+        "PHI_allows": 24.1,
+        "league_game_spread": 8.8,
+        "minutes_missing": {
+          "PHI": 0.117,
+          "IND": 0.033
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "PHI": 17,
+        "IND": 32
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "threes",
+      "statement": "PHI attempts more threes than IND.",
+      "probability": 0.523,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "IND wins the first quarter.",
+      "probability": 0.52,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "assists",
+      "statement": "IND records more assists than PHI.",
+      "probability": 0.512,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "PHI grabs more offensive rebounds than IND.",
+      "probability": 0.507,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-28T12:56:50+00:00",
+  "final_score": {
+    "PHI": 111,
+    "IND": 87
+  }
+}

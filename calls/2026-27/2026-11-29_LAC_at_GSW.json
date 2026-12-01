@@ -1,0 +1,248 @@
+{
+  "slate_key": "2026-11-29_LAC_at_GSW",
+  "season": "2026-27",
+  "game_date": "2026-11-29",
+  "away": "LAC",
+  "home": "GSW",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-29T08:42:15+00:00",
+  "espn_event_id": "401910059",
+  "tip_utc": "2026-11-30T01:30Z",
+  "national": [],
+  "data_through": "2026-11-28",
+  "record": "preseason",
+  "minutes_missing": {
+    "LAC": 0.026,
+    "GSW": 0.057
+  },
+  "ruled_out": [
+    {
+      "team": "LAC",
+      "player": "Bradley Beal",
+      "share": null
+    },
+    {
+      "team": "LAC",
+      "player": "Jordan Miller",
+      "share": 0.026
+    },
+    {
+      "team": "GSW",
+      "player": "Jimmy Butler III",
+      "share": null
+    },
+    {
+      "team": "GSW",
+      "player": "Kristaps Porzingis",
+      "share": null
+    },
+    {
+      "team": "GSW",
+      "player": "Moses Moody",
+      "share": null
+    },
+    {
+      "team": "GSW",
+      "player": "Stephen Curry",
+      "share": 0.057
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "LAC": 18,
+    "GSW": 19
+  },
+  "calls": [
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 98.6,
+      "statement": "The game is played slower than the league average of 98.6 possessions per 48 minutes.",
+      "probability": 0.567,
+      "basis": {
+        "LAC": {
+          "pace": 98.4
+        },
+        "GSW": {
+          "pace": 97.6
+        },
+        "expected": 97.8,
+        "league_average": 98.6,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "LAC": 0.026,
+          "GSW": 0.057
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": 96.0
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "GSW",
+      "line": null,
+      "statement": "GSW outscores LAC in the paint.",
+      "probability": 0.55,
+      "basis": {
+        "LAC": {
+          "averages": 42.8,
+          "expected": 45.9
+        },
+        "GSW": {
+          "averages": 42.9,
+          "expected": 47.5
+        },
+        "GSW_allows": 47.8,
+        "LAC_allows": 52.8,
+        "league_game_spread": 13.0,
+        "minutes_missing": {
+          "LAC": 0.026,
+          "GSW": 0.057
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "LAC": 52,
+        "GSW": 48
+      }
+    },
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "LAC",
+      "line": null,
+      "statement": "LAC wins the first quarter.",
+      "probability": 0.54,
+      "basis": {
+        "LAC": {
+          "averages": 25.9,
+          "expected": 28.0
+        },
+        "GSW": {
+          "averages": 25.3,
+          "expected": 27.0
+        },
+        "GSW_allows": 29.9,
+        "LAC_allows": 27.5,
+        "league_game_spread": 9.2,
+        "minutes_missing": {
+          "LAC": 0.026,
+          "GSW": 0.057
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "LAC": 31,
+        "GSW": 22
+      }
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "LAC",
+      "line": null,
+      "statement": "LAC scores more fast break points than GSW.",
+      "probability": 0.539,
+      "basis": {
+        "LAC": {
+          "averages": 14.5,
+          "expected": 14.6
+        },
+        "GSW": {
+          "averages": 11.3,
+          "expected": 13.7
+        },
+        "GSW_allows": 15.4,
+        "LAC_allows": 15.6,
+        "league_game_spread": 9.3,
+        "minutes_missing": {
+          "LAC": 0.026,
+          "GSW": 0.057
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "LAC": 21,
+        "GSW": 11
+      }
+    },
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "GSW",
+      "line": null,
+      "statement": "GSW grabs more offensive rebounds than LAC.",
+      "probability": 0.53,
+      "basis": {
+        "LAC": {
+          "averages": 10.8,
+          "expected": 11.9
+        },
+        "GSW": {
+          "averages": 13.2,
+          "expected": 12.3
+        },
+        "GSW_allows": 12.9,
+        "LAC_allows": 12.0,
+        "league_game_spread": 5.7,
+        "minutes_missing": {
+          "LAC": 0.026,
+          "GSW": 0.057
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "LAC": 7,
+        "GSW": 13
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "turnovers",
+      "statement": "GSW commits fewer turnovers than LAC.",
+      "probability": 0.527,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "free_throws",
+      "statement": "GSW attempts more free throws than LAC.",
+      "probability": 0.525,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "assists",
+      "statement": "GSW records more assists than LAC.",
+      "probability": 0.521,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "threes",
+      "statement": "LAC attempts more threes than GSW.",
+      "probability": 0.501,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-30T15:18:02+00:00",
+  "final_score": {
+    "LAC": 103,
+    "GSW": 105
+  }
+}

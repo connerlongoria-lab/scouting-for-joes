@@ -1,0 +1,225 @@
+{
+  "slate_key": "2026-11-18_MIL_at_MIA",
+  "season": "2026-27",
+  "game_date": "2026-11-18",
+  "away": "MIL",
+  "home": "MIA",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-18T08:31:55+00:00",
+  "espn_event_id": "401910009",
+  "tip_utc": "2026-11-19T00:00Z",
+  "national": [
+    "ESPN"
+  ],
+  "data_through": "2026-11-17",
+  "record": "preseason",
+  "minutes_missing": {
+    "MIL": 0.035,
+    "MIA": 0.0
+  },
+  "ruled_out": [
+    {
+      "team": "MIL",
+      "player": "Ousmane Dieng",
+      "share": 0.035
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "MIL": 14,
+    "MIA": 14
+  },
+  "calls": [
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "FASTER",
+      "line": 99.3,
+      "statement": "The game is played faster than the league average of 99.3 possessions per 48 minutes.",
+      "probability": 0.642,
+      "basis": {
+        "MIL": {
+          "pace": 100.0
+        },
+        "MIA": {
+          "pace": 101.4
+        },
+        "expected": 100.9,
+        "league_average": 99.3,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "MIL": 0.035,
+          "MIA": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": 104.0
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "MIA",
+      "line": null,
+      "statement": "MIA commits fewer turnovers than MIL.",
+      "probability": 0.631,
+      "basis": {
+        "MIL": {
+          "averages": 16.9,
+          "expected": 16.1
+        },
+        "MIA": {
+          "averages": 14.0,
+          "expected": 14.4
+        },
+        "MIA_allows": 16.5,
+        "MIL_allows": 13.4,
+        "league_game_spread": 5.1,
+        "minutes_missing": {
+          "MIL": 0.035,
+          "MIA": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "MIL": 18,
+        "MIA": 20
+      }
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIA",
+      "line": null,
+      "statement": "MIA attempts more free throws than MIL.",
+      "probability": 0.618,
+      "basis": {
+        "MIL": {
+          "averages": 21.1,
+          "expected": 23.5
+        },
+        "MIA": {
+          "averages": 28.4,
+          "expected": 26.2
+        },
+        "MIA_allows": 23.6,
+        "MIL_allows": 25.6,
+        "league_game_spread": 8.9,
+        "minutes_missing": {
+          "MIL": 0.035,
+          "MIA": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "MIL": 39,
+        "MIA": 44
+      }
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIA",
+      "line": null,
+      "statement": "MIA outscores MIL in the paint.",
+      "probability": 0.577,
+      "basis": {
+        "MIL": {
+          "averages": 40.9,
+          "expected": 44.9
+        },
+        "MIA": {
+          "averages": 48.7,
+          "expected": 47.5
+        },
+        "MIA_allows": 46.0,
+        "MIL_allows": 47.1,
+        "league_game_spread": 13.1,
+        "minutes_missing": {
+          "MIL": 0.035,
+          "MIA": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "MIL": 56,
+        "MIA": 32
+      }
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIA",
+      "line": null,
+      "statement": "MIA scores more fast break points than MIL.",
+      "probability": 0.564,
+      "basis": {
+        "MIL": {
+          "averages": 13.5,
+          "expected": 13.7
+        },
+        "MIA": {
+          "averages": 17.4,
+          "expected": 15.3
+        },
+        "MIA_allows": 12.9,
+        "MIL_allows": 14.3,
+        "league_game_spread": 9.5,
+        "minutes_missing": {
+          "MIL": 0.035,
+          "MIA": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "MIL": 15,
+        "MIA": 9
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "assists",
+      "statement": "MIA records more assists than MIL.",
+      "probability": 0.558,
+      "confidence": "lean"
+    },
+    {
+      "family": "threes",
+      "statement": "MIL attempts more threes than MIA.",
+      "probability": 0.526,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "MIA wins the first quarter.",
+      "probability": 0.523,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "MIL grabs more offensive rebounds than MIA.",
+      "probability": 0.506,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-19T12:57:53+00:00",
+  "final_score": {
+    "MIL": 130,
+    "MIA": 137
+  }
+}

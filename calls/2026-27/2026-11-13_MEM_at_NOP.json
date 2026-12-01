@@ -1,0 +1,248 @@
+{
+  "slate_key": "2026-11-13_MEM_at_NOP",
+  "season": "2026-27",
+  "game_date": "2026-11-13",
+  "away": "MEM",
+  "home": "NOP",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-13T17:13:27+00:00",
+  "espn_event_id": "401909300",
+  "tip_utc": "2026-11-14T01:00Z",
+  "national": [],
+  "data_through": "2026-11-12",
+  "record": "preseason",
+  "minutes_missing": {
+    "MEM": 0.146,
+    "NOP": 0.049
+  },
+  "ruled_out": [
+    {
+      "team": "MEM",
+      "player": "Quinten Post",
+      "share": 0.039
+    },
+    {
+      "team": "MEM",
+      "player": "Richie Saunders",
+      "share": null
+    },
+    {
+      "team": "MEM",
+      "player": "Scotty Pippen Jr.",
+      "share": 0.03
+    },
+    {
+      "team": "MEM",
+      "player": "Zach Edey",
+      "share": 0.078
+    },
+    {
+      "team": "NOP",
+      "player": "Trendon Watford",
+      "share": 0.036
+    },
+    {
+      "team": "NOP",
+      "player": "Yves Missi",
+      "share": 0.013
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "MEM": 11,
+    "NOP": 12
+  },
+  "calls": [
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MEM",
+      "line": null,
+      "statement": "MEM attempts more threes than NOP.",
+      "probability": 0.64,
+      "basis": {
+        "MEM": {
+          "averages": 39.5,
+          "expected": 38.7
+        },
+        "NOP": {
+          "averages": 28.2,
+          "expected": 35.2
+        },
+        "NOP_allows": 39.6,
+        "MEM_allows": 37.4,
+        "league_game_spread": 9.6,
+        "minutes_missing": {
+          "MEM": 0.146,
+          "NOP": 0.049
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "MEM": 45,
+        "NOP": 31
+      }
+    },
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "FASTER",
+      "line": 99.3,
+      "statement": "The game is played faster than the league average of 99.3 possessions per 48 minutes.",
+      "probability": 0.582,
+      "basis": {
+        "MEM": {
+          "pace": 99.4
+        },
+        "NOP": {
+          "pace": 101.1
+        },
+        "expected": 100.2,
+        "league_average": 99.3,
+        "league_game_spread": 4.6,
+        "minutes_missing": {
+          "MEM": 0.146,
+          "NOP": 0.049
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": 107.0
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MEM",
+      "line": null,
+      "statement": "MEM records more assists than NOP.",
+      "probability": 0.581,
+      "basis": {
+        "MEM": {
+          "averages": 26.5,
+          "expected": 26.9
+        },
+        "NOP": {
+          "averages": 24.3,
+          "expected": 25.5
+        },
+        "NOP_allows": 28.8,
+        "MEM_allows": 25.1,
+        "league_game_spread": 7.2,
+        "minutes_missing": {
+          "MEM": 0.146,
+          "NOP": 0.049
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "MEM": 36,
+        "NOP": 23
+      }
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "NOP",
+      "line": null,
+      "statement": "NOP outscores MEM in the paint.",
+      "probability": 0.542,
+      "basis": {
+        "MEM": {
+          "averages": 46.0,
+          "expected": 48.4
+        },
+        "NOP": {
+          "averages": 56.8,
+          "expected": 49.7
+        },
+        "NOP_allows": 53.7,
+        "MEM_allows": 48.4,
+        "league_game_spread": 12.9,
+        "minutes_missing": {
+          "MEM": 0.146,
+          "NOP": 0.049
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "MEM": 48,
+        "NOP": 52
+      }
+    },
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MEM",
+      "line": null,
+      "statement": "MEM grabs more offensive rebounds than NOP.",
+      "probability": 0.538,
+      "basis": {
+        "MEM": {
+          "averages": 12.6,
+          "expected": 12.0
+        },
+        "NOP": {
+          "averages": 10.5,
+          "expected": 11.5
+        },
+        "NOP_allows": 11.8,
+        "MEM_allows": 11.5,
+        "league_game_spread": 5.9,
+        "minutes_missing": {
+          "MEM": 0.146,
+          "NOP": 0.049
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "MEM": 11,
+        "NOP": 10
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "turnovers",
+      "statement": "NOP commits fewer turnovers than MEM.",
+      "probability": 0.535,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "free_throws",
+      "statement": "NOP attempts more free throws than MEM.",
+      "probability": 0.531,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "fast_break",
+      "statement": "MEM scores more fast break points than NOP.",
+      "probability": 0.518,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "MEM wins the first quarter.",
+      "probability": 0.507,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-14T15:50:50+00:00",
+  "final_score": {
+    "MEM": 142,
+    "NOP": 111
+  }
+}

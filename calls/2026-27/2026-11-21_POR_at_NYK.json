@@ -1,0 +1,245 @@
+{
+  "slate_key": "2026-11-21_POR_at_NYK",
+  "season": "2026-27",
+  "game_date": "2026-11-21",
+  "away": "POR",
+  "home": "NYK",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-21T08:16:32+00:00",
+  "espn_event_id": "401910024",
+  "tip_utc": "2026-11-22T00:30Z",
+  "national": [
+    "NBA TV"
+  ],
+  "data_through": "2026-11-20",
+  "record": "preseason",
+  "minutes_missing": {
+    "POR": 0.071,
+    "NYK": 0.033
+  },
+  "ruled_out": [
+    {
+      "team": "POR",
+      "player": "Chris Youngblood",
+      "share": 0.022
+    },
+    {
+      "team": "POR",
+      "player": "Ja Morant",
+      "share": 0.029
+    },
+    {
+      "team": "POR",
+      "player": "Shaedon Sharpe",
+      "share": null
+    },
+    {
+      "team": "POR",
+      "player": "Vit Krejci",
+      "share": 0.02
+    },
+    {
+      "team": "NYK",
+      "player": "Jordan Clarkson",
+      "share": 0.033
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "POR": 15,
+    "NYK": 15
+  },
+  "calls": [
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 99.1,
+      "statement": "The game is played slower than the league average of 99.1 possessions per 48 minutes.",
+      "probability": 0.651,
+      "basis": {
+        "POR": {
+          "pace": 100.6
+        },
+        "NYK": {
+          "pace": 94.6
+        },
+        "expected": 97.3,
+        "league_average": 99.1,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "POR": 0.071,
+          "NYK": 0.033
+        }
+      },
+      "confidence": "strong",
+      "result": "hit",
+      "actual": 88.5
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "POR",
+      "line": null,
+      "statement": "POR attempts more threes than NYK.",
+      "probability": 0.57,
+      "basis": {
+        "POR": {
+          "averages": 43.4,
+          "expected": 39.6
+        },
+        "NYK": {
+          "averages": 39.9,
+          "expected": 37.9
+        },
+        "NYK_allows": 38.5,
+        "POR_allows": 35.9,
+        "league_game_spread": 9.5,
+        "minutes_missing": {
+          "POR": 0.071,
+          "NYK": 0.033
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "POR": 38,
+        "NYK": 42
+      }
+    },
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "NYK",
+      "line": null,
+      "statement": "NYK grabs more offensive rebounds than POR.",
+      "probability": 0.556,
+      "basis": {
+        "POR": {
+          "averages": 11.5,
+          "expected": 11.3
+        },
+        "NYK": {
+          "averages": 13.1,
+          "expected": 12.1
+        },
+        "NYK_allows": 10.2,
+        "POR_allows": 11.5,
+        "league_game_spread": 5.8,
+        "minutes_missing": {
+          "POR": 0.071,
+          "NYK": 0.033
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "POR": 14,
+        "NYK": 11
+      }
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "POR",
+      "line": null,
+      "statement": "POR attempts more free throws than NYK.",
+      "probability": 0.513,
+      "basis": {
+        "POR": {
+          "averages": 29.0,
+          "expected": 24.9
+        },
+        "NYK": {
+          "averages": 21.4,
+          "expected": 24.6
+        },
+        "NYK_allows": 21.5,
+        "POR_allows": 28.0,
+        "league_game_spread": 8.8,
+        "minutes_missing": {
+          "POR": 0.071,
+          "NYK": 0.033
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "POR": 17,
+        "NYK": 6
+      }
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "POR",
+      "line": null,
+      "statement": "POR scores more fast break points than NYK.",
+      "probability": 0.51,
+      "basis": {
+        "POR": {
+          "averages": 11.9,
+          "expected": 13.2
+        },
+        "NYK": {
+          "averages": 10.7,
+          "expected": 13.0
+        },
+        "NYK_allows": 12.9,
+        "POR_allows": 13.3,
+        "league_game_spread": 9.5,
+        "minutes_missing": {
+          "POR": 0.071,
+          "NYK": 0.033
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "POR": 9,
+        "NYK": 6
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "paint",
+      "statement": "POR outscores NYK in the paint.",
+      "probability": 0.509,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "turnovers",
+      "statement": "NYK commits fewer turnovers than POR.",
+      "probability": 0.509,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "NYK wins the first quarter.",
+      "probability": 0.506,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "assists",
+      "statement": "NYK records more assists than POR.",
+      "probability": 0.5,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-22T12:31:53+00:00",
+  "final_score": {
+    "POR": 96,
+    "NYK": 97
+  }
+}

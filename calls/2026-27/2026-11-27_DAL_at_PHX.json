@@ -1,0 +1,248 @@
+{
+  "slate_key": "2026-11-27_DAL_at_PHX",
+  "season": "2026-27",
+  "game_date": "2026-11-27",
+  "away": "DAL",
+  "home": "PHX",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-27T09:39:31+00:00",
+  "espn_event_id": "401909332",
+  "tip_utc": "2026-11-28T02:00Z",
+  "national": [],
+  "data_through": "2026-11-25",
+  "record": "preseason",
+  "minutes_missing": {
+    "DAL": 0.019,
+    "PHX": 0.0
+  },
+  "ruled_out": [
+    {
+      "team": "DAL",
+      "player": "Dereck Lively II",
+      "share": null
+    },
+    {
+      "team": "DAL",
+      "player": "Sergio de Larrea",
+      "share": 0.011
+    },
+    {
+      "team": "DAL",
+      "player": "Tarik Biberovic",
+      "share": null
+    },
+    {
+      "team": "DAL",
+      "player": "Tobi Lawal",
+      "share": 0.008
+    },
+    {
+      "team": "PHX",
+      "player": "Mark Williams",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "DAL": 18,
+    "PHX": 17
+  },
+  "calls": [
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DAL",
+      "line": null,
+      "statement": "DAL scores more fast break points than PHX.",
+      "probability": 0.579,
+      "basis": {
+        "DAL": {
+          "averages": 18.6,
+          "expected": 15.6
+        },
+        "PHX": {
+          "averages": 13.4,
+          "expected": 13.7
+        },
+        "PHX_allows": 14.2,
+        "DAL_allows": 13.5,
+        "league_game_spread": 9.4,
+        "minutes_missing": {
+          "DAL": 0.019,
+          "PHX": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "DAL": 15,
+        "PHX": 9
+      }
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DAL",
+      "line": null,
+      "statement": "DAL attempts more free throws than PHX.",
+      "probability": 0.567,
+      "basis": {
+        "DAL": {
+          "averages": 22.9,
+          "expected": 24.7
+        },
+        "PHX": {
+          "averages": 22.2,
+          "expected": 23.3
+        },
+        "PHX_allows": 27.1,
+        "DAL_allows": 23.2,
+        "league_game_spread": 8.8,
+        "minutes_missing": {
+          "DAL": 0.019,
+          "PHX": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "DAL": 18,
+        "PHX": 14
+      }
+    },
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DAL",
+      "line": null,
+      "statement": "DAL grabs more offensive rebounds than PHX.",
+      "probability": 0.556,
+      "basis": {
+        "DAL": {
+          "averages": 12.6,
+          "expected": 12.9
+        },
+        "PHX": {
+          "averages": 11.4,
+          "expected": 12.1
+        },
+        "PHX_allows": 14.3,
+        "DAL_allows": 12.9,
+        "league_game_spread": 5.7,
+        "minutes_missing": {
+          "DAL": 0.019,
+          "PHX": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "DAL": 11,
+        "PHX": 12
+      }
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "PHX",
+      "line": null,
+      "statement": "PHX commits fewer turnovers than DAL.",
+      "probability": 0.552,
+      "basis": {
+        "DAL": {
+          "averages": 15.5,
+          "expected": 15.8
+        },
+        "PHX": {
+          "averages": 14.0,
+          "expected": 15.2
+        },
+        "PHX_allows": 16.9,
+        "DAL_allows": 16.3,
+        "league_game_spread": 5.0,
+        "minutes_missing": {
+          "DAL": 0.019,
+          "PHX": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "DAL": 11,
+        "PHX": 18
+      }
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "PHX",
+      "line": null,
+      "statement": "PHX records more assists than DAL.",
+      "probability": 0.53,
+      "basis": {
+        "DAL": {
+          "averages": 27.0,
+          "expected": 26.4
+        },
+        "PHX": {
+          "averages": 27.4,
+          "expected": 27.0
+        },
+        "PHX_allows": 25.9,
+        "DAL_allows": 27.2,
+        "league_game_spread": 7.1,
+        "minutes_missing": {
+          "DAL": 0.019,
+          "PHX": 0.0
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "DAL": 31,
+        "PHX": 26
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "first_quarter",
+      "statement": "PHX wins the first quarter.",
+      "probability": 0.521,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "pace",
+      "statement": "The game is played slower than the league average of 98.7 possessions per 48 minutes.",
+      "probability": 0.507,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "paint",
+      "statement": "DAL outscores PHX in the paint.",
+      "probability": 0.503,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "threes",
+      "statement": "PHX attempts more threes than DAL.",
+      "probability": 0.503,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-28T08:55:11+00:00",
+  "final_score": {
+    "DAL": 113,
+    "PHX": 109
+  }
+}

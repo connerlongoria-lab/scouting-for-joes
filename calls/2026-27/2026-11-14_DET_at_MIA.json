@@ -1,0 +1,230 @@
+{
+  "slate_key": "2026-11-14_DET_at_MIA",
+  "season": "2026-27",
+  "game_date": "2026-11-14",
+  "away": "DET",
+  "home": "MIA",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-14T15:50:55+00:00",
+  "espn_event_id": "401909982",
+  "tip_utc": "2026-11-15T01:00Z",
+  "national": [
+    "NBA TV"
+  ],
+  "data_through": "2026-11-13",
+  "record": "preseason",
+  "minutes_missing": {
+    "DET": 0.03,
+    "MIA": 0.0
+  },
+  "ruled_out": [
+    {
+      "team": "DET",
+      "player": "Isaiah Joe",
+      "share": 0.016
+    },
+    {
+      "team": "DET",
+      "player": "Jalen Duren",
+      "share": 0.014
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "DET": 11,
+    "MIA": 12
+  },
+  "calls": [
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "FASTER",
+      "line": 99.3,
+      "statement": "The game is played faster than the league average of 99.3 possessions per 48 minutes.",
+      "probability": 0.578,
+      "basis": {
+        "DET": {
+          "pace": 98.4
+        },
+        "MIA": {
+          "pace": 101.8
+        },
+        "expected": 100.2,
+        "league_average": 99.3,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "DET": 0.03,
+          "MIA": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": 102.5
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIA",
+      "line": null,
+      "statement": "MIA attempts more free throws than DET.",
+      "probability": 0.572,
+      "basis": {
+        "DET": {
+          "averages": 25.2,
+          "expected": 24.3
+        },
+        "MIA": {
+          "averages": 27.8,
+          "expected": 25.9
+        },
+        "MIA_allows": 22.3,
+        "DET_allows": 25.6,
+        "league_game_spread": 8.8,
+        "minutes_missing": {
+          "DET": 0.03,
+          "MIA": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "DET": 32,
+        "MIA": 40
+      }
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DET",
+      "line": null,
+      "statement": "DET records more assists than MIA.",
+      "probability": 0.569,
+      "basis": {
+        "DET": {
+          "averages": 27.4,
+          "expected": 27.4
+        },
+        "MIA": {
+          "averages": 29.4,
+          "expected": 26.2
+        },
+        "MIA_allows": 29.6,
+        "DET_allows": 22.6,
+        "league_game_spread": 7.2,
+        "minutes_missing": {
+          "DET": 0.03,
+          "MIA": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "DET": 31,
+        "MIA": 34
+      }
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DET",
+      "line": null,
+      "statement": "DET scores more fast break points than MIA.",
+      "probability": 0.549,
+      "basis": {
+        "DET": {
+          "averages": 18.8,
+          "expected": 15.2
+        },
+        "MIA": {
+          "averages": 15.9,
+          "expected": 14.0
+        },
+        "MIA_allows": 13.4,
+        "DET_allows": 11.6,
+        "league_game_spread": 9.3,
+        "minutes_missing": {
+          "DET": 0.03,
+          "MIA": 0.0
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "DET": 11,
+        "MIA": 28
+      }
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DET",
+      "line": null,
+      "statement": "DET attempts more threes than MIA.",
+      "probability": 0.533,
+      "basis": {
+        "DET": {
+          "averages": 37.1,
+          "expected": 38.7
+        },
+        "MIA": {
+          "averages": 39.3,
+          "expected": 37.9
+        },
+        "MIA_allows": 41.3,
+        "DET_allows": 36.1,
+        "league_game_spread": 9.6,
+        "minutes_missing": {
+          "DET": 0.03,
+          "MIA": 0.0
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "DET": 34,
+        "MIA": 41
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "offensive_boards",
+      "statement": "MIA grabs more offensive rebounds than DET.",
+      "probability": 0.527,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "turnovers",
+      "statement": "DET commits fewer turnovers than MIA.",
+      "probability": 0.52,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "paint",
+      "statement": "MIA outscores DET in the paint.",
+      "probability": 0.507,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "MIA wins the first quarter.",
+      "probability": 0.503,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-15T11:55:16+00:00",
+  "final_score": {
+    "DET": 117,
+    "MIA": 137
+  }
+}

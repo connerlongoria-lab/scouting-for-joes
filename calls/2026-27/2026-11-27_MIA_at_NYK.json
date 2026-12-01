@@ -1,0 +1,230 @@
+{
+  "slate_key": "2026-11-27_MIA_at_NYK",
+  "season": "2026-27",
+  "game_date": "2026-11-27",
+  "away": "MIA",
+  "home": "NYK",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-27T09:39:22+00:00",
+  "espn_event_id": "401909326",
+  "tip_utc": "2026-11-28T00:00Z",
+  "national": [
+    "Prime Video"
+  ],
+  "data_through": "2026-11-25",
+  "record": "preseason",
+  "minutes_missing": {
+    "MIA": 0.0,
+    "NYK": 0.144
+  },
+  "ruled_out": [
+    {
+      "team": "NYK",
+      "player": "Jordan Clarkson",
+      "share": 0.027
+    },
+    {
+      "team": "NYK",
+      "player": "OG Anunoby",
+      "share": 0.117
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "MIA": 17,
+    "NYK": 18
+  },
+  "calls": [
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIA",
+      "line": null,
+      "statement": "MIA attempts more free throws than NYK.",
+      "probability": 0.595,
+      "basis": {
+        "MIA": {
+          "averages": 28.8,
+          "expected": 25.1
+        },
+        "NYK": {
+          "averages": 20.2,
+          "expected": 23.0
+        },
+        "NYK_allows": 22.2,
+        "MIA_allows": 23.8,
+        "league_game_spread": 8.8,
+        "minutes_missing": {
+          "MIA": 0.0,
+          "NYK": 0.144
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "MIA": 27,
+        "NYK": 30
+      }
+    },
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "NYK",
+      "line": null,
+      "statement": "NYK grabs more offensive rebounds than MIA.",
+      "probability": 0.577,
+      "basis": {
+        "MIA": {
+          "averages": 10.8,
+          "expected": 11.1
+        },
+        "NYK": {
+          "averages": 12.9,
+          "expected": 12.3
+        },
+        "NYK_allows": 10.3,
+        "MIA_allows": 12.0,
+        "league_game_spread": 5.7,
+        "minutes_missing": {
+          "MIA": 0.0,
+          "NYK": 0.144
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "MIA": 10,
+        "NYK": 7
+      }
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "MIA",
+      "line": null,
+      "statement": "MIA commits fewer turnovers than NYK.",
+      "probability": 0.574,
+      "basis": {
+        "MIA": {
+          "averages": 14.4,
+          "expected": 14.4
+        },
+        "NYK": {
+          "averages": 14.6,
+          "expected": 15.3
+        },
+        "NYK_allows": 13.2,
+        "MIA_allows": 16.1,
+        "league_game_spread": 5.0,
+        "minutes_missing": {
+          "MIA": 0.0,
+          "NYK": 0.144
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "MIA": 10,
+        "NYK": 17
+      }
+    },
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 98.7,
+      "statement": "The game is played slower than the league average of 98.7 possessions per 48 minutes.",
+      "probability": 0.562,
+      "basis": {
+        "MIA": {
+          "pace": 101.1
+        },
+        "NYK": {
+          "pace": 94.7
+        },
+        "expected": 98.0,
+        "league_average": 98.7,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "MIA": 0.0,
+          "NYK": 0.144
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": 97.5
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIA",
+      "line": null,
+      "statement": "MIA scores more fast break points than NYK.",
+      "probability": 0.561,
+      "basis": {
+        "MIA": {
+          "averages": 16.2,
+          "expected": 14.5
+        },
+        "NYK": {
+          "averages": 11.2,
+          "expected": 13.0
+        },
+        "NYK_allows": 12.8,
+        "MIA_allows": 13.1,
+        "league_game_spread": 9.4,
+        "minutes_missing": {
+          "MIA": 0.0,
+          "NYK": 0.144
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "MIA": 10,
+        "NYK": 17
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "paint",
+      "statement": "MIA outscores NYK in the paint.",
+      "probability": 0.544,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "assists",
+      "statement": "NYK records more assists than MIA.",
+      "probability": 0.538,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "threes",
+      "statement": "NYK attempts more threes than MIA.",
+      "probability": 0.524,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "MIA wins the first quarter.",
+      "probability": 0.518,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-28T12:56:50+00:00",
+  "final_score": {
+    "MIA": 108,
+    "NYK": 105
+  }
+}

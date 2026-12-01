@@ -1,0 +1,248 @@
+{
+  "slate_key": "2026-11-12_TOR_at_PHI",
+  "season": "2026-27",
+  "game_date": "2026-11-12",
+  "away": "TOR",
+  "home": "PHI",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-12T17:37:36+00:00",
+  "espn_event_id": "401909976",
+  "tip_utc": "2026-11-13T00:00Z",
+  "national": [],
+  "data_through": "2026-11-11",
+  "record": "preseason",
+  "minutes_missing": {
+    "TOR": 0.12,
+    "PHI": 0.044
+  },
+  "ruled_out": [
+    {
+      "team": "TOR",
+      "player": "Kawhi Leonard",
+      "share": 0.02
+    },
+    {
+      "team": "TOR",
+      "player": "Nate Bittle",
+      "share": null
+    },
+    {
+      "team": "TOR",
+      "player": "Scottie Barnes",
+      "share": 0.101
+    },
+    {
+      "team": "PHI",
+      "player": "Adem Bona",
+      "share": 0.044
+    },
+    {
+      "team": "PHI",
+      "player": "Ariel Hukporti",
+      "share": null
+    },
+    {
+      "team": "PHI",
+      "player": "Dominick Barlow",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "TOR": 11,
+    "PHI": 12
+  },
+  "calls": [
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "TOR",
+      "line": null,
+      "statement": "TOR grabs more offensive rebounds than PHI.",
+      "probability": 0.587,
+      "basis": {
+        "TOR": {
+          "averages": 14.5,
+          "expected": 12.5
+        },
+        "PHI": {
+          "averages": 10.2,
+          "expected": 11.2
+        },
+        "PHI_allows": 11.7,
+        "TOR_allows": 10.5,
+        "league_game_spread": 6.0,
+        "minutes_missing": {
+          "TOR": 0.12,
+          "PHI": 0.044
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "TOR": 6,
+        "PHI": 11
+      }
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "TOR",
+      "line": null,
+      "statement": "TOR outscores PHI in the paint.",
+      "probability": 0.572,
+      "basis": {
+        "TOR": {
+          "averages": 49.8,
+          "expected": 48.2
+        },
+        "PHI": {
+          "averages": 44.3,
+          "expected": 45.9
+        },
+        "PHI_allows": 49.7,
+        "TOR_allows": 45.8,
+        "league_game_spread": 12.8,
+        "minutes_missing": {
+          "TOR": 0.12,
+          "PHI": 0.044
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "TOR": 48,
+        "PHI": 52
+      }
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "PHI",
+      "line": null,
+      "statement": "PHI attempts more free throws than TOR.",
+      "probability": 0.55,
+      "basis": {
+        "TOR": {
+          "averages": 26.8,
+          "expected": 25.2
+        },
+        "PHI": {
+          "averages": 26.2,
+          "expected": 26.3
+        },
+        "PHI_allows": 24.2,
+        "TOR_allows": 29.4,
+        "league_game_spread": 8.8,
+        "minutes_missing": {
+          "TOR": 0.12,
+          "PHI": 0.044
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "TOR": 24,
+        "PHI": 23
+      }
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "TOR",
+      "line": null,
+      "statement": "TOR scores more fast break points than PHI.",
+      "probability": 0.546,
+      "basis": {
+        "TOR": {
+          "averages": 16.4,
+          "expected": 15.3
+        },
+        "PHI": {
+          "averages": 17.1,
+          "expected": 14.3
+        },
+        "PHI_allows": 16.5,
+        "TOR_allows": 11.1,
+        "league_game_spread": 9.2,
+        "minutes_missing": {
+          "TOR": 0.12,
+          "PHI": 0.044
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "TOR": 14,
+        "PHI": 16
+      }
+    },
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "FASTER",
+      "line": 99.3,
+      "statement": "The game is played faster than the league average of 99.3 possessions per 48 minutes.",
+      "probability": 0.545,
+      "basis": {
+        "TOR": {
+          "pace": 99.6
+        },
+        "PHI": {
+          "pace": 100.0
+        },
+        "expected": 99.8,
+        "league_average": 99.3,
+        "league_game_spread": 4.6,
+        "minutes_missing": {
+          "TOR": 0.12,
+          "PHI": 0.044
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": 97.0
+    }
+  ],
+  "not_made": [
+    {
+      "family": "turnovers",
+      "statement": "TOR commits fewer turnovers than PHI.",
+      "probability": 0.545,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "threes",
+      "statement": "TOR attempts more threes than PHI.",
+      "probability": 0.539,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "TOR wins the first quarter.",
+      "probability": 0.533,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "assists",
+      "statement": "TOR records more assists than PHI.",
+      "probability": 0.524,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-13T17:13:19+00:00",
+  "final_score": {
+    "TOR": 112,
+    "PHI": 123
+  }
+}

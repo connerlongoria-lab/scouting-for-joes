@@ -1,0 +1,233 @@
+{
+  "slate_key": "2026-11-15_NYK_at_TOR",
+  "season": "2026-27",
+  "game_date": "2026-11-15",
+  "away": "NYK",
+  "home": "TOR",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-15T11:55:26+00:00",
+  "espn_event_id": "401909990",
+  "tip_utc": "2026-11-15T23:00Z",
+  "national": [],
+  "data_through": "2026-11-14",
+  "record": "preseason",
+  "minutes_missing": {
+    "NYK": 0.0,
+    "TOR": 0.11
+  },
+  "ruled_out": [
+    {
+      "team": "TOR",
+      "player": "Kawhi Leonard",
+      "share": 0.018
+    },
+    {
+      "team": "TOR",
+      "player": "Nate Bittle",
+      "share": null
+    },
+    {
+      "team": "TOR",
+      "player": "Scottie Barnes",
+      "share": 0.093
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "NYK": 12,
+    "TOR": 12
+  },
+  "calls": [
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 99.3,
+      "statement": "The game is played slower than the league average of 99.3 possessions per 48 minutes.",
+      "probability": 0.677,
+      "basis": {
+        "NYK": {
+          "pace": 95.5
+        },
+        "TOR": {
+          "pace": 99.3
+        },
+        "expected": 97.2,
+        "league_average": 99.3,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "NYK": 0.0,
+          "TOR": 0.11
+        }
+      },
+      "confidence": "strong",
+      "result": "hit",
+      "actual": 94.2
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "TOR",
+      "line": null,
+      "statement": "TOR commits fewer turnovers than NYK.",
+      "probability": 0.611,
+      "basis": {
+        "NYK": {
+          "averages": 14.4,
+          "expected": 16.0
+        },
+        "TOR": {
+          "averages": 14.3,
+          "expected": 14.5
+        },
+        "TOR_allows": 19.0,
+        "NYK_allows": 13.2,
+        "league_game_spread": 5.2,
+        "minutes_missing": {
+          "NYK": 0.0,
+          "TOR": 0.11
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "NYK": 18,
+        "TOR": 16
+      }
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "TOR",
+      "line": null,
+      "statement": "TOR scores more fast break points than NYK.",
+      "probability": 0.548,
+      "basis": {
+        "NYK": {
+          "averages": 11.8,
+          "expected": 13.0
+        },
+        "TOR": {
+          "averages": 16.2,
+          "expected": 14.1
+        },
+        "TOR_allows": 11.5,
+        "NYK_allows": 11.7,
+        "league_game_spread": 9.3,
+        "minutes_missing": {
+          "NYK": 0.0,
+          "TOR": 0.11
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "NYK": 9,
+        "TOR": 17
+      }
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "TOR",
+      "line": null,
+      "statement": "TOR outscores NYK in the paint.",
+      "probability": 0.523,
+      "basis": {
+        "NYK": {
+          "averages": 39.0,
+          "expected": 44.6
+        },
+        "TOR": {
+          "averages": 49.7,
+          "expected": 45.3
+        },
+        "TOR_allows": 46.3,
+        "NYK_allows": 38.8,
+        "league_game_spread": 13.1,
+        "minutes_missing": {
+          "NYK": 0.0,
+          "TOR": 0.11
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "NYK": 36,
+        "TOR": 52
+      }
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "NYK",
+      "line": null,
+      "statement": "NYK attempts more free throws than TOR.",
+      "probability": 0.52,
+      "basis": {
+        "NYK": {
+          "averages": 21.9,
+          "expected": 25.1
+        },
+        "TOR": {
+          "averages": 26.6,
+          "expected": 24.7
+        },
+        "TOR_allows": 28.8,
+        "NYK_allows": 22.3,
+        "league_game_spread": 8.8,
+        "minutes_missing": {
+          "NYK": 0.0,
+          "TOR": 0.11
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "NYK": 28,
+        "TOR": 19
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "offensive_boards",
+      "statement": "NYK grabs more offensive rebounds than TOR.",
+      "probability": 0.504,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "TOR wins the first quarter.",
+      "probability": 0.502,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "threes",
+      "statement": "TOR attempts more threes than NYK.",
+      "probability": 0.502,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "assists",
+      "statement": "NYK records more assists than TOR.",
+      "probability": 0.501,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-16T12:41:22+00:00",
+  "final_score": {
+    "NYK": 112,
+    "TOR": 108
+  }
+}

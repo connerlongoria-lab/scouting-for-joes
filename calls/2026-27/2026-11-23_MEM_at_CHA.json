@@ -1,0 +1,263 @@
+{
+  "slate_key": "2026-11-23_MEM_at_CHA",
+  "season": "2026-27",
+  "game_date": "2026-11-23",
+  "away": "MEM",
+  "home": "CHA",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-23T08:58:53+00:00",
+  "espn_event_id": "401910036",
+  "tip_utc": "2026-11-24T00:00Z",
+  "national": [],
+  "data_through": "2026-11-22",
+  "record": "preseason",
+  "minutes_missing": {
+    "MEM": 0.265,
+    "CHA": 0.191
+  },
+  "ruled_out": [
+    {
+      "team": "MEM",
+      "player": "Cameron Boozer",
+      "share": 0.12
+    },
+    {
+      "team": "MEM",
+      "player": "GG Jackson",
+      "share": 0.044
+    },
+    {
+      "team": "MEM",
+      "player": "Jerami Grant",
+      "share": 0.081
+    },
+    {
+      "team": "MEM",
+      "player": "Richie Saunders",
+      "share": null
+    },
+    {
+      "team": "MEM",
+      "player": "Scotty Pippen Jr.",
+      "share": 0.019
+    },
+    {
+      "team": "CHA",
+      "player": "Dennis Schroder",
+      "share": 0.074
+    },
+    {
+      "team": "CHA",
+      "player": "Grant Williams",
+      "share": 0.018
+    },
+    {
+      "team": "CHA",
+      "player": "Grayson Allen",
+      "share": 0.097
+    },
+    {
+      "team": "CHA",
+      "player": "Kon Knueppel",
+      "share": 0.002
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "MEM": 17,
+    "CHA": 15
+  },
+  "calls": [
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 98.9,
+      "statement": "The game is played slower than the league average of 98.9 possessions per 48 minutes.",
+      "probability": 0.632,
+      "basis": {
+        "MEM": {
+          "pace": 99.1
+        },
+        "CHA": {
+          "pace": 95.6
+        },
+        "expected": 97.3,
+        "league_average": 98.9,
+        "league_game_spread": 4.6,
+        "minutes_missing": {
+          "MEM": 0.265,
+          "CHA": 0.191
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": 93.5
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MEM",
+      "line": null,
+      "statement": "MEM records more assists than CHA.",
+      "probability": 0.603,
+      "basis": {
+        "MEM": {
+          "averages": 28.5,
+          "expected": 26.8
+        },
+        "CHA": {
+          "averages": 22.0,
+          "expected": 25.0
+        },
+        "CHA_allows": 26.1,
+        "MEM_allows": 24.8,
+        "league_game_spread": 7.1,
+        "minutes_missing": {
+          "MEM": 0.265,
+          "CHA": 0.191
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "MEM": 19,
+        "CHA": 22
+      }
+    },
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "CHA",
+      "line": null,
+      "statement": "CHA grabs more offensive rebounds than MEM.",
+      "probability": 0.602,
+      "basis": {
+        "MEM": {
+          "averages": 12.4,
+          "expected": 11.4
+        },
+        "CHA": {
+          "averages": 15.3,
+          "expected": 12.9
+        },
+        "CHA_allows": 9.1,
+        "MEM_allows": 12.4,
+        "league_game_spread": 5.8,
+        "minutes_missing": {
+          "MEM": 0.265,
+          "CHA": 0.191
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "MEM": 12,
+        "CHA": 14
+      }
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MEM",
+      "line": null,
+      "statement": "MEM scores more fast break points than CHA.",
+      "probability": 0.592,
+      "basis": {
+        "MEM": {
+          "averages": 15.6,
+          "expected": 14.9
+        },
+        "CHA": {
+          "averages": 10.3,
+          "expected": 12.7
+        },
+        "CHA_allows": 15.6,
+        "MEM_allows": 11.7,
+        "league_game_spread": 9.3,
+        "minutes_missing": {
+          "MEM": 0.265,
+          "CHA": 0.191
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "MEM": 6,
+        "CHA": 10
+      }
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "MEM",
+      "line": null,
+      "statement": "MEM commits fewer turnovers than CHA.",
+      "probability": 0.581,
+      "basis": {
+        "MEM": {
+          "averages": 16.1,
+          "expected": 15.2
+        },
+        "CHA": {
+          "averages": 19.3,
+          "expected": 16.2
+        },
+        "CHA_allows": 13.9,
+        "MEM_allows": 14.9,
+        "league_game_spread": 5.0,
+        "minutes_missing": {
+          "MEM": 0.265,
+          "CHA": 0.191
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "MEM": 16,
+        "CHA": 13
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "threes",
+      "statement": "CHA attempts more threes than MEM.",
+      "probability": 0.567,
+      "confidence": "lean"
+    },
+    {
+      "family": "paint",
+      "statement": "MEM outscores CHA in the paint.",
+      "probability": 0.546,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "free_throws",
+      "statement": "MEM attempts more free throws than CHA.",
+      "probability": 0.529,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "MEM wins the first quarter.",
+      "probability": 0.51,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-24T10:55:14+00:00",
+  "final_score": {
+    "MEM": 117,
+    "CHA": 111
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "slate_key": "2026-11-25_CHI_at_CHA",
+  "season": "2026-27",
+  "game_date": "2026-11-25",
+  "away": "CHI",
+  "home": "CHA",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-25T09:49:06+00:00",
+  "espn_event_id": "401909318",
+  "tip_utc": "2026-11-26T00:00Z",
+  "national": [],
+  "data_through": "2026-11-24",
+  "record": "preseason",
+  "minutes_missing": {
+    "CHI": 0.167,
+    "CHA": 0.162
+  },
+  "ruled_out": [
+    {
+      "team": "CHI",
+      "player": "Caleb Wilson",
+      "share": 0.075
+    },
+    {
+      "team": "CHI",
+      "player": "Norman Powell",
+      "share": 0.093
+    },
+    {
+      "team": "CHA",
+      "player": "Dennis Schroder",
+      "share": 0.07
+    },
+    {
+      "team": "CHA",
+      "player": "Grayson Allen",
+      "share": 0.091
+    },
+    {
+      "team": "CHA",
+      "player": "Kon Knueppel",
+      "share": 0.002
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "CHI": 17,
+    "CHA": 16
+  },
+  "calls": [
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "CHA",
+      "line": null,
+      "statement": "CHA grabs more offensive rebounds than CHI.",
+      "probability": 0.622,
+      "basis": {
+        "CHI": {
+          "averages": 12.5,
+          "expected": 11.4
+        },
+        "CHA": {
+          "averages": 15.2,
+          "expected": 13.2
+        },
+        "CHA_allows": 9.3,
+        "CHI_allows": 13.6,
+        "league_game_spread": 5.8,
+        "minutes_missing": {
+          "CHI": 0.167,
+          "CHA": 0.162
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "CHI": 9,
+        "CHA": 18
+      }
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "CHI",
+      "line": null,
+      "statement": "CHI commits fewer turnovers than CHA.",
+      "probability": 0.569,
+      "basis": {
+        "CHI": {
+          "averages": 16.7,
+          "expected": 15.3
+        },
+        "CHA": {
+          "averages": 18.9,
+          "expected": 16.2
+        },
+        "CHA_allows": 14.1,
+        "CHI_allows": 15.3,
+        "league_game_spread": 5.0,
+        "minutes_missing": {
+          "CHI": 0.167,
+          "CHA": 0.162
+        }
+      },
+      "confidence": "lean",
+      "result": "push",
+      "actual": {
+        "CHI": 12,
+        "CHA": 12
+      }
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "CHI",
+      "line": null,
+      "statement": "CHI records more assists than CHA.",
+      "probability": 0.554,
+      "basis": {
+        "CHI": {
+          "averages": 28.6,
+          "expected": 26.8
+        },
+        "CHA": {
+          "averages": 22.0,
+          "expected": 25.9
+        },
+        "CHA_allows": 25.7,
+        "CHI_allows": 28.6,
+        "league_game_spread": 7.1,
+        "minutes_missing": {
+          "CHI": 0.167,
+          "CHA": 0.162
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "CHI": 25,
+        "CHA": 20
+      }
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "CHA",
+      "line": null,
+      "statement": "CHA attempts more threes than CHI.",
+      "probability": 0.53,
+      "basis": {
+        "CHI": {
+          "averages": 42.1,
+          "expected": 38.7
+        },
+        "CHA": {
+          "averages": 45.4,
+          "expected": 39.5
+        },
+        "CHA_allows": 36.6,
+        "CHI_allows": 36.3,
+        "league_game_spread": 9.9,
+        "minutes_missing": {
+          "CHI": 0.167,
+          "CHA": 0.162
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "CHI": 31,
+        "CHA": 34
+      }
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "CHI",
+      "line": null,
+      "statement": "CHI attempts more free throws than CHA.",
+      "probability": 0.525,
+      "basis": {
+        "CHI": {
+          "averages": 25.9,
+          "expected": 24.2
+        },
+        "CHA": {
+          "averages": 18.7,
+          "expected": 23.6
+        },
+        "CHA_allows": 22.1,
+        "CHI_allows": 27.2,
+        "league_game_spread": 8.8,
+        "minutes_missing": {
+          "CHI": 0.167,
+          "CHA": 0.162
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "CHI": 20,
+        "CHA": 26
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "first_quarter",
+      "statement": "CHA wins the first quarter.",
+      "probability": 0.524,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "fast_break",
+      "statement": "CHI scores more fast break points than CHA.",
+      "probability": 0.504,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "paint",
+      "statement": "CHI outscores CHA in the paint.",
+      "probability": 0.504,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "pace",
+      "statement": "The game is played faster than the league average of 98.8 possessions per 48 minutes.",
+      "probability": 0.503,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-26T09:29:44+00:00",
+  "final_score": {
+    "CHI": 107,
+    "CHA": 105
+  }
+}

@@ -1,0 +1,243 @@
+{
+  "slate_key": "2026-11-28_IND_at_CHI",
+  "season": "2026-27",
+  "game_date": "2026-11-28",
+  "away": "IND",
+  "home": "CHI",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-28T08:55:17+00:00",
+  "espn_event_id": "401910048",
+  "tip_utc": "2026-11-29T01:00Z",
+  "national": [],
+  "data_through": "2026-11-27",
+  "record": "preseason",
+  "minutes_missing": {
+    "IND": 0.053,
+    "CHI": 0.158
+  },
+  "ruled_out": [
+    {
+      "team": "IND",
+      "player": "Ben Sheppard",
+      "share": 0.003
+    },
+    {
+      "team": "IND",
+      "player": "T.J. McConnell",
+      "share": 0.021
+    },
+    {
+      "team": "IND",
+      "player": "Tyrese Haliburton",
+      "share": 0.029
+    },
+    {
+      "team": "CHI",
+      "player": "Caleb Wilson",
+      "share": 0.07
+    },
+    {
+      "team": "CHI",
+      "player": "Norman Powell",
+      "share": 0.088
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "IND": 19,
+    "CHI": 18
+  },
+  "calls": [
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "FASTER",
+      "line": 98.7,
+      "statement": "The game is played faster than the league average of 98.7 possessions per 48 minutes.",
+      "probability": 0.719,
+      "basis": {
+        "IND": {
+          "pace": 100.5
+        },
+        "CHI": {
+          "pace": 101.5
+        },
+        "expected": 101.3,
+        "league_average": 98.7,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "IND": 0.053,
+          "CHI": 0.158
+        }
+      },
+      "confidence": "strong",
+      "result": "miss",
+      "actual": 96.5
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "IND",
+      "line": null,
+      "statement": "IND outscores CHI in the paint.",
+      "probability": 0.612,
+      "basis": {
+        "IND": {
+          "averages": 51.9,
+          "expected": 50.8
+        },
+        "CHI": {
+          "averages": 49.6,
+          "expected": 47.1
+        },
+        "CHI_allows": 55.4,
+        "IND_allows": 45.1,
+        "league_game_spread": 13.0,
+        "minutes_missing": {
+          "IND": 0.053,
+          "CHI": 0.158
+        }
+      },
+      "confidence": "lean",
+      "result": "push",
+      "actual": {
+        "IND": 52,
+        "CHI": 52
+      }
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "CHI",
+      "line": null,
+      "statement": "CHI attempts more threes than IND.",
+      "probability": 0.605,
+      "basis": {
+        "IND": {
+          "averages": 35.3,
+          "expected": 36.7
+        },
+        "CHI": {
+          "averages": 41.4,
+          "expected": 39.3
+        },
+        "CHI_allows": 36.2,
+        "IND_allows": 39.2,
+        "league_game_spread": 9.9,
+        "minutes_missing": {
+          "IND": 0.053,
+          "CHI": 0.158
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "IND": 29,
+        "CHI": 37
+      }
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "IND",
+      "line": null,
+      "statement": "IND scores more fast break points than CHI.",
+      "probability": 0.598,
+      "basis": {
+        "IND": {
+          "averages": 15.1,
+          "expected": 15.7
+        },
+        "CHI": {
+          "averages": 14.5,
+          "expected": 13.4
+        },
+        "CHI_allows": 18.8,
+        "IND_allows": 11.3,
+        "league_game_spread": 9.3,
+        "minutes_missing": {
+          "IND": 0.053,
+          "CHI": 0.158
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "IND": 11,
+        "CHI": 7
+      }
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "IND",
+      "line": null,
+      "statement": "IND commits fewer turnovers than CHI.",
+      "probability": 0.542,
+      "basis": {
+        "IND": {
+          "averages": 14.2,
+          "expected": 14.9
+        },
+        "CHI": {
+          "averages": 16.4,
+          "expected": 15.4
+        },
+        "CHI_allows": 15.1,
+        "IND_allows": 14.7,
+        "league_game_spread": 5.0,
+        "minutes_missing": {
+          "IND": 0.053,
+          "CHI": 0.158
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "IND": 12,
+        "CHI": 13
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "free_throws",
+      "statement": "IND attempts more free throws than CHI.",
+      "probability": 0.537,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "IND wins the first quarter.",
+      "probability": 0.51,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "IND grabs more offensive rebounds than CHI.",
+      "probability": 0.51,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "assists",
+      "statement": "IND records more assists than CHI.",
+      "probability": 0.509,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-29T17:50:01+00:00",
+  "final_score": {
+    "IND": 107,
+    "CHI": 108
+  }
+}

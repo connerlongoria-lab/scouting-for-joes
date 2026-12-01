@@ -1,0 +1,233 @@
+{
+  "slate_key": "2026-11-14_CHI_at_MIN",
+  "season": "2026-27",
+  "game_date": "2026-11-14",
+  "away": "CHI",
+  "home": "MIN",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-14T15:50:58+00:00",
+  "espn_event_id": "401909984",
+  "tip_utc": "2026-11-15T01:00Z",
+  "national": [],
+  "data_through": "2026-11-13",
+  "record": "preseason",
+  "minutes_missing": {
+    "CHI": 0.115,
+    "MIN": 0.046
+  },
+  "ruled_out": [
+    {
+      "team": "CHI",
+      "player": "Caleb Wilson",
+      "share": 0.115
+    },
+    {
+      "team": "MIN",
+      "player": "Anthony Edwards",
+      "share": 0.046
+    },
+    {
+      "team": "MIN",
+      "player": "Donte DiVincenzo",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "CHI": 11,
+    "MIN": 12
+  },
+  "calls": [
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "FASTER",
+      "line": 99.3,
+      "statement": "The game is played faster than the league average of 99.3 possessions per 48 minutes.",
+      "probability": 0.713,
+      "basis": {
+        "CHI": {
+          "pace": 103.2
+        },
+        "MIN": {
+          "pace": 100.7
+        },
+        "expected": 101.8,
+        "league_average": 99.3,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "CHI": 0.115,
+          "MIN": 0.046
+        }
+      },
+      "confidence": "strong",
+      "result": "hit",
+      "actual": 102.5
+    },
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIN",
+      "line": null,
+      "statement": "MIN wins the first quarter.",
+      "probability": 0.614,
+      "basis": {
+        "CHI": {
+          "averages": 27.0,
+          "expected": 27.4
+        },
+        "MIN": {
+          "averages": 29.9,
+          "expected": 30.0
+        },
+        "MIN_allows": 26.2,
+        "CHI_allows": 34.0,
+        "league_game_spread": 9.0,
+        "minutes_missing": {
+          "CHI": 0.115,
+          "MIN": 0.046
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "CHI": 29,
+        "MIN": 17
+      }
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIN",
+      "line": null,
+      "statement": "MIN outscores CHI in the paint.",
+      "probability": 0.572,
+      "basis": {
+        "CHI": {
+          "averages": 49.1,
+          "expected": 47.9
+        },
+        "MIN": {
+          "averages": 52.5,
+          "expected": 50.3
+        },
+        "MIN_allows": 49.3,
+        "CHI_allows": 55.8,
+        "league_game_spread": 13.1,
+        "minutes_missing": {
+          "CHI": 0.115,
+          "MIN": 0.046
+        }
+      },
+      "confidence": "lean",
+      "result": "push",
+      "actual": {
+        "CHI": 54,
+        "MIN": 54
+      }
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIN",
+      "line": null,
+      "statement": "MIN records more assists than CHI.",
+      "probability": 0.568,
+      "basis": {
+        "CHI": {
+          "averages": 26.7,
+          "expected": 25.8
+        },
+        "MIN": {
+          "averages": 26.2,
+          "expected": 27.1
+        },
+        "MIN_allows": 24.2,
+        "CHI_allows": 29.8,
+        "league_game_spread": 7.2,
+        "minutes_missing": {
+          "CHI": 0.115,
+          "MIN": 0.046
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "CHI": 29,
+        "MIN": 23
+      }
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "MIN",
+      "line": null,
+      "statement": "MIN commits fewer turnovers than CHI.",
+      "probability": 0.564,
+      "basis": {
+        "CHI": {
+          "averages": 17.2,
+          "expected": 16.2
+        },
+        "MIN": {
+          "averages": 16.0,
+          "expected": 15.3
+        },
+        "MIN_allows": 16.7,
+        "CHI_allows": 14.3,
+        "league_game_spread": 5.2,
+        "minutes_missing": {
+          "CHI": 0.115,
+          "MIN": 0.046
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "CHI": 19,
+        "MIN": 15
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "offensive_boards",
+      "statement": "MIN grabs more offensive rebounds than CHI.",
+      "probability": 0.554,
+      "confidence": "lean"
+    },
+    {
+      "family": "fast_break",
+      "statement": "MIN scores more fast break points than CHI.",
+      "probability": 0.553,
+      "confidence": "lean"
+    },
+    {
+      "family": "threes",
+      "statement": "CHI attempts more threes than MIN.",
+      "probability": 0.511,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "free_throws",
+      "statement": "MIN attempts more free throws than CHI.",
+      "probability": 0.505,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-15T11:55:16+00:00",
+  "final_score": {
+    "CHI": 117,
+    "MIN": 106
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "slate_key": "2026-11-21_BOS_at_SAC",
+  "season": "2026-27",
+  "game_date": "2026-11-21",
+  "away": "BOS",
+  "home": "SAC",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-21T08:16:38+00:00",
+  "espn_event_id": "401910028",
+  "tip_utc": "2026-11-22T03:00Z",
+  "national": [
+    "NBA TV"
+  ],
+  "data_through": "2026-11-20",
+  "record": "preseason",
+  "minutes_missing": {
+    "BOS": 0.0,
+    "SAC": 0.082
+  },
+  "ruled_out": [
+    {
+      "team": "SAC",
+      "player": "Ben Simmons",
+      "share": null
+    },
+    {
+      "team": "SAC",
+      "player": "Maxime Raynaud",
+      "share": null
+    },
+    {
+      "team": "SAC",
+      "player": "Precious Achiuwa",
+      "share": 0.082
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "BOS": 15,
+    "SAC": 15
+  },
+  "calls": [
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "BOS",
+      "line": null,
+      "statement": "BOS wins the first quarter.",
+      "probability": 0.623,
+      "basis": {
+        "BOS": {
+          "averages": 30.1,
+          "expected": 29.5
+        },
+        "SAC": {
+          "averages": 27.4,
+          "expected": 26.7
+        },
+        "SAC_allows": 31.0,
+        "BOS_allows": 23.9,
+        "league_game_spread": 9.1,
+        "minutes_missing": {
+          "BOS": 0.0,
+          "SAC": 0.082
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "BOS": 27,
+        "SAC": 25
+      }
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "BOS",
+      "line": null,
+      "statement": "BOS commits fewer turnovers than SAC.",
+      "probability": 0.614,
+      "basis": {
+        "BOS": {
+          "averages": 14.5,
+          "expected": 14.9
+        },
+        "SAC": {
+          "averages": 17.3,
+          "expected": 16.3
+        },
+        "SAC_allows": 14.5,
+        "BOS_allows": 16.7,
+        "league_game_spread": 5.0,
+        "minutes_missing": {
+          "BOS": 0.0,
+          "SAC": 0.082
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "BOS": 11,
+        "SAC": 20
+      }
+    },
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 99.1,
+      "statement": "The game is played slower than the league average of 99.1 possessions per 48 minutes.",
+      "probability": 0.609,
+      "basis": {
+        "BOS": {
+          "pace": 96.0
+        },
+        "SAC": {
+          "pace": 100.1
+        },
+        "expected": 97.8,
+        "league_average": 99.1,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "BOS": 0.0,
+          "SAC": 0.082
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": 97.5
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "BOS",
+      "line": null,
+      "statement": "BOS outscores SAC in the paint.",
+      "probability": 0.583,
+      "basis": {
+        "BOS": {
+          "averages": 39.2,
+          "expected": 46.0
+        },
+        "SAC": {
+          "averages": 45.3,
+          "expected": 43.3
+        },
+        "SAC_allows": 51.9,
+        "BOS_allows": 36.1,
+        "league_game_spread": 13.0,
+        "minutes_missing": {
+          "BOS": 0.0,
+          "SAC": 0.082
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "BOS": 36,
+        "SAC": 40
+      }
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "BOS",
+      "line": null,
+      "statement": "BOS attempts more free throws than SAC.",
+      "probability": 0.57,
+      "basis": {
+        "BOS": {
+          "averages": 22.0,
+          "expected": 24.8
+        },
+        "SAC": {
+          "averages": 21.3,
+          "expected": 23.2
+        },
+        "SAC_allows": 28.0,
+        "BOS_allows": 23.0,
+        "league_game_spread": 8.8,
+        "minutes_missing": {
+          "BOS": 0.0,
+          "SAC": 0.082
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "BOS": 25,
+        "SAC": 32
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "assists",
+      "statement": "BOS records more assists than SAC.",
+      "probability": 0.544,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "threes",
+      "statement": "BOS attempts more threes than SAC.",
+      "probability": 0.534,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "BOS grabs more offensive rebounds than SAC.",
+      "probability": 0.516,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "fast_break",
+      "statement": "SAC scores more fast break points than BOS.",
+      "probability": 0.511,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-22T12:31:53+00:00",
+  "final_score": {
+    "BOS": 96,
+    "SAC": 97
+  }
+}

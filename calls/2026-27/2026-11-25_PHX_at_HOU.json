@@ -1,0 +1,223 @@
+{
+  "slate_key": "2026-11-25_PHX_at_HOU",
+  "season": "2026-27",
+  "game_date": "2026-11-25",
+  "away": "PHX",
+  "home": "HOU",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-25T09:49:14+00:00",
+  "espn_event_id": "401909323",
+  "tip_utc": "2026-11-26T01:30Z",
+  "national": [],
+  "data_through": "2026-11-24",
+  "record": "preseason",
+  "minutes_missing": {
+    "PHX": 0.0,
+    "HOU": 0.0
+  },
+  "ruled_out": [
+    {
+      "team": "PHX",
+      "player": "Mark Williams",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "PHX": 16,
+    "HOU": 18
+  },
+  "calls": [
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "HOU",
+      "line": null,
+      "statement": "HOU attempts more free throws than PHX.",
+      "probability": 0.623,
+      "basis": {
+        "PHX": {
+          "averages": 21.8,
+          "expected": 22.7
+        },
+        "HOU": {
+          "averages": 25.3,
+          "expected": 25.4
+        },
+        "HOU_allows": 21.7,
+        "PHX_allows": 26.9,
+        "league_game_spread": 8.8,
+        "minutes_missing": {
+          "PHX": 0.0,
+          "HOU": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "PHX": 28,
+        "HOU": 30
+      }
+    },
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "HOU",
+      "line": null,
+      "statement": "HOU grabs more offensive rebounds than PHX.",
+      "probability": 0.605,
+      "basis": {
+        "PHX": {
+          "averages": 11.2,
+          "expected": 11.5
+        },
+        "HOU": {
+          "averages": 13.6,
+          "expected": 13.1
+        },
+        "HOU_allows": 11.3,
+        "PHX_allows": 13.9,
+        "league_game_spread": 5.8,
+        "minutes_missing": {
+          "PHX": 0.0,
+          "HOU": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "PHX": 13,
+        "HOU": 20
+      }
+    },
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 98.8,
+      "statement": "The game is played slower than the league average of 98.8 possessions per 48 minutes.",
+      "probability": 0.596,
+      "basis": {
+        "PHX": {
+          "pace": 98.5
+        },
+        "HOU": {
+          "pace": 97.4
+        },
+        "expected": 97.7,
+        "league_average": 98.8,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "PHX": 0.0,
+          "HOU": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": 92.0
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "PHX",
+      "line": null,
+      "statement": "PHX commits fewer turnovers than HOU.",
+      "probability": 0.583,
+      "basis": {
+        "PHX": {
+          "averages": 14.1,
+          "expected": 14.6
+        },
+        "HOU": {
+          "averages": 14.6,
+          "expected": 15.6
+        },
+        "HOU_allows": 14.2,
+        "PHX_allows": 17.1,
+        "league_game_spread": 5.0,
+        "minutes_missing": {
+          "PHX": 0.0,
+          "HOU": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "PHX": 12,
+        "HOU": 13
+      }
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "PHX",
+      "line": null,
+      "statement": "PHX attempts more threes than HOU.",
+      "probability": 0.553,
+      "basis": {
+        "PHX": {
+          "averages": 37.2,
+          "expected": 37.9
+        },
+        "HOU": {
+          "averages": 33.8,
+          "expected": 36.6
+        },
+        "HOU_allows": 38.3,
+        "PHX_allows": 37.8,
+        "league_game_spread": 9.9,
+        "minutes_missing": {
+          "PHX": 0.0,
+          "HOU": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "PHX": 32,
+        "HOU": 36
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "first_quarter",
+      "statement": "HOU wins the first quarter.",
+      "probability": 0.528,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "assists",
+      "statement": "HOU records more assists than PHX.",
+      "probability": 0.525,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "paint",
+      "statement": "HOU outscores PHX in the paint.",
+      "probability": 0.519,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "fast_break",
+      "statement": "HOU scores more fast break points than PHX.",
+      "probability": 0.514,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-26T13:50:48+00:00",
+  "final_score": {
+    "PHX": 104,
+    "HOU": 116
+  }
+}

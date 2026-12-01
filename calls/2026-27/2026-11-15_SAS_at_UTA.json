@@ -1,0 +1,258 @@
+{
+  "slate_key": "2026-11-15_SAS_at_UTA",
+  "season": "2026-27",
+  "game_date": "2026-11-15",
+  "away": "SAS",
+  "home": "UTA",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-15T11:55:23+00:00",
+  "espn_event_id": "401909988",
+  "tip_utc": "2026-11-15T22:00Z",
+  "national": [],
+  "data_through": "2026-11-14",
+  "record": "preseason",
+  "minutes_missing": {
+    "SAS": 0.0,
+    "UTA": 0.202
+  },
+  "ruled_out": [
+    {
+      "team": "SAS",
+      "player": "Jayden Quaintance",
+      "share": null
+    },
+    {
+      "team": "SAS",
+      "player": "Tobias Harris",
+      "share": null
+    },
+    {
+      "team": "UTA",
+      "player": "Jaren Jackson Jr.",
+      "share": 0.033
+    },
+    {
+      "team": "UTA",
+      "player": "Jaxson Hayes",
+      "share": 0.091
+    },
+    {
+      "team": "UTA",
+      "player": "Jusuf Nurkic",
+      "share": null
+    },
+    {
+      "team": "UTA",
+      "player": "Lauri Markkanen",
+      "share": 0.078
+    },
+    {
+      "team": "UTA",
+      "player": "Trey Alexander",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "SAS": 13,
+    "UTA": 13
+  },
+  "calls": [
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "SAS",
+      "line": null,
+      "statement": "SAS attempts more free throws than UTA.",
+      "probability": 0.643,
+      "basis": {
+        "SAS": {
+          "averages": 26.5,
+          "expected": 27.1
+        },
+        "UTA": {
+          "averages": 25.8,
+          "expected": 23.8
+        },
+        "UTA_allows": 32.2,
+        "SAS_allows": 20.2,
+        "league_game_spread": 8.8,
+        "minutes_missing": {
+          "SAS": 0.0,
+          "UTA": 0.202
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "SAS": 20,
+        "UTA": 6
+      }
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "SAS",
+      "line": null,
+      "statement": "SAS scores more fast break points than UTA.",
+      "probability": 0.626,
+      "basis": {
+        "SAS": {
+          "averages": 19.2,
+          "expected": 16.0
+        },
+        "UTA": {
+          "averages": 11.0,
+          "expected": 13.0
+        },
+        "UTA_allows": 15.5,
+        "SAS_allows": 12.3,
+        "league_game_spread": 9.3,
+        "minutes_missing": {
+          "SAS": 0.0,
+          "UTA": 0.202
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "SAS": 29,
+        "UTA": 5
+      }
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "SAS",
+      "line": null,
+      "statement": "SAS outscores UTA in the paint.",
+      "probability": 0.606,
+      "basis": {
+        "SAS": {
+          "averages": 54.9,
+          "expected": 49.0
+        },
+        "UTA": {
+          "averages": 43.4,
+          "expected": 45.5
+        },
+        "UTA_allows": 46.3,
+        "SAS_allows": 44.8,
+        "league_game_spread": 13.1,
+        "minutes_missing": {
+          "SAS": 0.0,
+          "UTA": 0.202
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "SAS": 54,
+        "UTA": 32
+      }
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "SAS",
+      "line": null,
+      "statement": "SAS commits fewer turnovers than UTA.",
+      "probability": 0.593,
+      "basis": {
+        "SAS": {
+          "averages": 12.3,
+          "expected": 14.2
+        },
+        "UTA": {
+          "averages": 16.7,
+          "expected": 15.4
+        },
+        "UTA_allows": 13.9,
+        "SAS_allows": 14.5,
+        "league_game_spread": 5.2,
+        "minutes_missing": {
+          "SAS": 0.0,
+          "UTA": 0.202
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "SAS": 12,
+        "UTA": 15
+      }
+    },
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "SAS",
+      "line": null,
+      "statement": "SAS wins the first quarter.",
+      "probability": 0.537,
+      "basis": {
+        "SAS": {
+          "averages": 30.7,
+          "expected": 28.7
+        },
+        "UTA": {
+          "averages": 27.6,
+          "expected": 27.9
+        },
+        "UTA_allows": 27.3,
+        "SAS_allows": 27.5,
+        "league_game_spread": 9.0,
+        "minutes_missing": {
+          "SAS": 0.0,
+          "UTA": 0.202
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "SAS": 31,
+        "UTA": 33
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "offensive_boards",
+      "statement": "SAS grabs more offensive rebounds than UTA.",
+      "probability": 0.535,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "assists",
+      "statement": "SAS records more assists than UTA.",
+      "probability": 0.534,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "threes",
+      "statement": "SAS attempts more threes than UTA.",
+      "probability": 0.526,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "pace",
+      "statement": "The game is played faster than the league average of 99.3 possessions per 48 minutes.",
+      "probability": 0.508,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-16T07:57:40+00:00",
+  "final_score": {
+    "SAS": 110,
+    "UTA": 102
+  }
+}

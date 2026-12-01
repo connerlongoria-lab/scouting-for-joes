@@ -1,0 +1,245 @@
+{
+  "slate_key": "2026-11-12_DAL_at_MIN",
+  "season": "2026-27",
+  "game_date": "2026-11-12",
+  "away": "DAL",
+  "home": "MIN",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-12T17:37:39+00:00",
+  "espn_event_id": "401909978",
+  "tip_utc": "2026-11-13T01:00Z",
+  "national": [
+    "NBA TV"
+  ],
+  "data_through": "2026-11-11",
+  "record": "preseason",
+  "minutes_missing": {
+    "DAL": 0.018,
+    "MIN": 0.051
+  },
+  "ruled_out": [
+    {
+      "team": "DAL",
+      "player": "Dereck Lively II",
+      "share": null
+    },
+    {
+      "team": "DAL",
+      "player": "Sergio de Larrea",
+      "share": 0.018
+    },
+    {
+      "team": "DAL",
+      "player": "Tarik Biberovic",
+      "share": null
+    },
+    {
+      "team": "MIN",
+      "player": "Anthony Edwards",
+      "share": 0.051
+    },
+    {
+      "team": "MIN",
+      "player": "Donte DiVincenzo",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "DAL": 11,
+    "MIN": 11
+  },
+  "calls": [
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "FASTER",
+      "line": 99.3,
+      "statement": "The game is played faster than the league average of 99.3 possessions per 48 minutes.",
+      "probability": 0.567,
+      "basis": {
+        "DAL": {
+          "pace": 99.7
+        },
+        "MIN": {
+          "pace": 100.4
+        },
+        "expected": 100.1,
+        "league_average": 99.3,
+        "league_game_spread": 4.6,
+        "minutes_missing": {
+          "DAL": 0.018,
+          "MIN": 0.051
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": 104.0
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIN",
+      "line": null,
+      "statement": "MIN attempts more threes than DAL.",
+      "probability": 0.554,
+      "basis": {
+        "DAL": {
+          "averages": 35.9,
+          "expected": 36.6
+        },
+        "MIN": {
+          "averages": 39.0,
+          "expected": 37.9
+        },
+        "MIN_allows": 34.6,
+        "DAL_allows": 36.7,
+        "league_game_spread": 9.6,
+        "minutes_missing": {
+          "DAL": 0.018,
+          "MIN": 0.051
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "DAL": 48,
+        "MIN": 32
+      }
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DAL",
+      "line": null,
+      "statement": "DAL scores more fast break points than MIN.",
+      "probability": 0.541,
+      "basis": {
+        "DAL": {
+          "averages": 16.6,
+          "expected": 15.0
+        },
+        "MIN": {
+          "averages": 15.2,
+          "expected": 14.1
+        },
+        "MIN_allows": 14.9,
+        "DAL_allows": 12.6,
+        "league_game_spread": 9.2,
+        "minutes_missing": {
+          "DAL": 0.018,
+          "MIN": 0.051
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "DAL": 23,
+        "MIN": 26
+      }
+    },
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIN",
+      "line": null,
+      "statement": "MIN grabs more offensive rebounds than DAL.",
+      "probability": 0.539,
+      "basis": {
+        "DAL": {
+          "averages": 12.5,
+          "expected": 12.2
+        },
+        "MIN": {
+          "averages": 14.5,
+          "expected": 12.8
+        },
+        "MIN_allows": 12.2,
+        "DAL_allows": 12.5,
+        "league_game_spread": 6.0,
+        "minutes_missing": {
+          "DAL": 0.018,
+          "MIN": 0.051
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "DAL": 14,
+        "MIN": 8
+      }
+    },
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIN",
+      "line": null,
+      "statement": "MIN wins the first quarter.",
+      "probability": 0.528,
+      "basis": {
+        "DAL": {
+          "averages": 28.5,
+          "expected": 27.8
+        },
+        "MIN": {
+          "averages": 29.5,
+          "expected": 28.4
+        },
+        "MIN_allows": 26.2,
+        "DAL_allows": 27.6,
+        "league_game_spread": 9.0,
+        "minutes_missing": {
+          "DAL": 0.018,
+          "MIN": 0.051
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "DAL": 26,
+        "MIN": 34
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "free_throws",
+      "statement": "MIN attempts more free throws than DAL.",
+      "probability": 0.528,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "turnovers",
+      "statement": "MIN commits fewer turnovers than DAL.",
+      "probability": 0.525,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "assists",
+      "statement": "MIN records more assists than DAL.",
+      "probability": 0.521,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "paint",
+      "statement": "MIN outscores DAL in the paint.",
+      "probability": 0.501,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-13T17:13:19+00:00",
+  "final_score": {
+    "DAL": 94,
+    "MIN": 133
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "slate_key": "2026-11-23_POR_at_PHI",
+  "season": "2026-27",
+  "game_date": "2026-11-23",
+  "away": "POR",
+  "home": "PHI",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-23T08:58:55+00:00",
+  "espn_event_id": "401910037",
+  "tip_utc": "2026-11-24T00:00Z",
+  "national": [],
+  "data_through": "2026-11-22",
+  "record": "preseason",
+  "minutes_missing": {
+    "POR": 0.067,
+    "PHI": 0.031
+  },
+  "ruled_out": [
+    {
+      "team": "POR",
+      "player": "Chris Youngblood",
+      "share": 0.021
+    },
+    {
+      "team": "POR",
+      "player": "Ja Morant",
+      "share": 0.027
+    },
+    {
+      "team": "POR",
+      "player": "Shaedon Sharpe",
+      "share": null
+    },
+    {
+      "team": "POR",
+      "player": "Vit Krejci",
+      "share": 0.019
+    },
+    {
+      "team": "PHI",
+      "player": "Adem Bona",
+      "share": 0.031
+    },
+    {
+      "team": "PHI",
+      "player": "Ariel Hukporti",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "POR": 16,
+    "PHI": 17
+  },
+  "calls": [
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "POR",
+      "line": null,
+      "statement": "POR attempts more threes than PHI.",
+      "probability": 0.607,
+      "basis": {
+        "POR": {
+          "averages": 43.1,
+          "expected": 39.0
+        },
+        "PHI": {
+          "averages": 34.1,
+          "expected": 36.3
+        },
+        "PHI_allows": 36.6,
+        "POR_allows": 36.3,
+        "league_game_spread": 9.9,
+        "minutes_missing": {
+          "POR": 0.067,
+          "PHI": 0.031
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "POR": 42,
+        "PHI": 33
+      }
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "PHI",
+      "line": null,
+      "statement": "PHI commits fewer turnovers than POR.",
+      "probability": 0.588,
+      "basis": {
+        "POR": {
+          "averages": 16.4,
+          "expected": 15.2
+        },
+        "PHI": {
+          "averages": 12.1,
+          "expected": 14.1
+        },
+        "PHI_allows": 13.9,
+        "POR_allows": 14.5,
+        "league_game_spread": 5.0,
+        "minutes_missing": {
+          "POR": 0.067,
+          "PHI": 0.031
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "POR": 14,
+        "PHI": 9
+      }
+    },
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "FASTER",
+      "line": 98.9,
+      "statement": "The game is played faster than the league average of 98.9 possessions per 48 minutes.",
+      "probability": 0.585,
+      "basis": {
+        "POR": {
+          "pace": 99.8
+        },
+        "PHI": {
+          "pace": 99.6
+        },
+        "expected": 99.9,
+        "league_average": 98.9,
+        "league_game_spread": 4.6,
+        "minutes_missing": {
+          "POR": 0.067,
+          "PHI": 0.031
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": 95.5
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "POR",
+      "line": null,
+      "statement": "POR outscores PHI in the paint.",
+      "probability": 0.563,
+      "basis": {
+        "POR": {
+          "averages": 44.5,
+          "expected": 47.6
+        },
+        "PHI": {
+          "averages": 46.4,
+          "expected": 45.5
+        },
+        "PHI_allows": 51.4,
+        "POR_allows": 42.8,
+        "league_game_spread": 12.9,
+        "minutes_missing": {
+          "POR": 0.067,
+          "PHI": 0.031
+        }
+      },
+      "confidence": "lean",
+      "result": "push",
+      "actual": {
+        "POR": 50,
+        "PHI": 50
+      }
+    },
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "POR",
+      "line": null,
+      "statement": "POR wins the first quarter.",
+      "probability": 0.535,
+      "basis": {
+        "POR": {
+          "averages": 26.8,
+          "expected": 28.3
+        },
+        "PHI": {
+          "averages": 26.9,
+          "expected": 27.5
+        },
+        "PHI_allows": 29.8,
+        "POR_allows": 27.1,
+        "league_game_spread": 9.0,
+        "minutes_missing": {
+          "POR": 0.067,
+          "PHI": 0.031
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "POR": 30,
+        "PHI": 32
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "offensive_boards",
+      "statement": "POR grabs more offensive rebounds than PHI.",
+      "probability": 0.529,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "free_throws",
+      "statement": "PHI attempts more free throws than POR.",
+      "probability": 0.525,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "fast_break",
+      "statement": "PHI scores more fast break points than POR.",
+      "probability": 0.52,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "assists",
+      "statement": "POR records more assists than PHI.",
+      "probability": 0.508,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-24T10:55:14+00:00",
+  "final_score": {
+    "POR": 128,
+    "PHI": 111
+  }
+}

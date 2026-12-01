@@ -1,0 +1,248 @@
+{
+  "slate_key": "2026-11-15_ATL_at_MIL",
+  "season": "2026-27",
+  "game_date": "2026-11-15",
+  "away": "ATL",
+  "home": "MIL",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-15T11:55:29+00:00",
+  "espn_event_id": "401909992",
+  "tip_utc": "2026-11-16T01:00Z",
+  "national": [],
+  "data_through": "2026-11-14",
+  "record": "preseason",
+  "minutes_missing": {
+    "ATL": 0.099,
+    "MIL": 0.038
+  },
+  "ruled_out": [
+    {
+      "team": "ATL",
+      "player": "Asa Newell",
+      "share": 0.017
+    },
+    {
+      "team": "ATL",
+      "player": "Henri Veesaar",
+      "share": null
+    },
+    {
+      "team": "ATL",
+      "player": "Keshon Gilbert",
+      "share": null
+    },
+    {
+      "team": "ATL",
+      "player": "Kingston Flemings",
+      "share": 0.082
+    },
+    {
+      "team": "ATL",
+      "player": "Mouhamed Gueye",
+      "share": null
+    },
+    {
+      "team": "MIL",
+      "player": "Ousmane Dieng",
+      "share": 0.038
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "ATL": 13,
+    "MIL": 13
+  },
+  "calls": [
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "FASTER",
+      "line": 99.3,
+      "statement": "The game is played faster than the league average of 99.3 possessions per 48 minutes.",
+      "probability": 0.68,
+      "basis": {
+        "ATL": {
+          "pace": 103.0
+        },
+        "MIL": {
+          "pace": 99.7
+        },
+        "expected": 101.4,
+        "league_average": 99.3,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "ATL": 0.099,
+          "MIL": 0.038
+        }
+      },
+      "confidence": "strong",
+      "result": "hit",
+      "actual": 105.0
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "ATL",
+      "line": null,
+      "statement": "ATL commits fewer turnovers than MIL.",
+      "probability": 0.641,
+      "basis": {
+        "ATL": {
+          "averages": 15.2,
+          "expected": 14.7
+        },
+        "MIL": {
+          "averages": 16.6,
+          "expected": 16.6
+        },
+        "MIL_allows": 13.1,
+        "ATL_allows": 18.8,
+        "league_game_spread": 5.2,
+        "minutes_missing": {
+          "ATL": 0.099,
+          "MIL": 0.038
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "ATL": 17,
+        "MIL": 20
+      }
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "ATL",
+      "line": null,
+      "statement": "ATL records more assists than MIL.",
+      "probability": 0.598,
+      "basis": {
+        "ATL": {
+          "averages": 31.5,
+          "expected": 28.1
+        },
+        "MIL": {
+          "averages": 24.8,
+          "expected": 26.4
+        },
+        "MIL_allows": 28.2,
+        "ATL_allows": 28.2,
+        "league_game_spread": 7.2,
+        "minutes_missing": {
+          "ATL": 0.099,
+          "MIL": 0.038
+        }
+      },
+      "confidence": "lean",
+      "result": "push",
+      "actual": {
+        "ATL": 23,
+        "MIL": 23
+      }
+    },
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "ATL",
+      "line": null,
+      "statement": "ATL grabs more offensive rebounds than MIL.",
+      "probability": 0.573,
+      "basis": {
+        "ATL": {
+          "averages": 13.9,
+          "expected": 13.2
+        },
+        "MIL": {
+          "averages": 13.3,
+          "expected": 12.1
+        },
+        "MIL_allows": 14.7,
+        "ATL_allows": 11.2,
+        "league_game_spread": 5.9,
+        "minutes_missing": {
+          "ATL": 0.099,
+          "MIL": 0.038
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "ATL": 14,
+        "MIL": 17
+      }
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "ATL",
+      "line": null,
+      "statement": "ATL attempts more threes than MIL.",
+      "probability": 0.568,
+      "basis": {
+        "ATL": {
+          "averages": 43.3,
+          "expected": 40.4
+        },
+        "MIL": {
+          "averages": 43.2,
+          "expected": 38.8
+        },
+        "MIL_allows": 42.1,
+        "ATL_allows": 35.5,
+        "league_game_spread": 9.7,
+        "minutes_missing": {
+          "ATL": 0.099,
+          "MIL": 0.038
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "ATL": 40,
+        "MIL": 54
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "paint",
+      "statement": "ATL outscores MIL in the paint.",
+      "probability": 0.558,
+      "confidence": "lean"
+    },
+    {
+      "family": "fast_break",
+      "statement": "ATL scores more fast break points than MIL.",
+      "probability": 0.545,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "MIL wins the first quarter.",
+      "probability": 0.517,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "free_throws",
+      "statement": "MIL attempts more free throws than ATL.",
+      "probability": 0.517,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-16T12:41:22+00:00",
+  "final_score": {
+    "ATL": 113,
+    "MIL": 106
+  }
+}

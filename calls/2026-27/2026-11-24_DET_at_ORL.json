@@ -1,0 +1,258 @@
+{
+  "slate_key": "2026-11-24_DET_at_ORL",
+  "season": "2026-27",
+  "game_date": "2026-11-24",
+  "away": "DET",
+  "home": "ORL",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-24T10:55:17+00:00",
+  "espn_event_id": "401909314",
+  "tip_utc": "2026-11-25T00:00Z",
+  "national": [],
+  "data_through": "2026-11-23",
+  "record": "preseason",
+  "minutes_missing": {
+    "DET": 0.115,
+    "ORL": 0.017
+  },
+  "ruled_out": [
+    {
+      "team": "DET",
+      "player": "Duncan Robinson",
+      "share": 0.094
+    },
+    {
+      "team": "DET",
+      "player": "Ebuka Okorie",
+      "share": 0.005
+    },
+    {
+      "team": "DET",
+      "player": "Jalen Duren",
+      "share": 0.01
+    },
+    {
+      "team": "DET",
+      "player": "Taurean Prince",
+      "share": 0.006
+    },
+    {
+      "team": "ORL",
+      "player": "Izaiyah Nelson",
+      "share": null
+    },
+    {
+      "team": "ORL",
+      "player": "Jonathan Isaac",
+      "share": null
+    },
+    {
+      "team": "ORL",
+      "player": "Noah Penda",
+      "share": null
+    },
+    {
+      "team": "ORL",
+      "player": "Paolo Banchero",
+      "share": 0.017
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "DET": 16,
+    "ORL": 16
+  },
+  "calls": [
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 98.8,
+      "statement": "The game is played slower than the league average of 98.8 possessions per 48 minutes.",
+      "probability": 0.673,
+      "basis": {
+        "DET": {
+          "pace": 97.6
+        },
+        "ORL": {
+          "pace": 96.5
+        },
+        "expected": 96.8,
+        "league_average": 98.8,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "DET": 0.115,
+          "ORL": 0.017
+        }
+      },
+      "confidence": "strong",
+      "result": "hit",
+      "actual": 94.0
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "DET",
+      "line": null,
+      "statement": "DET commits fewer turnovers than ORL.",
+      "probability": 0.586,
+      "basis": {
+        "DET": {
+          "averages": 14.2,
+          "expected": 14.9
+        },
+        "ORL": {
+          "averages": 15.8,
+          "expected": 15.9
+        },
+        "ORL_allows": 14.9,
+        "DET_allows": 17.2,
+        "league_game_spread": 5.0,
+        "minutes_missing": {
+          "DET": 0.115,
+          "ORL": 0.017
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "DET": 16,
+        "ORL": 20
+      }
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DET",
+      "line": null,
+      "statement": "DET records more assists than ORL.",
+      "probability": 0.566,
+      "basis": {
+        "DET": {
+          "averages": 27.6,
+          "expected": 27.0
+        },
+        "ORL": {
+          "averages": 26.6,
+          "expected": 25.8
+        },
+        "ORL_allows": 27.1,
+        "DET_allows": 23.9,
+        "league_game_spread": 7.1,
+        "minutes_missing": {
+          "DET": 0.115,
+          "ORL": 0.017
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "DET": 27,
+        "ORL": 22
+      }
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DET",
+      "line": null,
+      "statement": "DET scores more fast break points than ORL.",
+      "probability": 0.565,
+      "basis": {
+        "DET": {
+          "averages": 17.9,
+          "expected": 14.8
+        },
+        "ORL": {
+          "averages": 12.2,
+          "expected": 13.3
+        },
+        "ORL_allows": 12.9,
+        "DET_allows": 12.9,
+        "league_game_spread": 9.3,
+        "minutes_missing": {
+          "DET": 0.115,
+          "ORL": 0.017
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "DET": 19,
+        "ORL": 9
+      }
+    },
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "ORL",
+      "line": null,
+      "statement": "ORL grabs more offensive rebounds than DET.",
+      "probability": 0.553,
+      "basis": {
+        "DET": {
+          "averages": 11.6,
+          "expected": 11.2
+        },
+        "ORL": {
+          "averages": 10.8,
+          "expected": 12.0
+        },
+        "ORL_allows": 9.9,
+        "DET_allows": 13.5,
+        "league_game_spread": 5.8,
+        "minutes_missing": {
+          "DET": 0.115,
+          "ORL": 0.017
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "DET": 8,
+        "ORL": 10
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "threes",
+      "statement": "ORL attempts more threes than DET.",
+      "probability": 0.551,
+      "confidence": "lean"
+    },
+    {
+      "family": "free_throws",
+      "statement": "DET attempts more free throws than ORL.",
+      "probability": 0.531,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "paint",
+      "statement": "ORL outscores DET in the paint.",
+      "probability": 0.523,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "ORL wins the first quarter.",
+      "probability": 0.503,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-25T09:49:02+00:00",
+  "final_score": {
+    "DET": 104,
+    "ORL": 86
+  }
+}

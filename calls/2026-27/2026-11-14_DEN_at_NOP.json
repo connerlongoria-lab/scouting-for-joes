@@ -1,0 +1,248 @@
+{
+  "slate_key": "2026-11-14_DEN_at_NOP",
+  "season": "2026-27",
+  "game_date": "2026-11-14",
+  "away": "DEN",
+  "home": "NOP",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-14T15:50:52+00:00",
+  "espn_event_id": "401909980",
+  "tip_utc": "2026-11-15T00:00Z",
+  "national": [],
+  "data_through": "2026-11-13",
+  "record": "preseason",
+  "minutes_missing": {
+    "DEN": 0.0,
+    "NOP": 0.226
+  },
+  "ruled_out": [
+    {
+      "team": "DEN",
+      "player": "Julian Strawther",
+      "share": null
+    },
+    {
+      "team": "NOP",
+      "player": "Dejounte Murray",
+      "share": 0.088
+    },
+    {
+      "team": "NOP",
+      "player": "Trendon Watford",
+      "share": 0.033
+    },
+    {
+      "team": "NOP",
+      "player": "Trey Murphy III",
+      "share": 0.092
+    },
+    {
+      "team": "NOP",
+      "player": "Yves Missi",
+      "share": 0.012
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "DEN": 10,
+    "NOP": 13
+  },
+  "calls": [
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DEN",
+      "line": null,
+      "statement": "DEN attempts more free throws than NOP.",
+      "probability": 0.562,
+      "basis": {
+        "DEN": {
+          "averages": 25.4,
+          "expected": 26.3
+        },
+        "NOP": {
+          "averages": 32.0,
+          "expected": 24.9
+        },
+        "NOP_allows": 30.5,
+        "DEN_allows": 18.6,
+        "league_game_spread": 8.8,
+        "minutes_missing": {
+          "DEN": 0.0,
+          "NOP": 0.226
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "DEN": 37,
+        "NOP": 33
+      }
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "NOP",
+      "line": null,
+      "statement": "NOP scores more fast break points than DEN.",
+      "probability": 0.561,
+      "basis": {
+        "DEN": {
+          "averages": 10.9,
+          "expected": 13.6
+        },
+        "NOP": {
+          "averages": 18.2,
+          "expected": 15.1
+        },
+        "NOP_allows": 15.2,
+        "DEN_allows": 14.1,
+        "league_game_spread": 9.3,
+        "minutes_missing": {
+          "DEN": 0.0,
+          "NOP": 0.226
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "DEN": 15,
+        "NOP": 21
+      }
+    },
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DEN",
+      "line": null,
+      "statement": "DEN wins the first quarter.",
+      "probability": 0.556,
+      "basis": {
+        "DEN": {
+          "averages": 30.2,
+          "expected": 29.2
+        },
+        "NOP": {
+          "averages": 27.9,
+          "expected": 27.9
+        },
+        "NOP_allows": 30.5,
+        "DEN_allows": 27.4,
+        "league_game_spread": 9.0,
+        "minutes_missing": {
+          "DEN": 0.0,
+          "NOP": 0.226
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "DEN": 29,
+        "NOP": 23
+      }
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DEN",
+      "line": null,
+      "statement": "DEN records more assists than NOP.",
+      "probability": 0.549,
+      "basis": {
+        "DEN": {
+          "averages": 27.6,
+          "expected": 27.2
+        },
+        "NOP": {
+          "averages": 24.2,
+          "expected": 26.4
+        },
+        "NOP_allows": 29.3,
+        "DEN_allows": 28.5,
+        "league_game_spread": 7.2,
+        "minutes_missing": {
+          "DEN": 0.0,
+          "NOP": 0.226
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "DEN": 29,
+        "NOP": 25
+      }
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "DEN",
+      "line": null,
+      "statement": "DEN commits fewer turnovers than NOP.",
+      "probability": 0.537,
+      "basis": {
+        "DEN": {
+          "averages": 13.3,
+          "expected": 15.0
+        },
+        "NOP": {
+          "averages": 16.5,
+          "expected": 15.5
+        },
+        "NOP_allows": 15.8,
+        "DEN_allows": 14.7,
+        "league_game_spread": 5.2,
+        "minutes_missing": {
+          "DEN": 0.0,
+          "NOP": 0.226
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "DEN": 14,
+        "NOP": 11
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "pace",
+      "statement": "The game is played slower than the league average of 99.3 possessions per 48 minutes.",
+      "probability": 0.532,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "threes",
+      "statement": "DEN attempts more threes than NOP.",
+      "probability": 0.529,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "NOP grabs more offensive rebounds than DEN.",
+      "probability": 0.527,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "paint",
+      "statement": "NOP outscores DEN in the paint.",
+      "probability": 0.524,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-15T07:49:55+00:00",
+  "final_score": {
+    "DEN": 116,
+    "NOP": 108
+  }
+}

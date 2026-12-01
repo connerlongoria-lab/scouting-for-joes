@@ -1,0 +1,243 @@
+{
+  "slate_key": "2026-11-30_DEN_at_DET",
+  "season": "2026-27",
+  "game_date": "2026-11-30",
+  "away": "DEN",
+  "home": "DET",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-30T09:53:40+00:00",
+  "espn_event_id": "401910062",
+  "tip_utc": "2026-12-01T00:00Z",
+  "national": [],
+  "data_through": "2026-11-29",
+  "record": "preseason",
+  "minutes_missing": {
+    "DEN": 0.0,
+    "DET": 0.21
+  },
+  "ruled_out": [
+    {
+      "team": "DET",
+      "player": "Cade Cunningham",
+      "share": 0.113
+    },
+    {
+      "team": "DET",
+      "player": "Duncan Robinson",
+      "share": 0.079
+    },
+    {
+      "team": "DET",
+      "player": "Ebuka Okorie",
+      "share": 0.004
+    },
+    {
+      "team": "DET",
+      "player": "Jalen Duren",
+      "share": 0.008
+    },
+    {
+      "team": "DET",
+      "player": "Taurean Prince",
+      "share": 0.005
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "DEN": 18,
+    "DET": 19
+  },
+  "calls": [
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DET",
+      "line": null,
+      "statement": "DET scores more fast break points than DEN.",
+      "probability": 0.614,
+      "basis": {
+        "DEN": {
+          "averages": 10.9,
+          "expected": 12.7
+        },
+        "DET": {
+          "averages": 18.5,
+          "expected": 15.4
+        },
+        "DET_allows": 12.6,
+        "DEN_allows": 14.6,
+        "league_game_spread": 9.2,
+        "minutes_missing": {
+          "DEN": 0.0,
+          "DET": 0.21
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "DEN": 19,
+        "DET": 21
+      }
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DET",
+      "line": null,
+      "statement": "DET attempts more threes than DEN.",
+      "probability": 0.595,
+      "basis": {
+        "DEN": {
+          "averages": 31.1,
+          "expected": 35.3
+        },
+        "DET": {
+          "averages": 35.8,
+          "expected": 37.7
+        },
+        "DET_allows": 36.4,
+        "DEN_allows": 38.9,
+        "league_game_spread": 9.7,
+        "minutes_missing": {
+          "DEN": 0.0,
+          "DET": 0.21
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "DEN": 32,
+        "DET": 45
+      }
+    },
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 98.5,
+      "statement": "The game is played slower than the league average of 98.5 possessions per 48 minutes.",
+      "probability": 0.589,
+      "basis": {
+        "DEN": {
+          "pace": 98.0
+        },
+        "DET": {
+          "pace": 97.1
+        },
+        "expected": 97.5,
+        "league_average": 98.5,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "DEN": 0.0,
+          "DET": 0.21
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": 99.5
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DET",
+      "line": null,
+      "statement": "DET records more assists than DEN.",
+      "probability": 0.58,
+      "basis": {
+        "DEN": {
+          "averages": 27.3,
+          "expected": 26.0
+        },
+        "DET": {
+          "averages": 27.5,
+          "expected": 27.5
+        },
+        "DET_allows": 23.9,
+        "DEN_allows": 28.8,
+        "league_game_spread": 7.1,
+        "minutes_missing": {
+          "DEN": 0.0,
+          "DET": 0.21
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "DEN": 23,
+        "DET": 36
+      }
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DEN",
+      "line": null,
+      "statement": "DEN attempts more free throws than DET.",
+      "probability": 0.578,
+      "basis": {
+        "DEN": {
+          "averages": 25.9,
+          "expected": 24.6
+        },
+        "DET": {
+          "averages": 23.2,
+          "expected": 22.8
+        },
+        "DET_allows": 23.6,
+        "DEN_allows": 21.0,
+        "league_game_spread": 8.7,
+        "minutes_missing": {
+          "DEN": 0.0,
+          "DET": 0.21
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "DEN": 24,
+        "DET": 17
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "first_quarter",
+      "statement": "DEN wins the first quarter.",
+      "probability": 0.539,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "turnovers",
+      "statement": "DET commits fewer turnovers than DEN.",
+      "probability": 0.536,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "DET grabs more offensive rebounds than DEN.",
+      "probability": 0.514,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "paint",
+      "statement": "DET outscores DEN in the paint.",
+      "probability": 0.508,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-12-01T17:29:55+00:00",
+  "final_score": {
+    "DEN": 99,
+    "DET": 112
+  }
+}

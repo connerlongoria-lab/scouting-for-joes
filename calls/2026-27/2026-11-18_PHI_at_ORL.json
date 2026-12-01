@@ -1,0 +1,258 @@
+{
+  "slate_key": "2026-11-18_PHI_at_ORL",
+  "season": "2026-27",
+  "game_date": "2026-11-18",
+  "away": "PHI",
+  "home": "ORL",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-18T08:31:56+00:00",
+  "espn_event_id": "401910010",
+  "tip_utc": "2026-11-19T00:00Z",
+  "national": [],
+  "data_through": "2026-11-17",
+  "record": "preseason",
+  "minutes_missing": {
+    "PHI": 0.17,
+    "ORL": 0.021
+  },
+  "ruled_out": [
+    {
+      "team": "PHI",
+      "player": "Adem Bona",
+      "share": 0.036
+    },
+    {
+      "team": "PHI",
+      "player": "Ariel Hukporti",
+      "share": null
+    },
+    {
+      "team": "PHI",
+      "player": "Dominick Barlow",
+      "share": null
+    },
+    {
+      "team": "PHI",
+      "player": "Jaylen Brown",
+      "share": 0.135
+    },
+    {
+      "team": "ORL",
+      "player": "Izaiyah Nelson",
+      "share": null
+    },
+    {
+      "team": "ORL",
+      "player": "Jonathan Isaac",
+      "share": null
+    },
+    {
+      "team": "ORL",
+      "player": "Noah Penda",
+      "share": null
+    },
+    {
+      "team": "ORL",
+      "player": "Paolo Banchero",
+      "share": 0.021
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "PHI": 15,
+    "ORL": 13
+  },
+  "calls": [
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 99.3,
+      "statement": "The game is played slower than the league average of 99.3 possessions per 48 minutes.",
+      "probability": 0.58,
+      "basis": {
+        "PHI": {
+          "pace": 100.0
+        },
+        "ORL": {
+          "pace": 97.1
+        },
+        "expected": 98.4,
+        "league_average": 99.3,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "PHI": 0.17,
+          "ORL": 0.021
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": 93.5
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "ORL",
+      "line": null,
+      "statement": "ORL outscores PHI in the paint.",
+      "probability": 0.575,
+      "basis": {
+        "PHI": {
+          "averages": 45.6,
+          "expected": 45.1
+        },
+        "ORL": {
+          "averages": 45.7,
+          "expected": 47.6
+        },
+        "ORL_allows": 41.7,
+        "PHI_allows": 51.1,
+        "league_game_spread": 13.1,
+        "minutes_missing": {
+          "PHI": 0.17,
+          "ORL": 0.021
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "PHI": 40,
+        "ORL": 46
+      }
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "PHI",
+      "line": null,
+      "statement": "PHI commits fewer turnovers than ORL.",
+      "probability": 0.571,
+      "basis": {
+        "PHI": {
+          "averages": 12.7,
+          "expected": 14.6
+        },
+        "ORL": {
+          "averages": 16.5,
+          "expected": 15.5
+        },
+        "ORL_allows": 14.9,
+        "PHI_allows": 14.5,
+        "league_game_spread": 5.1,
+        "minutes_missing": {
+          "PHI": 0.17,
+          "ORL": 0.021
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "PHI": 12,
+        "ORL": 11
+      }
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "ORL",
+      "line": null,
+      "statement": "ORL attempts more threes than PHI.",
+      "probability": 0.553,
+      "basis": {
+        "PHI": {
+          "averages": 34.5,
+          "expected": 37.0
+        },
+        "ORL": {
+          "averages": 40.5,
+          "expected": 38.3
+        },
+        "ORL_allows": 37.3,
+        "PHI_allows": 36.1,
+        "league_game_spread": 9.7,
+        "minutes_missing": {
+          "PHI": 0.17,
+          "ORL": 0.021
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "PHI": 35,
+        "ORL": 37
+      }
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "PHI",
+      "line": null,
+      "statement": "PHI attempts more free throws than ORL.",
+      "probability": 0.552,
+      "basis": {
+        "PHI": {
+          "averages": 26.7,
+          "expected": 25.5
+        },
+        "ORL": {
+          "averages": 22.8,
+          "expected": 24.3
+        },
+        "ORL_allows": 25.2,
+        "PHI_allows": 24.7,
+        "league_game_spread": 8.9,
+        "minutes_missing": {
+          "PHI": 0.17,
+          "ORL": 0.021
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "PHI": 26,
+        "ORL": 17
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "offensive_boards",
+      "statement": "ORL grabs more offensive rebounds than PHI.",
+      "probability": 0.527,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "assists",
+      "statement": "PHI records more assists than ORL.",
+      "probability": 0.522,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "ORL wins the first quarter.",
+      "probability": 0.512,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "fast_break",
+      "statement": "PHI scores more fast break points than ORL.",
+      "probability": 0.507,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-19T12:57:53+00:00",
+  "final_score": {
+    "PHI": 121,
+    "ORL": 116
+  }
+}

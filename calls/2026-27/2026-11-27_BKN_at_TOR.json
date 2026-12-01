@@ -1,0 +1,243 @@
+{
+  "slate_key": "2026-11-27_BKN_at_TOR",
+  "season": "2026-27",
+  "game_date": "2026-11-27",
+  "away": "BKN",
+  "home": "TOR",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-27T09:39:27+00:00",
+  "espn_event_id": "401909329",
+  "tip_utc": "2026-11-28T00:30Z",
+  "national": [],
+  "data_through": "2026-11-25",
+  "record": "preseason",
+  "minutes_missing": {
+    "BKN": 0.147,
+    "TOR": 0.129
+  },
+  "ruled_out": [
+    {
+      "team": "BKN",
+      "player": "Moritz Wagner",
+      "share": 0.071
+    },
+    {
+      "team": "BKN",
+      "player": "Nolan Traore",
+      "share": 0.076
+    },
+    {
+      "team": "TOR",
+      "player": "Kawhi Leonard",
+      "share": 0.013
+    },
+    {
+      "team": "TOR",
+      "player": "Nate Bittle",
+      "share": null
+    },
+    {
+      "team": "TOR",
+      "player": "RJ Barrett",
+      "share": 0.116
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "BKN": 17,
+    "TOR": 17
+  },
+  "calls": [
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "TOR",
+      "line": null,
+      "statement": "TOR commits fewer turnovers than BKN.",
+      "probability": 0.628,
+      "basis": {
+        "BKN": {
+          "averages": 17.4,
+          "expected": 16.5
+        },
+        "TOR": {
+          "averages": 13.5,
+          "expected": 14.9
+        },
+        "TOR_allows": 17.8,
+        "BKN_allows": 15.8,
+        "league_game_spread": 5.0,
+        "minutes_missing": {
+          "BKN": 0.147,
+          "TOR": 0.129
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "BKN": 16,
+        "TOR": 14
+      }
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "TOR",
+      "line": null,
+      "statement": "TOR records more assists than BKN.",
+      "probability": 0.589,
+      "basis": {
+        "BKN": {
+          "averages": 24.7,
+          "expected": 25.6
+        },
+        "TOR": {
+          "averages": 27.8,
+          "expected": 27.2
+        },
+        "TOR_allows": 25.2,
+        "BKN_allows": 27.9,
+        "league_game_spread": 7.1,
+        "minutes_missing": {
+          "BKN": 0.147,
+          "TOR": 0.129
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "BKN": 23,
+        "TOR": 33
+      }
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "TOR",
+      "line": null,
+      "statement": "TOR scores more fast break points than BKN.",
+      "probability": 0.588,
+      "basis": {
+        "BKN": {
+          "averages": 11.7,
+          "expected": 12.6
+        },
+        "TOR": {
+          "averages": 15.0,
+          "expected": 14.7
+        },
+        "TOR_allows": 10.7,
+        "BKN_allows": 15.1,
+        "league_game_spread": 9.4,
+        "minutes_missing": {
+          "BKN": 0.147,
+          "TOR": 0.129
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "BKN": 11,
+        "TOR": 14
+      }
+    },
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 98.7,
+      "statement": "The game is played slower than the league average of 98.7 possessions per 48 minutes.",
+      "probability": 0.587,
+      "basis": {
+        "BKN": {
+          "pace": 98.4
+        },
+        "TOR": {
+          "pace": 97.1
+        },
+        "expected": 97.7,
+        "league_average": 98.7,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "BKN": 0.147,
+          "TOR": 0.129
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": 90.5
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "TOR",
+      "line": null,
+      "statement": "TOR outscores BKN in the paint.",
+      "probability": 0.585,
+      "basis": {
+        "BKN": {
+          "averages": 42.2,
+          "expected": 45.4
+        },
+        "TOR": {
+          "averages": 49.2,
+          "expected": 48.2
+        },
+        "TOR_allows": 45.9,
+        "BKN_allows": 49.2,
+        "league_game_spread": 12.9,
+        "minutes_missing": {
+          "BKN": 0.147,
+          "TOR": 0.129
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "BKN": 44,
+        "TOR": 40
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "offensive_boards",
+      "statement": "TOR grabs more offensive rebounds than BKN.",
+      "probability": 0.549,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "free_throws",
+      "statement": "BKN attempts more free throws than TOR.",
+      "probability": 0.543,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "TOR wins the first quarter.",
+      "probability": 0.542,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "threes",
+      "statement": "TOR attempts more threes than BKN.",
+      "probability": 0.527,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-28T20:37:37+00:00",
+  "final_score": {
+    "BKN": 100,
+    "TOR": 124
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "slate_key": "2026-11-25_MIN_at_OKC",
+  "season": "2026-27",
+  "game_date": "2026-11-25",
+  "away": "MIN",
+  "home": "OKC",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-25T09:49:09+00:00",
+  "espn_event_id": "401909320",
+  "tip_utc": "2026-11-26T00:30Z",
+  "national": [
+    "ESPN"
+  ],
+  "data_through": "2026-11-24",
+  "record": "preseason",
+  "minutes_missing": {
+    "MIN": 0.069,
+    "OKC": 0.148
+  },
+  "ruled_out": [
+    {
+      "team": "MIN",
+      "player": "Anthony Edwards",
+      "share": 0.031
+    },
+    {
+      "team": "MIN",
+      "player": "Donte DiVincenzo",
+      "share": null
+    },
+    {
+      "team": "MIN",
+      "player": "Jaylen Clark",
+      "share": 0.038
+    },
+    {
+      "team": "OKC",
+      "player": "Aday Mara",
+      "share": 0.083
+    },
+    {
+      "team": "OKC",
+      "player": "Jalen Williams",
+      "share": 0.022
+    },
+    {
+      "team": "OKC",
+      "player": "Jaylin Williams",
+      "share": 0.036
+    },
+    {
+      "team": "OKC",
+      "player": "Nikola Topic",
+      "share": 0.008
+    },
+    {
+      "team": "OKC",
+      "player": "Thomas Sorber",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "MIN": 18,
+    "OKC": 18
+  },
+  "calls": [
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIN",
+      "line": null,
+      "statement": "MIN attempts more threes than OKC.",
+      "probability": 0.634,
+      "basis": {
+        "MIN": {
+          "averages": 37.4,
+          "expected": 39.2
+        },
+        "OKC": {
+          "averages": 32.3,
+          "expected": 35.8
+        },
+        "OKC_allows": 43.0,
+        "MIN_allows": 35.9,
+        "league_game_spread": 9.9,
+        "minutes_missing": {
+          "MIN": 0.069,
+          "OKC": 0.148
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "MIN": 39,
+        "OKC": 33
+      }
+    },
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "FASTER",
+      "line": 98.8,
+      "statement": "The game is played faster than the league average of 98.8 possessions per 48 minutes.",
+      "probability": 0.59,
+      "basis": {
+        "MIN": {
+          "pace": 100.1
+        },
+        "OKC": {
+          "pace": 99.2
+        },
+        "expected": 99.8,
+        "league_average": 98.8,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "MIN": 0.069,
+          "OKC": 0.148
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": 97.5
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "OKC",
+      "line": null,
+      "statement": "OKC outscores MIN in the paint.",
+      "probability": 0.563,
+      "basis": {
+        "MIN": {
+          "averages": 51.7,
+          "expected": 46.3
+        },
+        "OKC": {
+          "averages": 51.4,
+          "expected": 48.4
+        },
+        "OKC_allows": 39.4,
+        "MIN_allows": 47.6,
+        "league_game_spread": 13.0,
+        "minutes_missing": {
+          "MIN": 0.069,
+          "OKC": 0.148
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "MIN": 44,
+        "OKC": 48
+      }
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIN",
+      "line": null,
+      "statement": "MIN records more assists than OKC.",
+      "probability": 0.553,
+      "basis": {
+        "MIN": {
+          "averages": 25.6,
+          "expected": 26.0
+        },
+        "OKC": {
+          "averages": 23.3,
+          "expected": 25.0
+        },
+        "OKC_allows": 25.6,
+        "MIN_allows": 24.6,
+        "league_game_spread": 7.1,
+        "minutes_missing": {
+          "MIN": 0.069,
+          "OKC": 0.148
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "MIN": 25,
+        "OKC": 20
+      }
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIN",
+      "line": null,
+      "statement": "MIN scores more fast break points than OKC.",
+      "probability": 0.55,
+      "basis": {
+        "MIN": {
+          "averages": 16.9,
+          "expected": 14.8
+        },
+        "OKC": {
+          "averages": 11.8,
+          "expected": 13.6
+        },
+        "OKC_allows": 13.2,
+        "MIN_allows": 14.3,
+        "league_game_spread": 9.4,
+        "minutes_missing": {
+          "MIN": 0.069,
+          "OKC": 0.148
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "MIN": 19,
+        "OKC": 7
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "free_throws",
+      "statement": "MIN attempts more free throws than OKC.",
+      "probability": 0.539,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "MIN grabs more offensive rebounds than OKC.",
+      "probability": 0.538,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "MIN wins the first quarter.",
+      "probability": 0.522,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "turnovers",
+      "statement": "OKC commits fewer turnovers than MIN.",
+      "probability": 0.522,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-26T13:50:48+00:00",
+  "final_score": {
+    "MIN": 113,
+    "OKC": 106
+  }
+}

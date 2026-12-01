@@ -1,0 +1,260 @@
+{
+  "slate_key": "2026-11-25_SAS_at_POR",
+  "season": "2026-27",
+  "game_date": "2026-11-25",
+  "away": "SAS",
+  "home": "POR",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-25T09:49:17+00:00",
+  "espn_event_id": "401909325",
+  "tip_utc": "2026-11-26T03:00Z",
+  "national": [
+    "ESPN"
+  ],
+  "data_through": "2026-11-24",
+  "record": "preseason",
+  "minutes_missing": {
+    "SAS": 0.109,
+    "POR": 0.063
+  },
+  "ruled_out": [
+    {
+      "team": "SAS",
+      "player": "Dylan Harper",
+      "share": 0.109
+    },
+    {
+      "team": "SAS",
+      "player": "Jayden Quaintance",
+      "share": null
+    },
+    {
+      "team": "SAS",
+      "player": "Tobias Harris",
+      "share": null
+    },
+    {
+      "team": "POR",
+      "player": "Chris Youngblood",
+      "share": 0.02
+    },
+    {
+      "team": "POR",
+      "player": "Ja Morant",
+      "share": 0.025
+    },
+    {
+      "team": "POR",
+      "player": "Shaedon Sharpe",
+      "share": null
+    },
+    {
+      "team": "POR",
+      "player": "Vit Krejci",
+      "share": 0.018
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "SAS": 18,
+    "POR": 17
+  },
+  "calls": [
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "SAS",
+      "line": null,
+      "statement": "SAS scores more fast break points than POR.",
+      "probability": 0.595,
+      "basis": {
+        "SAS": {
+          "averages": 18.8,
+          "expected": 15.2
+        },
+        "POR": {
+          "averages": 11.4,
+          "expected": 12.9
+        },
+        "POR_allows": 12.9,
+        "SAS_allows": 12.4,
+        "league_game_spread": 9.4,
+        "minutes_missing": {
+          "SAS": 0.109,
+          "POR": 0.063
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "SAS": 5,
+        "POR": 13
+      }
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "SAS",
+      "line": null,
+      "statement": "SAS commits fewer turnovers than POR.",
+      "probability": 0.586,
+      "basis": {
+        "SAS": {
+          "averages": 12.8,
+          "expected": 14.3
+        },
+        "POR": {
+          "averages": 16.3,
+          "expected": 15.3
+        },
+        "POR_allows": 14.2,
+        "SAS_allows": 14.4,
+        "league_game_spread": 5.0,
+        "minutes_missing": {
+          "SAS": 0.109,
+          "POR": 0.063
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "SAS": 14,
+        "POR": 8
+      }
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "SAS",
+      "line": null,
+      "statement": "SAS attempts more free throws than POR.",
+      "probability": 0.557,
+      "basis": {
+        "SAS": {
+          "averages": 24.8,
+          "expected": 25.1
+        },
+        "POR": {
+          "averages": 28.1,
+          "expected": 23.8
+        },
+        "POR_allows": 26.5,
+        "SAS_allows": 18.7,
+        "league_game_spread": 8.8,
+        "minutes_missing": {
+          "SAS": 0.109,
+          "POR": 0.063
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "SAS": 29,
+        "POR": 31
+      }
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "SAS",
+      "line": null,
+      "statement": "SAS outscores POR in the paint.",
+      "probability": 0.552,
+      "basis": {
+        "SAS": {
+          "averages": 52.8,
+          "expected": 47.5
+        },
+        "POR": {
+          "averages": 44.8,
+          "expected": 45.8
+        },
+        "POR_allows": 43.2,
+        "SAS_allows": 45.1,
+        "league_game_spread": 13.0,
+        "minutes_missing": {
+          "SAS": 0.109,
+          "POR": 0.063
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "SAS": 40,
+        "POR": 34
+      }
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "POR",
+      "line": null,
+      "statement": "POR attempts more threes than SAS.",
+      "probability": 0.539,
+      "basis": {
+        "SAS": {
+          "averages": 37.4,
+          "expected": 37.3
+        },
+        "POR": {
+          "averages": 43.0,
+          "expected": 38.2
+        },
+        "POR_allows": 36.1,
+        "SAS_allows": 33.7,
+        "league_game_spread": 9.9,
+        "minutes_missing": {
+          "SAS": 0.109,
+          "POR": 0.063
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "SAS": 36,
+        "POR": 50
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "first_quarter",
+      "statement": "SAS wins the first quarter.",
+      "probability": 0.536,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "assists",
+      "statement": "SAS records more assists than POR.",
+      "probability": 0.532,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "SAS grabs more offensive rebounds than POR.",
+      "probability": 0.529,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "pace",
+      "statement": "The game is played faster than the league average of 98.8 possessions per 48 minutes.",
+      "probability": 0.525,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-26T09:29:44+00:00",
+  "final_score": {
+    "SAS": 111,
+    "POR": 116
+  }
+}

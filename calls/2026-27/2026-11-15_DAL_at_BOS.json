@@ -1,0 +1,243 @@
+{
+  "slate_key": "2026-11-15_DAL_at_BOS",
+  "season": "2026-27",
+  "game_date": "2026-11-15",
+  "away": "DAL",
+  "home": "BOS",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-15T11:55:24+00:00",
+  "espn_event_id": "401909989",
+  "tip_utc": "2026-11-15T23:00Z",
+  "national": [],
+  "data_through": "2026-11-14",
+  "record": "preseason",
+  "minutes_missing": {
+    "DAL": 0.168,
+    "BOS": 0.0
+  },
+  "ruled_out": [
+    {
+      "team": "DAL",
+      "player": "Daniel Gafford",
+      "share": 0.088
+    },
+    {
+      "team": "DAL",
+      "player": "Dereck Lively II",
+      "share": null
+    },
+    {
+      "team": "DAL",
+      "player": "Max Christie",
+      "share": 0.065
+    },
+    {
+      "team": "DAL",
+      "player": "Sergio de Larrea",
+      "share": 0.015
+    },
+    {
+      "team": "DAL",
+      "player": "Tarik Biberovic",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "DAL": 13,
+    "BOS": 12
+  },
+  "calls": [
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 99.3,
+      "statement": "The game is played slower than the league average of 99.3 possessions per 48 minutes.",
+      "probability": 0.627,
+      "basis": {
+        "DAL": {
+          "pace": 100.1
+        },
+        "BOS": {
+          "pace": 96.0
+        },
+        "expected": 97.9,
+        "league_average": 99.3,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "DAL": 0.168,
+          "BOS": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": 95.0
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DAL",
+      "line": null,
+      "statement": "DAL scores more fast break points than BOS.",
+      "probability": 0.569,
+      "basis": {
+        "DAL": {
+          "averages": 17.1,
+          "expected": 14.9
+        },
+        "BOS": {
+          "averages": 10.6,
+          "expected": 13.3
+        },
+        "BOS_allows": 13.8,
+        "DAL_allows": 14.0,
+        "league_game_spread": 9.3,
+        "minutes_missing": {
+          "DAL": 0.168,
+          "BOS": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "DAL": 17,
+        "BOS": 10
+      }
+    },
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "BOS",
+      "line": null,
+      "statement": "BOS wins the first quarter.",
+      "probability": 0.556,
+      "basis": {
+        "DAL": {
+          "averages": 28.6,
+          "expected": 27.6
+        },
+        "BOS": {
+          "averages": 30.2,
+          "expected": 28.8
+        },
+        "BOS_allows": 25.4,
+        "DAL_allows": 28.5,
+        "league_game_spread": 9.0,
+        "minutes_missing": {
+          "DAL": 0.168,
+          "BOS": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "DAL": 9,
+        "BOS": 42
+      }
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "BOS",
+      "line": null,
+      "statement": "BOS outscores DAL in the paint.",
+      "probability": 0.556,
+      "basis": {
+        "DAL": {
+          "averages": 47.8,
+          "expected": 43.9
+        },
+        "BOS": {
+          "averages": 39.3,
+          "expected": 45.8
+        },
+        "BOS_allows": 35.2,
+        "DAL_allows": 50.9,
+        "league_game_spread": 13.1,
+        "minutes_missing": {
+          "DAL": 0.168,
+          "BOS": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "DAL": 32,
+        "BOS": 36
+      }
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "BOS",
+      "line": null,
+      "statement": "BOS commits fewer turnovers than DAL.",
+      "probability": 0.543,
+      "basis": {
+        "DAL": {
+          "averages": 15.8,
+          "expected": 15.9
+        },
+        "BOS": {
+          "averages": 14.7,
+          "expected": 15.3
+        },
+        "BOS_allows": 16.7,
+        "DAL_allows": 15.8,
+        "league_game_spread": 5.2,
+        "minutes_missing": {
+          "DAL": 0.168,
+          "BOS": 0.0
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "DAL": 18,
+        "BOS": 13
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "assists",
+      "statement": "BOS records more assists than DAL.",
+      "probability": 0.542,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "threes",
+      "statement": "DAL attempts more threes than BOS.",
+      "probability": 0.521,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "free_throws",
+      "statement": "BOS attempts more free throws than DAL.",
+      "probability": 0.515,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "BOS grabs more offensive rebounds than DAL.",
+      "probability": 0.5,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-16T12:41:22+00:00",
+  "final_score": {
+    "DAL": 94,
+    "BOS": 131
+  }
+}

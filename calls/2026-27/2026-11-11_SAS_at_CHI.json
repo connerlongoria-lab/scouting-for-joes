@@ -1,0 +1,228 @@
+{
+  "slate_key": "2026-11-11_SAS_at_CHI",
+  "season": "2026-27",
+  "game_date": "2026-11-11",
+  "away": "SAS",
+  "home": "CHI",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-11T18:44:17+00:00",
+  "espn_event_id": "401909969",
+  "tip_utc": "2026-11-12T01:00Z",
+  "national": [],
+  "data_through": "2026-11-10",
+  "record": "preseason",
+  "minutes_missing": {
+    "SAS": 0.0,
+    "CHI": 0.0
+  },
+  "ruled_out": [
+    {
+      "team": "SAS",
+      "player": "Jayden Quaintance",
+      "share": null
+    },
+    {
+      "team": "SAS",
+      "player": "Tobias Harris",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "SAS": 11,
+    "CHI": 9
+  },
+  "calls": [
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "FASTER",
+      "line": 99.5,
+      "statement": "The game is played faster than the league average of 99.5 possessions per 48 minutes.",
+      "probability": 0.688,
+      "basis": {
+        "SAS": {
+          "pace": 99.5
+        },
+        "CHI": {
+          "pace": 104.2
+        },
+        "expected": 101.8,
+        "league_average": 99.5,
+        "league_game_spread": 4.6,
+        "minutes_missing": {
+          "SAS": 0.0,
+          "CHI": 0.0
+        }
+      },
+      "confidence": "strong",
+      "result": "miss",
+      "actual": 94.0
+    },
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "SAS",
+      "line": null,
+      "statement": "SAS wins the first quarter.",
+      "probability": 0.644,
+      "basis": {
+        "SAS": {
+          "averages": 30.2,
+          "expected": 30.4
+        },
+        "CHI": {
+          "averages": 24.8,
+          "expected": 27.1
+        },
+        "CHI_allows": 35.7,
+        "SAS_allows": 27.5,
+        "league_game_spread": 8.9,
+        "minutes_missing": {
+          "SAS": 0.0,
+          "CHI": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "SAS": 29,
+        "CHI": 41
+      }
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "SAS",
+      "line": null,
+      "statement": "SAS outscores CHI in the paint.",
+      "probability": 0.604,
+      "basis": {
+        "SAS": {
+          "averages": 53.8,
+          "expected": 50.3
+        },
+        "CHI": {
+          "averages": 48.7,
+          "expected": 46.9
+        },
+        "CHI_allows": 53.6,
+        "SAS_allows": 45.3,
+        "league_game_spread": 12.9,
+        "minutes_missing": {
+          "SAS": 0.0,
+          "CHI": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "SAS": 66,
+        "CHI": 56
+      }
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "SAS",
+      "line": null,
+      "statement": "SAS records more assists than CHI.",
+      "probability": 0.599,
+      "basis": {
+        "SAS": {
+          "averages": 27.2,
+          "expected": 27.3
+        },
+        "CHI": {
+          "averages": 25.2,
+          "expected": 25.5
+        },
+        "CHI_allows": 29.7,
+        "SAS_allows": 24.4,
+        "league_game_spread": 7.1,
+        "minutes_missing": {
+          "SAS": 0.0,
+          "CHI": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "SAS": 32,
+        "CHI": 33
+      }
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "SAS",
+      "line": null,
+      "statement": "SAS scores more fast break points than CHI.",
+      "probability": 0.581,
+      "basis": {
+        "SAS": {
+          "averages": 18.9,
+          "expected": 16.6
+        },
+        "CHI": {
+          "averages": 16.7,
+          "expected": 14.8
+        },
+        "CHI_allows": 18.9,
+        "SAS_allows": 13.7,
+        "league_game_spread": 9.2,
+        "minutes_missing": {
+          "SAS": 0.0,
+          "CHI": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "SAS": 21,
+        "CHI": 6
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "free_throws",
+      "statement": "SAS attempts more free throws than CHI.",
+      "probability": 0.559,
+      "confidence": "lean"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "SAS grabs more offensive rebounds than CHI.",
+      "probability": 0.552,
+      "confidence": "lean"
+    },
+    {
+      "family": "turnovers",
+      "statement": "SAS commits fewer turnovers than CHI.",
+      "probability": 0.545,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "threes",
+      "statement": "CHI attempts more threes than SAS.",
+      "probability": 0.513,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-12T17:37:34+00:00",
+  "final_score": {
+    "SAS": 124,
+    "CHI": 119
+  }
+}

@@ -1,0 +1,253 @@
+{
+  "slate_key": "2026-11-15_OKC_at_SAC",
+  "season": "2026-27",
+  "game_date": "2026-11-15",
+  "away": "OKC",
+  "home": "SAC",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-15T11:55:30+00:00",
+  "espn_event_id": "401909993",
+  "tip_utc": "2026-11-16T02:00Z",
+  "national": [],
+  "data_through": "2026-11-14",
+  "record": "preseason",
+  "minutes_missing": {
+    "OKC": 0.086,
+    "SAC": 0.0
+  },
+  "ruled_out": [
+    {
+      "team": "OKC",
+      "player": "Cason Wallace",
+      "share": 0.016
+    },
+    {
+      "team": "OKC",
+      "player": "Chet Holmgren",
+      "share": 0.029
+    },
+    {
+      "team": "OKC",
+      "player": "Jaylin Williams",
+      "share": 0.041
+    },
+    {
+      "team": "OKC",
+      "player": "Thomas Sorber",
+      "share": null
+    },
+    {
+      "team": "SAC",
+      "player": "Ben Simmons",
+      "share": null
+    },
+    {
+      "team": "SAC",
+      "player": "Maxime Raynaud",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "OKC": 13,
+    "SAC": 12
+  },
+  "calls": [
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "OKC",
+      "line": null,
+      "statement": "OKC outscores SAC in the paint.",
+      "probability": 0.641,
+      "basis": {
+        "OKC": {
+          "averages": 49.5,
+          "expected": 48.5
+        },
+        "SAC": {
+          "averages": 45.5,
+          "expected": 43.8
+        },
+        "SAC_allows": 50.5,
+        "OKC_allows": 36.5,
+        "league_game_spread": 13.1,
+        "minutes_missing": {
+          "OKC": 0.086,
+          "SAC": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "OKC": 58,
+        "SAC": 42
+      }
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "SAC",
+      "line": null,
+      "statement": "SAC attempts more threes than OKC.",
+      "probability": 0.599,
+      "basis": {
+        "OKC": {
+          "averages": 32.1,
+          "expected": 36.3
+        },
+        "SAC": {
+          "averages": 35.5,
+          "expected": 38.7
+        },
+        "SAC_allows": 37.6,
+        "OKC_allows": 43.6,
+        "league_game_spread": 9.7,
+        "minutes_missing": {
+          "OKC": 0.086,
+          "SAC": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "OKC": 31,
+        "SAC": 43
+      }
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "OKC",
+      "line": null,
+      "statement": "OKC attempts more free throws than SAC.",
+      "probability": 0.575,
+      "basis": {
+        "OKC": {
+          "averages": 21.8,
+          "expected": 25.3
+        },
+        "SAC": {
+          "averages": 22.7,
+          "expected": 23.6
+        },
+        "SAC_allows": 29.0,
+        "OKC_allows": 22.1,
+        "league_game_spread": 8.8,
+        "minutes_missing": {
+          "OKC": 0.086,
+          "SAC": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "OKC": 28,
+        "SAC": 20
+      }
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "OKC",
+      "line": null,
+      "statement": "OKC commits fewer turnovers than SAC.",
+      "probability": 0.57,
+      "basis": {
+        "OKC": {
+          "averages": 13.3,
+          "expected": 14.7
+        },
+        "SAC": {
+          "averages": 17.1,
+          "expected": 15.6
+        },
+        "SAC_allows": 14.7,
+        "OKC_allows": 14.3,
+        "league_game_spread": 5.2,
+        "minutes_missing": {
+          "OKC": 0.086,
+          "SAC": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "OKC": 14,
+        "SAC": 22
+      }
+    },
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "OKC",
+      "line": null,
+      "statement": "OKC wins the first quarter.",
+      "probability": 0.563,
+      "basis": {
+        "OKC": {
+          "averages": 29.2,
+          "expected": 29.2
+        },
+        "SAC": {
+          "averages": 27.3,
+          "expected": 27.7
+        },
+        "SAC_allows": 30.8,
+        "OKC_allows": 27.2,
+        "league_game_spread": 9.0,
+        "minutes_missing": {
+          "OKC": 0.086,
+          "SAC": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "OKC": 32,
+        "SAC": 24
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "fast_break",
+      "statement": "OKC scores more fast break points than SAC.",
+      "probability": 0.542,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "SAC grabs more offensive rebounds than OKC.",
+      "probability": 0.506,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "pace",
+      "statement": "The game is played faster than the league average of 99.3 possessions per 48 minutes.",
+      "probability": 0.504,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "assists",
+      "statement": "SAC records more assists than OKC.",
+      "probability": 0.502,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-16T07:57:40+00:00",
+  "final_score": {
+    "OKC": 125,
+    "SAC": 103
+  }
+}

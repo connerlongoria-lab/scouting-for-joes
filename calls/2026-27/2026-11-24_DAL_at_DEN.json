@@ -1,0 +1,240 @@
+{
+  "slate_key": "2026-11-24_DAL_at_DEN",
+  "season": "2026-27",
+  "game_date": "2026-11-24",
+  "away": "DAL",
+  "home": "DEN",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-24T10:55:20+00:00",
+  "espn_event_id": "401909316",
+  "tip_utc": "2026-11-25T03:00Z",
+  "national": [
+    "NBC"
+  ],
+  "data_through": "2026-11-23",
+  "record": "preseason",
+  "minutes_missing": {
+    "DAL": 0.02,
+    "DEN": 0.0
+  },
+  "ruled_out": [
+    {
+      "team": "DAL",
+      "player": "Dereck Lively II",
+      "share": null
+    },
+    {
+      "team": "DAL",
+      "player": "Sergio de Larrea",
+      "share": 0.011
+    },
+    {
+      "team": "DAL",
+      "player": "Tarik Biberovic",
+      "share": null
+    },
+    {
+      "team": "DAL",
+      "player": "Tobi Lawal",
+      "share": 0.009
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "DAL": 17,
+    "DEN": 15
+  },
+  "calls": [
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DAL",
+      "line": null,
+      "statement": "DAL attempts more threes than DEN.",
+      "probability": 0.591,
+      "basis": {
+        "DAL": {
+          "averages": 37.9,
+          "expected": 38.4
+        },
+        "DEN": {
+          "averages": 31.1,
+          "expected": 36.2
+        },
+        "DEN_allows": 39.6,
+        "DAL_allows": 38.8,
+        "league_game_spread": 9.9,
+        "minutes_missing": {
+          "DAL": 0.02,
+          "DEN": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "DAL": 37,
+        "DEN": 39
+      }
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DEN",
+      "line": null,
+      "statement": "DEN attempts more free throws than DAL.",
+      "probability": 0.577,
+      "basis": {
+        "DAL": {
+          "averages": 23.1,
+          "expected": 22.9
+        },
+        "DEN": {
+          "averages": 26.5,
+          "expected": 24.6
+        },
+        "DEN_allows": 20.7,
+        "DAL_allows": 23.1,
+        "league_game_spread": 8.8,
+        "minutes_missing": {
+          "DAL": 0.02,
+          "DEN": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "DAL": 20,
+        "DEN": 24
+      }
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DAL",
+      "line": null,
+      "statement": "DAL scores more fast break points than DEN.",
+      "probability": 0.572,
+      "basis": {
+        "DAL": {
+          "averages": 17.6,
+          "expected": 15.1
+        },
+        "DEN": {
+          "averages": 11.7,
+          "expected": 13.4
+        },
+        "DEN_allows": 13.5,
+        "DAL_allows": 13.9,
+        "league_game_spread": 9.3,
+        "minutes_missing": {
+          "DAL": 0.02,
+          "DEN": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "DAL": 35,
+        "DEN": 7
+      }
+    },
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DEN",
+      "line": null,
+      "statement": "DEN wins the first quarter.",
+      "probability": 0.55,
+      "basis": {
+        "DAL": {
+          "averages": 27.8,
+          "expected": 27.8
+        },
+        "DEN": {
+          "averages": 29.5,
+          "expected": 29.0
+        },
+        "DEN_allows": 27.4,
+        "DAL_allows": 29.4,
+        "league_game_spread": 9.0,
+        "minutes_missing": {
+          "DAL": 0.02,
+          "DEN": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "DAL": 24,
+        "DEN": 17
+      }
+    },
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 98.8,
+      "statement": "The game is played slower than the league average of 98.8 possessions per 48 minutes.",
+      "probability": 0.546,
+      "basis": {
+        "DAL": {
+          "pace": 99.1
+        },
+        "DEN": {
+          "pace": 97.7
+        },
+        "expected": 98.3,
+        "league_average": 98.8,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "DAL": 0.02,
+          "DEN": 0.0
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": 101.5
+    }
+  ],
+  "not_made": [
+    {
+      "family": "offensive_boards",
+      "statement": "DAL grabs more offensive rebounds than DEN.",
+      "probability": 0.544,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "paint",
+      "statement": "DEN outscores DAL in the paint.",
+      "probability": 0.528,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "turnovers",
+      "statement": "DEN commits fewer turnovers than DAL.",
+      "probability": 0.514,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "assists",
+      "statement": "DAL records more assists than DEN.",
+      "probability": 0.5,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-25T09:49:02+00:00",
+  "final_score": {
+    "DAL": 120,
+    "DEN": 101
+  }
+}

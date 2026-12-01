@@ -1,0 +1,238 @@
+{
+  "slate_key": "2026-11-18_PHX_at_SAC",
+  "season": "2026-27",
+  "game_date": "2026-11-18",
+  "away": "PHX",
+  "home": "SAC",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-18T08:32:08+00:00",
+  "espn_event_id": "401910018",
+  "tip_utc": "2026-11-19T03:00Z",
+  "national": [],
+  "data_through": "2026-11-17",
+  "record": "preseason",
+  "minutes_missing": {
+    "PHX": 0.0,
+    "SAC": 0.0
+  },
+  "ruled_out": [
+    {
+      "team": "PHX",
+      "player": "Mark Williams",
+      "share": null
+    },
+    {
+      "team": "SAC",
+      "player": "Ben Simmons",
+      "share": null
+    },
+    {
+      "team": "SAC",
+      "player": "Maxime Raynaud",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "PHX": 13,
+    "SAC": 13
+  },
+  "calls": [
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "PHX",
+      "line": null,
+      "statement": "PHX commits fewer turnovers than SAC.",
+      "probability": 0.623,
+      "basis": {
+        "PHX": {
+          "averages": 14.4,
+          "expected": 14.9
+        },
+        "SAC": {
+          "averages": 17.5,
+          "expected": 16.5
+        },
+        "SAC_allows": 14.6,
+        "PHX_allows": 17.2,
+        "league_game_spread": 5.1,
+        "minutes_missing": {
+          "PHX": 0.0,
+          "SAC": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "PHX": 12,
+        "SAC": 16
+      }
+    },
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "PHX",
+      "line": null,
+      "statement": "PHX wins the first quarter.",
+      "probability": 0.545,
+      "basis": {
+        "PHX": {
+          "averages": 27.5,
+          "expected": 28.7
+        },
+        "SAC": {
+          "averages": 27.1,
+          "expected": 27.7
+        },
+        "SAC_allows": 30.8,
+        "PHX_allows": 27.5,
+        "league_game_spread": 9.3,
+        "minutes_missing": {
+          "PHX": 0.0,
+          "SAC": 0.0
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "PHX": 36,
+        "SAC": 31
+      }
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "PHX",
+      "line": null,
+      "statement": "PHX outscores SAC in the paint.",
+      "probability": 0.541,
+      "basis": {
+        "PHX": {
+          "averages": 45.4,
+          "expected": 47.6
+        },
+        "SAC": {
+          "averages": 45.2,
+          "expected": 46.3
+        },
+        "SAC_allows": 51.1,
+        "PHX_allows": 46.5,
+        "league_game_spread": 13.1,
+        "minutes_missing": {
+          "PHX": 0.0,
+          "SAC": 0.0
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "PHX": 60,
+        "SAC": 42
+      }
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "PHX",
+      "line": null,
+      "statement": "PHX records more assists than SAC.",
+      "probability": 0.536,
+      "basis": {
+        "PHX": {
+          "averages": 27.2,
+          "expected": 26.5
+        },
+        "SAC": {
+          "averages": 25.2,
+          "expected": 25.8
+        },
+        "SAC_allows": 26.1,
+        "PHX_allows": 25.8,
+        "league_game_spread": 7.1,
+        "minutes_missing": {
+          "PHX": 0.0,
+          "SAC": 0.0
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "PHX": 34,
+        "SAC": 29
+      }
+    },
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "SAC",
+      "line": null,
+      "statement": "SAC grabs more offensive rebounds than PHX.",
+      "probability": 0.533,
+      "basis": {
+        "PHX": {
+          "averages": 11.5,
+          "expected": 11.4
+        },
+        "SAC": {
+          "averages": 9.8,
+          "expected": 11.9
+        },
+        "SAC_allows": 10.3,
+        "PHX_allows": 13.7,
+        "league_game_spread": 5.8,
+        "minutes_missing": {
+          "PHX": 0.0,
+          "SAC": 0.0
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "PHX": 7,
+        "SAC": 11
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "pace",
+      "statement": "The game is played faster than the league average of 99.3 possessions per 48 minutes.",
+      "probability": 0.524,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "fast_break",
+      "statement": "PHX scores more fast break points than SAC.",
+      "probability": 0.522,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "threes",
+      "statement": "PHX attempts more threes than SAC.",
+      "probability": 0.508,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "free_throws",
+      "statement": "PHX attempts more free throws than SAC.",
+      "probability": 0.503,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-19T08:44:51+00:00",
+  "final_score": {
+    "PHX": 128,
+    "SAC": 107
+  }
+}

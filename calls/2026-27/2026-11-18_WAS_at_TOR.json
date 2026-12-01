@@ -1,0 +1,253 @@
+{
+  "slate_key": "2026-11-18_WAS_at_TOR",
+  "season": "2026-27",
+  "game_date": "2026-11-18",
+  "away": "WAS",
+  "home": "TOR",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-18T08:31:59+00:00",
+  "espn_event_id": "401910012",
+  "tip_utc": "2026-11-19T00:30Z",
+  "national": [],
+  "data_through": "2026-11-17",
+  "record": "preseason",
+  "minutes_missing": {
+    "WAS": 0.02,
+    "TOR": 0.015
+  },
+  "ruled_out": [
+    {
+      "team": "WAS",
+      "player": "Jamir Watkins",
+      "share": null
+    },
+    {
+      "team": "WAS",
+      "player": "Justin Champagnie",
+      "share": 0.02
+    },
+    {
+      "team": "WAS",
+      "player": "Reece Beekman",
+      "share": 0.0
+    },
+    {
+      "team": "WAS",
+      "player": "Tristan Vukcevic",
+      "share": null
+    },
+    {
+      "team": "TOR",
+      "player": "Kawhi Leonard",
+      "share": 0.015
+    },
+    {
+      "team": "TOR",
+      "player": "Nate Bittle",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "WAS": 15,
+    "TOR": 14
+  },
+  "calls": [
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "TOR",
+      "line": null,
+      "statement": "TOR scores more fast break points than WAS.",
+      "probability": 0.635,
+      "basis": {
+        "WAS": {
+          "averages": 11.3,
+          "expected": 12.5
+        },
+        "TOR": {
+          "averages": 16.2,
+          "expected": 15.8
+        },
+        "TOR_allows": 11.0,
+        "WAS_allows": 17.5,
+        "league_game_spread": 9.5,
+        "minutes_missing": {
+          "WAS": 0.02,
+          "TOR": 0.015
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "WAS": 12,
+        "TOR": 9
+      }
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "TOR",
+      "line": null,
+      "statement": "TOR records more assists than WAS.",
+      "probability": 0.622,
+      "basis": {
+        "WAS": {
+          "averages": 23.9,
+          "expected": 25.5
+        },
+        "TOR": {
+          "averages": 27.9,
+          "expected": 27.7
+        },
+        "TOR_allows": 25.8,
+        "WAS_allows": 29.4,
+        "league_game_spread": 7.1,
+        "minutes_missing": {
+          "WAS": 0.02,
+          "TOR": 0.015
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "WAS": 22,
+        "TOR": 27
+      }
+    },
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "TOR",
+      "line": null,
+      "statement": "TOR grabs more offensive rebounds than WAS.",
+      "probability": 0.619,
+      "basis": {
+        "WAS": {
+          "averages": 10.9,
+          "expected": 11.3
+        },
+        "TOR": {
+          "averages": 13.4,
+          "expected": 13.1
+        },
+        "TOR_allows": 10.8,
+        "WAS_allows": 14.3,
+        "league_game_spread": 5.8,
+        "minutes_missing": {
+          "WAS": 0.02,
+          "TOR": 0.015
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "WAS": 12,
+        "TOR": 11
+      }
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "TOR",
+      "line": null,
+      "statement": "TOR commits fewer turnovers than WAS.",
+      "probability": 0.616,
+      "basis": {
+        "WAS": {
+          "averages": 14.7,
+          "expected": 16.1
+        },
+        "TOR": {
+          "averages": 13.9,
+          "expected": 14.5
+        },
+        "TOR_allows": 18.5,
+        "WAS_allows": 14.1,
+        "league_game_spread": 5.1,
+        "minutes_missing": {
+          "WAS": 0.02,
+          "TOR": 0.015
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "WAS": 15,
+        "TOR": 8
+      }
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "WAS",
+      "line": null,
+      "statement": "WAS attempts more free throws than TOR.",
+      "probability": 0.591,
+      "basis": {
+        "WAS": {
+          "averages": 26.5,
+          "expected": 26.3
+        },
+        "TOR": {
+          "averages": 25.4,
+          "expected": 24.3
+        },
+        "TOR_allows": 28.1,
+        "WAS_allows": 22.1,
+        "league_game_spread": 8.9,
+        "minutes_missing": {
+          "WAS": 0.02,
+          "TOR": 0.015
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "WAS": 27,
+        "TOR": 14
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "threes",
+      "statement": "TOR attempts more threes than WAS.",
+      "probability": 0.578,
+      "confidence": "lean"
+    },
+    {
+      "family": "paint",
+      "statement": "TOR outscores WAS in the paint.",
+      "probability": 0.559,
+      "confidence": "lean"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "TOR wins the first quarter.",
+      "probability": 0.532,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "pace",
+      "statement": "The game is played slower than the league average of 99.3 possessions per 48 minutes.",
+      "probability": 0.511,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-19T08:44:51+00:00",
+  "final_score": {
+    "WAS": 103,
+    "TOR": 99
+  }
+}

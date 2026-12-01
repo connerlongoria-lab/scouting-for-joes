@@ -1,0 +1,248 @@
+{
+  "slate_key": "2026-11-27_MIL_at_DET",
+  "season": "2026-27",
+  "game_date": "2026-11-27",
+  "away": "MIL",
+  "home": "DET",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-27T09:39:24+00:00",
+  "espn_event_id": "401909327",
+  "tip_utc": "2026-11-28T00:30Z",
+  "national": [],
+  "data_through": "2026-11-25",
+  "record": "preseason",
+  "minutes_missing": {
+    "MIL": 0.0,
+    "DET": 0.234
+  },
+  "ruled_out": [
+    {
+      "team": "DET",
+      "player": "Cade Cunningham",
+      "share": 0.126
+    },
+    {
+      "team": "DET",
+      "player": "Duncan Robinson",
+      "share": 0.089
+    },
+    {
+      "team": "DET",
+      "player": "Ebuka Okorie",
+      "share": 0.005
+    },
+    {
+      "team": "DET",
+      "player": "Jalen Duren",
+      "share": 0.009
+    },
+    {
+      "team": "DET",
+      "player": "Taurean Prince",
+      "share": 0.005
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "MIL": 19,
+    "DET": 17
+  },
+  "calls": [
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "DET",
+      "line": null,
+      "statement": "DET commits fewer turnovers than MIL.",
+      "probability": 0.632,
+      "basis": {
+        "MIL": {
+          "averages": 16.4,
+          "expected": 16.1
+        },
+        "DET": {
+          "averages": 14.3,
+          "expected": 14.5
+        },
+        "DET_allows": 17.4,
+        "MIL_allows": 13.6,
+        "league_game_spread": 5.0,
+        "minutes_missing": {
+          "MIL": 0.0,
+          "DET": 0.234
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "MIL": 19,
+        "DET": 13
+      }
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DET",
+      "line": null,
+      "statement": "DET records more assists than MIL.",
+      "probability": 0.602,
+      "basis": {
+        "MIL": {
+          "averages": 24.7,
+          "expected": 25.2
+        },
+        "DET": {
+          "averages": 27.6,
+          "expected": 27.0
+        },
+        "DET_allows": 23.8,
+        "MIL_allows": 27.5,
+        "league_game_spread": 7.1,
+        "minutes_missing": {
+          "MIL": 0.0,
+          "DET": 0.234
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "MIL": 21,
+        "DET": 27
+      }
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DET",
+      "line": null,
+      "statement": "DET attempts more free throws than MIL.",
+      "probability": 0.572,
+      "basis": {
+        "MIL": {
+          "averages": 22.1,
+          "expected": 23.5
+        },
+        "DET": {
+          "averages": 23.4,
+          "expected": 25.1
+        },
+        "DET_allows": 24.1,
+        "MIL_allows": 27.4,
+        "league_game_spread": 8.8,
+        "minutes_missing": {
+          "MIL": 0.0,
+          "DET": 0.234
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "MIL": 13,
+        "DET": 25
+      }
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DET",
+      "line": null,
+      "statement": "DET scores more fast break points than MIL.",
+      "probability": 0.557,
+      "basis": {
+        "MIL": {
+          "averages": 13.7,
+          "expected": 13.7
+        },
+        "DET": {
+          "averages": 17.9,
+          "expected": 15.0
+        },
+        "DET_allows": 12.7,
+        "MIL_allows": 13.9,
+        "league_game_spread": 9.4,
+        "minutes_missing": {
+          "MIL": 0.0,
+          "DET": 0.234
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "MIL": 11,
+        "DET": 24
+      }
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DET",
+      "line": null,
+      "statement": "DET outscores MIL in the paint.",
+      "probability": 0.538,
+      "basis": {
+        "MIL": {
+          "averages": 44.1,
+          "expected": 45.6
+        },
+        "DET": {
+          "averages": 47.1,
+          "expected": 46.9
+        },
+        "DET_allows": 45.3,
+        "MIL_allows": 46.5,
+        "league_game_spread": 12.9,
+        "minutes_missing": {
+          "MIL": 0.0,
+          "DET": 0.234
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "MIL": 50,
+        "DET": 40
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "threes",
+      "statement": "MIL attempts more threes than DET.",
+      "probability": 0.534,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "pace",
+      "statement": "The game is played faster than the league average of 98.7 possessions per 48 minutes.",
+      "probability": 0.527,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "MIL grabs more offensive rebounds than DET.",
+      "probability": 0.518,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "DET wins the first quarter.",
+      "probability": 0.51,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-28T08:55:11+00:00",
+  "final_score": {
+    "MIL": 98,
+    "DET": 113
+  }
+}

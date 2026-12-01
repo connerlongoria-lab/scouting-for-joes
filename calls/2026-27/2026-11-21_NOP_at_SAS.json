@@ -1,0 +1,253 @@
+{
+  "slate_key": "2026-11-21_NOP_at_SAS",
+  "season": "2026-27",
+  "game_date": "2026-11-21",
+  "away": "NOP",
+  "home": "SAS",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-21T08:16:37+00:00",
+  "espn_event_id": "401910027",
+  "tip_utc": "2026-11-22T01:00Z",
+  "national": [],
+  "data_through": "2026-11-20",
+  "record": "preseason",
+  "minutes_missing": {
+    "NOP": 0.156,
+    "SAS": 0.123
+  },
+  "ruled_out": [
+    {
+      "team": "NOP",
+      "player": "Bennedict Mathurin",
+      "share": 0.044
+    },
+    {
+      "team": "NOP",
+      "player": "Bryce McGowens",
+      "share": 0.018
+    },
+    {
+      "team": "NOP",
+      "player": "Dejounte Murray",
+      "share": 0.068
+    },
+    {
+      "team": "NOP",
+      "player": "Trendon Watford",
+      "share": 0.026
+    },
+    {
+      "team": "SAS",
+      "player": "Dylan Harper",
+      "share": 0.123
+    },
+    {
+      "team": "SAS",
+      "player": "Jayden Quaintance",
+      "share": null
+    },
+    {
+      "team": "SAS",
+      "player": "Tobias Harris",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "NOP": 17,
+    "SAS": 16
+  },
+  "calls": [
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "SAS",
+      "line": null,
+      "statement": "SAS attempts more threes than NOP.",
+      "probability": 0.615,
+      "basis": {
+        "NOP": {
+          "averages": 29.9,
+          "expected": 34.6
+        },
+        "SAS": {
+          "averages": 35.7,
+          "expected": 37.4
+        },
+        "SAS_allows": 33.5,
+        "NOP_allows": 38.2,
+        "league_game_spread": 9.5,
+        "minutes_missing": {
+          "NOP": 0.156,
+          "SAS": 0.123
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "NOP": 35,
+        "SAS": 56
+      }
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "SAS",
+      "line": null,
+      "statement": "SAS records more assists than NOP.",
+      "probability": 0.611,
+      "basis": {
+        "NOP": {
+          "averages": 24.2,
+          "expected": 25.5
+        },
+        "SAS": {
+          "averages": 28.4,
+          "expected": 27.5
+        },
+        "SAS_allows": 25.3,
+        "NOP_allows": 28.6,
+        "league_game_spread": 7.1,
+        "minutes_missing": {
+          "NOP": 0.156,
+          "SAS": 0.123
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "NOP": 11,
+        "SAS": 30
+      }
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "SAS",
+      "line": null,
+      "statement": "SAS outscores NOP in the paint.",
+      "probability": 0.57,
+      "basis": {
+        "NOP": {
+          "averages": 53.9,
+          "expected": 48.1
+        },
+        "SAS": {
+          "averages": 54.1,
+          "expected": 50.4
+        },
+        "SAS_allows": 44.4,
+        "NOP_allows": 52.6,
+        "league_game_spread": 13.0,
+        "minutes_missing": {
+          "NOP": 0.156,
+          "SAS": 0.123
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "NOP": 48,
+        "SAS": 38
+      }
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "SAS",
+      "line": null,
+      "statement": "SAS attempts more free throws than NOP.",
+      "probability": 0.569,
+      "basis": {
+        "NOP": {
+          "averages": 30.9,
+          "expected": 24.7
+        },
+        "SAS": {
+          "averages": 25.1,
+          "expected": 26.2
+        },
+        "SAS_allows": 18.6,
+        "NOP_allows": 30.1,
+        "league_game_spread": 8.8,
+        "minutes_missing": {
+          "NOP": 0.156,
+          "SAS": 0.123
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "NOP": 25,
+        "SAS": 20
+      }
+    },
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "FASTER",
+      "line": 99.1,
+      "statement": "The game is played faster than the league average of 99.1 possessions per 48 minutes.",
+      "probability": 0.553,
+      "basis": {
+        "NOP": {
+          "pace": 100.7
+        },
+        "SAS": {
+          "pace": 98.6
+        },
+        "expected": 99.7,
+        "league_average": 99.1,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "NOP": 0.156,
+          "SAS": 0.123
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": 99.5
+    }
+  ],
+  "not_made": [
+    {
+      "family": "fast_break",
+      "statement": "SAS scores more fast break points than NOP.",
+      "probability": 0.547,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "SAS wins the first quarter.",
+      "probability": 0.546,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "turnovers",
+      "statement": "SAS commits fewer turnovers than NOP.",
+      "probability": 0.541,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "SAS grabs more offensive rebounds than NOP.",
+      "probability": 0.539,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-22T17:09:32+00:00",
+  "final_score": {
+    "NOP": 91,
+    "SAS": 114
+  }
+}

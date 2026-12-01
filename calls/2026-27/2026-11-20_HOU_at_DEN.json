@@ -1,0 +1,230 @@
+{
+  "slate_key": "2026-11-20_HOU_at_DEN",
+  "season": "2026-27",
+  "game_date": "2026-11-20",
+  "away": "HOU",
+  "home": "DEN",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-20T08:30:32+00:00",
+  "espn_event_id": "401909312",
+  "tip_utc": "2026-11-21T03:00Z",
+  "national": [
+    "Prime Video"
+  ],
+  "data_through": "2026-11-19",
+  "record": "preseason",
+  "minutes_missing": {
+    "HOU": 0.022,
+    "DEN": 0.0
+  },
+  "ruled_out": [
+    {
+      "team": "HOU",
+      "player": "Clint Capela",
+      "share": 0.022
+    },
+    {
+      "team": "DEN",
+      "player": "Julian Strawther",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "HOU": 16,
+    "DEN": 13
+  },
+  "calls": [
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 99.1,
+      "statement": "The game is played slower than the league average of 99.1 possessions per 48 minutes.",
+      "probability": 0.686,
+      "basis": {
+        "HOU": {
+          "pace": 97.3
+        },
+        "DEN": {
+          "pace": 97.1
+        },
+        "expected": 96.9,
+        "league_average": 99.1,
+        "league_game_spread": 4.6,
+        "minutes_missing": {
+          "HOU": 0.022,
+          "DEN": 0.0
+        }
+      },
+      "confidence": "strong",
+      "result": "miss",
+      "actual": 101.5
+    },
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "HOU",
+      "line": null,
+      "statement": "HOU grabs more offensive rebounds than DEN.",
+      "probability": 0.607,
+      "basis": {
+        "HOU": {
+          "averages": 13.9,
+          "expected": 13.0
+        },
+        "DEN": {
+          "averages": 10.3,
+          "expected": 11.5
+        },
+        "DEN_allows": 13.7,
+        "HOU_allows": 11.9,
+        "league_game_spread": 5.8,
+        "minutes_missing": {
+          "HOU": 0.022,
+          "DEN": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "HOU": 9,
+        "DEN": 7
+      }
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "HOU",
+      "line": null,
+      "statement": "HOU records more assists than DEN.",
+      "probability": 0.572,
+      "basis": {
+        "HOU": {
+          "averages": 27.6,
+          "expected": 27.1
+        },
+        "DEN": {
+          "averages": 26.6,
+          "expected": 25.8
+        },
+        "DEN_allows": 27.5,
+        "HOU_allows": 24.1,
+        "league_game_spread": 7.1,
+        "minutes_missing": {
+          "HOU": 0.022,
+          "DEN": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "HOU": 31,
+        "DEN": 36
+      }
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "HOU",
+      "line": null,
+      "statement": "HOU attempts more threes than DEN.",
+      "probability": 0.543,
+      "basis": {
+        "HOU": {
+          "averages": 34.4,
+          "expected": 37.3
+        },
+        "DEN": {
+          "averages": 30.9,
+          "expected": 36.3
+        },
+        "DEN_allows": 39.4,
+        "HOU_allows": 38.9,
+        "league_game_spread": 9.6,
+        "minutes_missing": {
+          "HOU": 0.022,
+          "DEN": 0.0
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "HOU": 27,
+        "DEN": 30
+      }
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DEN",
+      "line": null,
+      "statement": "DEN attempts more free throws than HOU.",
+      "probability": 0.533,
+      "basis": {
+        "HOU": {
+          "averages": 25.4,
+          "expected": 23.5
+        },
+        "DEN": {
+          "averages": 26.1,
+          "expected": 24.2
+        },
+        "DEN_allows": 19.7,
+        "HOU_allows": 21.8,
+        "league_game_spread": 8.9,
+        "minutes_missing": {
+          "HOU": 0.022,
+          "DEN": 0.0
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "HOU": 35,
+        "DEN": 28
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "fast_break",
+      "statement": "HOU scores more fast break points than DEN.",
+      "probability": 0.532,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "turnovers",
+      "statement": "DEN commits fewer turnovers than HOU.",
+      "probability": 0.515,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "DEN wins the first quarter.",
+      "probability": 0.509,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "paint",
+      "statement": "DEN outscores HOU in the paint.",
+      "probability": 0.502,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-21T15:18:06+00:00",
+  "final_score": {
+    "HOU": 124,
+    "DEN": 133
+  }
+}

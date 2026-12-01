@@ -1,0 +1,268 @@
+{
+  "slate_key": "2026-11-29_ATL_at_NYK",
+  "season": "2026-27",
+  "game_date": "2026-11-29",
+  "away": "ATL",
+  "home": "NYK",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-29T08:42:11+00:00",
+  "espn_event_id": "401910056",
+  "tip_utc": "2026-11-29T23:00Z",
+  "national": [],
+  "data_through": "2026-11-28",
+  "record": "preseason",
+  "minutes_missing": {
+    "ATL": 0.13,
+    "NYK": 0.25
+  },
+  "ruled_out": [
+    {
+      "team": "ATL",
+      "player": "Asa Newell",
+      "share": 0.013
+    },
+    {
+      "team": "ATL",
+      "player": "CJ McCollum",
+      "share": 0.085
+    },
+    {
+      "team": "ATL",
+      "player": "Henri Veesaar",
+      "share": null
+    },
+    {
+      "team": "ATL",
+      "player": "Jock Landale",
+      "share": 0.032
+    },
+    {
+      "team": "ATL",
+      "player": "Mouhamed Gueye",
+      "share": null
+    },
+    {
+      "team": "NYK",
+      "player": "Andre Drummond",
+      "share": 0.054
+    },
+    {
+      "team": "NYK",
+      "player": "Jordan Clarkson",
+      "share": 0.026
+    },
+    {
+      "team": "NYK",
+      "player": "Miles McBride",
+      "share": 0.06
+    },
+    {
+      "team": "NYK",
+      "player": "OG Anunoby",
+      "share": 0.111
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "ATL": 18,
+    "NYK": 19
+  },
+  "calls": [
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "ATL",
+      "line": null,
+      "statement": "ATL commits fewer turnovers than NYK.",
+      "probability": 0.616,
+      "basis": {
+        "ATL": {
+          "averages": 15.1,
+          "expected": 14.6
+        },
+        "NYK": {
+          "averages": 14.7,
+          "expected": 16.1
+        },
+        "NYK_allows": 13.1,
+        "ATL_allows": 18.8,
+        "league_game_spread": 5.0,
+        "minutes_missing": {
+          "ATL": 0.13,
+          "NYK": 0.25
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "ATL": 15,
+        "NYK": 13
+      }
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "ATL",
+      "line": null,
+      "statement": "ATL scores more fast break points than NYK.",
+      "probability": 0.581,
+      "basis": {
+        "ATL": {
+          "averages": 18.4,
+          "expected": 15.0
+        },
+        "NYK": {
+          "averages": 11.5,
+          "expected": 13.1
+        },
+        "NYK_allows": 12.6,
+        "ATL_allows": 12.7,
+        "league_game_spread": 9.3,
+        "minutes_missing": {
+          "ATL": 0.13,
+          "NYK": 0.25
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "ATL": 12,
+        "NYK": 10
+      }
+    },
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "NYK",
+      "line": null,
+      "statement": "NYK wins the first quarter.",
+      "probability": 0.567,
+      "basis": {
+        "ATL": {
+          "averages": 26.2,
+          "expected": 27.2
+        },
+        "NYK": {
+          "averages": 27.4,
+          "expected": 28.7
+        },
+        "NYK_allows": 26.6,
+        "ATL_allows": 31.0,
+        "league_game_spread": 9.2,
+        "minutes_missing": {
+          "ATL": 0.13,
+          "NYK": 0.25
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "ATL": 37,
+        "NYK": 22
+      }
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "ATL",
+      "line": null,
+      "statement": "ATL attempts more threes than NYK.",
+      "probability": 0.563,
+      "basis": {
+        "ATL": {
+          "averages": 43.4,
+          "expected": 39.5
+        },
+        "NYK": {
+          "averages": 39.6,
+          "expected": 37.9
+        },
+        "NYK_allows": 38.0,
+        "ATL_allows": 36.4,
+        "league_game_spread": 9.8,
+        "minutes_missing": {
+          "ATL": 0.13,
+          "NYK": 0.25
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "ATL": 41,
+        "NYK": 39
+      }
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "ATL",
+      "line": null,
+      "statement": "ATL outscores NYK in the paint.",
+      "probability": 0.518,
+      "basis": {
+        "ATL": {
+          "averages": 50.3,
+          "expected": 46.7
+        },
+        "NYK": {
+          "averages": 39.4,
+          "expected": 46.1
+        },
+        "NYK_allows": 42.1,
+        "ATL_allows": 50.7,
+        "league_game_spread": 13.0,
+        "minutes_missing": {
+          "ATL": 0.13,
+          "NYK": 0.25
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "ATL": 52,
+        "NYK": 50
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "free_throws",
+      "statement": "NYK attempts more free throws than ATL.",
+      "probability": 0.516,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "pace",
+      "statement": "The game is played faster than the league average of 98.6 possessions per 48 minutes.",
+      "probability": 0.508,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "ATL grabs more offensive rebounds than NYK.",
+      "probability": 0.504,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "assists",
+      "statement": "ATL records more assists than NYK.",
+      "probability": 0.502,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-30T09:53:36+00:00",
+  "final_score": {
+    "ATL": 132,
+    "NYK": 108
+  }
+}

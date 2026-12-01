@@ -1,0 +1,238 @@
+{
+  "slate_key": "2026-11-22_OKC_at_MIA",
+  "season": "2026-27",
+  "game_date": "2026-11-22",
+  "away": "OKC",
+  "home": "MIA",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-22T12:31:57+00:00",
+  "espn_event_id": "401910030",
+  "tip_utc": "2026-11-22T23:00Z",
+  "national": [],
+  "data_through": "2026-11-21",
+  "record": "preseason",
+  "minutes_missing": {
+    "OKC": 0.109,
+    "MIA": 0.0
+  },
+  "ruled_out": [
+    {
+      "team": "OKC",
+      "player": "Alex Caruso",
+      "share": 0.06
+    },
+    {
+      "team": "OKC",
+      "player": "Jaylin Williams",
+      "share": 0.04
+    },
+    {
+      "team": "OKC",
+      "player": "Nikola Topic",
+      "share": 0.009
+    },
+    {
+      "team": "OKC",
+      "player": "Thomas Sorber",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "OKC": 16,
+    "MIA": 15
+  },
+  "calls": [
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "FASTER",
+      "line": 98.9,
+      "statement": "The game is played faster than the league average of 98.9 possessions per 48 minutes.",
+      "probability": 0.646,
+      "basis": {
+        "OKC": {
+          "pace": 99.1
+        },
+        "MIA": {
+          "pace": 101.6
+        },
+        "expected": 100.6,
+        "league_average": 98.9,
+        "league_game_spread": 4.6,
+        "minutes_missing": {
+          "OKC": 0.109,
+          "MIA": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": 99.0
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIA",
+      "line": null,
+      "statement": "MIA attempts more threes than OKC.",
+      "probability": 0.632,
+      "basis": {
+        "OKC": {
+          "averages": 31.9,
+          "expected": 37.0
+        },
+        "MIA": {
+          "averages": 40.7,
+          "expected": 40.4
+        },
+        "MIA_allows": 40.5,
+        "OKC_allows": 43.7,
+        "league_game_spread": 9.8,
+        "minutes_missing": {
+          "OKC": 0.109,
+          "MIA": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "OKC": 35,
+        "MIA": 38
+      }
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "OKC",
+      "line": null,
+      "statement": "OKC outscores MIA in the paint.",
+      "probability": 0.609,
+      "basis": {
+        "OKC": {
+          "averages": 51.5,
+          "expected": 48.1
+        },
+        "MIA": {
+          "averages": 47.6,
+          "expected": 44.5
+        },
+        "MIA_allows": 46.7,
+        "OKC_allows": 37.4,
+        "league_game_spread": 12.9,
+        "minutes_missing": {
+          "OKC": 0.109,
+          "MIA": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "OKC": 46,
+        "MIA": 54
+      }
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIA",
+      "line": null,
+      "statement": "MIA scores more fast break points than OKC.",
+      "probability": 0.56,
+      "basis": {
+        "OKC": {
+          "averages": 12.2,
+          "expected": 13.3
+        },
+        "MIA": {
+          "averages": 16.8,
+          "expected": 14.8
+        },
+        "MIA_allows": 13.0,
+        "OKC_allows": 13.2,
+        "league_game_spread": 9.4,
+        "minutes_missing": {
+          "OKC": 0.109,
+          "MIA": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "push",
+      "actual": {
+        "OKC": 11,
+        "MIA": 11
+      }
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIA",
+      "line": null,
+      "statement": "MIA attempts more free throws than OKC.",
+      "probability": 0.558,
+      "basis": {
+        "OKC": {
+          "averages": 22.1,
+          "expected": 23.9
+        },
+        "MIA": {
+          "averages": 29.5,
+          "expected": 25.2
+        },
+        "MIA_allows": 24.6,
+        "OKC_allows": 21.4,
+        "league_game_spread": 8.9,
+        "minutes_missing": {
+          "OKC": 0.109,
+          "MIA": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "OKC": 19,
+        "MIA": 21
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "assists",
+      "statement": "MIA records more assists than OKC.",
+      "probability": 0.535,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "turnovers",
+      "statement": "MIA commits fewer turnovers than OKC.",
+      "probability": 0.518,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "OKC grabs more offensive rebounds than MIA.",
+      "probability": 0.51,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "MIA wins the first quarter.",
+      "probability": 0.504,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-23T14:31:33+00:00",
+  "final_score": {
+    "OKC": 113,
+    "MIA": 123
+  }
+}

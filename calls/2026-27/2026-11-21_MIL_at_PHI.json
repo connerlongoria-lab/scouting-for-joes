@@ -1,0 +1,243 @@
+{
+  "slate_key": "2026-11-21_MIL_at_PHI",
+  "season": "2026-27",
+  "game_date": "2026-11-21",
+  "away": "MIL",
+  "home": "PHI",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-21T08:16:31+00:00",
+  "espn_event_id": "401910023",
+  "tip_utc": "2026-11-21T18:00Z",
+  "national": [],
+  "data_through": "2026-11-20",
+  "record": "preseason",
+  "minutes_missing": {
+    "MIL": 0.031,
+    "PHI": 0.25
+  },
+  "ruled_out": [
+    {
+      "team": "MIL",
+      "player": "Ousmane Dieng",
+      "share": 0.031
+    },
+    {
+      "team": "PHI",
+      "player": "Adem Bona",
+      "share": 0.033
+    },
+    {
+      "team": "PHI",
+      "player": "Dean Wade",
+      "share": 0.09
+    },
+    {
+      "team": "PHI",
+      "player": "Dominick Barlow",
+      "share": null
+    },
+    {
+      "team": "PHI",
+      "player": "Jaylen Brown",
+      "share": 0.126
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "MIL": 16,
+    "PHI": 16
+  },
+  "calls": [
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "PHI",
+      "line": null,
+      "statement": "PHI commits fewer turnovers than MIL.",
+      "probability": 0.593,
+      "basis": {
+        "MIL": {
+          "averages": 16.9,
+          "expected": 15.6
+        },
+        "PHI": {
+          "averages": 12.6,
+          "expected": 14.4
+        },
+        "PHI_allows": 14.3,
+        "MIL_allows": 14.3,
+        "league_game_spread": 5.0,
+        "minutes_missing": {
+          "MIL": 0.031,
+          "PHI": 0.25
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "MIL": 8,
+        "PHI": 4
+      }
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "PHI",
+      "line": null,
+      "statement": "PHI attempts more free throws than MIL.",
+      "probability": 0.587,
+      "basis": {
+        "MIL": {
+          "averages": 22.6,
+          "expected": 23.9
+        },
+        "PHI": {
+          "averages": 26.6,
+          "expected": 25.9
+        },
+        "PHI_allows": 24.2,
+        "MIL_allows": 27.2,
+        "league_game_spread": 8.8,
+        "minutes_missing": {
+          "MIL": 0.031,
+          "PHI": 0.25
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "MIL": 18,
+        "PHI": 37
+      }
+    },
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "FASTER",
+      "line": 99.1,
+      "statement": "The game is played faster than the league average of 99.1 possessions per 48 minutes.",
+      "probability": 0.587,
+      "basis": {
+        "MIL": {
+          "pace": 100.4
+        },
+        "PHI": {
+          "pace": 99.6
+        },
+        "expected": 100.1,
+        "league_average": 99.1,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "MIL": 0.031,
+          "PHI": 0.25
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": 99.0
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "PHI",
+      "line": null,
+      "statement": "PHI records more assists than MIL.",
+      "probability": 0.556,
+      "basis": {
+        "MIL": {
+          "averages": 24.6,
+          "expected": 25.7
+        },
+        "PHI": {
+          "averages": 26.2,
+          "expected": 26.7
+        },
+        "PHI_allows": 25.8,
+        "MIL_allows": 27.5,
+        "league_game_spread": 7.1,
+        "minutes_missing": {
+          "MIL": 0.031,
+          "PHI": 0.25
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "MIL": 25,
+        "PHI": 33
+      }
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIL",
+      "line": null,
+      "statement": "MIL attempts more threes than PHI.",
+      "probability": 0.531,
+      "basis": {
+        "MIL": {
+          "averages": 43.6,
+          "expected": 39.2
+        },
+        "PHI": {
+          "averages": 34.5,
+          "expected": 38.5
+        },
+        "PHI_allows": 36.1,
+        "MIL_allows": 42.4,
+        "league_game_spread": 9.5,
+        "minutes_missing": {
+          "MIL": 0.031,
+          "PHI": 0.25
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "MIL": 44,
+        "PHI": 28
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "first_quarter",
+      "statement": "MIL wins the first quarter.",
+      "probability": 0.511,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "fast_break",
+      "statement": "PHI scores more fast break points than MIL.",
+      "probability": 0.51,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "paint",
+      "statement": "MIL outscores PHI in the paint.",
+      "probability": 0.502,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "MIL grabs more offensive rebounds than PHI.",
+      "probability": 0.5,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-22T12:31:53+00:00",
+  "final_score": {
+    "MIL": 129,
+    "PHI": 132
+  }
+}

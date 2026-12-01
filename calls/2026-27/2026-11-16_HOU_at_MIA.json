@@ -1,0 +1,228 @@
+{
+  "slate_key": "2026-11-16_HOU_at_MIA",
+  "season": "2026-27",
+  "game_date": "2026-11-16",
+  "away": "HOU",
+  "home": "MIA",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-16T12:41:34+00:00",
+  "espn_event_id": "401909998",
+  "tip_utc": "2026-11-17T00:30Z",
+  "national": [],
+  "data_through": "2026-11-15",
+  "record": "preseason",
+  "minutes_missing": {
+    "HOU": 0.125,
+    "MIA": 0.0
+  },
+  "ruled_out": [
+    {
+      "team": "HOU",
+      "player": "Clint Capela",
+      "share": 0.025
+    },
+    {
+      "team": "HOU",
+      "player": "Fred VanVleet",
+      "share": 0.099
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "HOU": 14,
+    "MIA": 13
+  },
+  "calls": [
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "HOU",
+      "line": null,
+      "statement": "HOU records more assists than MIA.",
+      "probability": 0.557,
+      "basis": {
+        "HOU": {
+          "averages": 27.7,
+          "expected": 27.6
+        },
+        "MIA": {
+          "averages": 29.8,
+          "expected": 26.6
+        },
+        "MIA_allows": 29.7,
+        "HOU_allows": 23.6,
+        "league_game_spread": 7.1,
+        "minutes_missing": {
+          "HOU": 0.125,
+          "MIA": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "HOU": 23,
+        "MIA": 29
+      }
+    },
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "FASTER",
+      "line": 99.3,
+      "statement": "The game is played faster than the league average of 99.3 possessions per 48 minutes.",
+      "probability": 0.555,
+      "basis": {
+        "HOU": {
+          "pace": 97.6
+        },
+        "MIA": {
+          "pace": 101.9
+        },
+        "expected": 99.9,
+        "league_average": 99.3,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "HOU": 0.125,
+          "MIA": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": 94.5
+    },
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "HOU",
+      "line": null,
+      "statement": "HOU grabs more offensive rebounds than MIA.",
+      "probability": 0.54,
+      "basis": {
+        "HOU": {
+          "averages": 13.5,
+          "expected": 12.2
+        },
+        "MIA": {
+          "averages": 10.5,
+          "expected": 11.6
+        },
+        "MIA_allows": 11.4,
+        "HOU_allows": 12.1,
+        "league_game_spread": 5.8,
+        "minutes_missing": {
+          "HOU": 0.125,
+          "MIA": 0.0
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "HOU": 21,
+        "MIA": 13
+      }
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "MIA",
+      "line": null,
+      "statement": "MIA commits fewer turnovers than HOU.",
+      "probability": 0.539,
+      "basis": {
+        "HOU": {
+          "averages": 14.4,
+          "expected": 15.5
+        },
+        "MIA": {
+          "averages": 14.4,
+          "expected": 15.0
+        },
+        "MIA_allows": 16.7,
+        "HOU_allows": 15.0,
+        "league_game_spread": 5.2,
+        "minutes_missing": {
+          "HOU": 0.125,
+          "MIA": 0.0
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "HOU": 14,
+        "MIA": 9
+      }
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIA",
+      "line": null,
+      "statement": "MIA attempts more free throws than HOU.",
+      "probability": 0.535,
+      "basis": {
+        "HOU": {
+          "averages": 25.6,
+          "expected": 24.6
+        },
+        "MIA": {
+          "averages": 28.7,
+          "expected": 25.4
+        },
+        "MIA_allows": 23.1,
+        "HOU_allows": 22.4,
+        "league_game_spread": 8.8,
+        "minutes_missing": {
+          "HOU": 0.125,
+          "MIA": 0.0
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "HOU": 30,
+        "MIA": 25
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "threes",
+      "statement": "MIA attempts more threes than HOU.",
+      "probability": 0.529,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "fast_break",
+      "statement": "MIA scores more fast break points than HOU.",
+      "probability": 0.521,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "HOU wins the first quarter.",
+      "probability": 0.52,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "paint",
+      "statement": "MIA outscores HOU in the paint.",
+      "probability": 0.502,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-17T13:17:54+00:00",
+  "final_score": {
+    "HOU": 110,
+    "MIA": 128
+  }
+}

@@ -1,0 +1,243 @@
+{
+  "slate_key": "2026-11-14_DAL_at_CLE",
+  "season": "2026-27",
+  "game_date": "2026-11-14",
+  "away": "DAL",
+  "home": "CLE",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-14T15:50:53+00:00",
+  "espn_event_id": "401909981",
+  "tip_utc": "2026-11-15T00:30Z",
+  "national": [],
+  "data_through": "2026-11-13",
+  "record": "preseason",
+  "minutes_missing": {
+    "DAL": 0.016,
+    "CLE": 0.066
+  },
+  "ruled_out": [
+    {
+      "team": "DAL",
+      "player": "Dereck Lively II",
+      "share": null
+    },
+    {
+      "team": "DAL",
+      "player": "Sergio de Larrea",
+      "share": 0.016
+    },
+    {
+      "team": "DAL",
+      "player": "Tarik Biberovic",
+      "share": null
+    },
+    {
+      "team": "CLE",
+      "player": "Nae'Qwan Tomlin",
+      "share": null
+    },
+    {
+      "team": "CLE",
+      "player": "Sam Merrill",
+      "share": 0.066
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "DAL": 12,
+    "CLE": 13
+  },
+  "calls": [
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DAL",
+      "line": null,
+      "statement": "DAL scores more fast break points than CLE.",
+      "probability": 0.56,
+      "basis": {
+        "DAL": {
+          "averages": 17.2,
+          "expected": 15.3
+        },
+        "CLE": {
+          "averages": 13.3,
+          "expected": 13.9
+        },
+        "CLE_allows": 15.2,
+        "DAL_allows": 13.8,
+        "league_game_spread": 9.3,
+        "minutes_missing": {
+          "DAL": 0.016,
+          "CLE": 0.066
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "DAL": 16,
+        "CLE": 17
+      }
+    },
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DAL",
+      "line": null,
+      "statement": "DAL grabs more offensive rebounds than CLE.",
+      "probability": 0.548,
+      "basis": {
+        "DAL": {
+          "averages": 12.7,
+          "expected": 12.3
+        },
+        "CLE": {
+          "averages": 10.5,
+          "expected": 11.6
+        },
+        "CLE_allows": 12.7,
+        "DAL_allows": 12.2,
+        "league_game_spread": 5.9,
+        "minutes_missing": {
+          "DAL": 0.016,
+          "CLE": 0.066
+        }
+      },
+      "confidence": "toss-up",
+      "result": "push",
+      "actual": {
+        "DAL": 13,
+        "CLE": 13
+      }
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "CLE",
+      "line": null,
+      "statement": "CLE attempts more free throws than DAL.",
+      "probability": 0.54,
+      "basis": {
+        "DAL": {
+          "averages": 22.9,
+          "expected": 23.9
+        },
+        "CLE": {
+          "averages": 24.8,
+          "expected": 24.8
+        },
+        "CLE_allows": 22.9,
+        "DAL_allows": 24.4,
+        "league_game_spread": 8.8,
+        "minutes_missing": {
+          "DAL": 0.016,
+          "CLE": 0.066
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "DAL": 31,
+        "CLE": 18
+      }
+    },
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "FASTER",
+      "line": 99.3,
+      "statement": "The game is played faster than the league average of 99.3 possessions per 48 minutes.",
+      "probability": 0.535,
+      "basis": {
+        "DAL": {
+          "pace": 100.1
+        },
+        "CLE": {
+          "pace": 99.3
+        },
+        "expected": 99.7,
+        "league_average": 99.3,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "DAL": 0.016,
+          "CLE": 0.066
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": 100.0
+    },
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "CLE",
+      "line": null,
+      "statement": "CLE wins the first quarter.",
+      "probability": 0.521,
+      "basis": {
+        "DAL": {
+          "averages": 28.2,
+          "expected": 27.9
+        },
+        "CLE": {
+          "averages": 29.1,
+          "expected": 28.4
+        },
+        "CLE_allows": 27.2,
+        "DAL_allows": 28.2,
+        "league_game_spread": 9.0,
+        "minutes_missing": {
+          "DAL": 0.016,
+          "CLE": 0.066
+        }
+      },
+      "confidence": "toss-up",
+      "result": "push",
+      "actual": {
+        "DAL": 33,
+        "CLE": 33
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "threes",
+      "statement": "CLE attempts more threes than DAL.",
+      "probability": 0.519,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "turnovers",
+      "statement": "CLE commits fewer turnovers than DAL.",
+      "probability": 0.514,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "assists",
+      "statement": "DAL records more assists than CLE.",
+      "probability": 0.504,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "paint",
+      "statement": "CLE outscores DAL in the paint.",
+      "probability": 0.502,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-15T11:55:16+00:00",
+  "final_score": {
+    "DAL": 117,
+    "CLE": 127
+  }
+}

@@ -1,0 +1,250 @@
+{
+  "slate_key": "2026-11-13_GSW_at_SAS",
+  "season": "2026-27",
+  "game_date": "2026-11-13",
+  "away": "GSW",
+  "home": "SAS",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-13T17:13:30+00:00",
+  "espn_event_id": "401909302",
+  "tip_utc": "2026-11-14T02:30Z",
+  "national": [
+    "Prime Video"
+  ],
+  "data_through": "2026-11-12",
+  "record": "preseason",
+  "minutes_missing": {
+    "GSW": 0.146,
+    "SAS": 0.0
+  },
+  "ruled_out": [
+    {
+      "team": "GSW",
+      "player": "Brandon Williams",
+      "share": 0.055
+    },
+    {
+      "team": "GSW",
+      "player": "Kristaps Porzingis",
+      "share": null
+    },
+    {
+      "team": "GSW",
+      "player": "Moses Moody",
+      "share": null
+    },
+    {
+      "team": "GSW",
+      "player": "Stephen Curry",
+      "share": 0.091
+    },
+    {
+      "team": "SAS",
+      "player": "Jayden Quaintance",
+      "share": null
+    },
+    {
+      "team": "SAS",
+      "player": "Tobias Harris",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "GSW": 12,
+    "SAS": 12
+  },
+  "calls": [
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "SAS",
+      "line": null,
+      "statement": "SAS scores more fast break points than GSW.",
+      "probability": 0.59,
+      "basis": {
+        "GSW": {
+          "averages": 12.6,
+          "expected": 13.6
+        },
+        "SAS": {
+          "averages": 19.1,
+          "expected": 15.7
+        },
+        "SAS_allows": 13.1,
+        "GSW_allows": 14.5,
+        "league_game_spread": 9.2,
+        "minutes_missing": {
+          "GSW": 0.146,
+          "SAS": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "GSW": 3,
+        "SAS": 21
+      }
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "SAS",
+      "line": null,
+      "statement": "SAS outscores GSW in the paint.",
+      "probability": 0.587,
+      "basis": {
+        "GSW": {
+          "averages": 44.3,
+          "expected": 46.0
+        },
+        "SAS": {
+          "averages": 54.8,
+          "expected": 48.9
+        },
+        "SAS_allows": 46.2,
+        "GSW_allows": 46.3,
+        "league_game_spread": 12.9,
+        "minutes_missing": {
+          "GSW": 0.146,
+          "SAS": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "GSW": 28,
+        "SAS": 56
+      }
+    },
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 99.3,
+      "statement": "The game is played slower than the league average of 99.3 possessions per 48 minutes.",
+      "probability": 0.544,
+      "basis": {
+        "GSW": {
+          "pace": 98.5
+        },
+        "SAS": {
+          "pace": 99.1
+        },
+        "expected": 98.8,
+        "league_average": 99.3,
+        "league_game_spread": 4.6,
+        "minutes_missing": {
+          "GSW": 0.146,
+          "SAS": 0.0
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": 97.5
+    },
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "SAS",
+      "line": null,
+      "statement": "SAS wins the first quarter.",
+      "probability": 0.542,
+      "basis": {
+        "GSW": {
+          "averages": 27.1,
+          "expected": 28.1
+        },
+        "SAS": {
+          "averages": 30.1,
+          "expected": 29.0
+        },
+        "SAS_allows": 28.6,
+        "GSW_allows": 29.4,
+        "league_game_spread": 8.9,
+        "minutes_missing": {
+          "GSW": 0.146,
+          "SAS": 0.0
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "GSW": 14,
+        "SAS": 38
+      }
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "SAS",
+      "line": null,
+      "statement": "SAS attempts more free throws than GSW.",
+      "probability": 0.542,
+      "basis": {
+        "GSW": {
+          "averages": 26.2,
+          "expected": 24.2
+        },
+        "SAS": {
+          "averages": 26.8,
+          "expected": 25.1
+        },
+        "SAS_allows": 20.9,
+        "GSW_allows": 23.4,
+        "league_game_spread": 8.8,
+        "minutes_missing": {
+          "GSW": 0.146,
+          "SAS": 0.0
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "GSW": 11,
+        "SAS": 23
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "turnovers",
+      "statement": "SAS commits fewer turnovers than GSW.",
+      "probability": 0.533,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "SAS grabs more offensive rebounds than GSW.",
+      "probability": 0.527,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "assists",
+      "statement": "SAS records more assists than GSW.",
+      "probability": 0.516,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "threes",
+      "statement": "GSW attempts more threes than SAS.",
+      "probability": 0.508,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-14T15:50:50+00:00",
+  "final_score": {
+    "GSW": 85,
+    "SAS": 123
+  }
+}

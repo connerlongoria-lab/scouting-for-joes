@@ -1,0 +1,243 @@
+{
+  "slate_key": "2026-11-15_HOU_at_WAS",
+  "season": "2026-27",
+  "game_date": "2026-11-15",
+  "away": "HOU",
+  "home": "WAS",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-15T11:55:27+00:00",
+  "espn_event_id": "401909991",
+  "tip_utc": "2026-11-16T00:00Z",
+  "national": [],
+  "data_through": "2026-11-14",
+  "record": "preseason",
+  "minutes_missing": {
+    "HOU": 0.137,
+    "WAS": 0.0
+  },
+  "ruled_out": [
+    {
+      "team": "HOU",
+      "player": "Clint Capela",
+      "share": 0.027
+    },
+    {
+      "team": "HOU",
+      "player": "Fred VanVleet",
+      "share": 0.107
+    },
+    {
+      "team": "HOU",
+      "player": "Steven Adams",
+      "share": 0.003
+    },
+    {
+      "team": "WAS",
+      "player": "Reece Beekman",
+      "share": 0.0
+    },
+    {
+      "team": "WAS",
+      "player": "Tristan Vukcevic",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "HOU": 13,
+    "WAS": 13
+  },
+  "calls": [
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "HOU",
+      "line": null,
+      "statement": "HOU records more assists than WAS.",
+      "probability": 0.607,
+      "basis": {
+        "HOU": {
+          "averages": 26.8,
+          "expected": 26.8
+        },
+        "WAS": {
+          "averages": 23.6,
+          "expected": 24.8
+        },
+        "WAS_allows": 27.6,
+        "HOU_allows": 23.4,
+        "league_game_spread": 7.2,
+        "minutes_missing": {
+          "HOU": 0.137,
+          "WAS": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "HOU": 40,
+        "WAS": 27
+      }
+    },
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 99.3,
+      "statement": "The game is played slower than the league average of 99.3 possessions per 48 minutes.",
+      "probability": 0.588,
+      "basis": {
+        "HOU": {
+          "pace": 97.5
+        },
+        "WAS": {
+          "pace": 99.1
+        },
+        "expected": 98.3,
+        "league_average": 99.3,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "HOU": 0.137,
+          "WAS": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": 100.5
+    },
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "HOU",
+      "line": null,
+      "statement": "HOU grabs more offensive rebounds than WAS.",
+      "probability": 0.581,
+      "basis": {
+        "HOU": {
+          "averages": 13.2,
+          "expected": 12.8
+        },
+        "WAS": {
+          "averages": 10.7,
+          "expected": 11.6
+        },
+        "WAS_allows": 14.0,
+        "HOU_allows": 12.1,
+        "league_game_spread": 5.9,
+        "minutes_missing": {
+          "HOU": 0.137,
+          "WAS": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "HOU": 18,
+        "WAS": 13
+      }
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "HOU",
+      "line": null,
+      "statement": "HOU scores more fast break points than WAS.",
+      "probability": 0.579,
+      "basis": {
+        "HOU": {
+          "averages": 15.5,
+          "expected": 15.3
+        },
+        "WAS": {
+          "averages": 11.2,
+          "expected": 13.5
+        },
+        "WAS_allows": 16.7,
+        "HOU_allows": 14.2,
+        "league_game_spread": 9.3,
+        "minutes_missing": {
+          "HOU": 0.137,
+          "WAS": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "HOU": 26,
+        "WAS": 14
+      }
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "HOU",
+      "line": null,
+      "statement": "HOU commits fewer turnovers than WAS.",
+      "probability": 0.547,
+      "basis": {
+        "HOU": {
+          "averages": 14.5,
+          "expected": 14.7
+        },
+        "WAS": {
+          "averages": 15.2,
+          "expected": 15.3
+        },
+        "WAS_allows": 13.7,
+        "HOU_allows": 15.3,
+        "league_game_spread": 5.2,
+        "minutes_missing": {
+          "HOU": 0.137,
+          "WAS": 0.0
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "HOU": 14,
+        "WAS": 11
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "first_quarter",
+      "statement": "HOU wins the first quarter.",
+      "probability": 0.536,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "threes",
+      "statement": "HOU attempts more threes than WAS.",
+      "probability": 0.527,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "paint",
+      "statement": "HOU outscores WAS in the paint.",
+      "probability": 0.51,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "free_throws",
+      "statement": "WAS attempts more free throws than HOU.",
+      "probability": 0.508,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-16T12:41:22+00:00",
+  "final_score": {
+    "HOU": 147,
+    "WAS": 119
+  }
+}

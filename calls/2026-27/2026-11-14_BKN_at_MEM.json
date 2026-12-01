@@ -1,0 +1,233 @@
+{
+  "slate_key": "2026-11-14_BKN_at_MEM",
+  "season": "2026-27",
+  "game_date": "2026-11-14",
+  "away": "BKN",
+  "home": "MEM",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-14T15:50:56+00:00",
+  "espn_event_id": "401909983",
+  "tip_utc": "2026-11-15T01:00Z",
+  "national": [],
+  "data_through": "2026-11-13",
+  "record": "preseason",
+  "minutes_missing": {
+    "BKN": 0.0,
+    "MEM": 0.028
+  },
+  "ruled_out": [
+    {
+      "team": "MEM",
+      "player": "Richie Saunders",
+      "share": null
+    },
+    {
+      "team": "MEM",
+      "player": "Scotty Pippen Jr.",
+      "share": 0.028
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "BKN": 11,
+    "MEM": 12
+  },
+  "calls": [
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MEM",
+      "line": null,
+      "statement": "MEM scores more fast break points than BKN.",
+      "probability": 0.582,
+      "basis": {
+        "BKN": {
+          "averages": 10.8,
+          "expected": 12.7
+        },
+        "MEM": {
+          "averages": 15.2,
+          "expected": 14.7
+        },
+        "MEM_allows": 11.9,
+        "BKN_allows": 14.8,
+        "league_game_spread": 9.3,
+        "minutes_missing": {
+          "BKN": 0.0,
+          "MEM": 0.028
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "BKN": 11,
+        "MEM": 14
+      }
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MEM",
+      "line": null,
+      "statement": "MEM records more assists than BKN.",
+      "probability": 0.575,
+      "basis": {
+        "BKN": {
+          "averages": 24.0,
+          "expected": 25.3
+        },
+        "MEM": {
+          "averages": 27.3,
+          "expected": 26.7
+        },
+        "MEM_allows": 24.9,
+        "BKN_allows": 26.7,
+        "league_game_spread": 7.2,
+        "minutes_missing": {
+          "BKN": 0.0,
+          "MEM": 0.028
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "BKN": 26,
+        "MEM": 34
+      }
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MEM",
+      "line": null,
+      "statement": "MEM attempts more threes than BKN.",
+      "probability": 0.534,
+      "basis": {
+        "BKN": {
+          "averages": 40.2,
+          "expected": 38.3
+        },
+        "MEM": {
+          "averages": 40.0,
+          "expected": 39.1
+        },
+        "MEM_allows": 36.8,
+        "BKN_allows": 40.1,
+        "league_game_spread": 9.6,
+        "minutes_missing": {
+          "BKN": 0.0,
+          "MEM": 0.028
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "BKN": 46,
+        "MEM": 35
+      }
+    },
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "BKN",
+      "line": null,
+      "statement": "BKN wins the first quarter.",
+      "probability": 0.528,
+      "basis": {
+        "BKN": {
+          "averages": 27.5,
+          "expected": 28.3
+        },
+        "MEM": {
+          "averages": 28.0,
+          "expected": 27.6
+        },
+        "MEM_allows": 29.2,
+        "BKN_allows": 26.2,
+        "league_game_spread": 9.0,
+        "minutes_missing": {
+          "BKN": 0.0,
+          "MEM": 0.028
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "BKN": 23,
+        "MEM": 38
+      }
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MEM",
+      "line": null,
+      "statement": "MEM outscores BKN in the paint.",
+      "probability": 0.526,
+      "basis": {
+        "BKN": {
+          "averages": 40.2,
+          "expected": 45.5
+        },
+        "MEM": {
+          "averages": 46.2,
+          "expected": 46.4
+        },
+        "MEM_allows": 48.7,
+        "BKN_allows": 46.0,
+        "league_game_spread": 13.1,
+        "minutes_missing": {
+          "BKN": 0.0,
+          "MEM": 0.028
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "BKN": 46,
+        "MEM": 62
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "turnovers",
+      "statement": "BKN commits fewer turnovers than MEM.",
+      "probability": 0.513,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "MEM grabs more offensive rebounds than BKN.",
+      "probability": 0.511,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "pace",
+      "statement": "The game is played faster than the league average of 99.3 possessions per 48 minutes.",
+      "probability": 0.509,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "free_throws",
+      "statement": "BKN attempts more free throws than MEM.",
+      "probability": 0.506,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-15T07:49:55+00:00",
+  "final_score": {
+    "BKN": 110,
+    "MEM": 129
+  }
+}

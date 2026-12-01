@@ -1,0 +1,217 @@
+{
+  "slate_key": "2026-11-10_MIL_at_NYK",
+  "season": "2026-27",
+  "game_date": "2026-11-10",
+  "away": "MIL",
+  "home": "NYK",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-10T21:45:39+00:00",
+  "espn_event_id": "401909960",
+  "tip_utc": "2026-11-11T00:30Z",
+  "national": [],
+  "data_through": "2026-11-09",
+  "record": "preseason",
+  "minutes_missing": {
+    "MIL": 0.0,
+    "NYK": 0.0
+  },
+  "ruled_out": [],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "MIL": 10,
+    "NYK": 9
+  },
+  "calls": [
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 99.7,
+      "statement": "The game is played slower than the league average of 99.7 possessions per 48 minutes.",
+      "probability": 0.6,
+      "basis": {
+        "MIL": {
+          "pace": 101.0
+        },
+        "NYK": {
+          "pace": 95.9
+        },
+        "expected": 98.5,
+        "league_average": 99.7,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "MIL": 0.0,
+          "NYK": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": 87.5
+    },
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "NYK",
+      "line": null,
+      "statement": "NYK grabs more offensive rebounds than MIL.",
+      "probability": 0.582,
+      "basis": {
+        "MIL": {
+          "averages": 13.9,
+          "expected": 12.1
+        },
+        "NYK": {
+          "averages": 14.6,
+          "expected": 13.3
+        },
+        "NYK_allows": 10.1,
+        "MIL_allows": 14.7,
+        "league_game_spread": 6.1,
+        "minutes_missing": {
+          "MIL": 0.0,
+          "NYK": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "MIL": 7,
+        "NYK": 18
+      }
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "NYK",
+      "line": null,
+      "statement": "NYK attempts more free throws than MIL.",
+      "probability": 0.575,
+      "basis": {
+        "MIL": {
+          "averages": 20.4,
+          "expected": 23.5
+        },
+        "NYK": {
+          "averages": 23.8,
+          "expected": 25.1
+        },
+        "NYK_allows": 23.1,
+        "MIL_allows": 26.3,
+        "league_game_spread": 8.6,
+        "minutes_missing": {
+          "MIL": 0.0,
+          "NYK": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "MIL": 10,
+        "NYK": 25
+      }
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "NYK",
+      "line": null,
+      "statement": "NYK commits fewer turnovers than MIL.",
+      "probability": 0.547,
+      "basis": {
+        "MIL": {
+          "averages": 16.8,
+          "expected": 15.4
+        },
+        "NYK": {
+          "averages": 14.8,
+          "expected": 14.8
+        },
+        "NYK_allows": 13.0,
+        "MIL_allows": 12.7,
+        "league_game_spread": 5.1,
+        "minutes_missing": {
+          "MIL": 0.0,
+          "NYK": 0.0
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "MIL": 14,
+        "NYK": 11
+      }
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "NYK",
+      "line": null,
+      "statement": "NYK outscores MIL in the paint.",
+      "probability": 0.542,
+      "basis": {
+        "MIL": {
+          "averages": 44.6,
+          "expected": 44.5
+        },
+        "NYK": {
+          "averages": 39.3,
+          "expected": 45.8
+        },
+        "NYK_allows": 38.4,
+        "MIL_allows": 49.2,
+        "league_game_spread": 12.8,
+        "minutes_missing": {
+          "MIL": 0.0,
+          "NYK": 0.0
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "MIL": 28,
+        "NYK": 38
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "assists",
+      "statement": "NYK records more assists than MIL.",
+      "probability": 0.537,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "NYK wins the first quarter.",
+      "probability": 0.534,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "threes",
+      "statement": "MIL attempts more threes than NYK.",
+      "probability": 0.526,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "fast_break",
+      "statement": "MIL scores more fast break points than NYK.",
+      "probability": 0.507,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-11T17:08:12+00:00",
+  "final_score": {
+    "MIL": 85,
+    "NYK": 117
+  }
+}

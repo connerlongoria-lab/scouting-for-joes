@@ -1,0 +1,253 @@
+{
+  "slate_key": "2026-11-11_ORL_at_UTA",
+  "season": "2026-27",
+  "game_date": "2026-11-11",
+  "away": "ORL",
+  "home": "UTA",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-11T18:44:23+00:00",
+  "espn_event_id": "401909973",
+  "tip_utc": "2026-11-12T02:00Z",
+  "national": [],
+  "data_through": "2026-11-10",
+  "record": "preseason",
+  "minutes_missing": {
+    "ORL": 0.069,
+    "UTA": 0.131
+  },
+  "ruled_out": [
+    {
+      "team": "ORL",
+      "player": "Jalen Suggs",
+      "share": 0.041
+    },
+    {
+      "team": "ORL",
+      "player": "Jonathan Isaac",
+      "share": null
+    },
+    {
+      "team": "ORL",
+      "player": "Noah Penda",
+      "share": null
+    },
+    {
+      "team": "ORL",
+      "player": "Paolo Banchero",
+      "share": 0.028
+    },
+    {
+      "team": "UTA",
+      "player": "Jaren Jackson Jr.",
+      "share": 0.039
+    },
+    {
+      "team": "UTA",
+      "player": "Jusuf Nurkic",
+      "share": null
+    },
+    {
+      "team": "UTA",
+      "player": "Lauri Markkanen",
+      "share": 0.092
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "ORL": 10,
+    "UTA": 11
+  },
+  "calls": [
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "UTA",
+      "line": null,
+      "statement": "UTA records more assists than ORL.",
+      "probability": 0.564,
+      "basis": {
+        "ORL": {
+          "averages": 25.9,
+          "expected": 25.3
+        },
+        "UTA": {
+          "averages": 24.6,
+          "expected": 26.4
+        },
+        "UTA_allows": 22.5,
+        "ORL_allows": 28.7,
+        "league_game_spread": 7.1,
+        "minutes_missing": {
+          "ORL": 0.069,
+          "UTA": 0.131
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "ORL": 24,
+        "UTA": 21
+      }
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "ORL",
+      "line": null,
+      "statement": "ORL attempts more free throws than UTA.",
+      "probability": 0.558,
+      "basis": {
+        "ORL": {
+          "averages": 22.9,
+          "expected": 26.2
+        },
+        "UTA": {
+          "averages": 25.0,
+          "expected": 24.9
+        },
+        "UTA_allows": 32.5,
+        "ORL_allows": 24.6,
+        "league_game_spread": 8.9,
+        "minutes_missing": {
+          "ORL": 0.069,
+          "UTA": 0.131
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "ORL": 28,
+        "UTA": 34
+      }
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "ORL",
+      "line": null,
+      "statement": "ORL attempts more threes than UTA.",
+      "probability": 0.547,
+      "basis": {
+        "ORL": {
+          "averages": 39.7,
+          "expected": 37.6
+        },
+        "UTA": {
+          "averages": 35.5,
+          "expected": 36.4
+        },
+        "UTA_allows": 34.8,
+        "ORL_allows": 34.1,
+        "league_game_spread": 9.7,
+        "minutes_missing": {
+          "ORL": 0.069,
+          "UTA": 0.131
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "ORL": 46,
+        "UTA": 44
+      }
+    },
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 99.5,
+      "statement": "The game is played slower than the league average of 99.5 possessions per 48 minutes.",
+      "probability": 0.534,
+      "basis": {
+        "ORL": {
+          "pace": 97.5
+        },
+        "UTA": {
+          "pace": 100.7
+        },
+        "expected": 99.1,
+        "league_average": 99.5,
+        "league_game_spread": 4.6,
+        "minutes_missing": {
+          "ORL": 0.069,
+          "UTA": 0.131
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": 94.5
+    },
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "UTA",
+      "line": null,
+      "statement": "UTA wins the first quarter.",
+      "probability": 0.519,
+      "basis": {
+        "ORL": {
+          "averages": 26.5,
+          "expected": 27.5
+        },
+        "UTA": {
+          "averages": 27.1,
+          "expected": 27.9
+        },
+        "UTA_allows": 27.2,
+        "ORL_allows": 28.4,
+        "league_game_spread": 8.9,
+        "minutes_missing": {
+          "ORL": 0.069,
+          "UTA": 0.131
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "ORL": 29,
+        "UTA": 34
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "turnovers",
+      "statement": "ORL commits fewer turnovers than UTA.",
+      "probability": 0.519,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "fast_break",
+      "statement": "ORL scores more fast break points than UTA.",
+      "probability": 0.514,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "paint",
+      "statement": "ORL outscores UTA in the paint.",
+      "probability": 0.513,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "ORL grabs more offensive rebounds than UTA.",
+      "probability": 0.504,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-12T17:37:34+00:00",
+  "final_score": {
+    "ORL": 123,
+    "UTA": 108
+  }
+}

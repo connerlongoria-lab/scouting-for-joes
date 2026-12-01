@@ -1,0 +1,248 @@
+{
+  "slate_key": "2026-11-27_MEM_at_MIN",
+  "season": "2026-27",
+  "game_date": "2026-11-27",
+  "away": "MEM",
+  "home": "MIN",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-27T09:39:30+00:00",
+  "espn_event_id": "401909331",
+  "tip_utc": "2026-11-28T01:30Z",
+  "national": [],
+  "data_through": "2026-11-25",
+  "record": "preseason",
+  "minutes_missing": {
+    "MEM": 0.198,
+    "MIN": 0.065
+  },
+  "ruled_out": [
+    {
+      "team": "MEM",
+      "player": "Cameron Boozer",
+      "share": 0.108
+    },
+    {
+      "team": "MEM",
+      "player": "Jerami Grant",
+      "share": 0.073
+    },
+    {
+      "team": "MEM",
+      "player": "Scotty Pippen Jr.",
+      "share": 0.017
+    },
+    {
+      "team": "MIN",
+      "player": "Anthony Edwards",
+      "share": 0.029
+    },
+    {
+      "team": "MIN",
+      "player": "Donte DiVincenzo",
+      "share": null
+    },
+    {
+      "team": "MIN",
+      "player": "Jaylen Clark",
+      "share": 0.036
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "MEM": 19,
+    "MIN": 19
+  },
+  "calls": [
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "FASTER",
+      "line": 98.7,
+      "statement": "The game is played faster than the league average of 98.7 possessions per 48 minutes.",
+      "probability": 0.566,
+      "basis": {
+        "MEM": {
+          "pace": 98.6
+        },
+        "MIN": {
+          "pace": 100.0
+        },
+        "expected": 99.5,
+        "league_average": 98.7,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "MEM": 0.198,
+          "MIN": 0.065
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": 95.5
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIN",
+      "line": null,
+      "statement": "MIN attempts more free throws than MEM.",
+      "probability": 0.564,
+      "basis": {
+        "MEM": {
+          "averages": 23.1,
+          "expected": 23.0
+        },
+        "MIN": {
+          "averages": 24.9,
+          "expected": 24.4
+        },
+        "MIN_allows": 21.3,
+        "MEM_allows": 24.2,
+        "league_game_spread": 8.8,
+        "minutes_missing": {
+          "MEM": 0.198,
+          "MIN": 0.065
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "MEM": 17,
+        "MIN": 23
+      }
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "MIN",
+      "line": null,
+      "statement": "MIN commits fewer turnovers than MEM.",
+      "probability": 0.529,
+      "basis": {
+        "MEM": {
+          "averages": 15.6,
+          "expected": 15.7
+        },
+        "MIN": {
+          "averages": 16.2,
+          "expected": 15.3
+        },
+        "MIN_allows": 16.5,
+        "MEM_allows": 14.6,
+        "league_game_spread": 5.0,
+        "minutes_missing": {
+          "MEM": 0.198,
+          "MIN": 0.065
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "MEM": 15,
+        "MIN": 19
+      }
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MEM",
+      "line": null,
+      "statement": "MEM records more assists than MIN.",
+      "probability": 0.528,
+      "basis": {
+        "MEM": {
+          "averages": 27.7,
+          "expected": 26.1
+        },
+        "MIN": {
+          "averages": 25.6,
+          "expected": 25.6
+        },
+        "MIN_allows": 24.4,
+        "MEM_allows": 24.4,
+        "league_game_spread": 7.1,
+        "minutes_missing": {
+          "MEM": 0.198,
+          "MIN": 0.065
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "MEM": 19,
+        "MIN": 27
+      }
+    },
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIN",
+      "line": null,
+      "statement": "MIN wins the first quarter.",
+      "probability": 0.528,
+      "basis": {
+        "MEM": {
+          "averages": 29.6,
+          "expected": 27.9
+        },
+        "MIN": {
+          "averages": 29.1,
+          "expected": 28.6
+        },
+        "MIN_allows": 26.2,
+        "MEM_allows": 28.6,
+        "league_game_spread": 9.0,
+        "minutes_missing": {
+          "MEM": 0.198,
+          "MIN": 0.065
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "MEM": 32,
+        "MIN": 25
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "offensive_boards",
+      "statement": "MIN grabs more offensive rebounds than MEM.",
+      "probability": 0.524,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "paint",
+      "statement": "MIN outscores MEM in the paint.",
+      "probability": 0.524,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "fast_break",
+      "statement": "MIN scores more fast break points than MEM.",
+      "probability": 0.503,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "threes",
+      "statement": "MEM attempts more threes than MIN.",
+      "probability": 0.502,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-28T12:56:50+00:00",
+  "final_score": {
+    "MEM": 114,
+    "MIN": 109
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "slate_key": "2026-11-18_BOS_at_DEN",
+  "season": "2026-27",
+  "game_date": "2026-11-18",
+  "away": "BOS",
+  "home": "DEN",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-18T08:32:05+00:00",
+  "espn_event_id": "401910015",
+  "tip_utc": "2026-11-19T02:30Z",
+  "national": [
+    "ESPN"
+  ],
+  "data_through": "2026-11-17",
+  "record": "preseason",
+  "minutes_missing": {
+    "BOS": 0.0,
+    "DEN": 0.0
+  },
+  "ruled_out": [
+    {
+      "team": "DEN",
+      "player": "Julian Strawther",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "BOS": 14,
+    "DEN": 12
+  },
+  "calls": [
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 99.3,
+      "statement": "The game is played slower than the league average of 99.3 possessions per 48 minutes.",
+      "probability": 0.765,
+      "basis": {
+        "BOS": {
+          "pace": 95.9
+        },
+        "DEN": {
+          "pace": 97.0
+        },
+        "expected": 96.1,
+        "league_average": 99.3,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "BOS": 0.0,
+          "DEN": 0.0
+        }
+      },
+      "confidence": "strong",
+      "result": "hit",
+      "actual": 98.0
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "BOS",
+      "line": null,
+      "statement": "BOS attempts more threes than DEN.",
+      "probability": 0.608,
+      "basis": {
+        "BOS": {
+          "averages": 43.9,
+          "expected": 40.0
+        },
+        "DEN": {
+          "averages": 30.9,
+          "expected": 37.4
+        },
+        "DEN_allows": 39.0,
+        "BOS_allows": 42.4,
+        "league_game_spread": 9.7,
+        "minutes_missing": {
+          "BOS": 0.0,
+          "DEN": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "BOS": 44,
+        "DEN": 31
+      }
+    },
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "BOS",
+      "line": null,
+      "statement": "BOS grabs more offensive rebounds than DEN.",
+      "probability": 0.578,
+      "basis": {
+        "BOS": {
+          "averages": 13.2,
+          "expected": 12.7
+        },
+        "DEN": {
+          "averages": 10.0,
+          "expected": 11.6
+        },
+        "DEN_allows": 13.3,
+        "BOS_allows": 12.4,
+        "league_game_spread": 5.8,
+        "minutes_missing": {
+          "BOS": 0.0,
+          "DEN": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "BOS": 18,
+        "DEN": 14
+      }
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DEN",
+      "line": null,
+      "statement": "DEN attempts more free throws than BOS.",
+      "probability": 0.565,
+      "basis": {
+        "BOS": {
+          "averages": 22.7,
+          "expected": 23.0
+        },
+        "DEN": {
+          "averages": 25.8,
+          "expected": 24.5
+        },
+        "DEN_allows": 20.3,
+        "BOS_allows": 22.6,
+        "league_game_spread": 8.9,
+        "minutes_missing": {
+          "BOS": 0.0,
+          "DEN": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "BOS": 12,
+        "DEN": 29
+      }
+    },
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "BOS",
+      "line": null,
+      "statement": "BOS wins the first quarter.",
+      "probability": 0.541,
+      "basis": {
+        "BOS": {
+          "averages": 30.1,
+          "expected": 28.2
+        },
+        "DEN": {
+          "averages": 29.6,
+          "expected": 27.3
+        },
+        "DEN_allows": 26.4,
+        "BOS_allows": 23.9,
+        "league_game_spread": 9.3,
+        "minutes_missing": {
+          "BOS": 0.0,
+          "DEN": 0.0
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "BOS": 30,
+        "DEN": 24
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "assists",
+      "statement": "BOS records more assists than DEN.",
+      "probability": 0.535,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "turnovers",
+      "statement": "BOS commits fewer turnovers than DEN.",
+      "probability": 0.533,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "fast_break",
+      "statement": "DEN scores more fast break points than BOS.",
+      "probability": 0.514,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "paint",
+      "statement": "BOS outscores DEN in the paint.",
+      "probability": 0.506,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-19T12:57:53+00:00",
+  "final_score": {
+    "BOS": 101,
+    "DEN": 105
+  }
+}

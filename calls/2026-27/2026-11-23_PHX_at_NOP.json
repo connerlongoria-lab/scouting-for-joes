@@ -1,0 +1,238 @@
+{
+  "slate_key": "2026-11-23_PHX_at_NOP",
+  "season": "2026-27",
+  "game_date": "2026-11-23",
+  "away": "PHX",
+  "home": "NOP",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-23T08:59:02+00:00",
+  "espn_event_id": "401910042",
+  "tip_utc": "2026-11-24T01:00Z",
+  "national": [],
+  "data_through": "2026-11-22",
+  "record": "preseason",
+  "minutes_missing": {
+    "PHX": 0.0,
+    "NOP": 0.083
+  },
+  "ruled_out": [
+    {
+      "team": "PHX",
+      "player": "Mark Williams",
+      "share": null
+    },
+    {
+      "team": "NOP",
+      "player": "Bennedict Mathurin",
+      "share": 0.042
+    },
+    {
+      "team": "NOP",
+      "player": "Bryce McGowens",
+      "share": 0.017
+    },
+    {
+      "team": "NOP",
+      "player": "Trendon Watford",
+      "share": 0.024
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "PHX": 15,
+    "NOP": 18
+  },
+  "calls": [
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "PHX",
+      "line": null,
+      "statement": "PHX records more assists than NOP.",
+      "probability": 0.617,
+      "basis": {
+        "PHX": {
+          "averages": 27.5,
+          "expected": 27.4
+        },
+        "NOP": {
+          "averages": 23.4,
+          "expected": 25.3
+        },
+        "NOP_allows": 28.7,
+        "PHX_allows": 25.6,
+        "league_game_spread": 7.1,
+        "minutes_missing": {
+          "PHX": 0.0,
+          "NOP": 0.083
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "PHX": 28,
+        "NOP": 27
+      }
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "PHX",
+      "line": null,
+      "statement": "PHX attempts more threes than NOP.",
+      "probability": 0.594,
+      "basis": {
+        "PHX": {
+          "averages": 37.1,
+          "expected": 38.1
+        },
+        "NOP": {
+          "averages": 30.2,
+          "expected": 35.8
+        },
+        "NOP_allows": 39.2,
+        "PHX_allows": 38.1,
+        "league_game_spread": 9.9,
+        "minutes_missing": {
+          "PHX": 0.0,
+          "NOP": 0.083
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "PHX": 39,
+        "NOP": 32
+      }
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "NOP",
+      "line": null,
+      "statement": "NOP attempts more free throws than PHX.",
+      "probability": 0.588,
+      "basis": {
+        "PHX": {
+          "averages": 21.5,
+          "expected": 25.0
+        },
+        "NOP": {
+          "averages": 30.6,
+          "expected": 27.0
+        },
+        "NOP_allows": 29.5,
+        "PHX_allows": 27.0,
+        "league_game_spread": 8.8,
+        "minutes_missing": {
+          "PHX": 0.0,
+          "NOP": 0.083
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "PHX": 27,
+        "NOP": 26
+      }
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "PHX",
+      "line": null,
+      "statement": "PHX commits fewer turnovers than NOP.",
+      "probability": 0.575,
+      "basis": {
+        "PHX": {
+          "averages": 13.9,
+          "expected": 15.0
+        },
+        "NOP": {
+          "averages": 15.6,
+          "expected": 15.9
+        },
+        "NOP_allows": 15.5,
+        "PHX_allows": 17.0,
+        "league_game_spread": 5.0,
+        "minutes_missing": {
+          "PHX": 0.0,
+          "NOP": 0.083
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "PHX": 17,
+        "NOP": 19
+      }
+    },
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "FASTER",
+      "line": 98.9,
+      "statement": "The game is played faster than the league average of 98.9 possessions per 48 minutes.",
+      "probability": 0.564,
+      "basis": {
+        "PHX": {
+          "pace": 98.4
+        },
+        "NOP": {
+          "pace": 100.7
+        },
+        "expected": 99.6,
+        "league_average": 98.9,
+        "league_game_spread": 4.6,
+        "minutes_missing": {
+          "PHX": 0.0,
+          "NOP": 0.083
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": 99.2
+    }
+  ],
+  "not_made": [
+    {
+      "family": "offensive_boards",
+      "statement": "NOP grabs more offensive rebounds than PHX.",
+      "probability": 0.547,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "fast_break",
+      "statement": "NOP scores more fast break points than PHX.",
+      "probability": 0.542,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "PHX wins the first quarter.",
+      "probability": 0.518,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "paint",
+      "statement": "NOP outscores PHX in the paint.",
+      "probability": 0.514,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-24T10:55:14+00:00",
+  "final_score": {
+    "PHX": 123,
+    "NOP": 119
+  }
+}

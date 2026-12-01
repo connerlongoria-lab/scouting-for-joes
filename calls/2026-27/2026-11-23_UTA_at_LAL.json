@@ -1,0 +1,250 @@
+{
+  "slate_key": "2026-11-23_UTA_at_LAL",
+  "season": "2026-27",
+  "game_date": "2026-11-23",
+  "away": "UTA",
+  "home": "LAL",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-23T08:59:05+00:00",
+  "espn_event_id": "401910044",
+  "tip_utc": "2026-11-24T03:00Z",
+  "national": [
+    "NBA TV"
+  ],
+  "data_through": "2026-11-22",
+  "record": "preseason",
+  "minutes_missing": {
+    "UTA": 0.162,
+    "LAL": 0.103
+  },
+  "ruled_out": [
+    {
+      "team": "UTA",
+      "player": "Jaren Jackson Jr.",
+      "share": 0.024
+    },
+    {
+      "team": "UTA",
+      "player": "Jaxson Hayes",
+      "share": 0.081
+    },
+    {
+      "team": "UTA",
+      "player": "Jusuf Nurkic",
+      "share": null
+    },
+    {
+      "team": "UTA",
+      "player": "Lauri Markkanen",
+      "share": 0.057
+    },
+    {
+      "team": "LAL",
+      "player": "Austin Reaves",
+      "share": 0.103
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "UTA": 18,
+    "LAL": 17
+  },
+  "calls": [
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "LAL",
+      "line": null,
+      "statement": "LAL commits fewer turnovers than UTA.",
+      "probability": 0.622,
+      "basis": {
+        "UTA": {
+          "averages": 17.2,
+          "expected": 16.8
+        },
+        "LAL": {
+          "averages": 16.6,
+          "expected": 15.2
+        },
+        "LAL_allows": 18.7,
+        "UTA_allows": 13.6,
+        "league_game_spread": 5.0,
+        "minutes_missing": {
+          "UTA": 0.162,
+          "LAL": 0.103
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "UTA": 16,
+        "LAL": 13
+      }
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "LAL",
+      "line": null,
+      "statement": "LAL scores more fast break points than UTA.",
+      "probability": 0.605,
+      "basis": {
+        "UTA": {
+          "averages": 10.2,
+          "expected": 13.1
+        },
+        "LAL": {
+          "averages": 16.8,
+          "expected": 15.6
+        },
+        "LAL_allows": 14.1,
+        "UTA_allows": 16.5,
+        "league_game_spread": 9.3,
+        "minutes_missing": {
+          "UTA": 0.162,
+          "LAL": 0.103
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "UTA": 9,
+        "LAL": 26
+      }
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "LAL",
+      "line": null,
+      "statement": "LAL attempts more free throws than UTA.",
+      "probability": 0.597,
+      "basis": {
+        "UTA": {
+          "averages": 24.7,
+          "expected": 25.2
+        },
+        "LAL": {
+          "averages": 29.5,
+          "expected": 27.3
+        },
+        "LAL_allows": 26.7,
+        "UTA_allows": 29.8,
+        "league_game_spread": 8.8,
+        "minutes_missing": {
+          "UTA": 0.162,
+          "LAL": 0.103
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "UTA": 21,
+        "LAL": 35
+      }
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "UTA",
+      "line": null,
+      "statement": "UTA records more assists than LAL.",
+      "probability": 0.567,
+      "basis": {
+        "UTA": {
+          "averages": 25.2,
+          "expected": 26.3
+        },
+        "LAL": {
+          "averages": 24.6,
+          "expected": 25.1
+        },
+        "LAL_allows": 27.4,
+        "UTA_allows": 23.7,
+        "league_game_spread": 7.1,
+        "minutes_missing": {
+          "UTA": 0.162,
+          "LAL": 0.103
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "UTA": 19,
+        "LAL": 23
+      }
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "LAL",
+      "line": null,
+      "statement": "LAL outscores UTA in the paint.",
+      "probability": 0.566,
+      "basis": {
+        "UTA": {
+          "averages": 43.3,
+          "expected": 45.1
+        },
+        "LAL": {
+          "averages": 48.5,
+          "expected": 47.2
+        },
+        "LAL_allows": 43.9,
+        "UTA_allows": 46.4,
+        "league_game_spread": 12.9,
+        "minutes_missing": {
+          "UTA": 0.162,
+          "LAL": 0.103
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "UTA": 60,
+        "LAL": 46
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "threes",
+      "statement": "UTA attempts more threes than LAL.",
+      "probability": 0.561,
+      "confidence": "lean"
+    },
+    {
+      "family": "pace",
+      "statement": "The game is played faster than the league average of 98.9 possessions per 48 minutes.",
+      "probability": 0.546,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "LAL wins the first quarter.",
+      "probability": 0.545,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "UTA grabs more offensive rebounds than LAL.",
+      "probability": 0.537,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-24T10:55:14+00:00",
+  "final_score": {
+    "UTA": 94,
+    "LAL": 109
+  }
+}

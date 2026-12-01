@@ -1,0 +1,258 @@
+{
+  "slate_key": "2026-11-22_BOS_at_GSW",
+  "season": "2026-27",
+  "game_date": "2026-11-22",
+  "away": "BOS",
+  "home": "GSW",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-22T12:32:05+00:00",
+  "espn_event_id": "401910035",
+  "tip_utc": "2026-11-23T01:30Z",
+  "national": [],
+  "data_through": "2026-11-21",
+  "record": "preseason",
+  "minutes_missing": {
+    "BOS": 0.303,
+    "GSW": 0.11
+  },
+  "ruled_out": [
+    {
+      "team": "BOS",
+      "player": "Derrick White",
+      "share": 0.116
+    },
+    {
+      "team": "BOS",
+      "player": "Jayson Tatum",
+      "share": 0.123
+    },
+    {
+      "team": "BOS",
+      "player": "Mitchell Robinson",
+      "share": 0.064
+    },
+    {
+      "team": "GSW",
+      "player": "Brandon Williams",
+      "share": 0.042
+    },
+    {
+      "team": "GSW",
+      "player": "Jimmy Butler III",
+      "share": null
+    },
+    {
+      "team": "GSW",
+      "player": "Kristaps Porzingis",
+      "share": null
+    },
+    {
+      "team": "GSW",
+      "player": "Moses Moody",
+      "share": null
+    },
+    {
+      "team": "GSW",
+      "player": "Stephen Curry",
+      "share": 0.068
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "BOS": 16,
+    "GSW": 16
+  },
+  "calls": [
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 98.9,
+      "statement": "The game is played slower than the league average of 98.9 possessions per 48 minutes.",
+      "probability": 0.639,
+      "basis": {
+        "BOS": {
+          "pace": 96.2
+        },
+        "GSW": {
+          "pace": 98.1
+        },
+        "expected": 97.3,
+        "league_average": 98.9,
+        "league_game_spread": 4.6,
+        "minutes_missing": {
+          "BOS": 0.303,
+          "GSW": 0.11
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": 87.0
+    },
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "BOS",
+      "line": null,
+      "statement": "BOS wins the first quarter.",
+      "probability": 0.624,
+      "basis": {
+        "BOS": {
+          "averages": 29.9,
+          "expected": 29.3
+        },
+        "GSW": {
+          "averages": 24.9,
+          "expected": 26.4
+        },
+        "GSW_allows": 30.8,
+        "BOS_allows": 23.9,
+        "league_game_spread": 9.1,
+        "minutes_missing": {
+          "BOS": 0.303,
+          "GSW": 0.11
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "BOS": 20,
+        "GSW": 27
+      }
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "BOS",
+      "line": null,
+      "statement": "BOS outscores GSW in the paint.",
+      "probability": 0.553,
+      "basis": {
+        "BOS": {
+          "averages": 39.0,
+          "expected": 45.5
+        },
+        "GSW": {
+          "averages": 43.6,
+          "expected": 43.8
+        },
+        "GSW_allows": 47.9,
+        "BOS_allows": 36.4,
+        "league_game_spread": 12.9,
+        "minutes_missing": {
+          "BOS": 0.303,
+          "GSW": 0.11
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "BOS": 36,
+        "GSW": 34
+      }
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "BOS",
+      "line": null,
+      "statement": "BOS commits fewer turnovers than GSW.",
+      "probability": 0.55,
+      "basis": {
+        "BOS": {
+          "averages": 14.2,
+          "expected": 15.4
+        },
+        "GSW": {
+          "averages": 16.6,
+          "expected": 16.0
+        },
+        "GSW_allows": 16.3,
+        "BOS_allows": 16.9,
+        "league_game_spread": 5.0,
+        "minutes_missing": {
+          "BOS": 0.303,
+          "GSW": 0.11
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "BOS": 16,
+        "GSW": 20
+      }
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "GSW",
+      "line": null,
+      "statement": "GSW attempts more free throws than BOS.",
+      "probability": 0.545,
+      "basis": {
+        "BOS": {
+          "averages": 22.2,
+          "expected": 23.6
+        },
+        "GSW": {
+          "averages": 25.3,
+          "expected": 24.6
+        },
+        "GSW_allows": 22.8,
+        "BOS_allows": 23.6,
+        "league_game_spread": 8.9,
+        "minutes_missing": {
+          "BOS": 0.303,
+          "GSW": 0.11
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "BOS": 12,
+        "GSW": 10
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "assists",
+      "statement": "BOS records more assists than GSW.",
+      "probability": 0.537,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "BOS grabs more offensive rebounds than GSW.",
+      "probability": 0.518,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "fast_break",
+      "statement": "BOS scores more fast break points than GSW.",
+      "probability": 0.51,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "threes",
+      "statement": "BOS attempts more threes than GSW.",
+      "probability": 0.504,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-23T14:31:33+00:00",
+  "final_score": {
+    "BOS": 87,
+    "GSW": 88
+  }
+}

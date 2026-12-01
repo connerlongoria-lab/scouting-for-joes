@@ -1,0 +1,245 @@
+{
+  "slate_key": "2026-11-28_PHI_at_HOU",
+  "season": "2026-27",
+  "game_date": "2026-11-28",
+  "away": "PHI",
+  "home": "HOU",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-28T08:55:20+00:00",
+  "espn_event_id": "401910050",
+  "tip_utc": "2026-11-29T01:30Z",
+  "national": [
+    "NBA TV"
+  ],
+  "data_through": "2026-11-27",
+  "record": "preseason",
+  "minutes_missing": {
+    "PHI": 0.401,
+    "HOU": 0.0
+  },
+  "ruled_out": [
+    {
+      "team": "PHI",
+      "player": "Ariel Hukporti",
+      "share": null
+    },
+    {
+      "team": "PHI",
+      "player": "Dean Wade",
+      "share": 0.083
+    },
+    {
+      "team": "PHI",
+      "player": "Jaylen Brown",
+      "share": 0.111
+    },
+    {
+      "team": "PHI",
+      "player": "Joel Embiid",
+      "share": 0.099
+    },
+    {
+      "team": "PHI",
+      "player": "LeBron James",
+      "share": 0.108
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "PHI": 20,
+    "HOU": 19
+  },
+  "calls": [
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "HOU",
+      "line": null,
+      "statement": "HOU grabs more offensive rebounds than PHI.",
+      "probability": 0.583,
+      "basis": {
+        "PHI": {
+          "averages": 9.8,
+          "expected": 11.4
+        },
+        "HOU": {
+          "averages": 13.9,
+          "expected": 12.6
+        },
+        "HOU_allows": 11.4,
+        "PHI_allows": 11.7,
+        "league_game_spread": 5.7,
+        "minutes_missing": {
+          "PHI": 0.401,
+          "HOU": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "PHI": 8,
+        "HOU": 6
+      }
+    },
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 98.7,
+      "statement": "The game is played slower than the league average of 98.7 possessions per 48 minutes.",
+      "probability": 0.576,
+      "basis": {
+        "PHI": {
+          "pace": 99.2
+        },
+        "HOU": {
+          "pace": 97.1
+        },
+        "expected": 97.8,
+        "league_average": 98.7,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "PHI": 0.401,
+          "HOU": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": 93.5
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "HOU",
+      "line": null,
+      "statement": "HOU records more assists than PHI.",
+      "probability": 0.546,
+      "basis": {
+        "PHI": {
+          "averages": 26.9,
+          "expected": 26.0
+        },
+        "HOU": {
+          "averages": 28.3,
+          "expected": 26.8
+        },
+        "HOU_allows": 25.1,
+        "PHI_allows": 25.6,
+        "league_game_spread": 7.0,
+        "minutes_missing": {
+          "PHI": 0.401,
+          "HOU": 0.0
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "PHI": 23,
+        "HOU": 36
+      }
+    },
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "HOU",
+      "line": null,
+      "statement": "HOU wins the first quarter.",
+      "probability": 0.543,
+      "basis": {
+        "PHI": {
+          "averages": 27.4,
+          "expected": 27.8
+        },
+        "HOU": {
+          "averages": 29.3,
+          "expected": 28.8
+        },
+        "HOU_allows": 27.5,
+        "PHI_allows": 29.5,
+        "league_game_spread": 9.1,
+        "minutes_missing": {
+          "PHI": 0.401,
+          "HOU": 0.0
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "PHI": 26,
+        "HOU": 36
+      }
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "HOU",
+      "line": null,
+      "statement": "HOU outscores PHI in the paint.",
+      "probability": 0.542,
+      "basis": {
+        "PHI": {
+          "averages": 46.3,
+          "expected": 47.1
+        },
+        "HOU": {
+          "averages": 48.6,
+          "expected": 48.4
+        },
+        "HOU_allows": 47.7,
+        "PHI_allows": 51.6,
+        "league_game_spread": 13.0,
+        "minutes_missing": {
+          "PHI": 0.401,
+          "HOU": 0.0
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "PHI": 48,
+        "HOU": 66
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "turnovers",
+      "statement": "PHI commits fewer turnovers than HOU.",
+      "probability": 0.542,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "free_throws",
+      "statement": "HOU attempts more free throws than PHI.",
+      "probability": 0.539,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "threes",
+      "statement": "PHI attempts more threes than HOU.",
+      "probability": 0.535,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "fast_break",
+      "statement": "PHI scores more fast break points than HOU.",
+      "probability": 0.524,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-29T13:20:35+00:00",
+  "final_score": {
+    "PHI": 93,
+    "HOU": 131
+  }
+}

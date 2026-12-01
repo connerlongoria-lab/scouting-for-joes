@@ -1,0 +1,248 @@
+{
+  "slate_key": "2026-11-15_CHA_at_LAC",
+  "season": "2026-27",
+  "game_date": "2026-11-15",
+  "away": "CHA",
+  "home": "LAC",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-15T11:55:21+00:00",
+  "espn_event_id": "401909987",
+  "tip_utc": "2026-11-15T21:30Z",
+  "national": [],
+  "data_through": "2026-11-14",
+  "record": "preseason",
+  "minutes_missing": {
+    "CHA": 0.095,
+    "LAC": 0.035
+  },
+  "ruled_out": [
+    {
+      "team": "CHA",
+      "player": "Dennis Schroder",
+      "share": 0.093
+    },
+    {
+      "team": "CHA",
+      "player": "Kon Knueppel",
+      "share": 0.002
+    },
+    {
+      "team": "LAC",
+      "player": "Bradley Beal",
+      "share": null
+    },
+    {
+      "team": "LAC",
+      "player": "Brandon Ingram",
+      "share": null
+    },
+    {
+      "team": "LAC",
+      "player": "Jordan Miller",
+      "share": 0.035
+    },
+    {
+      "team": "LAC",
+      "player": "Yanic Konan Niederhauser",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "CHA": 12,
+    "LAC": 11
+  },
+  "calls": [
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 99.3,
+      "statement": "The game is played slower than the league average of 99.3 possessions per 48 minutes.",
+      "probability": 0.622,
+      "basis": {
+        "CHA": {
+          "pace": 96.2
+        },
+        "LAC": {
+          "pace": 99.6
+        },
+        "expected": 97.9,
+        "league_average": 99.3,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "CHA": 0.095,
+          "LAC": 0.035
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": 93.0
+    },
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "CHA",
+      "line": null,
+      "statement": "CHA grabs more offensive rebounds than LAC.",
+      "probability": 0.619,
+      "basis": {
+        "CHA": {
+          "averages": 15.0,
+          "expected": 12.6
+        },
+        "LAC": {
+          "averages": 10.5,
+          "expected": 10.8
+        },
+        "LAC_allows": 11.6,
+        "CHA_allows": 8.9,
+        "league_game_spread": 5.9,
+        "minutes_missing": {
+          "CHA": 0.095,
+          "LAC": 0.035
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "CHA": 17,
+        "LAC": 5
+      }
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "LAC",
+      "line": null,
+      "statement": "LAC commits fewer turnovers than CHA.",
+      "probability": 0.575,
+      "basis": {
+        "CHA": {
+          "averages": 19.7,
+          "expected": 16.6
+        },
+        "LAC": {
+          "averages": 17.8,
+          "expected": 15.7
+        },
+        "LAC_allows": 16.1,
+        "CHA_allows": 13.9,
+        "league_game_spread": 5.2,
+        "minutes_missing": {
+          "CHA": 0.095,
+          "LAC": 0.035
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "CHA": 16,
+        "LAC": 17
+      }
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "CHA",
+      "line": null,
+      "statement": "CHA attempts more threes than LAC.",
+      "probability": 0.555,
+      "basis": {
+        "CHA": {
+          "averages": 44.2,
+          "expected": 38.7
+        },
+        "LAC": {
+          "averages": 37.4,
+          "expected": 37.3
+        },
+        "LAC_allows": 34.7,
+        "CHA_allows": 36.1,
+        "league_game_spread": 9.7,
+        "minutes_missing": {
+          "CHA": 0.095,
+          "LAC": 0.035
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "CHA": 52,
+        "LAC": 31
+      }
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "LAC",
+      "line": null,
+      "statement": "LAC records more assists than CHA.",
+      "probability": 0.554,
+      "basis": {
+        "CHA": {
+          "averages": 21.8,
+          "expected": 25.4
+        },
+        "LAC": {
+          "averages": 26.8,
+          "expected": 26.3
+        },
+        "LAC_allows": 27.0,
+        "CHA_allows": 25.9,
+        "league_game_spread": 7.2,
+        "minutes_missing": {
+          "CHA": 0.095,
+          "LAC": 0.035
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "CHA": 23,
+        "LAC": 32
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "fast_break",
+      "statement": "LAC scores more fast break points than CHA.",
+      "probability": 0.545,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "free_throws",
+      "statement": "LAC attempts more free throws than CHA.",
+      "probability": 0.532,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "LAC wins the first quarter.",
+      "probability": 0.524,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "paint",
+      "statement": "CHA outscores LAC in the paint.",
+      "probability": 0.518,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-16T12:41:22+00:00",
+  "final_score": {
+    "CHA": 105,
+    "LAC": 113
+  }
+}

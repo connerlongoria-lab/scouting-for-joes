@@ -1,0 +1,248 @@
+{
+  "slate_key": "2026-11-25_SAC_at_GSW",
+  "season": "2026-27",
+  "game_date": "2026-11-25",
+  "away": "SAC",
+  "home": "GSW",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-25T09:49:15+00:00",
+  "espn_event_id": "401909324",
+  "tip_utc": "2026-11-26T03:00Z",
+  "national": [],
+  "data_through": "2026-11-24",
+  "record": "preseason",
+  "minutes_missing": {
+    "SAC": 0.0,
+    "GSW": 0.103
+  },
+  "ruled_out": [
+    {
+      "team": "SAC",
+      "player": "Ben Simmons",
+      "share": null
+    },
+    {
+      "team": "SAC",
+      "player": "Maxime Raynaud",
+      "share": null
+    },
+    {
+      "team": "GSW",
+      "player": "Brandon Williams",
+      "share": 0.039
+    },
+    {
+      "team": "GSW",
+      "player": "Kristaps Porzingis",
+      "share": null
+    },
+    {
+      "team": "GSW",
+      "player": "Moses Moody",
+      "share": null
+    },
+    {
+      "team": "GSW",
+      "player": "Stephen Curry",
+      "share": 0.064
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "SAC": 17,
+    "GSW": 17
+  },
+  "calls": [
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "GSW",
+      "line": null,
+      "statement": "GSW attempts more free throws than SAC.",
+      "probability": 0.616,
+      "basis": {
+        "SAC": {
+          "averages": 21.5,
+          "expected": 22.8
+        },
+        "GSW": {
+          "averages": 24.4,
+          "expected": 25.4
+        },
+        "GSW_allows": 22.1,
+        "SAC_allows": 27.6,
+        "league_game_spread": 8.8,
+        "minutes_missing": {
+          "SAC": 0.0,
+          "GSW": 0.103
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "SAC": 19,
+        "GSW": 14
+      }
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "GSW",
+      "line": null,
+      "statement": "GSW commits fewer turnovers than SAC.",
+      "probability": 0.569,
+      "basis": {
+        "SAC": {
+          "averages": 17.1,
+          "expected": 16.1
+        },
+        "GSW": {
+          "averages": 16.8,
+          "expected": 15.3
+        },
+        "GSW_allows": 16.3,
+        "SAC_allows": 13.9,
+        "league_game_spread": 5.0,
+        "minutes_missing": {
+          "SAC": 0.0,
+          "GSW": 0.103
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "SAC": 20,
+        "GSW": 15
+      }
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "GSW",
+      "line": null,
+      "statement": "GSW attempts more threes than SAC.",
+      "probability": 0.566,
+      "basis": {
+        "SAC": {
+          "averages": 35.7,
+          "expected": 37.4
+        },
+        "GSW": {
+          "averages": 41.1,
+          "expected": 39.1
+        },
+        "GSW_allows": 38.5,
+        "SAC_allows": 38.6,
+        "league_game_spread": 9.9,
+        "minutes_missing": {
+          "SAC": 0.0,
+          "GSW": 0.103
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "SAC": 40,
+        "GSW": 44
+      }
+    },
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 98.8,
+      "statement": "The game is played slower than the league average of 98.8 possessions per 48 minutes.",
+      "probability": 0.548,
+      "basis": {
+        "SAC": {
+          "pace": 99.2
+        },
+        "GSW": {
+          "pace": 97.4
+        },
+        "expected": 98.3,
+        "league_average": 98.8,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "SAC": 0.0,
+          "GSW": 0.103
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": 100.5
+    },
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "SAC",
+      "line": null,
+      "statement": "SAC wins the first quarter.",
+      "probability": 0.525,
+      "basis": {
+        "SAC": {
+          "averages": 27.3,
+          "expected": 28.4
+        },
+        "GSW": {
+          "averages": 25.1,
+          "expected": 27.9
+        },
+        "GSW_allows": 30.1,
+        "SAC_allows": 30.1,
+        "league_game_spread": 8.9,
+        "minutes_missing": {
+          "SAC": 0.0,
+          "GSW": 0.103
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "SAC": 19,
+        "GSW": 44
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "offensive_boards",
+      "statement": "GSW grabs more offensive rebounds than SAC.",
+      "probability": 0.523,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "fast_break",
+      "statement": "SAC scores more fast break points than GSW.",
+      "probability": 0.513,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "paint",
+      "statement": "GSW outscores SAC in the paint.",
+      "probability": 0.513,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "assists",
+      "statement": "GSW records more assists than SAC.",
+      "probability": 0.511,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-26T13:50:48+00:00",
+  "final_score": {
+    "SAC": 110,
+    "GSW": 129
+  }
+}

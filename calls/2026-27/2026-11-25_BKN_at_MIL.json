@@ -1,0 +1,223 @@
+{
+  "slate_key": "2026-11-25_BKN_at_MIL",
+  "season": "2026-27",
+  "game_date": "2026-11-25",
+  "away": "BKN",
+  "home": "MIL",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-25T09:49:12+00:00",
+  "espn_event_id": "401909322",
+  "tip_utc": "2026-11-26T01:00Z",
+  "national": [],
+  "data_through": "2026-11-24",
+  "record": "preseason",
+  "minutes_missing": {
+    "BKN": 0.081,
+    "MIL": 0.0
+  },
+  "ruled_out": [
+    {
+      "team": "BKN",
+      "player": "Nolan Traore",
+      "share": 0.081
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "BKN": 16,
+    "MIL": 18
+  },
+  "calls": [
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "BKN",
+      "line": null,
+      "statement": "BKN attempts more free throws than MIL.",
+      "probability": 0.565,
+      "basis": {
+        "BKN": {
+          "averages": 27.5,
+          "expected": 26.2
+        },
+        "MIL": {
+          "averages": 22.4,
+          "expected": 24.8
+        },
+        "MIL_allows": 27.4,
+        "BKN_allows": 28.2,
+        "league_game_spread": 8.8,
+        "minutes_missing": {
+          "BKN": 0.081,
+          "MIL": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "BKN": 26,
+        "MIL": 16
+      }
+    },
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "FASTER",
+      "line": 98.8,
+      "statement": "The game is played faster than the league average of 98.8 possessions per 48 minutes.",
+      "probability": 0.564,
+      "basis": {
+        "BKN": {
+          "pace": 98.5
+        },
+        "MIL": {
+          "pace": 100.2
+        },
+        "expected": 99.5,
+        "league_average": 98.8,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "BKN": 0.081,
+          "MIL": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": 98.0
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIL",
+      "line": null,
+      "statement": "MIL scores more fast break points than BKN.",
+      "probability": 0.533,
+      "basis": {
+        "BKN": {
+          "averages": 11.9,
+          "expected": 13.6
+        },
+        "MIL": {
+          "averages": 13.7,
+          "expected": 14.4
+        },
+        "MIL_allows": 14.2,
+        "BKN_allows": 15.2,
+        "league_game_spread": 9.4,
+        "minutes_missing": {
+          "BKN": 0.081,
+          "MIL": 0.0
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "BKN": 9,
+        "MIL": 13
+      }
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "BKN",
+      "line": null,
+      "statement": "BKN commits fewer turnovers than MIL.",
+      "probability": 0.529,
+      "basis": {
+        "BKN": {
+          "averages": 17.7,
+          "expected": 15.4
+        },
+        "MIL": {
+          "averages": 16.4,
+          "expected": 15.8
+        },
+        "MIL_allows": 13.6,
+        "BKN_allows": 15.8,
+        "league_game_spread": 5.0,
+        "minutes_missing": {
+          "BKN": 0.081,
+          "MIL": 0.0
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "BKN": 13,
+        "MIL": 16
+      }
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIL",
+      "line": null,
+      "statement": "MIL outscores BKN in the paint.",
+      "probability": 0.526,
+      "basis": {
+        "BKN": {
+          "averages": 42.2,
+          "expected": 45.6
+        },
+        "MIL": {
+          "averages": 43.6,
+          "expected": 46.4
+        },
+        "MIL_allows": 46.8,
+        "BKN_allows": 48.9,
+        "league_game_spread": 13.0,
+        "minutes_missing": {
+          "BKN": 0.081,
+          "MIL": 0.0
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "BKN": 42,
+        "MIL": 54
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "first_quarter",
+      "statement": "MIL wins the first quarter.",
+      "probability": 0.522,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "threes",
+      "statement": "MIL attempts more threes than BKN.",
+      "probability": 0.522,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "BKN grabs more offensive rebounds than MIL.",
+      "probability": 0.507,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "assists",
+      "statement": "BKN records more assists than MIL.",
+      "probability": 0.506,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-26T13:50:48+00:00",
+  "final_score": {
+    "BKN": 104,
+    "MIL": 97
+  }
+}

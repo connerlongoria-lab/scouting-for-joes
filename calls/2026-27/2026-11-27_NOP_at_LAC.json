@@ -1,0 +1,243 @@
+{
+  "slate_key": "2026-11-27_NOP_at_LAC",
+  "season": "2026-27",
+  "game_date": "2026-11-27",
+  "away": "NOP",
+  "home": "LAC",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-27T09:39:36+00:00",
+  "espn_event_id": "401909335",
+  "tip_utc": "2026-11-28T02:30Z",
+  "national": [],
+  "data_through": "2026-11-25",
+  "record": "preseason",
+  "minutes_missing": {
+    "NOP": 0.123,
+    "LAC": 0.027
+  },
+  "ruled_out": [
+    {
+      "team": "NOP",
+      "player": "Bennedict Mathurin",
+      "share": 0.039
+    },
+    {
+      "team": "NOP",
+      "player": "Dejounte Murray",
+      "share": 0.061
+    },
+    {
+      "team": "NOP",
+      "player": "Trendon Watford",
+      "share": 0.023
+    },
+    {
+      "team": "LAC",
+      "player": "Bradley Beal",
+      "share": null
+    },
+    {
+      "team": "LAC",
+      "player": "Jordan Miller",
+      "share": 0.027
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "NOP": 19,
+    "LAC": 17
+  },
+  "calls": [
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "LAC",
+      "line": null,
+      "statement": "LAC attempts more threes than NOP.",
+      "probability": 0.62,
+      "basis": {
+        "NOP": {
+          "averages": 30.3,
+          "expected": 35.1
+        },
+        "LAC": {
+          "averages": 37.3,
+          "expected": 38.1
+        },
+        "LAC_allows": 35.8,
+        "NOP_allows": 39.2,
+        "league_game_spread": 9.8,
+        "minutes_missing": {
+          "NOP": 0.123,
+          "LAC": 0.027
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "NOP": 30,
+        "LAC": 45
+      }
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "NOP",
+      "line": null,
+      "statement": "NOP outscores LAC in the paint.",
+      "probability": 0.605,
+      "basis": {
+        "NOP": {
+          "averages": 54.0,
+          "expected": 50.6
+        },
+        "LAC": {
+          "averages": 43.3,
+          "expected": 47.1
+        },
+        "LAC_allows": 52.1,
+        "NOP_allows": 51.5,
+        "league_game_spread": 12.9,
+        "minutes_missing": {
+          "NOP": 0.123,
+          "LAC": 0.027
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "NOP": 64,
+        "LAC": 34
+      }
+    },
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "FASTER",
+      "line": 98.7,
+      "statement": "The game is played faster than the league average of 98.7 possessions per 48 minutes.",
+      "probability": 0.58,
+      "basis": {
+        "NOP": {
+          "pace": 100.6
+        },
+        "LAC": {
+          "pace": 98.4
+        },
+        "expected": 99.6,
+        "league_average": 98.7,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "NOP": 0.123,
+          "LAC": 0.027
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": 96.5
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "LAC",
+      "line": null,
+      "statement": "LAC records more assists than NOP.",
+      "probability": 0.55,
+      "basis": {
+        "NOP": {
+          "averages": 23.6,
+          "expected": 26.1
+        },
+        "LAC": {
+          "averages": 26.1,
+          "expected": 26.9
+        },
+        "LAC_allows": 27.9,
+        "NOP_allows": 28.6,
+        "league_game_spread": 7.1,
+        "minutes_missing": {
+          "NOP": 0.123,
+          "LAC": 0.027
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "NOP": 26,
+        "LAC": 25
+      }
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "NOP",
+      "line": null,
+      "statement": "NOP scores more fast break points than LAC.",
+      "probability": 0.537,
+      "basis": {
+        "NOP": {
+          "averages": 18.1,
+          "expected": 15.7
+        },
+        "LAC": {
+          "averages": 14.8,
+          "expected": 14.8
+        },
+        "LAC_allows": 15.5,
+        "NOP_allows": 15.8,
+        "league_game_spread": 9.4,
+        "minutes_missing": {
+          "NOP": 0.123,
+          "LAC": 0.027
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "NOP": 18,
+        "LAC": 10
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "offensive_boards",
+      "statement": "NOP grabs more offensive rebounds than LAC.",
+      "probability": 0.535,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "turnovers",
+      "statement": "NOP commits fewer turnovers than LAC.",
+      "probability": 0.534,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "NOP wins the first quarter.",
+      "probability": 0.513,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "free_throws",
+      "statement": "NOP attempts more free throws than LAC.",
+      "probability": 0.511,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-28T12:56:50+00:00",
+  "final_score": {
+    "NOP": 105,
+    "LAC": 104
+  }
+}

@@ -1,0 +1,268 @@
+{
+  "slate_key": "2026-11-18_ATL_at_OKC",
+  "season": "2026-27",
+  "game_date": "2026-11-18",
+  "away": "ATL",
+  "home": "OKC",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-18T08:32:02+00:00",
+  "espn_event_id": "401910014",
+  "tip_utc": "2026-11-19T01:00Z",
+  "national": [],
+  "data_through": "2026-11-17",
+  "record": "preseason",
+  "minutes_missing": {
+    "ATL": 0.243,
+    "OKC": 0.108
+  },
+  "ruled_out": [
+    {
+      "team": "ATL",
+      "player": "Asa Newell",
+      "share": 0.016
+    },
+    {
+      "team": "ATL",
+      "player": "CJ McCollum",
+      "share": 0.109
+    },
+    {
+      "team": "ATL",
+      "player": "Jock Landale",
+      "share": 0.041
+    },
+    {
+      "team": "ATL",
+      "player": "Kingston Flemings",
+      "share": 0.076
+    },
+    {
+      "team": "ATL",
+      "player": "Mouhamed Gueye",
+      "share": null
+    },
+    {
+      "team": "OKC",
+      "player": "Cason Wallace",
+      "share": 0.015
+    },
+    {
+      "team": "OKC",
+      "player": "Chet Holmgren",
+      "share": 0.027
+    },
+    {
+      "team": "OKC",
+      "player": "Jalen Williams",
+      "share": 0.028
+    },
+    {
+      "team": "OKC",
+      "player": "Jaylin Williams",
+      "share": 0.039
+    },
+    {
+      "team": "OKC",
+      "player": "Thomas Sorber",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "ATL": 14,
+    "OKC": 14
+  },
+  "calls": [
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "ATL",
+      "line": null,
+      "statement": "ATL attempts more threes than OKC.",
+      "probability": 0.674,
+      "basis": {
+        "ATL": {
+          "averages": 43.1,
+          "expected": 40.6
+        },
+        "OKC": {
+          "averages": 32.0,
+          "expected": 36.2
+        },
+        "OKC_allows": 43.6,
+        "ATL_allows": 36.9,
+        "league_game_spread": 9.7,
+        "minutes_missing": {
+          "ATL": 0.243,
+          "OKC": 0.108
+        }
+      },
+      "confidence": "strong",
+      "result": "hit",
+      "actual": {
+        "ATL": 50,
+        "OKC": 26
+      }
+    },
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "FASTER",
+      "line": 99.3,
+      "statement": "The game is played faster than the league average of 99.3 possessions per 48 minutes.",
+      "probability": 0.619,
+      "basis": {
+        "ATL": {
+          "pace": 103.2
+        },
+        "OKC": {
+          "pace": 98.6
+        },
+        "expected": 100.7,
+        "league_average": 99.3,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "ATL": 0.243,
+          "OKC": 0.108
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": 103.5
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "OKC",
+      "line": null,
+      "statement": "OKC outscores ATL in the paint.",
+      "probability": 0.596,
+      "basis": {
+        "ATL": {
+          "averages": 52.6,
+          "expected": 45.5
+        },
+        "OKC": {
+          "averages": 50.1,
+          "expected": 48.7
+        },
+        "OKC_allows": 36.9,
+        "ATL_allows": 51.4,
+        "league_game_spread": 13.1,
+        "minutes_missing": {
+          "ATL": 0.243,
+          "OKC": 0.108
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "ATL": 40,
+        "OKC": 62
+      }
+    },
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "OKC",
+      "line": null,
+      "statement": "OKC wins the first quarter.",
+      "probability": 0.573,
+      "basis": {
+        "ATL": {
+          "averages": 26.7,
+          "expected": 27.5
+        },
+        "OKC": {
+          "averages": 29.4,
+          "expected": 29.2
+        },
+        "OKC_allows": 27.0,
+        "ATL_allows": 31.6,
+        "league_game_spread": 9.3,
+        "minutes_missing": {
+          "ATL": 0.243,
+          "OKC": 0.108
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "ATL": 31,
+        "OKC": 29
+      }
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "ATL",
+      "line": null,
+      "statement": "ATL records more assists than OKC.",
+      "probability": 0.567,
+      "basis": {
+        "ATL": {
+          "averages": 30.9,
+          "expected": 26.9
+        },
+        "OKC": {
+          "averages": 22.7,
+          "expected": 25.7
+        },
+        "OKC_allows": 24.7,
+        "ATL_allows": 27.8,
+        "league_game_spread": 7.1,
+        "minutes_missing": {
+          "ATL": 0.243,
+          "OKC": 0.108
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "ATL": 32,
+        "OKC": 30
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "fast_break",
+      "statement": "ATL scores more fast break points than OKC.",
+      "probability": 0.544,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "ATL grabs more offensive rebounds than OKC.",
+      "probability": 0.543,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "free_throws",
+      "statement": "OKC attempts more free throws than ATL.",
+      "probability": 0.542,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "turnovers",
+      "statement": "ATL commits fewer turnovers than OKC.",
+      "probability": 0.531,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-19T12:57:53+00:00",
+  "final_score": {
+    "ATL": 117,
+    "OKC": 112
+  }
+}

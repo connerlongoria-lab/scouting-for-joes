@@ -1,0 +1,235 @@
+{
+  "slate_key": "2026-11-13_NYK_at_IND",
+  "season": "2026-27",
+  "game_date": "2026-11-13",
+  "away": "NYK",
+  "home": "IND",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-13T17:13:21+00:00",
+  "espn_event_id": "401909296",
+  "tip_utc": "2026-11-14T00:00Z",
+  "national": [
+    "Prime Video"
+  ],
+  "data_through": "2026-11-12",
+  "record": "preseason",
+  "minutes_missing": {
+    "NYK": 0.0,
+    "IND": 0.05
+  },
+  "ruled_out": [
+    {
+      "team": "IND",
+      "player": "Ben Sheppard",
+      "share": 0.004
+    },
+    {
+      "team": "IND",
+      "player": "Johnny Furphy",
+      "share": null
+    },
+    {
+      "team": "IND",
+      "player": "Tyrese Haliburton",
+      "share": 0.046
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "NYK": 11,
+    "IND": 12
+  },
+  "calls": [
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 99.3,
+      "statement": "The game is played slower than the league average of 99.3 possessions per 48 minutes.",
+      "probability": 0.651,
+      "basis": {
+        "NYK": {
+          "pace": 94.8
+        },
+        "IND": {
+          "pace": 100.4
+        },
+        "expected": 97.5,
+        "league_average": 99.3,
+        "league_game_spread": 4.6,
+        "minutes_missing": {
+          "NYK": 0.0,
+          "IND": 0.05
+        }
+      },
+      "confidence": "strong",
+      "result": "miss",
+      "actual": 102.0
+    },
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "NYK",
+      "line": null,
+      "statement": "NYK grabs more offensive rebounds than IND.",
+      "probability": 0.627,
+      "basis": {
+        "NYK": {
+          "averages": 14.2,
+          "expected": 12.6
+        },
+        "IND": {
+          "averages": 9.2,
+          "expected": 10.7
+        },
+        "IND_allows": 12.2,
+        "NYK_allows": 9.9,
+        "league_game_spread": 5.9,
+        "minutes_missing": {
+          "NYK": 0.0,
+          "IND": 0.05
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "NYK": 8,
+        "IND": 17
+      }
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "IND",
+      "line": null,
+      "statement": "IND scores more fast break points than NYK.",
+      "probability": 0.558,
+      "basis": {
+        "NYK": {
+          "averages": 11.5,
+          "expected": 12.8
+        },
+        "IND": {
+          "averages": 16.0,
+          "expected": 14.1
+        },
+        "IND_allows": 11.2,
+        "NYK_allows": 11.9,
+        "league_game_spread": 9.2,
+        "minutes_missing": {
+          "NYK": 0.0,
+          "IND": 0.05
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "NYK": 14,
+        "IND": 9
+      }
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "IND",
+      "line": null,
+      "statement": "IND commits fewer turnovers than NYK.",
+      "probability": 0.532,
+      "basis": {
+        "NYK": {
+          "averages": 14.2,
+          "expected": 15.0
+        },
+        "IND": {
+          "averages": 14.7,
+          "expected": 14.6
+        },
+        "IND_allows": 14.9,
+        "NYK_allows": 12.8,
+        "league_game_spread": 5.3,
+        "minutes_missing": {
+          "NYK": 0.0,
+          "IND": 0.05
+        }
+      },
+      "confidence": "toss-up",
+      "result": "push",
+      "actual": {
+        "NYK": 17,
+        "IND": 17
+      }
+    },
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "NYK",
+      "line": null,
+      "statement": "NYK wins the first quarter.",
+      "probability": 0.523,
+      "basis": {
+        "NYK": {
+          "averages": 27.7,
+          "expected": 28.4
+        },
+        "IND": {
+          "averages": 28.4,
+          "expected": 27.9
+        },
+        "IND_allows": 29.3,
+        "NYK_allows": 26.6,
+        "league_game_spread": 8.9,
+        "minutes_missing": {
+          "NYK": 0.0,
+          "IND": 0.05
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "NYK": 27,
+        "IND": 26
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "paint",
+      "statement": "IND outscores NYK in the paint.",
+      "probability": 0.521,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "free_throws",
+      "statement": "NYK attempts more free throws than IND.",
+      "probability": 0.514,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "threes",
+      "statement": "NYK attempts more threes than IND.",
+      "probability": 0.513,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "assists",
+      "statement": "IND records more assists than NYK.",
+      "probability": 0.502,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-14T15:50:50+00:00",
+  "final_score": {
+    "NYK": 104,
+    "IND": 106
+  }
+}

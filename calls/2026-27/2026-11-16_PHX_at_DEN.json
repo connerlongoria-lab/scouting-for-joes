@@ -1,0 +1,228 @@
+{
+  "slate_key": "2026-11-16_PHX_at_DEN",
+  "season": "2026-27",
+  "game_date": "2026-11-16",
+  "away": "PHX",
+  "home": "DEN",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-16T12:41:39+00:00",
+  "espn_event_id": "401910001",
+  "tip_utc": "2026-11-17T02:00Z",
+  "national": [],
+  "data_through": "2026-11-15",
+  "record": "preseason",
+  "minutes_missing": {
+    "PHX": 0.0,
+    "DEN": 0.0
+  },
+  "ruled_out": [
+    {
+      "team": "PHX",
+      "player": "Mark Williams",
+      "share": null
+    },
+    {
+      "team": "DEN",
+      "player": "Julian Strawther",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "PHX": 12,
+    "DEN": 11
+  },
+  "calls": [
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DEN",
+      "line": null,
+      "statement": "DEN attempts more free throws than PHX.",
+      "probability": 0.662,
+      "basis": {
+        "PHX": {
+          "averages": 20.8,
+          "expected": 22.5
+        },
+        "DEN": {
+          "averages": 26.5,
+          "expected": 26.2
+        },
+        "DEN_allows": 19.9,
+        "PHX_allows": 28.1,
+        "league_game_spread": 8.8,
+        "minutes_missing": {
+          "PHX": 0.0,
+          "DEN": 0.0
+        }
+      },
+      "confidence": "strong",
+      "result": "miss",
+      "actual": {
+        "PHX": 25,
+        "DEN": 19
+      }
+    },
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 99.3,
+      "statement": "The game is played slower than the league average of 99.3 possessions per 48 minutes.",
+      "probability": 0.647,
+      "basis": {
+        "PHX": {
+          "pace": 98.7
+        },
+        "DEN": {
+          "pace": 96.8
+        },
+        "expected": 97.6,
+        "league_average": 99.3,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "PHX": 0.0,
+          "DEN": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": 99.5
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "PHX",
+      "line": null,
+      "statement": "PHX attempts more threes than DEN.",
+      "probability": 0.579,
+      "basis": {
+        "PHX": {
+          "averages": 37.8,
+          "expected": 38.3
+        },
+        "DEN": {
+          "averages": 31.0,
+          "expected": 36.3
+        },
+        "DEN_allows": 39.3,
+        "PHX_allows": 38.6,
+        "league_game_spread": 9.7,
+        "minutes_missing": {
+          "PHX": 0.0,
+          "DEN": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "PHX": 36,
+        "DEN": 30
+      }
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "PHX",
+      "line": null,
+      "statement": "PHX commits fewer turnovers than DEN.",
+      "probability": 0.543,
+      "basis": {
+        "PHX": {
+          "averages": 14.2,
+          "expected": 14.8
+        },
+        "DEN": {
+          "averages": 13.4,
+          "expected": 15.4
+        },
+        "DEN_allows": 14.4,
+        "PHX_allows": 17.2,
+        "league_game_spread": 5.2,
+        "minutes_missing": {
+          "PHX": 0.0,
+          "DEN": 0.0
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "PHX": 17,
+        "DEN": 18
+      }
+    },
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DEN",
+      "line": null,
+      "statement": "DEN wins the first quarter.",
+      "probability": 0.532,
+      "basis": {
+        "PHX": {
+          "averages": 28.1,
+          "expected": 27.9
+        },
+        "DEN": {
+          "averages": 30.1,
+          "expected": 28.6
+        },
+        "DEN_allows": 27.0,
+        "PHX_allows": 27.8,
+        "league_game_spread": 9.3,
+        "minutes_missing": {
+          "PHX": 0.0,
+          "DEN": 0.0
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "PHX": 20,
+        "DEN": 24
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "assists",
+      "statement": "PHX records more assists than DEN.",
+      "probability": 0.526,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "paint",
+      "statement": "DEN outscores PHX in the paint.",
+      "probability": 0.516,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "DEN grabs more offensive rebounds than PHX.",
+      "probability": 0.509,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "fast_break",
+      "statement": "PHX scores more fast break points than DEN.",
+      "probability": 0.507,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-17T13:17:54+00:00",
+  "final_score": {
+    "PHX": 117,
+    "DEN": 105
+  }
+}

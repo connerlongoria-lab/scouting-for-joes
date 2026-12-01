@@ -1,0 +1,263 @@
+{
+  "slate_key": "2026-11-13_OKC_at_LAC",
+  "season": "2026-27",
+  "game_date": "2026-11-13",
+  "away": "OKC",
+  "home": "LAC",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-13T17:13:33+00:00",
+  "espn_event_id": "401909304",
+  "tip_utc": "2026-11-14T03:30Z",
+  "national": [],
+  "data_through": "2026-11-12",
+  "record": "preseason",
+  "minutes_missing": {
+    "OKC": 0.093,
+    "LAC": 0.039
+  },
+  "ruled_out": [
+    {
+      "team": "OKC",
+      "player": "Cason Wallace",
+      "share": 0.017
+    },
+    {
+      "team": "OKC",
+      "player": "Chet Holmgren",
+      "share": 0.031
+    },
+    {
+      "team": "OKC",
+      "player": "Jaylin Williams",
+      "share": 0.045
+    },
+    {
+      "team": "OKC",
+      "player": "Thomas Sorber",
+      "share": null
+    },
+    {
+      "team": "LAC",
+      "player": "Bradley Beal",
+      "share": null
+    },
+    {
+      "team": "LAC",
+      "player": "Brandon Ingram",
+      "share": null
+    },
+    {
+      "team": "LAC",
+      "player": "Jordan Miller",
+      "share": 0.039
+    },
+    {
+      "team": "LAC",
+      "player": "Yanic Konan Niederhauser",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "OKC": 12,
+    "LAC": 10
+  },
+  "calls": [
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "OKC",
+      "line": null,
+      "statement": "OKC outscores LAC in the paint.",
+      "probability": 0.652,
+      "basis": {
+        "OKC": {
+          "averages": 48.8,
+          "expected": 48.9
+        },
+        "LAC": {
+          "averages": 45.6,
+          "expected": 43.9
+        },
+        "LAC_allows": 53.6,
+        "OKC_allows": 36.2,
+        "league_game_spread": 12.9,
+        "minutes_missing": {
+          "OKC": 0.093,
+          "LAC": 0.039
+        }
+      },
+      "confidence": "strong",
+      "result": "hit",
+      "actual": {
+        "OKC": 58,
+        "LAC": 40
+      }
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "LAC",
+      "line": null,
+      "statement": "LAC attempts more threes than OKC.",
+      "probability": 0.643,
+      "basis": {
+        "OKC": {
+          "averages": 31.8,
+          "expected": 35.6
+        },
+        "LAC": {
+          "averages": 37.0,
+          "expected": 39.1
+        },
+        "LAC_allows": 34.7,
+        "OKC_allows": 43.8,
+        "league_game_spread": 9.6,
+        "minutes_missing": {
+          "OKC": 0.093,
+          "LAC": 0.039
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "OKC": 35,
+        "LAC": 41
+      }
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "OKC",
+      "line": null,
+      "statement": "OKC commits fewer turnovers than LAC.",
+      "probability": 0.561,
+      "basis": {
+        "OKC": {
+          "averages": 13.3,
+          "expected": 15.2
+        },
+        "LAC": {
+          "averages": 18.5,
+          "expected": 16.0
+        },
+        "LAC_allows": 16.4,
+        "OKC_allows": 14.6,
+        "league_game_spread": 5.3,
+        "minutes_missing": {
+          "OKC": 0.093,
+          "LAC": 0.039
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "OKC": 13,
+        "LAC": 11
+      }
+    },
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "OKC",
+      "line": null,
+      "statement": "OKC wins the first quarter.",
+      "probability": 0.53,
+      "basis": {
+        "OKC": {
+          "averages": 29.3,
+          "expected": 28.4
+        },
+        "LAC": {
+          "averages": 27.8,
+          "expected": 27.8
+        },
+        "LAC_allows": 27.9,
+        "OKC_allows": 26.8,
+        "league_game_spread": 8.9,
+        "minutes_missing": {
+          "OKC": 0.093,
+          "LAC": 0.039
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "OKC": 27,
+        "LAC": 33
+      }
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "LAC",
+      "line": null,
+      "statement": "LAC records more assists than OKC.",
+      "probability": 0.52,
+      "basis": {
+        "OKC": {
+          "averages": 22.5,
+          "expected": 25.5
+        },
+        "LAC": {
+          "averages": 26.7,
+          "expected": 25.8
+        },
+        "LAC_allows": 27.0,
+        "OKC_allows": 24.2,
+        "league_game_spread": 7.2,
+        "minutes_missing": {
+          "OKC": 0.093,
+          "LAC": 0.039
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "OKC": 27,
+        "LAC": 28
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "free_throws",
+      "statement": "OKC attempts more free throws than LAC.",
+      "probability": 0.507,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "pace",
+      "statement": "The game is played slower than the league average of 99.3 possessions per 48 minutes.",
+      "probability": 0.506,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "OKC grabs more offensive rebounds than LAC.",
+      "probability": 0.504,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "fast_break",
+      "statement": "LAC scores more fast break points than OKC.",
+      "probability": 0.503,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-14T15:50:50+00:00",
+  "final_score": {
+    "OKC": 112,
+    "LAC": 113
+  }
+}

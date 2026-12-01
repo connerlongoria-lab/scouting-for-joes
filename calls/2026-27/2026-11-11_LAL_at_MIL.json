@@ -1,0 +1,222 @@
+{
+  "slate_key": "2026-11-11_LAL_at_MIL",
+  "season": "2026-27",
+  "game_date": "2026-11-11",
+  "away": "LAL",
+  "home": "MIL",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-11T18:44:20+00:00",
+  "espn_event_id": "401909971",
+  "tip_utc": "2026-11-12T01:00Z",
+  "national": [],
+  "data_through": "2026-11-10",
+  "record": "preseason",
+  "minutes_missing": {
+    "LAL": 0.0,
+    "MIL": 0.0
+  },
+  "ruled_out": [],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "LAL": 12,
+    "MIL": 11
+  },
+  "calls": [
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "LAL",
+      "line": null,
+      "statement": "LAL commits fewer turnovers than MIL.",
+      "probability": 0.617,
+      "basis": {
+        "LAL": {
+          "averages": 16.8,
+          "expected": 15.2
+        },
+        "MIL": {
+          "averages": 16.5,
+          "expected": 16.7
+        },
+        "MIL_allows": 12.5,
+        "LAL_allows": 18.6,
+        "league_game_spread": 5.1,
+        "minutes_missing": {
+          "LAL": 0.0,
+          "MIL": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "push",
+      "actual": {
+        "LAL": 18,
+        "MIL": 18
+      }
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "LAL",
+      "line": null,
+      "statement": "LAL attempts more free throws than MIL.",
+      "probability": 0.61,
+      "basis": {
+        "LAL": {
+          "averages": 30.3,
+          "expected": 26.8
+        },
+        "MIL": {
+          "averages": 19.5,
+          "expected": 24.3
+        },
+        "MIL_allows": 26.2,
+        "LAL_allows": 27.7,
+        "league_game_spread": 8.9,
+        "minutes_missing": {
+          "LAL": 0.0,
+          "MIL": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "LAL": 23,
+        "MIL": 33
+      }
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "LAL",
+      "line": null,
+      "statement": "LAL outscores MIL in the paint.",
+      "probability": 0.59,
+      "basis": {
+        "LAL": {
+          "averages": 49.2,
+          "expected": 47.9
+        },
+        "MIL": {
+          "averages": 43.1,
+          "expected": 44.9
+        },
+        "MIL_allows": 48.2,
+        "LAL_allows": 43.3,
+        "league_game_spread": 12.9,
+        "minutes_missing": {
+          "LAL": 0.0,
+          "MIL": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "LAL": 48,
+        "MIL": 40
+      }
+    },
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "LAL",
+      "line": null,
+      "statement": "LAL wins the first quarter.",
+      "probability": 0.574,
+      "basis": {
+        "LAL": {
+          "averages": 31.8,
+          "expected": 28.5
+        },
+        "MIL": {
+          "averages": 24.2,
+          "expected": 26.8
+        },
+        "MIL_allows": 25.8,
+        "LAL_allows": 27.2,
+        "league_game_spread": 8.9,
+        "minutes_missing": {
+          "LAL": 0.0,
+          "MIL": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "LAL": 30,
+        "MIL": 28
+      }
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIL",
+      "line": null,
+      "statement": "MIL attempts more threes than LAL.",
+      "probability": 0.57,
+      "basis": {
+        "LAL": {
+          "averages": 36.5,
+          "expected": 38.4
+        },
+        "MIL": {
+          "averages": 43.6,
+          "expected": 40.1
+        },
+        "MIL_allows": 41.5,
+        "LAL_allows": 40.8,
+        "league_game_spread": 9.7,
+        "minutes_missing": {
+          "LAL": 0.0,
+          "MIL": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "LAL": 40,
+        "MIL": 38
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "pace",
+      "statement": "The game is played faster than the league average of 99.5 possessions per 48 minutes.",
+      "probability": 0.534,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "MIL grabs more offensive rebounds than LAL.",
+      "probability": 0.521,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "fast_break",
+      "statement": "MIL scores more fast break points than LAL.",
+      "probability": 0.518,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "assists",
+      "statement": "MIL records more assists than LAL.",
+      "probability": 0.515,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-12T17:37:34+00:00",
+  "final_score": {
+    "LAL": 123,
+    "MIL": 112
+  }
+}

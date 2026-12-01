@@ -1,0 +1,233 @@
+{
+  "slate_key": "2026-11-22_DEN_at_CHI",
+  "season": "2026-27",
+  "game_date": "2026-11-22",
+  "away": "DEN",
+  "home": "CHI",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-22T12:32:00+00:00",
+  "espn_event_id": "401910032",
+  "tip_utc": "2026-11-23T00:00Z",
+  "national": [],
+  "data_through": "2026-11-21",
+  "record": "preseason",
+  "minutes_missing": {
+    "DEN": 0.0,
+    "CHI": 0.096
+  },
+  "ruled_out": [
+    {
+      "team": "DEN",
+      "player": "Julian Strawther",
+      "share": null
+    },
+    {
+      "team": "CHI",
+      "player": "Caleb Wilson",
+      "share": 0.085
+    },
+    {
+      "team": "CHI",
+      "player": "Tobe Awaka",
+      "share": 0.011
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "DEN": 14,
+    "CHI": 15
+  },
+  "calls": [
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "CHI",
+      "line": null,
+      "statement": "CHI attempts more threes than DEN.",
+      "probability": 0.632,
+      "basis": {
+        "DEN": {
+          "averages": 30.9,
+          "expected": 35.5
+        },
+        "CHI": {
+          "averages": 40.7,
+          "expected": 38.9
+        },
+        "CHI_allows": 36.7,
+        "DEN_allows": 38.5,
+        "league_game_spread": 9.8,
+        "minutes_missing": {
+          "DEN": 0.0,
+          "CHI": 0.096
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "DEN": 35,
+        "CHI": 55
+      }
+    },
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "FASTER",
+      "line": 98.9,
+      "statement": "The game is played faster than the league average of 98.9 possessions per 48 minutes.",
+      "probability": 0.603,
+      "basis": {
+        "DEN": {
+          "pace": 97.4
+        },
+        "CHI": {
+          "pace": 102.7
+        },
+        "expected": 100.1,
+        "league_average": 98.9,
+        "league_game_spread": 4.6,
+        "minutes_missing": {
+          "DEN": 0.0,
+          "CHI": 0.096
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": 100.5
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DEN",
+      "line": null,
+      "statement": "DEN attempts more free throws than CHI.",
+      "probability": 0.568,
+      "basis": {
+        "DEN": {
+          "averages": 26.2,
+          "expected": 25.6
+        },
+        "CHI": {
+          "averages": 26.9,
+          "expected": 24.1
+        },
+        "CHI_allows": 26.7,
+        "DEN_allows": 20.8,
+        "league_game_spread": 8.9,
+        "minutes_missing": {
+          "DEN": 0.0,
+          "CHI": 0.096
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "DEN": 30,
+        "CHI": 20
+      }
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "DEN",
+      "line": null,
+      "statement": "DEN commits fewer turnovers than CHI.",
+      "probability": 0.559,
+      "basis": {
+        "DEN": {
+          "averages": 13.8,
+          "expected": 14.9
+        },
+        "CHI": {
+          "averages": 17.0,
+          "expected": 15.6
+        },
+        "CHI_allows": 15.3,
+        "DEN_allows": 14.8,
+        "league_game_spread": 5.0,
+        "minutes_missing": {
+          "DEN": 0.0,
+          "CHI": 0.096
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "DEN": 12,
+        "CHI": 16
+      }
+    },
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DEN",
+      "line": null,
+      "statement": "DEN wins the first quarter.",
+      "probability": 0.556,
+      "basis": {
+        "DEN": {
+          "averages": 29.3,
+          "expected": 29.2
+        },
+        "CHI": {
+          "averages": 28.2,
+          "expected": 27.9
+        },
+        "CHI_allows": 30.6,
+        "DEN_allows": 27.1,
+        "league_game_spread": 9.1,
+        "minutes_missing": {
+          "DEN": 0.0,
+          "CHI": 0.096
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "DEN": 33,
+        "CHI": 31
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "offensive_boards",
+      "statement": "CHI grabs more offensive rebounds than DEN.",
+      "probability": 0.55,
+      "confidence": "lean"
+    },
+    {
+      "family": "paint",
+      "statement": "DEN outscores CHI in the paint.",
+      "probability": 0.544,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "fast_break",
+      "statement": "DEN scores more fast break points than CHI.",
+      "probability": 0.528,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "assists",
+      "statement": "DEN records more assists than CHI.",
+      "probability": 0.513,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-23T14:31:33+00:00",
+  "final_score": {
+    "DEN": 151,
+    "CHI": 145
+  }
+}

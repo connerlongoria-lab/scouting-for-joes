@@ -1,0 +1,258 @@
+{
+  "slate_key": "2026-11-22_ORL_at_WAS",
+  "season": "2026-27",
+  "game_date": "2026-11-22",
+  "away": "ORL",
+  "home": "WAS",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-22T12:31:59+00:00",
+  "espn_event_id": "401910031",
+  "tip_utc": "2026-11-23T00:00Z",
+  "national": [],
+  "data_through": "2026-11-21",
+  "record": "preseason",
+  "minutes_missing": {
+    "ORL": 0.019,
+    "WAS": 0.018
+  },
+  "ruled_out": [
+    {
+      "team": "ORL",
+      "player": "Izaiyah Nelson",
+      "share": null
+    },
+    {
+      "team": "ORL",
+      "player": "Jonathan Isaac",
+      "share": null
+    },
+    {
+      "team": "ORL",
+      "player": "Noah Penda",
+      "share": null
+    },
+    {
+      "team": "ORL",
+      "player": "Paolo Banchero",
+      "share": 0.019
+    },
+    {
+      "team": "WAS",
+      "player": "Jamir Watkins",
+      "share": null
+    },
+    {
+      "team": "WAS",
+      "player": "Justin Champagnie",
+      "share": 0.018
+    },
+    {
+      "team": "WAS",
+      "player": "Reece Beekman",
+      "share": 0.0
+    },
+    {
+      "team": "WAS",
+      "player": "Tristan Vukcevic",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "ORL": 15,
+    "WAS": 17
+  },
+  "calls": [
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 98.9,
+      "statement": "The game is played slower than the league average of 98.9 possessions per 48 minutes.",
+      "probability": 0.621,
+      "basis": {
+        "ORL": {
+          "pace": 96.6
+        },
+        "WAS": {
+          "pace": 98.7
+        },
+        "expected": 97.5,
+        "league_average": 98.9,
+        "league_game_spread": 4.6,
+        "minutes_missing": {
+          "ORL": 0.019,
+          "WAS": 0.018
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": 94.0
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "ORL",
+      "line": null,
+      "statement": "ORL attempts more threes than WAS.",
+      "probability": 0.605,
+      "basis": {
+        "ORL": {
+          "averages": 40.5,
+          "expected": 38.6
+        },
+        "WAS": {
+          "averages": 32.2,
+          "expected": 36.0
+        },
+        "WAS_allows": 37.6,
+        "ORL_allows": 37.2,
+        "league_game_spread": 9.8,
+        "minutes_missing": {
+          "ORL": 0.019,
+          "WAS": 0.018
+        }
+      },
+      "confidence": "lean",
+      "result": "push",
+      "actual": {
+        "ORL": 39,
+        "WAS": 39
+      }
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "WAS",
+      "line": null,
+      "statement": "WAS attempts more free throws than ORL.",
+      "probability": 0.604,
+      "basis": {
+        "ORL": {
+          "averages": 22.4,
+          "expected": 22.9
+        },
+        "WAS": {
+          "averages": 26.0,
+          "expected": 25.3
+        },
+        "WAS_allows": 21.3,
+        "ORL_allows": 25.4,
+        "league_game_spread": 8.9,
+        "minutes_missing": {
+          "ORL": 0.019,
+          "WAS": 0.018
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "ORL": 13,
+        "WAS": 20
+      }
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "ORL",
+      "line": null,
+      "statement": "ORL records more assists than WAS.",
+      "probability": 0.582,
+      "basis": {
+        "ORL": {
+          "averages": 26.5,
+          "expected": 27.2
+        },
+        "WAS": {
+          "averages": 23.8,
+          "expected": 25.7
+        },
+        "WAS_allows": 28.9,
+        "ORL_allows": 26.9,
+        "league_game_spread": 7.1,
+        "minutes_missing": {
+          "ORL": 0.019,
+          "WAS": 0.018
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "ORL": 27,
+        "WAS": 31
+      }
+    },
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "ORL",
+      "line": null,
+      "statement": "ORL grabs more offensive rebounds than WAS.",
+      "probability": 0.576,
+      "basis": {
+        "ORL": {
+          "averages": 10.9,
+          "expected": 12.2
+        },
+        "WAS": {
+          "averages": 10.9,
+          "expected": 11.1
+        },
+        "WAS_allows": 13.9,
+        "ORL_allows": 10.2,
+        "league_game_spread": 5.8,
+        "minutes_missing": {
+          "ORL": 0.019,
+          "WAS": 0.018
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "ORL": 9,
+        "WAS": 5
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "paint",
+      "statement": "ORL outscores WAS in the paint.",
+      "probability": 0.558,
+      "confidence": "lean"
+    },
+    {
+      "family": "fast_break",
+      "statement": "ORL scores more fast break points than WAS.",
+      "probability": 0.55,
+      "confidence": "lean"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "ORL wins the first quarter.",
+      "probability": 0.528,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "turnovers",
+      "statement": "WAS commits fewer turnovers than ORL.",
+      "probability": 0.507,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-23T14:31:33+00:00",
+  "final_score": {
+    "ORL": 96,
+    "WAS": 116
+  }
+}

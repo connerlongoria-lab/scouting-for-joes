@@ -1,0 +1,243 @@
+{
+  "slate_key": "2026-11-21_LAC_at_DAL",
+  "season": "2026-27",
+  "game_date": "2026-11-21",
+  "away": "LAC",
+  "home": "DAL",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-21T08:16:34+00:00",
+  "espn_event_id": "401910025",
+  "tip_utc": "2026-11-22T01:00Z",
+  "national": [],
+  "data_through": "2026-11-20",
+  "record": "preseason",
+  "minutes_missing": {
+    "LAC": 0.031,
+    "DAL": 0.013
+  },
+  "ruled_out": [
+    {
+      "team": "LAC",
+      "player": "Bradley Beal",
+      "share": null
+    },
+    {
+      "team": "LAC",
+      "player": "Brandon Ingram",
+      "share": null
+    },
+    {
+      "team": "LAC",
+      "player": "Jordan Miller",
+      "share": 0.031
+    },
+    {
+      "team": "DAL",
+      "player": "Dereck Lively II",
+      "share": null
+    },
+    {
+      "team": "DAL",
+      "player": "Sergio de Larrea",
+      "share": 0.013
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "LAC": 14,
+    "DAL": 15
+  },
+  "calls": [
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DAL",
+      "line": null,
+      "statement": "DAL outscores LAC in the paint.",
+      "probability": 0.546,
+      "basis": {
+        "LAC": {
+          "averages": 43.6,
+          "expected": 46.9
+        },
+        "DAL": {
+          "averages": 46.8,
+          "expected": 48.4
+        },
+        "DAL_allows": 50.0,
+        "LAC_allows": 52.3,
+        "league_game_spread": 13.0,
+        "minutes_missing": {
+          "LAC": 0.031,
+          "DAL": 0.013
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "LAC": 32,
+        "DAL": 40
+      }
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DAL",
+      "line": null,
+      "statement": "DAL scores more fast break points than LAC.",
+      "probability": 0.545,
+      "basis": {
+        "LAC": {
+          "averages": 15.6,
+          "expected": 14.5
+        },
+        "DAL": {
+          "averages": 17.3,
+          "expected": 15.6
+        },
+        "DAL_allows": 13.7,
+        "LAC_allows": 15.6,
+        "league_game_spread": 9.5,
+        "minutes_missing": {
+          "LAC": 0.031,
+          "DAL": 0.013
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "LAC": 12,
+        "DAL": 22
+      }
+    },
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DAL",
+      "line": null,
+      "statement": "DAL grabs more offensive rebounds than LAC.",
+      "probability": 0.528,
+      "basis": {
+        "LAC": {
+          "averages": 9.9,
+          "expected": 11.5
+        },
+        "DAL": {
+          "averages": 12.5,
+          "expected": 11.9
+        },
+        "DAL_allows": 12.6,
+        "LAC_allows": 11.4,
+        "league_game_spread": 5.8,
+        "minutes_missing": {
+          "LAC": 0.031,
+          "DAL": 0.013
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "LAC": 19,
+        "DAL": 18
+      }
+    },
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "FASTER",
+      "line": 99.1,
+      "statement": "The game is played faster than the league average of 99.1 possessions per 48 minutes.",
+      "probability": 0.517,
+      "basis": {
+        "LAC": {
+          "pace": 99.0
+        },
+        "DAL": {
+          "pace": 99.5
+        },
+        "expected": 99.3,
+        "league_average": 99.1,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "LAC": 0.031,
+          "DAL": 0.013
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": 95.5
+    },
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "LAC",
+      "line": null,
+      "statement": "LAC wins the first quarter.",
+      "probability": 0.516,
+      "basis": {
+        "LAC": {
+          "averages": 27.4,
+          "expected": 28.3
+        },
+        "DAL": {
+          "averages": 27.7,
+          "expected": 27.9
+        },
+        "DAL_allows": 29.2,
+        "LAC_allows": 27.6,
+        "league_game_spread": 9.1,
+        "minutes_missing": {
+          "LAC": 0.031,
+          "DAL": 0.013
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "LAC": 26,
+        "DAL": 23
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "threes",
+      "statement": "LAC attempts more threes than DAL.",
+      "probability": 0.515,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "turnovers",
+      "statement": "DAL commits fewer turnovers than LAC.",
+      "probability": 0.515,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "assists",
+      "statement": "DAL records more assists than LAC.",
+      "probability": 0.505,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "free_throws",
+      "statement": "LAC attempts more free throws than DAL.",
+      "probability": 0.502,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-22T12:31:53+00:00",
+  "final_score": {
+    "LAC": 100,
+    "DAL": 110
+  }
+}

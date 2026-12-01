@@ -1,0 +1,248 @@
+{
+  "slate_key": "2026-11-13_ATL_at_CHI",
+  "season": "2026-27",
+  "game_date": "2026-11-13",
+  "away": "ATL",
+  "home": "CHI",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-13T17:13:26+00:00",
+  "espn_event_id": "401909299",
+  "tip_utc": "2026-11-14T01:00Z",
+  "national": [],
+  "data_through": "2026-11-12",
+  "record": "preseason",
+  "minutes_missing": {
+    "ATL": 0.019,
+    "CHI": 0.145
+  },
+  "ruled_out": [
+    {
+      "team": "ATL",
+      "player": "Asa Newell",
+      "share": 0.019
+    },
+    {
+      "team": "ATL",
+      "player": "Henri Veesaar",
+      "share": null
+    },
+    {
+      "team": "ATL",
+      "player": "Keshon Gilbert",
+      "share": null
+    },
+    {
+      "team": "ATL",
+      "player": "Mouhamed Gueye",
+      "share": null
+    },
+    {
+      "team": "CHI",
+      "player": "Caleb Wilson",
+      "share": 0.128
+    },
+    {
+      "team": "CHI",
+      "player": "Tobe Awaka",
+      "share": 0.017
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "ATL": 12,
+    "CHI": 10
+  },
+  "calls": [
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "FASTER",
+      "line": 99.3,
+      "statement": "The game is played faster than the league average of 99.3 possessions per 48 minutes.",
+      "probability": 0.785,
+      "basis": {
+        "ATL": {
+          "pace": 102.9
+        },
+        "CHI": {
+          "pace": 103.2
+        },
+        "expected": 102.9,
+        "league_average": 99.3,
+        "league_game_spread": 4.6,
+        "minutes_missing": {
+          "ATL": 0.019,
+          "CHI": 0.145
+        }
+      },
+      "confidence": "strong",
+      "result": "hit",
+      "actual": 103.7
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "ATL",
+      "line": null,
+      "statement": "ATL records more assists than CHI.",
+      "probability": 0.605,
+      "basis": {
+        "ATL": {
+          "averages": 31.7,
+          "expected": 28.4
+        },
+        "CHI": {
+          "averages": 26.0,
+          "expected": 26.5
+        },
+        "CHI_allows": 29.9,
+        "ATL_allows": 27.7,
+        "league_game_spread": 7.2,
+        "minutes_missing": {
+          "ATL": 0.019,
+          "CHI": 0.145
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "ATL": 29,
+        "CHI": 34
+      }
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "ATL",
+      "line": null,
+      "statement": "ATL commits fewer turnovers than CHI.",
+      "probability": 0.603,
+      "basis": {
+        "ATL": {
+          "averages": 15.1,
+          "expected": 15.1
+        },
+        "CHI": {
+          "averages": 16.4,
+          "expected": 16.5
+        },
+        "CHI_allows": 14.0,
+        "ATL_allows": 18.3,
+        "league_game_spread": 5.3,
+        "minutes_missing": {
+          "ATL": 0.019,
+          "CHI": 0.145
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "ATL": 17,
+        "CHI": 25
+      }
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "CHI",
+      "line": null,
+      "statement": "CHI attempts more free throws than ATL.",
+      "probability": 0.581,
+      "basis": {
+        "ATL": {
+          "averages": 20.4,
+          "expected": 24.7
+        },
+        "CHI": {
+          "averages": 30.9,
+          "expected": 26.5
+        },
+        "CHI_allows": 29.6,
+        "ATL_allows": 26.1,
+        "league_game_spread": 8.8,
+        "minutes_missing": {
+          "ATL": 0.019,
+          "CHI": 0.145
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "ATL": 20,
+        "CHI": 21
+      }
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "ATL",
+      "line": null,
+      "statement": "ATL attempts more threes than CHI.",
+      "probability": 0.571,
+      "basis": {
+        "ATL": {
+          "averages": 43.6,
+          "expected": 39.3
+        },
+        "CHI": {
+          "averages": 40.8,
+          "expected": 37.6
+        },
+        "CHI_allows": 37.3,
+        "ATL_allows": 34.3,
+        "league_game_spread": 9.6,
+        "minutes_missing": {
+          "ATL": 0.019,
+          "CHI": 0.145
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "ATL": 40,
+        "CHI": 50
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "offensive_boards",
+      "statement": "ATL grabs more offensive rebounds than CHI.",
+      "probability": 0.569,
+      "confidence": "lean"
+    },
+    {
+      "family": "fast_break",
+      "statement": "ATL scores more fast break points than CHI.",
+      "probability": 0.567,
+      "confidence": "lean"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "ATL wins the first quarter.",
+      "probability": 0.541,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "paint",
+      "statement": "ATL outscores CHI in the paint.",
+      "probability": 0.529,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-14T15:50:50+00:00",
+  "final_score": {
+    "ATL": 117,
+    "CHI": 125
+  }
+}

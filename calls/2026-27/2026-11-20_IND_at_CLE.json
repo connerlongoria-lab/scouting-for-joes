@@ -1,0 +1,243 @@
+{
+  "slate_key": "2026-11-20_IND_at_CLE",
+  "season": "2026-27",
+  "game_date": "2026-11-20",
+  "away": "IND",
+  "home": "CLE",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-20T08:30:25+00:00",
+  "espn_event_id": "401909307",
+  "tip_utc": "2026-11-21T00:30Z",
+  "national": [],
+  "data_through": "2026-11-19",
+  "record": "preseason",
+  "minutes_missing": {
+    "IND": 0.037,
+    "CLE": 0.149
+  },
+  "ruled_out": [
+    {
+      "team": "IND",
+      "player": "Johnny Furphy",
+      "share": null
+    },
+    {
+      "team": "IND",
+      "player": "Tyrese Haliburton",
+      "share": 0.037
+    },
+    {
+      "team": "CLE",
+      "player": "Evan Mobley",
+      "share": 0.099
+    },
+    {
+      "team": "CLE",
+      "player": "Jaylon Tyson",
+      "share": 0.049
+    },
+    {
+      "team": "CLE",
+      "player": "Nae'Qwan Tomlin",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "IND": 15,
+    "CLE": 16
+  },
+  "calls": [
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "FASTER",
+      "line": 99.1,
+      "statement": "The game is played faster than the league average of 99.1 possessions per 48 minutes.",
+      "probability": 0.584,
+      "basis": {
+        "IND": {
+          "pace": 100.3
+        },
+        "CLE": {
+          "pace": 99.7
+        },
+        "expected": 100.1,
+        "league_average": 99.1,
+        "league_game_spread": 4.6,
+        "minutes_missing": {
+          "IND": 0.037,
+          "CLE": 0.149
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": 104.5
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "IND",
+      "line": null,
+      "statement": "IND scores more fast break points than CLE.",
+      "probability": 0.563,
+      "basis": {
+        "IND": {
+          "averages": 15.2,
+          "expected": 15.0
+        },
+        "CLE": {
+          "averages": 13.9,
+          "expected": 13.5
+        },
+        "CLE_allows": 15.8,
+        "IND_allows": 11.7,
+        "league_game_spread": 9.5,
+        "minutes_missing": {
+          "IND": 0.037,
+          "CLE": 0.149
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "IND": 13,
+        "CLE": 9
+      }
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "IND",
+      "line": null,
+      "statement": "IND outscores CLE in the paint.",
+      "probability": 0.558,
+      "basis": {
+        "IND": {
+          "averages": 51.5,
+          "expected": 48.3
+        },
+        "CLE": {
+          "averages": 47.6,
+          "expected": 46.3
+        },
+        "CLE_allows": 47.1,
+        "IND_allows": 44.4,
+        "league_game_spread": 13.1,
+        "minutes_missing": {
+          "IND": 0.037,
+          "CLE": 0.149
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "IND": 52,
+        "CLE": 48
+      }
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "CLE",
+      "line": null,
+      "statement": "CLE attempts more threes than IND.",
+      "probability": 0.546,
+      "basis": {
+        "IND": {
+          "averages": 36.0,
+          "expected": 38.0
+        },
+        "CLE": {
+          "averages": 41.1,
+          "expected": 39.1
+        },
+        "CLE_allows": 40.0,
+        "IND_allows": 38.9,
+        "league_game_spread": 9.6,
+        "minutes_missing": {
+          "IND": 0.037,
+          "CLE": 0.149
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "IND": 34,
+        "CLE": 44
+      }
+    },
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "CLE",
+      "line": null,
+      "statement": "CLE wins the first quarter.",
+      "probability": 0.532,
+      "basis": {
+        "IND": {
+          "averages": 28.7,
+          "expected": 28.3
+        },
+        "CLE": {
+          "averages": 29.6,
+          "expected": 29.0
+        },
+        "CLE_allows": 28.0,
+        "IND_allows": 29.8,
+        "league_game_spread": 9.2,
+        "minutes_missing": {
+          "IND": 0.037,
+          "CLE": 0.149
+        }
+      },
+      "confidence": "toss-up",
+      "result": "push",
+      "actual": {
+        "IND": 29,
+        "CLE": 29
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "offensive_boards",
+      "statement": "CLE grabs more offensive rebounds than IND.",
+      "probability": 0.532,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "turnovers",
+      "statement": "IND commits fewer turnovers than CLE.",
+      "probability": 0.532,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "assists",
+      "statement": "IND records more assists than CLE.",
+      "probability": 0.52,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "free_throws",
+      "statement": "IND attempts more free throws than CLE.",
+      "probability": 0.501,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-21T15:18:06+00:00",
+  "final_score": {
+    "IND": 119,
+    "CLE": 128
+  }
+}

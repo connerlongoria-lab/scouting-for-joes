@@ -1,0 +1,235 @@
+{
+  "slate_key": "2026-11-10_BOS_at_PHI",
+  "season": "2026-27",
+  "game_date": "2026-11-10",
+  "away": "BOS",
+  "home": "PHI",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-10T21:45:41+00:00",
+  "espn_event_id": "401909961",
+  "tip_utc": "2026-11-11T01:00Z",
+  "national": [
+    "NBC"
+  ],
+  "data_through": "2026-11-09",
+  "record": "preseason",
+  "minutes_missing": {
+    "BOS": 0.0,
+    "PHI": 0.049
+  },
+  "ruled_out": [
+    {
+      "team": "PHI",
+      "player": "Adem Bona",
+      "share": 0.049
+    },
+    {
+      "team": "PHI",
+      "player": "Ariel Hukporti",
+      "share": null
+    },
+    {
+      "team": "PHI",
+      "player": "Dominick Barlow",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "BOS": 10,
+    "PHI": 11
+  },
+  "calls": [
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 99.7,
+      "statement": "The game is played slower than the league average of 99.7 possessions per 48 minutes.",
+      "probability": 0.636,
+      "basis": {
+        "BOS": {
+          "pace": 96.0
+        },
+        "PHI": {
+          "pace": 100.3
+        },
+        "expected": 98.1,
+        "league_average": 99.7,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "BOS": 0.0,
+          "PHI": 0.049
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": 97.5
+    },
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "BOS",
+      "line": null,
+      "statement": "BOS wins the first quarter.",
+      "probability": 0.584,
+      "basis": {
+        "BOS": {
+          "averages": 30.3,
+          "expected": 28.7
+        },
+        "PHI": {
+          "averages": 26.6,
+          "expected": 26.8
+        },
+        "PHI_allows": 28.4,
+        "BOS_allows": 24.4,
+        "league_game_spread": 9.0,
+        "minutes_missing": {
+          "BOS": 0.0,
+          "PHI": 0.049
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "BOS": 30,
+        "PHI": 23
+      }
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "BOS",
+      "line": null,
+      "statement": "BOS outscores PHI in the paint.",
+      "probability": 0.568,
+      "basis": {
+        "BOS": {
+          "averages": 40.6,
+          "expected": 46.2
+        },
+        "PHI": {
+          "averages": 45.5,
+          "expected": 44.1
+        },
+        "PHI_allows": 50.0,
+        "BOS_allows": 36.4,
+        "league_game_spread": 12.8,
+        "minutes_missing": {
+          "BOS": 0.0,
+          "PHI": 0.049
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "BOS": 46,
+        "PHI": 32
+      }
+    },
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "BOS",
+      "line": null,
+      "statement": "BOS grabs more offensive rebounds than PHI.",
+      "probability": 0.538,
+      "basis": {
+        "BOS": {
+          "averages": 14.1,
+          "expected": 12.6
+        },
+        "PHI": {
+          "averages": 10.5,
+          "expected": 12.0
+        },
+        "PHI_allows": 12.0,
+        "BOS_allows": 13.3,
+        "league_game_spread": 6.1,
+        "minutes_missing": {
+          "BOS": 0.0,
+          "PHI": 0.049
+        }
+      },
+      "confidence": "toss-up",
+      "result": "push",
+      "actual": {
+        "BOS": 8,
+        "PHI": 8
+      }
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "BOS",
+      "line": null,
+      "statement": "BOS attempts more free throws than PHI.",
+      "probability": 0.527,
+      "basis": {
+        "BOS": {
+          "averages": 25.2,
+          "expected": 25.3
+        },
+        "PHI": {
+          "averages": 26.0,
+          "expected": 24.8
+        },
+        "PHI_allows": 25.9,
+        "BOS_allows": 22.8,
+        "league_game_spread": 8.6,
+        "minutes_missing": {
+          "BOS": 0.0,
+          "PHI": 0.049
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "BOS": 5,
+        "PHI": 28
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "turnovers",
+      "statement": "PHI commits fewer turnovers than BOS.",
+      "probability": 0.517,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "fast_break",
+      "statement": "PHI scores more fast break points than BOS.",
+      "probability": 0.513,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "assists",
+      "statement": "BOS records more assists than PHI.",
+      "probability": 0.508,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "threes",
+      "statement": "PHI attempts more threes than BOS.",
+      "probability": 0.506,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-11T17:08:12+00:00",
+  "final_score": {
+    "BOS": 123,
+    "PHI": 101
+  }
+}

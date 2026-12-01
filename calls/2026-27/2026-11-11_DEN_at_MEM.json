@@ -1,0 +1,238 @@
+{
+  "slate_key": "2026-11-11_DEN_at_MEM",
+  "season": "2026-27",
+  "game_date": "2026-11-11",
+  "away": "DEN",
+  "home": "MEM",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-11T18:44:19+00:00",
+  "espn_event_id": "401909970",
+  "tip_utc": "2026-11-12T01:00Z",
+  "national": [],
+  "data_through": "2026-11-10",
+  "record": "preseason",
+  "minutes_missing": {
+    "DEN": 0.0,
+    "MEM": 0.076
+  },
+  "ruled_out": [
+    {
+      "team": "DEN",
+      "player": "Julian Strawther",
+      "share": null
+    },
+    {
+      "team": "MEM",
+      "player": "Quinten Post",
+      "share": 0.043
+    },
+    {
+      "team": "MEM",
+      "player": "Richie Saunders",
+      "share": null
+    },
+    {
+      "team": "MEM",
+      "player": "Scotty Pippen Jr.",
+      "share": 0.033
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "DEN": 9,
+    "MEM": 10
+  },
+  "calls": [
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DEN",
+      "line": null,
+      "statement": "DEN attempts more free throws than MEM.",
+      "probability": 0.6,
+      "basis": {
+        "DEN": {
+          "averages": 26.4,
+          "expected": 25.2
+        },
+        "MEM": {
+          "averages": 23.0,
+          "expected": 23.0
+        },
+        "MEM_allows": 24.4,
+        "DEN_allows": 18.3,
+        "league_game_spread": 8.9,
+        "minutes_missing": {
+          "DEN": 0.0,
+          "MEM": 0.076
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "DEN": 16,
+        "MEM": 21
+      }
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MEM",
+      "line": null,
+      "statement": "MEM attempts more threes than DEN.",
+      "probability": 0.596,
+      "basis": {
+        "DEN": {
+          "averages": 31.9,
+          "expected": 36.3
+        },
+        "MEM": {
+          "averages": 39.4,
+          "expected": 38.6
+        },
+        "MEM_allows": 37.3,
+        "DEN_allows": 39.8,
+        "league_game_spread": 9.7,
+        "minutes_missing": {
+          "DEN": 0.0,
+          "MEM": 0.076
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "DEN": 38,
+        "MEM": 41
+      }
+    },
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 99.5,
+      "statement": "The game is played slower than the league average of 99.5 possessions per 48 minutes.",
+      "probability": 0.593,
+      "basis": {
+        "DEN": {
+          "pace": 96.9
+        },
+        "MEM": {
+          "pace": 99.8
+        },
+        "expected": 98.4,
+        "league_average": 99.5,
+        "league_game_spread": 4.6,
+        "minutes_missing": {
+          "DEN": 0.0,
+          "MEM": 0.076
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": 94.5
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MEM",
+      "line": null,
+      "statement": "MEM scores more fast break points than DEN.",
+      "probability": 0.581,
+      "basis": {
+        "DEN": {
+          "averages": 11.2,
+          "expected": 13.0
+        },
+        "MEM": {
+          "averages": 16.5,
+          "expected": 14.9
+        },
+        "MEM_allows": 11.7,
+        "DEN_allows": 14.6,
+        "league_game_spread": 9.2,
+        "minutes_missing": {
+          "DEN": 0.0,
+          "MEM": 0.076
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "DEN": 8,
+        "MEM": 10
+      }
+    },
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MEM",
+      "line": null,
+      "statement": "MEM grabs more offensive rebounds than DEN.",
+      "probability": 0.565,
+      "basis": {
+        "DEN": {
+          "averages": 10.2,
+          "expected": 11.5
+        },
+        "MEM": {
+          "averages": 12.8,
+          "expected": 12.5
+        },
+        "MEM_allows": 11.6,
+        "DEN_allows": 13.2,
+        "league_game_spread": 6.1,
+        "minutes_missing": {
+          "DEN": 0.0,
+          "MEM": 0.076
+        }
+      },
+      "confidence": "lean",
+      "result": "push",
+      "actual": {
+        "DEN": 11,
+        "MEM": 11
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "turnovers",
+      "statement": "DEN commits fewer turnovers than MEM.",
+      "probability": 0.554,
+      "confidence": "lean"
+    },
+    {
+      "family": "assists",
+      "statement": "MEM records more assists than DEN.",
+      "probability": 0.553,
+      "confidence": "lean"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "DEN wins the first quarter.",
+      "probability": 0.53,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "paint",
+      "statement": "MEM outscores DEN in the paint.",
+      "probability": 0.506,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-12T17:37:34+00:00",
+  "final_score": {
+    "DEN": 123,
+    "MEM": 118
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "slate_key": "2026-11-23_OKC_at_IND",
+  "season": "2026-27",
+  "game_date": "2026-11-23",
+  "away": "OKC",
+  "home": "IND",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-23T08:58:56+00:00",
+  "espn_event_id": "401910038",
+  "tip_utc": "2026-11-24T00:30Z",
+  "national": [],
+  "data_through": "2026-11-22",
+  "record": "preseason",
+  "minutes_missing": {
+    "OKC": 0.322,
+    "IND": 0.059
+  },
+  "ruled_out": [
+    {
+      "team": "OKC",
+      "player": "Aday Mara",
+      "share": 0.088
+    },
+    {
+      "team": "OKC",
+      "player": "Alex Caruso",
+      "share": 0.057
+    },
+    {
+      "team": "OKC",
+      "player": "Jaylin Williams",
+      "share": 0.038
+    },
+    {
+      "team": "OKC",
+      "player": "Nikola Topic",
+      "share": 0.008
+    },
+    {
+      "team": "OKC",
+      "player": "Shai Gilgeous-Alexander",
+      "share": 0.131
+    },
+    {
+      "team": "IND",
+      "player": "Ben Sheppard",
+      "share": 0.003
+    },
+    {
+      "team": "IND",
+      "player": "Johnny Furphy",
+      "share": null
+    },
+    {
+      "team": "IND",
+      "player": "T.J. McConnell",
+      "share": 0.024
+    },
+    {
+      "team": "IND",
+      "player": "Tyrese Haliburton",
+      "share": 0.032
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "OKC": 17,
+    "IND": 17
+  },
+  "calls": [
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "FASTER",
+      "line": 98.9,
+      "statement": "The game is played faster than the league average of 98.9 possessions per 48 minutes.",
+      "probability": 0.59,
+      "basis": {
+        "OKC": {
+          "pace": 99.1
+        },
+        "IND": {
+          "pace": 100.5
+        },
+        "expected": 99.9,
+        "league_average": 98.9,
+        "league_game_spread": 4.6,
+        "minutes_missing": {
+          "OKC": 0.322,
+          "IND": 0.059
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": 100.0
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "IND",
+      "line": null,
+      "statement": "IND scores more fast break points than OKC.",
+      "probability": 0.553,
+      "basis": {
+        "OKC": {
+          "averages": 12.1,
+          "expected": 13.1
+        },
+        "IND": {
+          "averages": 15.2,
+          "expected": 14.3
+        },
+        "IND_allows": 11.7,
+        "OKC_allows": 13.1,
+        "league_game_spread": 9.3,
+        "minutes_missing": {
+          "OKC": 0.322,
+          "IND": 0.059
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "OKC": 6,
+        "IND": 16
+      }
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "IND",
+      "line": null,
+      "statement": "IND attempts more threes than OKC.",
+      "probability": 0.545,
+      "basis": {
+        "OKC": {
+          "averages": 32.1,
+          "expected": 37.2
+        },
+        "IND": {
+          "averages": 35.1,
+          "expected": 38.3
+        },
+        "IND_allows": 39.5,
+        "OKC_allows": 43.4,
+        "league_game_spread": 9.9,
+        "minutes_missing": {
+          "OKC": 0.322,
+          "IND": 0.059
+        }
+      },
+      "confidence": "toss-up",
+      "result": "push",
+      "actual": {
+        "OKC": 37,
+        "IND": 37
+      }
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "IND",
+      "line": null,
+      "statement": "IND records more assists than OKC.",
+      "probability": 0.539,
+      "basis": {
+        "OKC": {
+          "averages": 23.4,
+          "expected": 25.8
+        },
+        "IND": {
+          "averages": 27.6,
+          "expected": 26.5
+        },
+        "IND_allows": 26.6,
+        "OKC_allows": 25.4,
+        "league_game_spread": 7.1,
+        "minutes_missing": {
+          "OKC": 0.322,
+          "IND": 0.059
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "OKC": 21,
+        "IND": 30
+      }
+    },
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "OKC",
+      "line": null,
+      "statement": "OKC grabs more offensive rebounds than IND.",
+      "probability": 0.524,
+      "basis": {
+        "OKC": {
+          "averages": 11.1,
+          "expected": 11.5
+        },
+        "IND": {
+          "averages": 9.3,
+          "expected": 11.2
+        },
+        "IND_allows": 11.2,
+        "OKC_allows": 12.1,
+        "league_game_spread": 5.8,
+        "minutes_missing": {
+          "OKC": 0.322,
+          "IND": 0.059
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "OKC": 16,
+        "IND": 20
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "first_quarter",
+      "statement": "OKC wins the first quarter.",
+      "probability": 0.522,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "paint",
+      "statement": "OKC outscores IND in the paint.",
+      "probability": 0.518,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "turnovers",
+      "statement": "OKC commits fewer turnovers than IND.",
+      "probability": 0.508,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "free_throws",
+      "statement": "IND attempts more free throws than OKC.",
+      "probability": 0.507,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-24T10:55:14+00:00",
+  "final_score": {
+    "OKC": 120,
+    "IND": 125
+  }
+}

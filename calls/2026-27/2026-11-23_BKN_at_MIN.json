@@ -1,0 +1,245 @@
+{
+  "slate_key": "2026-11-23_BKN_at_MIN",
+  "season": "2026-27",
+  "game_date": "2026-11-23",
+  "away": "BKN",
+  "home": "MIN",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-23T08:58:59+00:00",
+  "espn_event_id": "401910040",
+  "tip_utc": "2026-11-24T00:30Z",
+  "national": [
+    "NBCSN"
+  ],
+  "data_through": "2026-11-22",
+  "record": "preseason",
+  "minutes_missing": {
+    "BKN": 0.086,
+    "MIN": 0.073
+  },
+  "ruled_out": [
+    {
+      "team": "BKN",
+      "player": "Nolan Traore",
+      "share": 0.086
+    },
+    {
+      "team": "MIN",
+      "player": "Anthony Edwards",
+      "share": 0.033
+    },
+    {
+      "team": "MIN",
+      "player": "Donte DiVincenzo",
+      "share": null
+    },
+    {
+      "team": "MIN",
+      "player": "Jaylen Clark",
+      "share": 0.04
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "BKN": 15,
+    "MIN": 17
+  },
+  "calls": [
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIN",
+      "line": null,
+      "statement": "MIN outscores BKN in the paint.",
+      "probability": 0.566,
+      "basis": {
+        "BKN": {
+          "averages": 42.8,
+          "expected": 46.2
+        },
+        "MIN": {
+          "averages": 50.9,
+          "expected": 48.3
+        },
+        "MIN_allows": 48.4,
+        "BKN_allows": 47.9,
+        "league_game_spread": 12.9,
+        "minutes_missing": {
+          "BKN": 0.086,
+          "MIN": 0.073
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "BKN": 34,
+        "MIN": 64
+      }
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIN",
+      "line": null,
+      "statement": "MIN records more assists than BKN.",
+      "probability": 0.564,
+      "basis": {
+        "BKN": {
+          "averages": 24.3,
+          "expected": 25.2
+        },
+        "MIN": {
+          "averages": 25.1,
+          "expected": 26.3
+        },
+        "MIN_allows": 24.2,
+        "BKN_allows": 27.5,
+        "league_game_spread": 7.1,
+        "minutes_missing": {
+          "BKN": 0.086,
+          "MIN": 0.073
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "BKN": 32,
+        "MIN": 35
+      }
+    },
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIN",
+      "line": null,
+      "statement": "MIN wins the first quarter.",
+      "probability": 0.554,
+      "basis": {
+        "BKN": {
+          "averages": 26.5,
+          "expected": 27.3
+        },
+        "MIN": {
+          "averages": 28.5,
+          "expected": 28.5
+        },
+        "MIN_allows": 26.6,
+        "BKN_allows": 28.9,
+        "league_game_spread": 9.0,
+        "minutes_missing": {
+          "BKN": 0.086,
+          "MIN": 0.073
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "BKN": 28,
+        "MIN": 41
+      }
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIN",
+      "line": null,
+      "statement": "MIN scores more fast break points than BKN.",
+      "probability": 0.55,
+      "basis": {
+        "BKN": {
+          "averages": 12.0,
+          "expected": 13.8
+        },
+        "MIN": {
+          "averages": 16.4,
+          "expected": 14.9
+        },
+        "MIN_allows": 14.6,
+        "BKN_allows": 14.4,
+        "league_game_spread": 9.3,
+        "minutes_missing": {
+          "BKN": 0.086,
+          "MIN": 0.073
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "BKN": 10,
+        "MIN": 27
+      }
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIN",
+      "line": null,
+      "statement": "MIN attempts more free throws than BKN.",
+      "probability": 0.547,
+      "basis": {
+        "BKN": {
+          "averages": 27.9,
+          "expected": 24.5
+        },
+        "MIN": {
+          "averages": 24.8,
+          "expected": 25.6
+        },
+        "MIN_allows": 21.5,
+        "BKN_allows": 28.2,
+        "league_game_spread": 8.8,
+        "minutes_missing": {
+          "BKN": 0.086,
+          "MIN": 0.073
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "BKN": 21,
+        "MIN": 28
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "turnovers",
+      "statement": "MIN commits fewer turnovers than BKN.",
+      "probability": 0.535,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "pace",
+      "statement": "The game is played faster than the league average of 98.9 possessions per 48 minutes.",
+      "probability": 0.532,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "threes",
+      "statement": "MIN attempts more threes than BKN.",
+      "probability": 0.519,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "MIN grabs more offensive rebounds than BKN.",
+      "probability": 0.512,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-24T10:55:14+00:00",
+  "final_score": {
+    "BKN": 116,
+    "MIN": 142
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "slate_key": "2026-11-20_TOR_at_DET",
+  "season": "2026-27",
+  "game_date": "2026-11-20",
+  "away": "TOR",
+  "home": "DET",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-20T08:30:26+00:00",
+  "espn_event_id": "401909308",
+  "tip_utc": "2026-11-21T00:30Z",
+  "national": [
+    "Prime Video"
+  ],
+  "data_through": "2026-11-19",
+  "record": "preseason",
+  "minutes_missing": {
+    "TOR": 0.237,
+    "DET": 0.068
+  },
+  "ruled_out": [
+    {
+      "team": "TOR",
+      "player": "Collin Murray-Boyles",
+      "share": 0.091
+    },
+    {
+      "team": "TOR",
+      "player": "Kawhi Leonard",
+      "share": 0.014
+    },
+    {
+      "team": "TOR",
+      "player": "Nate Bittle",
+      "share": null
+    },
+    {
+      "team": "TOR",
+      "player": "RJ Barrett",
+      "share": 0.132
+    },
+    {
+      "team": "DET",
+      "player": "Ebuka Okorie",
+      "share": 0.006
+    },
+    {
+      "team": "DET",
+      "player": "Ronald Holland II",
+      "share": 0.056
+    },
+    {
+      "team": "DET",
+      "player": "Taurean Prince",
+      "share": 0.006
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "TOR": 15,
+    "DET": 14
+  },
+  "calls": [
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 99.1,
+      "statement": "The game is played slower than the league average of 99.1 possessions per 48 minutes.",
+      "probability": 0.622,
+      "basis": {
+        "TOR": {
+          "pace": 97.4
+        },
+        "DET": {
+          "pace": 97.9
+        },
+        "expected": 97.7,
+        "league_average": 99.1,
+        "league_game_spread": 4.6,
+        "minutes_missing": {
+          "TOR": 0.237,
+          "DET": 0.068
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": 89.5
+    },
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "TOR",
+      "line": null,
+      "statement": "TOR grabs more offensive rebounds than DET.",
+      "probability": 0.555,
+      "basis": {
+        "TOR": {
+          "averages": 13.2,
+          "expected": 12.5
+        },
+        "DET": {
+          "averages": 12.0,
+          "expected": 11.7
+        },
+        "DET_allows": 13.0,
+        "TOR_allows": 10.9,
+        "league_game_spread": 5.8,
+        "minutes_missing": {
+          "TOR": 0.237,
+          "DET": 0.068
+        }
+      },
+      "confidence": "lean",
+      "result": "push",
+      "actual": {
+        "TOR": 10,
+        "DET": 10
+      }
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DET",
+      "line": null,
+      "statement": "DET records more assists than TOR.",
+      "probability": 0.536,
+      "basis": {
+        "TOR": {
+          "averages": 27.9,
+          "expected": 26.0
+        },
+        "DET": {
+          "averages": 28.0,
+          "expected": 26.6
+        },
+        "DET_allows": 23.6,
+        "TOR_allows": 25.5,
+        "league_game_spread": 7.1,
+        "minutes_missing": {
+          "TOR": 0.237,
+          "DET": 0.068
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "TOR": 29,
+        "DET": 20
+      }
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DET",
+      "line": null,
+      "statement": "DET scores more fast break points than TOR.",
+      "probability": 0.524,
+      "basis": {
+        "TOR": {
+          "averages": 15.7,
+          "expected": 14.3
+        },
+        "DET": {
+          "averages": 18.9,
+          "expected": 14.9
+        },
+        "DET_allows": 12.9,
+        "TOR_allows": 11.1,
+        "league_game_spread": 9.5,
+        "minutes_missing": {
+          "TOR": 0.237,
+          "DET": 0.068
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "TOR": 4,
+        "DET": 10
+      }
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "TOR",
+      "line": null,
+      "statement": "TOR attempts more threes than DET.",
+      "probability": 0.521,
+      "basis": {
+        "TOR": {
+          "averages": 35.9,
+          "expected": 37.0
+        },
+        "DET": {
+          "averages": 35.6,
+          "expected": 36.5
+        },
+        "DET_allows": 36.1,
+        "TOR_allows": 34.2,
+        "league_game_spread": 9.6,
+        "minutes_missing": {
+          "TOR": 0.237,
+          "DET": 0.068
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "TOR": 28,
+        "DET": 33
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "free_throws",
+      "statement": "DET attempts more free throws than TOR.",
+      "probability": 0.52,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "turnovers",
+      "statement": "TOR commits fewer turnovers than DET.",
+      "probability": 0.519,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "TOR wins the first quarter.",
+      "probability": 0.51,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "paint",
+      "statement": "TOR outscores DET in the paint.",
+      "probability": 0.505,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-21T15:18:06+00:00",
+  "final_score": {
+    "TOR": 105,
+    "DET": 102
+  }
+}

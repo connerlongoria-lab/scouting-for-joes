@@ -1,0 +1,273 @@
+{
+  "slate_key": "2026-11-19_GSW_at_MEM",
+  "season": "2026-27",
+  "game_date": "2026-11-19",
+  "away": "GSW",
+  "home": "MEM",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-19T08:44:54+00:00",
+  "espn_event_id": "401910019",
+  "tip_utc": "2026-11-20T01:00Z",
+  "national": [],
+  "data_through": "2026-11-18",
+  "record": "preseason",
+  "minutes_missing": {
+    "GSW": 0.173,
+    "MEM": 0.214
+  },
+  "ruled_out": [
+    {
+      "team": "GSW",
+      "player": "Al Horford",
+      "share": 0.056
+    },
+    {
+      "team": "GSW",
+      "player": "Brandon Williams",
+      "share": 0.044
+    },
+    {
+      "team": "GSW",
+      "player": "Kristaps Porzingis",
+      "share": null
+    },
+    {
+      "team": "GSW",
+      "player": "Moses Moody",
+      "share": null
+    },
+    {
+      "team": "GSW",
+      "player": "Stephen Curry",
+      "share": 0.073
+    },
+    {
+      "team": "MEM",
+      "player": "GG Jackson",
+      "share": 0.05
+    },
+    {
+      "team": "MEM",
+      "player": "Isaiah Stewart",
+      "share": 0.05
+    },
+    {
+      "team": "MEM",
+      "player": "Richie Saunders",
+      "share": null
+    },
+    {
+      "team": "MEM",
+      "player": "Scotty Pippen Jr.",
+      "share": 0.022
+    },
+    {
+      "team": "MEM",
+      "player": "Ty Jerome",
+      "share": 0.093
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "GSW": 15,
+    "MEM": 15
+  },
+  "calls": [
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MEM",
+      "line": null,
+      "statement": "MEM scores more fast break points than GSW.",
+      "probability": 0.582,
+      "basis": {
+        "GSW": {
+          "averages": 11.9,
+          "expected": 13.2
+        },
+        "MEM": {
+          "averages": 15.7,
+          "expected": 15.1
+        },
+        "MEM_allows": 11.7,
+        "GSW_allows": 16.0,
+        "league_game_spread": 9.5,
+        "minutes_missing": {
+          "GSW": 0.173,
+          "MEM": 0.214
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "GSW": 7,
+        "MEM": 14
+      }
+    },
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MEM",
+      "line": null,
+      "statement": "MEM wins the first quarter.",
+      "probability": 0.556,
+      "basis": {
+        "GSW": {
+          "averages": 25.0,
+          "expected": 27.8
+        },
+        "MEM": {
+          "averages": 29.1,
+          "expected": 29.1
+        },
+        "MEM_allows": 29.7,
+        "GSW_allows": 30.7,
+        "league_game_spread": 9.3,
+        "minutes_missing": {
+          "GSW": 0.173,
+          "MEM": 0.214
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "GSW": 24,
+        "MEM": 31
+      }
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MEM",
+      "line": null,
+      "statement": "MEM records more assists than GSW.",
+      "probability": 0.551,
+      "basis": {
+        "GSW": {
+          "averages": 27.5,
+          "expected": 26.4
+        },
+        "MEM": {
+          "averages": 28.9,
+          "expected": 27.3
+        },
+        "MEM_allows": 25.2,
+        "GSW_allows": 27.6,
+        "league_game_spread": 7.1,
+        "minutes_missing": {
+          "GSW": 0.173,
+          "MEM": 0.214
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "GSW": 20,
+        "MEM": 34
+      }
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "GSW",
+      "line": null,
+      "statement": "GSW commits fewer turnovers than MEM.",
+      "probability": 0.537,
+      "basis": {
+        "GSW": {
+          "averages": 16.2,
+          "expected": 15.2
+        },
+        "MEM": {
+          "averages": 15.9,
+          "expected": 15.7
+        },
+        "MEM_allows": 13.9,
+        "GSW_allows": 16.2,
+        "league_game_spread": 5.1,
+        "minutes_missing": {
+          "GSW": 0.173,
+          "MEM": 0.214
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "GSW": 22,
+        "MEM": 18
+      }
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MEM",
+      "line": null,
+      "statement": "MEM outscores GSW in the paint.",
+      "probability": 0.529,
+      "basis": {
+        "GSW": {
+          "averages": 42.9,
+          "expected": 46.5
+        },
+        "MEM": {
+          "averages": 49.2,
+          "expected": 47.4
+        },
+        "MEM_allows": 49.3,
+        "GSW_allows": 46.9,
+        "league_game_spread": 13.2,
+        "minutes_missing": {
+          "GSW": 0.173,
+          "MEM": 0.214
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "GSW": 54,
+        "MEM": 62
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "free_throws",
+      "statement": "GSW attempts more free throws than MEM.",
+      "probability": 0.521,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "threes",
+      "statement": "GSW attempts more threes than MEM.",
+      "probability": 0.517,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "pace",
+      "statement": "The game is played slower than the league average of 99.2 possessions per 48 minutes.",
+      "probability": 0.513,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "GSW grabs more offensive rebounds than MEM.",
+      "probability": 0.505,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-20T08:30:20+00:00",
+  "final_score": {
+    "GSW": 98,
+    "MEM": 126
+  }
+}

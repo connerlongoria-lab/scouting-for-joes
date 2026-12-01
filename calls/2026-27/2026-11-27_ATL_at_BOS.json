@@ -1,0 +1,248 @@
+{
+  "slate_key": "2026-11-27_ATL_at_BOS",
+  "season": "2026-27",
+  "game_date": "2026-11-27",
+  "away": "ATL",
+  "home": "BOS",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-27T09:39:28+00:00",
+  "espn_event_id": "401909330",
+  "tip_utc": "2026-11-28T01:00Z",
+  "national": [],
+  "data_through": "2026-11-25",
+  "record": "preseason",
+  "minutes_missing": {
+    "ATL": 0.137,
+    "BOS": 0.057
+  },
+  "ruled_out": [
+    {
+      "team": "ATL",
+      "player": "Asa Newell",
+      "share": 0.013
+    },
+    {
+      "team": "ATL",
+      "player": "CJ McCollum",
+      "share": 0.09
+    },
+    {
+      "team": "ATL",
+      "player": "Henri Veesaar",
+      "share": null
+    },
+    {
+      "team": "ATL",
+      "player": "Jock Landale",
+      "share": 0.034
+    },
+    {
+      "team": "ATL",
+      "player": "Mouhamed Gueye",
+      "share": null
+    },
+    {
+      "team": "BOS",
+      "player": "Mitchell Robinson",
+      "share": 0.057
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "ATL": 17,
+    "BOS": 18
+  },
+  "calls": [
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "BOS",
+      "line": null,
+      "statement": "BOS wins the first quarter.",
+      "probability": 0.619,
+      "basis": {
+        "ATL": {
+          "averages": 26.9,
+          "expected": 26.7
+        },
+        "BOS": {
+          "averages": 29.6,
+          "expected": 29.4
+        },
+        "BOS_allows": 24.3,
+        "ATL_allows": 31.1,
+        "league_game_spread": 9.0,
+        "minutes_missing": {
+          "ATL": 0.137,
+          "BOS": 0.057
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "ATL": 14,
+        "BOS": 29
+      }
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "ATL",
+      "line": null,
+      "statement": "ATL scores more fast break points than BOS.",
+      "probability": 0.615,
+      "basis": {
+        "ATL": {
+          "averages": 18.9,
+          "expected": 15.5
+        },
+        "BOS": {
+          "averages": 10.7,
+          "expected": 12.8
+        },
+        "BOS_allows": 14.3,
+        "ATL_allows": 12.9,
+        "league_game_spread": 9.4,
+        "minutes_missing": {
+          "ATL": 0.137,
+          "BOS": 0.057
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "ATL": 10,
+        "BOS": 8
+      }
+    },
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "FASTER",
+      "line": 98.7,
+      "statement": "The game is played faster than the league average of 98.7 possessions per 48 minutes.",
+      "probability": 0.533,
+      "basis": {
+        "ATL": {
+          "pace": 102.5
+        },
+        "BOS": {
+          "pace": 95.9
+        },
+        "expected": 99.1,
+        "league_average": 98.7,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "ATL": 0.137,
+          "BOS": 0.057
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": 94.0
+    },
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "ATL",
+      "line": null,
+      "statement": "ATL grabs more offensive rebounds than BOS.",
+      "probability": 0.528,
+      "basis": {
+        "ATL": {
+          "averages": 14.1,
+          "expected": 12.8
+        },
+        "BOS": {
+          "averages": 13.9,
+          "expected": 12.4
+        },
+        "BOS_allows": 12.9,
+        "ATL_allows": 11.5,
+        "league_game_spread": 5.7,
+        "minutes_missing": {
+          "ATL": 0.137,
+          "BOS": 0.057
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "ATL": 10,
+        "BOS": 13
+      }
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "BOS",
+      "line": null,
+      "statement": "BOS attempts more free throws than ATL.",
+      "probability": 0.523,
+      "basis": {
+        "ATL": {
+          "averages": 20.5,
+          "expected": 22.8
+        },
+        "BOS": {
+          "averages": 21.8,
+          "expected": 23.4
+        },
+        "BOS_allows": 22.9,
+        "ATL_allows": 23.7,
+        "league_game_spread": 8.8,
+        "minutes_missing": {
+          "ATL": 0.137,
+          "BOS": 0.057
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "ATL": 20,
+        "BOS": 16
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "paint",
+      "statement": "BOS outscores ATL in the paint.",
+      "probability": 0.523,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "threes",
+      "statement": "ATL attempts more threes than BOS.",
+      "probability": 0.518,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "assists",
+      "statement": "ATL records more assists than BOS.",
+      "probability": 0.507,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "turnovers",
+      "statement": "ATL commits fewer turnovers than BOS.",
+      "probability": 0.504,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-28T12:56:50+00:00",
+  "final_score": {
+    "ATL": 87,
+    "BOS": 86
+  }
+}

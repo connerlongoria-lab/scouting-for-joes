@@ -1,0 +1,225 @@
+{
+  "slate_key": "2026-11-25_MIA_at_PHI",
+  "season": "2026-27",
+  "game_date": "2026-11-25",
+  "away": "MIA",
+  "home": "PHI",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-25T09:49:05+00:00",
+  "espn_event_id": "401909317",
+  "tip_utc": "2026-11-25T22:00Z",
+  "national": [
+    "ESPN"
+  ],
+  "data_through": "2026-11-24",
+  "record": "preseason",
+  "minutes_missing": {
+    "MIA": 0.0,
+    "PHI": 0.0
+  },
+  "ruled_out": [
+    {
+      "team": "PHI",
+      "player": "Ariel Hukporti",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "MIA": 16,
+    "PHI": 18
+  },
+  "calls": [
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "FASTER",
+      "line": 98.8,
+      "statement": "The game is played faster than the league average of 98.8 possessions per 48 minutes.",
+      "probability": 0.669,
+      "basis": {
+        "MIA": {
+          "pace": 101.4
+        },
+        "PHI": {
+          "pace": 99.4
+        },
+        "expected": 100.8,
+        "league_average": 98.8,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "MIA": 0.0,
+          "PHI": 0.0
+        }
+      },
+      "confidence": "strong",
+      "result": "miss",
+      "actual": 95.5
+    },
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIA",
+      "line": null,
+      "statement": "MIA wins the first quarter.",
+      "probability": 0.571,
+      "basis": {
+        "MIA": {
+          "averages": 31.6,
+          "expected": 29.8
+        },
+        "PHI": {
+          "averages": 27.2,
+          "expected": 28.2
+        },
+        "PHI_allows": 29.8,
+        "MIA_allows": 29.1,
+        "league_game_spread": 8.9,
+        "minutes_missing": {
+          "MIA": 0.0,
+          "PHI": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "MIA": 32,
+        "PHI": 29
+      }
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIA",
+      "line": null,
+      "statement": "MIA outscores PHI in the paint.",
+      "probability": 0.56,
+      "basis": {
+        "MIA": {
+          "averages": 48.0,
+          "expected": 48.7
+        },
+        "PHI": {
+          "averages": 46.6,
+          "expected": 46.7
+        },
+        "PHI_allows": 51.3,
+        "MIA_allows": 46.6,
+        "league_game_spread": 13.0,
+        "minutes_missing": {
+          "MIA": 0.0,
+          "PHI": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "MIA": 60,
+        "PHI": 44
+      }
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIA",
+      "line": null,
+      "statement": "MIA attempts more threes than PHI.",
+      "probability": 0.542,
+      "basis": {
+        "MIA": {
+          "averages": 40.6,
+          "expected": 38.4
+        },
+        "PHI": {
+          "averages": 34.1,
+          "expected": 37.4
+        },
+        "PHI_allows": 36.9,
+        "MIA_allows": 40.1,
+        "league_game_spread": 9.9,
+        "minutes_missing": {
+          "MIA": 0.0,
+          "PHI": 0.0
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "MIA": 31,
+        "PHI": 35
+      }
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIA",
+      "line": null,
+      "statement": "MIA scores more fast break points than PHI.",
+      "probability": 0.535,
+      "basis": {
+        "MIA": {
+          "averages": 16.4,
+          "expected": 15.5
+        },
+        "PHI": {
+          "averages": 16.7,
+          "expected": 14.6
+        },
+        "PHI_allows": 15.9,
+        "MIA_allows": 12.9,
+        "league_game_spread": 9.4,
+        "minutes_missing": {
+          "MIA": 0.0,
+          "PHI": 0.0
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "MIA": 13,
+        "PHI": 16
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "free_throws",
+      "statement": "MIA attempts more free throws than PHI.",
+      "probability": 0.521,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "assists",
+      "statement": "MIA records more assists than PHI.",
+      "probability": 0.506,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "MIA grabs more offensive rebounds than PHI.",
+      "probability": 0.504,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "turnovers",
+      "statement": "PHI commits fewer turnovers than MIA.",
+      "probability": 0.504,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-26T13:50:48+00:00",
+  "final_score": {
+    "MIA": 104,
+    "PHI": 111
+  }
+}

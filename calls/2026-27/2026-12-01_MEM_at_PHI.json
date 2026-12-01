@@ -1,0 +1,238 @@
+{
+  "slate_key": "2026-12-01_MEM_at_PHI",
+  "season": "2026-27",
+  "game_date": "2026-12-01",
+  "away": "MEM",
+  "home": "PHI",
+  "model": "calls-v2",
+  "frozen_at": "2026-12-01T17:29:59+00:00",
+  "espn_event_id": "401910069",
+  "tip_utc": "2026-12-02T00:00Z",
+  "national": [],
+  "data_through": "2026-11-30",
+  "record": "preseason",
+  "minutes_missing": {
+    "MEM": 0.242,
+    "PHI": 0.185
+  },
+  "ruled_out": [
+    {
+      "team": "MEM",
+      "player": "Cameron Boozer",
+      "share": 0.097
+    },
+    {
+      "team": "MEM",
+      "player": "Jerami Grant",
+      "share": 0.066
+    },
+    {
+      "team": "MEM",
+      "player": "Scotty Pippen Jr.",
+      "share": 0.016
+    },
+    {
+      "team": "MEM",
+      "player": "Zach Edey",
+      "share": 0.062
+    },
+    {
+      "team": "PHI",
+      "player": "Ariel Hukporti",
+      "share": null
+    },
+    {
+      "team": "PHI",
+      "player": "Dean Wade",
+      "share": 0.079
+    },
+    {
+      "team": "PHI",
+      "player": "Jaylen Brown",
+      "share": 0.105
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "MEM": 21,
+    "PHI": 21
+  },
+  "calls": [
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MEM",
+      "line": null,
+      "statement": "MEM attempts more threes than PHI.",
+      "probability": 0.559,
+      "basis": {
+        "MEM": {
+          "averages": 39.1,
+          "expected": 37.8
+        },
+        "PHI": {
+          "averages": 34.2,
+          "expected": 36.4
+        },
+        "PHI_allows": 36.5,
+        "MEM_allows": 36.0,
+        "league_game_spread": 9.8,
+        "minutes_missing": {
+          "MEM": 0.242,
+          "PHI": 0.185
+        }
+      },
+      "confidence": "lean",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MEM",
+      "line": null,
+      "statement": "MEM outscores PHI in the paint.",
+      "probability": 0.556,
+      "basis": {
+        "MEM": {
+          "averages": 49.8,
+          "expected": 49.1
+        },
+        "PHI": {
+          "averages": 46.4,
+          "expected": 47.3
+        },
+        "PHI_allows": 52.3,
+        "MEM_allows": 49.0,
+        "league_game_spread": 12.9,
+        "minutes_missing": {
+          "MEM": 0.242,
+          "PHI": 0.185
+        }
+      },
+      "confidence": "lean",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "PHI",
+      "line": null,
+      "statement": "PHI commits fewer turnovers than MEM.",
+      "probability": 0.553,
+      "basis": {
+        "MEM": {
+          "averages": 15.5,
+          "expected": 14.9
+        },
+        "PHI": {
+          "averages": 12.1,
+          "expected": 14.2
+        },
+        "PHI_allows": 13.9,
+        "MEM_allows": 14.9,
+        "league_game_spread": 4.9,
+        "minutes_missing": {
+          "MEM": 0.242,
+          "PHI": 0.185
+        }
+      },
+      "confidence": "lean",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MEM",
+      "line": null,
+      "statement": "MEM scores more fast break points than PHI.",
+      "probability": 0.538,
+      "basis": {
+        "MEM": {
+          "averages": 14.4,
+          "expected": 14.8
+        },
+        "PHI": {
+          "averages": 16.2,
+          "expected": 13.9
+        },
+        "PHI_allows": 16.3,
+        "MEM_allows": 11.1,
+        "league_game_spread": 9.2,
+        "minutes_missing": {
+          "MEM": 0.242,
+          "PHI": 0.185
+        }
+      },
+      "confidence": "toss-up",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MEM",
+      "line": null,
+      "statement": "MEM wins the first quarter.",
+      "probability": 0.533,
+      "basis": {
+        "MEM": {
+          "averages": 29.0,
+          "expected": 28.8
+        },
+        "PHI": {
+          "averages": 27.4,
+          "expected": 28.0
+        },
+        "PHI_allows": 29.8,
+        "MEM_allows": 28.7,
+        "league_game_spread": 9.1,
+        "minutes_missing": {
+          "MEM": 0.242,
+          "PHI": 0.185
+        }
+      },
+      "confidence": "toss-up",
+      "result": null,
+      "actual": null
+    }
+  ],
+  "not_made": [
+    {
+      "family": "free_throws",
+      "statement": "PHI attempts more free throws than MEM.",
+      "probability": 0.533,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "MEM grabs more offensive rebounds than PHI.",
+      "probability": 0.532,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "assists",
+      "statement": "MEM records more assists than PHI.",
+      "probability": 0.531,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "pace",
+      "statement": "The game is played faster than the league average of 98.4 possessions per 48 minutes.",
+      "probability": 0.52,
+      "confidence": "toss-up"
+    }
+  ]
+}

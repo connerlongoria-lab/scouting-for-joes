@@ -1,0 +1,263 @@
+{
+  "slate_key": "2026-11-20_NOP_at_OKC",
+  "season": "2026-27",
+  "game_date": "2026-11-20",
+  "away": "NOP",
+  "home": "OKC",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-20T08:30:29+00:00",
+  "espn_event_id": "401909310",
+  "tip_utc": "2026-11-21T01:00Z",
+  "national": [],
+  "data_through": "2026-11-19",
+  "record": "preseason",
+  "minutes_missing": {
+    "NOP": 0.24,
+    "OKC": 0.065
+  },
+  "ruled_out": [
+    {
+      "team": "NOP",
+      "player": "Bennedict Mathurin",
+      "share": 0.047
+    },
+    {
+      "team": "NOP",
+      "player": "Bryce McGowens",
+      "share": 0.019
+    },
+    {
+      "team": "NOP",
+      "player": "Dejounte Murray",
+      "share": 0.072
+    },
+    {
+      "team": "NOP",
+      "player": "Trendon Watford",
+      "share": 0.027
+    },
+    {
+      "team": "NOP",
+      "player": "Trey Murphy III",
+      "share": 0.075
+    },
+    {
+      "team": "OKC",
+      "player": "Cason Wallace",
+      "share": 0.014
+    },
+    {
+      "team": "OKC",
+      "player": "Chet Holmgren",
+      "share": 0.025
+    },
+    {
+      "team": "OKC",
+      "player": "Jalen Williams",
+      "share": 0.026
+    },
+    {
+      "team": "OKC",
+      "player": "Thomas Sorber",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "NOP": 16,
+    "OKC": 15
+  },
+  "calls": [
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "OKC",
+      "line": null,
+      "statement": "OKC outscores NOP in the paint.",
+      "probability": 0.599,
+      "basis": {
+        "NOP": {
+          "averages": 54.6,
+          "expected": 45.9
+        },
+        "OKC": {
+          "averages": 50.9,
+          "expected": 49.2
+        },
+        "OKC_allows": 37.1,
+        "NOP_allows": 52.1,
+        "league_game_spread": 13.1,
+        "minutes_missing": {
+          "NOP": 0.24,
+          "OKC": 0.065
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "NOP": 42,
+        "OKC": 60
+      }
+    },
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "FASTER",
+      "line": 99.1,
+      "statement": "The game is played faster than the league average of 99.1 possessions per 48 minutes.",
+      "probability": 0.559,
+      "basis": {
+        "NOP": {
+          "pace": 100.7
+        },
+        "OKC": {
+          "pace": 98.9
+        },
+        "expected": 99.8,
+        "league_average": 99.1,
+        "league_game_spread": 4.6,
+        "minutes_missing": {
+          "NOP": 0.24,
+          "OKC": 0.065
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": 101.0
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "NOP",
+      "line": null,
+      "statement": "NOP attempts more threes than OKC.",
+      "probability": 0.557,
+      "basis": {
+        "NOP": {
+          "averages": 29.4,
+          "expected": 37.7
+        },
+        "OKC": {
+          "averages": 31.6,
+          "expected": 36.3
+        },
+        "OKC_allows": 44.0,
+        "NOP_allows": 38.4,
+        "league_game_spread": 9.6,
+        "minutes_missing": {
+          "NOP": 0.24,
+          "OKC": 0.065
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "NOP": 39,
+        "OKC": 36
+      }
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "NOP",
+      "line": null,
+      "statement": "NOP scores more fast break points than OKC.",
+      "probability": 0.541,
+      "basis": {
+        "NOP": {
+          "averages": 18.2,
+          "expected": 14.9
+        },
+        "OKC": {
+          "averages": 11.7,
+          "expected": 13.9
+        },
+        "OKC_allows": 12.9,
+        "NOP_allows": 15.4,
+        "league_game_spread": 9.5,
+        "minutes_missing": {
+          "NOP": 0.24,
+          "OKC": 0.065
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "NOP": 18,
+        "OKC": 19
+      }
+    },
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "OKC",
+      "line": null,
+      "statement": "OKC wins the first quarter.",
+      "probability": 0.535,
+      "basis": {
+        "NOP": {
+          "averages": 28.2,
+          "expected": 27.9
+        },
+        "OKC": {
+          "averages": 29.3,
+          "expected": 28.8
+        },
+        "OKC_allows": 27.3,
+        "NOP_allows": 29.2,
+        "league_game_spread": 9.2,
+        "minutes_missing": {
+          "NOP": 0.24,
+          "OKC": 0.065
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "NOP": 36,
+        "OKC": 33
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "turnovers",
+      "statement": "OKC commits fewer turnovers than NOP.",
+      "probability": 0.53,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "assists",
+      "statement": "OKC records more assists than NOP.",
+      "probability": 0.528,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "NOP grabs more offensive rebounds than OKC.",
+      "probability": 0.514,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "free_throws",
+      "statement": "OKC attempts more free throws than NOP.",
+      "probability": 0.505,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-21T15:18:06+00:00",
+  "final_score": {
+    "NOP": 120,
+    "OKC": 126
+  }
+}

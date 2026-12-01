@@ -1,0 +1,248 @@
+{
+  "slate_key": "2026-11-28_OKC_at_MIL",
+  "season": "2026-27",
+  "game_date": "2026-11-28",
+  "away": "OKC",
+  "home": "MIL",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-28T08:55:18+00:00",
+  "espn_event_id": "401910049",
+  "tip_utc": "2026-11-29T01:00Z",
+  "national": [],
+  "data_through": "2026-11-27",
+  "record": "preseason",
+  "minutes_missing": {
+    "OKC": 0.141,
+    "MIL": 0.066
+  },
+  "ruled_out": [
+    {
+      "team": "OKC",
+      "player": "Aday Mara",
+      "share": 0.078
+    },
+    {
+      "team": "OKC",
+      "player": "Jalen Williams",
+      "share": 0.021
+    },
+    {
+      "team": "OKC",
+      "player": "Jaylin Williams",
+      "share": 0.034
+    },
+    {
+      "team": "OKC",
+      "player": "Nikola Topic",
+      "share": 0.008
+    },
+    {
+      "team": "OKC",
+      "player": "Thomas Sorber",
+      "share": null
+    },
+    {
+      "team": "MIL",
+      "player": "Kasparas Jakucionis",
+      "share": 0.066
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "OKC": 19,
+    "MIL": 20
+  },
+  "calls": [
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIL",
+      "line": null,
+      "statement": "MIL attempts more threes than OKC.",
+      "probability": 0.632,
+      "basis": {
+        "OKC": {
+          "averages": 32.4,
+          "expected": 37.5
+        },
+        "MIL": {
+          "averages": 42.7,
+          "expected": 40.8
+        },
+        "MIL_allows": 41.5,
+        "OKC_allows": 42.8,
+        "league_game_spread": 9.9,
+        "minutes_missing": {
+          "OKC": 0.141,
+          "MIL": 0.066
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "OKC": 43,
+        "MIL": 44
+      }
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "OKC",
+      "line": null,
+      "statement": "OKC outscores MIL in the paint.",
+      "probability": 0.615,
+      "basis": {
+        "OKC": {
+          "averages": 51.3,
+          "expected": 47.9
+        },
+        "MIL": {
+          "averages": 44.4,
+          "expected": 44.1
+        },
+        "MIL_allows": 46.2,
+        "OKC_allows": 39.7,
+        "league_game_spread": 13.0,
+        "minutes_missing": {
+          "OKC": 0.141,
+          "MIL": 0.066
+        }
+      },
+      "confidence": "lean",
+      "result": "push",
+      "actual": {
+        "OKC": 42,
+        "MIL": 42
+      }
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "OKC",
+      "line": null,
+      "statement": "OKC commits fewer turnovers than MIL.",
+      "probability": 0.614,
+      "basis": {
+        "OKC": {
+          "averages": 12.6,
+          "expected": 14.0
+        },
+        "MIL": {
+          "averages": 16.6,
+          "expected": 15.4
+        },
+        "MIL_allows": 13.6,
+        "OKC_allows": 14.5,
+        "league_game_spread": 5.0,
+        "minutes_missing": {
+          "OKC": 0.141,
+          "MIL": 0.066
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "OKC": 10,
+        "MIL": 12
+      }
+    },
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "FASTER",
+      "line": 98.7,
+      "statement": "The game is played faster than the league average of 98.7 possessions per 48 minutes.",
+      "probability": 0.597,
+      "basis": {
+        "OKC": {
+          "pace": 99.1
+        },
+        "MIL": {
+          "pace": 100.1
+        },
+        "expected": 99.8,
+        "league_average": 98.7,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "OKC": 0.141,
+          "MIL": 0.066
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": 94.5
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "OKC",
+      "line": null,
+      "statement": "OKC attempts more free throws than MIL.",
+      "probability": 0.585,
+      "basis": {
+        "OKC": {
+          "averages": 21.6,
+          "expected": 24.4
+        },
+        "MIL": {
+          "averages": 21.6,
+          "expected": 22.5
+        },
+        "MIL_allows": 27.2,
+        "OKC_allows": 21.2,
+        "league_game_spread": 8.7,
+        "minutes_missing": {
+          "OKC": 0.141,
+          "MIL": 0.066
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "OKC": 9,
+        "MIL": 27
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "first_quarter",
+      "statement": "OKC wins the first quarter.",
+      "probability": 0.518,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "assists",
+      "statement": "OKC records more assists than MIL.",
+      "probability": 0.513,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "fast_break",
+      "statement": "MIL scores more fast break points than OKC.",
+      "probability": 0.512,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "MIL grabs more offensive rebounds than OKC.",
+      "probability": 0.511,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-29T13:20:35+00:00",
+  "final_score": {
+    "OKC": 111,
+    "MIL": 119
+  }
+}

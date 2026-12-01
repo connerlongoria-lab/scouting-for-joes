@@ -1,0 +1,243 @@
+{
+  "slate_key": "2026-11-23_SAS_at_SAC",
+  "season": "2026-27",
+  "game_date": "2026-11-23",
+  "away": "SAS",
+  "home": "SAC",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-23T08:59:07+00:00",
+  "espn_event_id": "401910045",
+  "tip_utc": "2026-11-24T03:00Z",
+  "national": [],
+  "data_through": "2026-11-22",
+  "record": "preseason",
+  "minutes_missing": {
+    "SAS": 0.116,
+    "SAC": 0.0
+  },
+  "ruled_out": [
+    {
+      "team": "SAS",
+      "player": "Dylan Harper",
+      "share": 0.116
+    },
+    {
+      "team": "SAS",
+      "player": "Tobias Harris",
+      "share": null
+    },
+    {
+      "team": "SAC",
+      "player": "Ben Simmons",
+      "share": null
+    },
+    {
+      "team": "SAC",
+      "player": "Maxime Raynaud",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "SAS": 17,
+    "SAC": 16
+  },
+  "calls": [
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "SAS",
+      "line": null,
+      "statement": "SAS attempts more free throws than SAC.",
+      "probability": 0.651,
+      "basis": {
+        "SAS": {
+          "averages": 24.8,
+          "expected": 25.6
+        },
+        "SAC": {
+          "averages": 21.9,
+          "expected": 22.1
+        },
+        "SAC_allows": 27.8,
+        "SAS_allows": 18.9,
+        "league_game_spread": 8.8,
+        "minutes_missing": {
+          "SAS": 0.116,
+          "SAC": 0.0
+        }
+      },
+      "confidence": "strong",
+      "result": "hit",
+      "actual": {
+        "SAS": 25,
+        "SAC": 14
+      }
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "SAS",
+      "line": null,
+      "statement": "SAS outscores SAC in the paint.",
+      "probability": 0.627,
+      "basis": {
+        "SAS": {
+          "averages": 53.2,
+          "expected": 49.9
+        },
+        "SAC": {
+          "averages": 45.0,
+          "expected": 45.7
+        },
+        "SAC_allows": 50.9,
+        "SAS_allows": 44.6,
+        "league_game_spread": 12.9,
+        "minutes_missing": {
+          "SAS": 0.116,
+          "SAC": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "SAS": 46,
+        "SAC": 54
+      }
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "SAS",
+      "line": null,
+      "statement": "SAS scores more fast break points than SAC.",
+      "probability": 0.618,
+      "basis": {
+        "SAS": {
+          "averages": 19.5,
+          "expected": 16.7
+        },
+        "SAC": {
+          "averages": 14.5,
+          "expected": 13.9
+        },
+        "SAC_allows": 17.5,
+        "SAS_allows": 12.7,
+        "league_game_spread": 9.3,
+        "minutes_missing": {
+          "SAS": 0.116,
+          "SAC": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "push",
+      "actual": {
+        "SAS": 7,
+        "SAC": 7
+      }
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "SAS",
+      "line": null,
+      "statement": "SAS commits fewer turnovers than SAC.",
+      "probability": 0.613,
+      "basis": {
+        "SAS": {
+          "averages": 13.1,
+          "expected": 14.4
+        },
+        "SAC": {
+          "averages": 17.5,
+          "expected": 15.8
+        },
+        "SAC_allows": 14.2,
+        "SAS_allows": 14.7,
+        "league_game_spread": 5.0,
+        "minutes_missing": {
+          "SAS": 0.116,
+          "SAC": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "SAS": 8,
+        "SAC": 10
+      }
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "SAS",
+      "line": null,
+      "statement": "SAS records more assists than SAC.",
+      "probability": 0.586,
+      "basis": {
+        "SAS": {
+          "averages": 28.5,
+          "expected": 27.0
+        },
+        "SAC": {
+          "averages": 25.0,
+          "expected": 25.4
+        },
+        "SAC_allows": 26.4,
+        "SAS_allows": 24.5,
+        "league_game_spread": 7.1,
+        "minutes_missing": {
+          "SAS": 0.116,
+          "SAC": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "SAS": 33,
+        "SAC": 32
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "first_quarter",
+      "statement": "SAS wins the first quarter.",
+      "probability": 0.585,
+      "confidence": "lean"
+    },
+    {
+      "family": "threes",
+      "statement": "SAS attempts more threes than SAC.",
+      "probability": 0.566,
+      "confidence": "lean"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "SAS grabs more offensive rebounds than SAC.",
+      "probability": 0.538,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "pace",
+      "statement": "The game is played faster than the league average of 98.9 possessions per 48 minutes.",
+      "probability": 0.513,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-24T10:55:14+00:00",
+  "final_score": {
+    "SAS": 123,
+    "SAC": 107
+  }
+}

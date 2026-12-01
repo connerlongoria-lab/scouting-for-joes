@@ -1,0 +1,238 @@
+{
+  "slate_key": "2026-11-16_PHI_at_BKN",
+  "season": "2026-27",
+  "game_date": "2026-11-16",
+  "away": "PHI",
+  "home": "BKN",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-16T12:41:33+00:00",
+  "espn_event_id": "401909997",
+  "tip_utc": "2026-11-17T00:30Z",
+  "national": [],
+  "data_through": "2026-11-15",
+  "record": "preseason",
+  "minutes_missing": {
+    "PHI": 0.038,
+    "BKN": 0.0
+  },
+  "ruled_out": [
+    {
+      "team": "PHI",
+      "player": "Adem Bona",
+      "share": 0.038
+    },
+    {
+      "team": "PHI",
+      "player": "Ariel Hukporti",
+      "share": null
+    },
+    {
+      "team": "PHI",
+      "player": "Dominick Barlow",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "PHI": 14,
+    "BKN": 12
+  },
+  "calls": [
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "PHI",
+      "line": null,
+      "statement": "PHI commits fewer turnovers than BKN.",
+      "probability": 0.571,
+      "basis": {
+        "PHI": {
+          "averages": 12.8,
+          "expected": 14.9
+        },
+        "BKN": {
+          "averages": 17.7,
+          "expected": 15.9
+        },
+        "BKN_allows": 16.3,
+        "PHI_allows": 14.8,
+        "league_game_spread": 5.2,
+        "minutes_missing": {
+          "PHI": 0.038,
+          "BKN": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "push",
+      "actual": {
+        "PHI": 11,
+        "BKN": 11
+      }
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "PHI",
+      "line": null,
+      "statement": "PHI scores more fast break points than BKN.",
+      "probability": 0.564,
+      "basis": {
+        "PHI": {
+          "averages": 17.2,
+          "expected": 15.3
+        },
+        "BKN": {
+          "averages": 10.8,
+          "expected": 13.8
+        },
+        "BKN_allows": 14.8,
+        "PHI_allows": 15.6,
+        "league_game_spread": 9.4,
+        "minutes_missing": {
+          "PHI": 0.038,
+          "BKN": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "PHI": 15,
+        "BKN": 25
+      }
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "PHI",
+      "line": null,
+      "statement": "PHI records more assists than BKN.",
+      "probability": 0.563,
+      "basis": {
+        "PHI": {
+          "averages": 26.3,
+          "expected": 26.6
+        },
+        "BKN": {
+          "averages": 24.2,
+          "expected": 25.5
+        },
+        "BKN_allows": 27.3,
+        "PHI_allows": 25.4,
+        "league_game_spread": 7.1,
+        "minutes_missing": {
+          "PHI": 0.038,
+          "BKN": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "PHI": 25,
+        "BKN": 26
+      }
+    },
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "BKN",
+      "line": null,
+      "statement": "BKN grabs more offensive rebounds than PHI.",
+      "probability": 0.536,
+      "basis": {
+        "PHI": {
+          "averages": 10.0,
+          "expected": 11.1
+        },
+        "BKN": {
+          "averages": 11.6,
+          "expected": 11.6
+        },
+        "BKN_allows": 10.7,
+        "PHI_allows": 11.0,
+        "league_game_spread": 5.8,
+        "minutes_missing": {
+          "PHI": 0.038,
+          "BKN": 0.0
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "PHI": 14,
+        "BKN": 11
+      }
+    },
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "BKN",
+      "line": null,
+      "statement": "BKN wins the first quarter.",
+      "probability": 0.534,
+      "basis": {
+        "PHI": {
+          "averages": 26.4,
+          "expected": 27.4
+        },
+        "BKN": {
+          "averages": 27.1,
+          "expected": 28.2
+        },
+        "BKN_allows": 27.2,
+        "PHI_allows": 29.3,
+        "league_game_spread": 9.3,
+        "minutes_missing": {
+          "PHI": 0.038,
+          "BKN": 0.0
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "PHI": 33,
+        "BKN": 26
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "free_throws",
+      "statement": "PHI attempts more free throws than BKN.",
+      "probability": 0.534,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "threes",
+      "statement": "BKN attempts more threes than PHI.",
+      "probability": 0.534,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "paint",
+      "statement": "PHI outscores BKN in the paint.",
+      "probability": 0.51,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "pace",
+      "statement": "The game is played slower than the league average of 99.3 possessions per 48 minutes.",
+      "probability": 0.509,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-17T09:11:38+00:00",
+  "final_score": {
+    "PHI": 135,
+    "BKN": 123
+  }
+}

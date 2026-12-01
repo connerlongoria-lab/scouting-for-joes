@@ -1,0 +1,233 @@
+{
+  "slate_key": "2026-11-15_LAL_at_PHX",
+  "season": "2026-27",
+  "game_date": "2026-11-15",
+  "away": "LAL",
+  "home": "PHX",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-15T11:55:20+00:00",
+  "espn_event_id": "401909986",
+  "tip_utc": "2026-11-15T21:00Z",
+  "national": [],
+  "data_through": "2026-11-14",
+  "record": "preseason",
+  "minutes_missing": {
+    "LAL": 0.136,
+    "PHX": 0.0
+  },
+  "ruled_out": [
+    {
+      "team": "LAL",
+      "player": "Austin Reaves",
+      "share": 0.136
+    },
+    {
+      "team": "PHX",
+      "player": "Mark Williams",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "LAL": 13,
+    "PHX": 11
+  },
+  "calls": [
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "LAL",
+      "line": null,
+      "statement": "LAL attempts more free throws than PHX.",
+      "probability": 0.604,
+      "basis": {
+        "LAL": {
+          "averages": 29.8,
+          "expected": 26.8
+        },
+        "PHX": {
+          "averages": 20.0,
+          "expected": 24.5
+        },
+        "PHX_allows": 27.4,
+        "LAL_allows": 28.1,
+        "league_game_spread": 8.8,
+        "minutes_missing": {
+          "LAL": 0.136,
+          "PHX": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "LAL": 36,
+        "PHX": 30
+      }
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "LAL",
+      "line": null,
+      "statement": "LAL outscores PHX in the paint.",
+      "probability": 0.555,
+      "basis": {
+        "LAL": {
+          "averages": 49.1,
+          "expected": 47.3
+        },
+        "PHX": {
+          "averages": 45.1,
+          "expected": 45.5
+        },
+        "PHX_allows": 46.4,
+        "LAL_allows": 43.1,
+        "league_game_spread": 13.1,
+        "minutes_missing": {
+          "LAL": 0.136,
+          "PHX": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "LAL": 44,
+        "PHX": 50
+      }
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "PHX",
+      "line": null,
+      "statement": "PHX records more assists than LAL.",
+      "probability": 0.551,
+      "basis": {
+        "LAL": {
+          "averages": 24.7,
+          "expected": 25.9
+        },
+        "PHX": {
+          "averages": 27.2,
+          "expected": 26.8
+        },
+        "PHX_allows": 26.2,
+        "LAL_allows": 27.4,
+        "league_game_spread": 7.2,
+        "minutes_missing": {
+          "LAL": 0.136,
+          "PHX": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "LAL": 25,
+        "PHX": 29
+      }
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "LAL",
+      "line": null,
+      "statement": "LAL scores more fast break points than PHX.",
+      "probability": 0.54,
+      "basis": {
+        "LAL": {
+          "averages": 16.5,
+          "expected": 15.0
+        },
+        "PHX": {
+          "averages": 12.5,
+          "expected": 14.1
+        },
+        "PHX_allows": 14.7,
+        "LAL_allows": 15.2,
+        "league_game_spread": 9.3,
+        "minutes_missing": {
+          "LAL": 0.136,
+          "PHX": 0.0
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "LAL": 19,
+        "PHX": 11
+      }
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "PHX",
+      "line": null,
+      "statement": "PHX commits fewer turnovers than LAL.",
+      "probability": 0.539,
+      "basis": {
+        "LAL": {
+          "averages": 16.9,
+          "expected": 16.3
+        },
+        "PHX": {
+          "averages": 13.9,
+          "expected": 15.8
+        },
+        "PHX_allows": 17.4,
+        "LAL_allows": 18.5,
+        "league_game_spread": 5.2,
+        "minutes_missing": {
+          "LAL": 0.136,
+          "PHX": 0.0
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "LAL": 15,
+        "PHX": 17
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "first_quarter",
+      "statement": "LAL wins the first quarter.",
+      "probability": 0.535,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "LAL grabs more offensive rebounds than PHX.",
+      "probability": 0.528,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "threes",
+      "statement": "PHX attempts more threes than LAL.",
+      "probability": 0.523,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "pace",
+      "statement": "The game is played slower than the league average of 99.3 possessions per 48 minutes.",
+      "probability": 0.514,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-16T07:57:40+00:00",
+  "final_score": {
+    "LAL": 131,
+    "PHX": 123
+  }
+}

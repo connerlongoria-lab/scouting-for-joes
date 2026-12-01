@@ -1,0 +1,258 @@
+{
+  "slate_key": "2026-11-18_MEM_at_CLE",
+  "season": "2026-27",
+  "game_date": "2026-11-18",
+  "away": "MEM",
+  "home": "CLE",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-18T08:31:52+00:00",
+  "espn_event_id": "401910007",
+  "tip_utc": "2026-11-19T00:00Z",
+  "national": [],
+  "data_through": "2026-11-17",
+  "record": "preseason",
+  "minutes_missing": {
+    "MEM": 0.229,
+    "CLE": 0.163
+  },
+  "ruled_out": [
+    {
+      "team": "MEM",
+      "player": "GG Jackson",
+      "share": 0.053
+    },
+    {
+      "team": "MEM",
+      "player": "Isaiah Stewart",
+      "share": 0.054
+    },
+    {
+      "team": "MEM",
+      "player": "Richie Saunders",
+      "share": null
+    },
+    {
+      "team": "MEM",
+      "player": "Scotty Pippen Jr.",
+      "share": 0.024
+    },
+    {
+      "team": "MEM",
+      "player": "Ty Jerome",
+      "share": 0.099
+    },
+    {
+      "team": "CLE",
+      "player": "Evan Mobley",
+      "share": 0.106
+    },
+    {
+      "team": "CLE",
+      "player": "Nae'Qwan Tomlin",
+      "share": null
+    },
+    {
+      "team": "CLE",
+      "player": "Sam Merrill",
+      "share": 0.057
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "MEM": 14,
+    "CLE": 15
+  },
+  "calls": [
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MEM",
+      "line": null,
+      "statement": "MEM scores more fast break points than CLE.",
+      "probability": 0.55,
+      "basis": {
+        "MEM": {
+          "averages": 15.4,
+          "expected": 15.0
+        },
+        "CLE": {
+          "averages": 14.1,
+          "expected": 13.8
+        },
+        "CLE_allows": 15.6,
+        "MEM_allows": 11.7,
+        "league_game_spread": 9.5,
+        "minutes_missing": {
+          "MEM": 0.229,
+          "CLE": 0.163
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "MEM": 19,
+        "CLE": 11
+      }
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MEM",
+      "line": null,
+      "statement": "MEM records more assists than CLE.",
+      "probability": 0.548,
+      "basis": {
+        "MEM": {
+          "averages": 28.9,
+          "expected": 27.2
+        },
+        "CLE": {
+          "averages": 27.5,
+          "expected": 26.3
+        },
+        "CLE_allows": 27.5,
+        "MEM_allows": 25.0,
+        "league_game_spread": 7.1,
+        "minutes_missing": {
+          "MEM": 0.229,
+          "CLE": 0.163
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "MEM": 30,
+        "CLE": 28
+      }
+    },
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "FASTER",
+      "line": 99.3,
+      "statement": "The game is played faster than the league average of 99.3 possessions per 48 minutes.",
+      "probability": 0.546,
+      "basis": {
+        "MEM": {
+          "pace": 99.8
+        },
+        "CLE": {
+          "pace": 99.9
+        },
+        "expected": 99.8,
+        "league_average": 99.3,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "MEM": 0.229,
+          "CLE": 0.163
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": 95.5
+    },
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MEM",
+      "line": null,
+      "statement": "MEM grabs more offensive rebounds than CLE.",
+      "probability": 0.54,
+      "basis": {
+        "MEM": {
+          "averages": 12.7,
+          "expected": 12.3
+        },
+        "CLE": {
+          "averages": 11.0,
+          "expected": 11.7
+        },
+        "CLE_allows": 12.6,
+        "MEM_allows": 11.9,
+        "league_game_spread": 5.8,
+        "minutes_missing": {
+          "MEM": 0.229,
+          "CLE": 0.163
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "MEM": 5,
+        "CLE": 20
+      }
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "CLE",
+      "line": null,
+      "statement": "CLE commits fewer turnovers than MEM.",
+      "probability": 0.515,
+      "basis": {
+        "MEM": {
+          "averages": 16.1,
+          "expected": 14.9
+        },
+        "CLE": {
+          "averages": 14.0,
+          "expected": 14.7
+        },
+        "CLE_allows": 13.0,
+        "MEM_allows": 14.1,
+        "league_game_spread": 5.1,
+        "minutes_missing": {
+          "MEM": 0.229,
+          "CLE": 0.163
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "MEM": 13,
+        "CLE": 11
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "first_quarter",
+      "statement": "CLE wins the first quarter.",
+      "probability": 0.514,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "free_throws",
+      "statement": "CLE attempts more free throws than MEM.",
+      "probability": 0.512,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "threes",
+      "statement": "MEM attempts more threes than CLE.",
+      "probability": 0.511,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "paint",
+      "statement": "MEM outscores CLE in the paint.",
+      "probability": 0.501,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-19T12:57:53+00:00",
+  "final_score": {
+    "MEM": 124,
+    "CLE": 121
+  }
+}

@@ -1,0 +1,245 @@
+{
+  "slate_key": "2026-11-24_BOS_at_WAS",
+  "season": "2026-27",
+  "game_date": "2026-11-24",
+  "away": "BOS",
+  "home": "WAS",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-24T10:55:18+00:00",
+  "espn_event_id": "401909315",
+  "tip_utc": "2026-11-25T01:00Z",
+  "national": [
+    "NBC"
+  ],
+  "data_through": "2026-11-23",
+  "record": "preseason",
+  "minutes_missing": {
+    "BOS": 0.06,
+    "WAS": 0.017
+  },
+  "ruled_out": [
+    {
+      "team": "BOS",
+      "player": "Mitchell Robinson",
+      "share": 0.06
+    },
+    {
+      "team": "WAS",
+      "player": "Jamir Watkins",
+      "share": null
+    },
+    {
+      "team": "WAS",
+      "player": "Justin Champagnie",
+      "share": 0.017
+    },
+    {
+      "team": "WAS",
+      "player": "Reece Beekman",
+      "share": 0.0
+    },
+    {
+      "team": "WAS",
+      "player": "Tristan Vukcevic",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "BOS": 17,
+    "WAS": 18
+  },
+  "calls": [
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 98.8,
+      "statement": "The game is played slower than the league average of 98.8 possessions per 48 minutes.",
+      "probability": 0.676,
+      "basis": {
+        "BOS": {
+          "pace": 95.6
+        },
+        "WAS": {
+          "pace": 98.5
+        },
+        "expected": 96.7,
+        "league_average": 98.8,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "BOS": 0.06,
+          "WAS": 0.017
+        }
+      },
+      "confidence": "strong",
+      "result": "miss",
+      "actual": 99.5
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "BOS",
+      "line": null,
+      "statement": "BOS attempts more threes than WAS.",
+      "probability": 0.611,
+      "basis": {
+        "BOS": {
+          "averages": 44.9,
+          "expected": 39.9
+        },
+        "WAS": {
+          "averages": 32.6,
+          "expected": 37.1
+        },
+        "WAS_allows": 37.7,
+        "BOS_allows": 40.9,
+        "league_game_spread": 9.9,
+        "minutes_missing": {
+          "BOS": 0.06,
+          "WAS": 0.017
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "BOS": 51,
+        "WAS": 36
+      }
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "BOS",
+      "line": null,
+      "statement": "BOS records more assists than WAS.",
+      "probability": 0.609,
+      "basis": {
+        "BOS": {
+          "averages": 26.5,
+          "expected": 27.2
+        },
+        "WAS": {
+          "averages": 24.2,
+          "expected": 25.2
+        },
+        "WAS_allows": 28.8,
+        "BOS_allows": 24.8,
+        "league_game_spread": 7.1,
+        "minutes_missing": {
+          "BOS": 0.06,
+          "WAS": 0.017
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "BOS": 30,
+        "WAS": 25
+      }
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "BOS",
+      "line": null,
+      "statement": "BOS commits fewer turnovers than WAS.",
+      "probability": 0.595,
+      "basis": {
+        "BOS": {
+          "averages": 14.4,
+          "expected": 14.4
+        },
+        "WAS": {
+          "averages": 14.7,
+          "expected": 15.6
+        },
+        "WAS_allows": 13.4,
+        "BOS_allows": 17.1,
+        "league_game_spread": 5.0,
+        "minutes_missing": {
+          "BOS": 0.06,
+          "WAS": 0.017
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "BOS": 10,
+        "WAS": 14
+      }
+    },
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "BOS",
+      "line": null,
+      "statement": "BOS grabs more offensive rebounds than WAS.",
+      "probability": 0.587,
+      "basis": {
+        "BOS": {
+          "averages": 14.0,
+          "expected": 13.1
+        },
+        "WAS": {
+          "averages": 10.6,
+          "expected": 11.8
+        },
+        "WAS_allows": 13.6,
+        "BOS_allows": 12.9,
+        "league_game_spread": 5.8,
+        "minutes_missing": {
+          "BOS": 0.06,
+          "WAS": 0.017
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "BOS": 13,
+        "WAS": 14
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "free_throws",
+      "statement": "WAS attempts more free throws than BOS.",
+      "probability": 0.584,
+      "confidence": "lean"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "BOS wins the first quarter.",
+      "probability": 0.571,
+      "confidence": "lean"
+    },
+    {
+      "family": "paint",
+      "statement": "BOS outscores WAS in the paint.",
+      "probability": 0.562,
+      "confidence": "lean"
+    },
+    {
+      "family": "fast_break",
+      "statement": "WAS scores more fast break points than BOS.",
+      "probability": 0.502,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-25T09:49:02+00:00",
+  "final_score": {
+    "BOS": 131,
+    "WAS": 116
+  }
+}

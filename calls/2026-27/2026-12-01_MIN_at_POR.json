@@ -1,0 +1,238 @@
+{
+  "slate_key": "2026-12-01_MIN_at_POR",
+  "season": "2026-27",
+  "game_date": "2026-12-01",
+  "away": "MIN",
+  "home": "POR",
+  "model": "calls-v2",
+  "frozen_at": "2026-12-01T17:30:08+00:00",
+  "espn_event_id": "401910074",
+  "tip_utc": "2026-12-02T04:00Z",
+  "national": [
+    "NBC"
+  ],
+  "data_through": "2026-11-30",
+  "record": "preseason",
+  "minutes_missing": {
+    "MIN": 0.165,
+    "POR": 0.148
+  },
+  "ruled_out": [
+    {
+      "team": "MIN",
+      "player": "Anthony Edwards",
+      "share": 0.027
+    },
+    {
+      "team": "MIN",
+      "player": "Donte DiVincenzo",
+      "share": null
+    },
+    {
+      "team": "MIN",
+      "player": "Jaylen Clark",
+      "share": 0.032
+    },
+    {
+      "team": "MIN",
+      "player": "LaMelo Ball",
+      "share": 0.107
+    },
+    {
+      "team": "POR",
+      "player": "Chris Youngblood",
+      "share": 0.017
+    },
+    {
+      "team": "POR",
+      "player": "Damian Lillard",
+      "share": 0.112
+    },
+    {
+      "team": "POR",
+      "player": "Yang Hansen",
+      "share": 0.019
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "MIN": 21,
+    "POR": 20
+  },
+  "calls": [
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "FASTER",
+      "line": 98.4,
+      "statement": "The game is played faster than the league average of 98.4 possessions per 48 minutes.",
+      "probability": 0.63,
+      "basis": {
+        "MIN": {
+          "pace": 99.9
+        },
+        "POR": {
+          "pace": 99.5
+        },
+        "expected": 99.9,
+        "league_average": 98.4,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "MIN": 0.165,
+          "POR": 0.148
+        }
+      },
+      "confidence": "lean",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "POR",
+      "line": null,
+      "statement": "POR attempts more threes than MIN.",
+      "probability": 0.571,
+      "basis": {
+        "MIN": {
+          "averages": 36.7,
+          "expected": 37.1
+        },
+        "POR": {
+          "averages": 43.8,
+          "expected": 38.8
+        },
+        "POR_allows": 36.2,
+        "MIN_allows": 35.3,
+        "league_game_spread": 9.8,
+        "minutes_missing": {
+          "MIN": 0.165,
+          "POR": 0.148
+        }
+      },
+      "confidence": "lean",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIN",
+      "line": null,
+      "statement": "MIN scores more fast break points than POR.",
+      "probability": 0.545,
+      "basis": {
+        "MIN": {
+          "averages": 16.9,
+          "expected": 14.5
+        },
+        "POR": {
+          "averages": 12.3,
+          "expected": 13.5
+        },
+        "POR_allows": 12.8,
+        "MIN_allows": 13.8,
+        "league_game_spread": 9.2,
+        "minutes_missing": {
+          "MIN": 0.165,
+          "POR": 0.148
+        }
+      },
+      "confidence": "toss-up",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "MIN",
+      "line": null,
+      "statement": "MIN commits fewer turnovers than POR.",
+      "probability": 0.538,
+      "basis": {
+        "MIN": {
+          "averages": 16.2,
+          "expected": 15.2
+        },
+        "POR": {
+          "averages": 15.8,
+          "expected": 15.7
+        },
+        "POR_allows": 14.3,
+        "MIN_allows": 16.4,
+        "league_game_spread": 4.9,
+        "minutes_missing": {
+          "MIN": 0.165,
+          "POR": 0.148
+        }
+      },
+      "confidence": "toss-up",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIN",
+      "line": null,
+      "statement": "MIN attempts more free throws than POR.",
+      "probability": 0.528,
+      "basis": {
+        "MIN": {
+          "averages": 24.7,
+          "expected": 25.1
+        },
+        "POR": {
+          "averages": 28.3,
+          "expected": 24.5
+        },
+        "POR_allows": 27.2,
+        "MIN_allows": 21.4,
+        "league_game_spread": 8.7,
+        "minutes_missing": {
+          "MIN": 0.165,
+          "POR": 0.148
+        }
+      },
+      "confidence": "toss-up",
+      "result": null,
+      "actual": null
+    }
+  ],
+  "not_made": [
+    {
+      "family": "paint",
+      "statement": "MIN outscores POR in the paint.",
+      "probability": 0.516,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "POR grabs more offensive rebounds than MIN.",
+      "probability": 0.515,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "MIN wins the first quarter.",
+      "probability": 0.512,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "assists",
+      "statement": "POR records more assists than MIN.",
+      "probability": 0.501,
+      "confidence": "toss-up"
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "slate_key": "2026-11-10_ORL_at_SAC",
+  "season": "2026-27",
+  "game_date": "2026-11-10",
+  "away": "ORL",
+  "home": "SAC",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-10T21:45:45+00:00",
+  "espn_event_id": "401909964",
+  "tip_utc": "2026-11-11T03:00Z",
+  "national": [],
+  "data_through": "2026-11-09",
+  "record": "preseason",
+  "minutes_missing": {
+    "ORL": 0.077,
+    "SAC": 0.0
+  },
+  "ruled_out": [
+    {
+      "team": "ORL",
+      "player": "Jalen Suggs",
+      "share": 0.046
+    },
+    {
+      "team": "ORL",
+      "player": "Jonathan Isaac",
+      "share": null
+    },
+    {
+      "team": "ORL",
+      "player": "Noah Penda",
+      "share": null
+    },
+    {
+      "team": "ORL",
+      "player": "Paolo Banchero",
+      "share": 0.031
+    },
+    {
+      "team": "SAC",
+      "player": "Ben Simmons",
+      "share": null
+    },
+    {
+      "team": "SAC",
+      "player": "Maxime Raynaud",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "ORL": 9,
+    "SAC": 10
+  },
+  "calls": [
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "ORL",
+      "line": null,
+      "statement": "ORL attempts more free throws than SAC.",
+      "probability": 0.569,
+      "basis": {
+        "ORL": {
+          "averages": 23.4,
+          "expected": 25.9
+        },
+        "SAC": {
+          "averages": 22.7,
+          "expected": 24.5
+        },
+        "SAC_allows": 29.9,
+        "ORL_allows": 24.9,
+        "league_game_spread": 8.6,
+        "minutes_missing": {
+          "ORL": 0.077,
+          "SAC": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "ORL": 18,
+        "SAC": 22
+      }
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "ORL",
+      "line": null,
+      "statement": "ORL attempts more threes than SAC.",
+      "probability": 0.568,
+      "basis": {
+        "ORL": {
+          "averages": 40.0,
+          "expected": 38.1
+        },
+        "SAC": {
+          "averages": 35.8,
+          "expected": 36.5
+        },
+        "SAC_allows": 37.2,
+        "ORL_allows": 34.1,
+        "league_game_spread": 9.6,
+        "minutes_missing": {
+          "ORL": 0.077,
+          "SAC": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "ORL": 37,
+        "SAC": 34
+      }
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "ORL",
+      "line": null,
+      "statement": "ORL scores more fast break points than SAC.",
+      "probability": 0.512,
+      "basis": {
+        "ORL": {
+          "averages": 10.2,
+          "expected": 14.9
+        },
+        "SAC": {
+          "averages": 14.7,
+          "expected": 14.7
+        },
+        "SAC_allows": 20.1,
+        "ORL_allows": 15.1,
+        "league_game_spread": 9.3,
+        "minutes_missing": {
+          "ORL": 0.077,
+          "SAC": 0.0
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "ORL": 17,
+        "SAC": 11
+      }
+    },
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 99.7,
+      "statement": "The game is played slower than the league average of 99.7 possessions per 48 minutes.",
+      "probability": 0.51,
+      "basis": {
+        "ORL": {
+          "pace": 97.9
+        },
+        "SAC": {
+          "pace": 101.1
+        },
+        "expected": 99.6,
+        "league_average": 99.7,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "ORL": 0.077,
+          "SAC": 0.0
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": 94.5
+    },
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "ORL",
+      "line": null,
+      "statement": "ORL grabs more offensive rebounds than SAC.",
+      "probability": 0.508,
+      "basis": {
+        "ORL": {
+          "averages": 11.6,
+          "expected": 11.5
+        },
+        "SAC": {
+          "averages": 10.6,
+          "expected": 11.4
+        },
+        "SAC_allows": 10.4,
+        "ORL_allows": 10.8,
+        "league_game_spread": 6.1,
+        "minutes_missing": {
+          "ORL": 0.077,
+          "SAC": 0.0
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "ORL": 12,
+        "SAC": 4
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "assists",
+      "statement": "SAC records more assists than ORL.",
+      "probability": 0.507,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "paint",
+      "statement": "ORL outscores SAC in the paint.",
+      "probability": 0.507,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "turnovers",
+      "statement": "ORL commits fewer turnovers than SAC.",
+      "probability": 0.501,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "SAC wins the first quarter.",
+      "probability": 0.5,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-11T17:08:12+00:00",
+  "final_score": {
+    "ORL": 107,
+    "SAC": 100
+  }
+}

@@ -1,0 +1,253 @@
+{
+  "slate_key": "2026-11-11_WAS_at_IND",
+  "season": "2026-27",
+  "game_date": "2026-11-11",
+  "away": "WAS",
+  "home": "IND",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-11T18:44:13+00:00",
+  "espn_event_id": "401909966",
+  "tip_utc": "2026-11-12T00:00Z",
+  "national": [],
+  "data_through": "2026-11-10",
+  "record": "preseason",
+  "minutes_missing": {
+    "WAS": 0.028,
+    "IND": 0.055
+  },
+  "ruled_out": [
+    {
+      "team": "WAS",
+      "player": "Jamir Watkins",
+      "share": null
+    },
+    {
+      "team": "WAS",
+      "player": "Justin Champagnie",
+      "share": 0.028
+    },
+    {
+      "team": "WAS",
+      "player": "Reece Beekman",
+      "share": 0.0
+    },
+    {
+      "team": "WAS",
+      "player": "Tristan Vukcevic",
+      "share": null
+    },
+    {
+      "team": "IND",
+      "player": "Ben Sheppard",
+      "share": 0.005
+    },
+    {
+      "team": "IND",
+      "player": "Johnny Furphy",
+      "share": null
+    },
+    {
+      "team": "IND",
+      "player": "Tyrese Haliburton",
+      "share": 0.05
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "WAS": 11,
+    "IND": 11
+  },
+  "calls": [
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "IND",
+      "line": null,
+      "statement": "IND scores more fast break points than WAS.",
+      "probability": 0.604,
+      "basis": {
+        "WAS": {
+          "averages": 11.2,
+          "expected": 12.8
+        },
+        "IND": {
+          "averages": 16.1,
+          "expected": 15.2
+        },
+        "IND_allows": 11.2,
+        "WAS_allows": 16.0,
+        "league_game_spread": 9.2,
+        "minutes_missing": {
+          "WAS": 0.028,
+          "IND": 0.055
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "WAS": 11,
+        "IND": 15
+      }
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "WAS",
+      "line": null,
+      "statement": "WAS attempts more free throws than IND.",
+      "probability": 0.569,
+      "basis": {
+        "WAS": {
+          "averages": 25.2,
+          "expected": 25.0
+        },
+        "IND": {
+          "averages": 24.0,
+          "expected": 23.4
+        },
+        "IND_allows": 24.7,
+        "WAS_allows": 19.8,
+        "league_game_spread": 8.9,
+        "minutes_missing": {
+          "WAS": 0.028,
+          "IND": 0.055
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "WAS": 22,
+        "IND": 24
+      }
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "IND",
+      "line": null,
+      "statement": "IND attempts more threes than WAS.",
+      "probability": 0.569,
+      "basis": {
+        "WAS": {
+          "averages": 31.9,
+          "expected": 36.5
+        },
+        "IND": {
+          "averages": 37.7,
+          "expected": 38.2
+        },
+        "IND_allows": 38.7,
+        "WAS_allows": 39.5,
+        "league_game_spread": 9.7,
+        "minutes_missing": {
+          "WAS": 0.028,
+          "IND": 0.055
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "WAS": 35,
+        "IND": 30
+      }
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "IND",
+      "line": null,
+      "statement": "IND records more assists than WAS.",
+      "probability": 0.56,
+      "basis": {
+        "WAS": {
+          "averages": 23.8,
+          "expected": 25.8
+        },
+        "IND": {
+          "averages": 27.7,
+          "expected": 26.9
+        },
+        "IND_allows": 27.1,
+        "WAS_allows": 27.5,
+        "league_game_spread": 7.1,
+        "minutes_missing": {
+          "WAS": 0.028,
+          "IND": 0.055
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "WAS": 12,
+        "IND": 29
+      }
+    },
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "FASTER",
+      "line": 99.5,
+      "statement": "The game is played faster than the league average of 99.5 possessions per 48 minutes.",
+      "probability": 0.559,
+      "basis": {
+        "WAS": {
+          "pace": 99.5
+        },
+        "IND": {
+          "pace": 100.8
+        },
+        "expected": 100.2,
+        "league_average": 99.5,
+        "league_game_spread": 4.6,
+        "minutes_missing": {
+          "WAS": 0.028,
+          "IND": 0.055
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": 96.0
+    }
+  ],
+  "not_made": [
+    {
+      "family": "paint",
+      "statement": "IND outscores WAS in the paint.",
+      "probability": 0.531,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "IND grabs more offensive rebounds than WAS.",
+      "probability": 0.515,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "turnovers",
+      "statement": "IND commits fewer turnovers than WAS.",
+      "probability": 0.514,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "IND wins the first quarter.",
+      "probability": 0.503,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-12T17:37:34+00:00",
+  "final_score": {
+    "WAS": 101,
+    "IND": 114
+  }
+}

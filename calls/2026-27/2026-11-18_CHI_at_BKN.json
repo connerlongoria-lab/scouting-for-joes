@@ -1,0 +1,228 @@
+{
+  "slate_key": "2026-11-18_CHI_at_BKN",
+  "season": "2026-27",
+  "game_date": "2026-11-18",
+  "away": "CHI",
+  "home": "BKN",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-18T08:31:58+00:00",
+  "espn_event_id": "401910011",
+  "tip_utc": "2026-11-19T00:30Z",
+  "national": [],
+  "data_through": "2026-11-17",
+  "record": "preseason",
+  "minutes_missing": {
+    "CHI": 0.111,
+    "BKN": 0.0
+  },
+  "ruled_out": [
+    {
+      "team": "CHI",
+      "player": "Caleb Wilson",
+      "share": 0.098
+    },
+    {
+      "team": "CHI",
+      "player": "Tobe Awaka",
+      "share": 0.013
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "CHI": 13,
+    "BKN": 13
+  },
+  "calls": [
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "FASTER",
+      "line": 99.3,
+      "statement": "The game is played faster than the league average of 99.3 possessions per 48 minutes.",
+      "probability": 0.651,
+      "basis": {
+        "CHI": {
+          "pace": 103.6
+        },
+        "BKN": {
+          "pace": 98.5
+        },
+        "expected": 101.0,
+        "league_average": 99.3,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "CHI": 0.111,
+          "BKN": 0.0
+        }
+      },
+      "confidence": "strong",
+      "result": "miss",
+      "actual": 98.5
+    },
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "BKN",
+      "line": null,
+      "statement": "BKN wins the first quarter.",
+      "probability": 0.541,
+      "basis": {
+        "CHI": {
+          "averages": 27.5,
+          "expected": 27.8
+        },
+        "BKN": {
+          "averages": 27.0,
+          "expected": 28.8
+        },
+        "BKN_allows": 27.6,
+        "CHI_allows": 32.0,
+        "league_game_spread": 9.3,
+        "minutes_missing": {
+          "CHI": 0.111,
+          "BKN": 0.0
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "CHI": 37,
+        "BKN": 21
+      }
+    },
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "BKN",
+      "line": null,
+      "statement": "BKN grabs more offensive rebounds than CHI.",
+      "probability": 0.54,
+      "basis": {
+        "CHI": {
+          "averages": 12.5,
+          "expected": 11.8
+        },
+        "BKN": {
+          "averages": 11.5,
+          "expected": 12.4
+        },
+        "BKN_allows": 10.9,
+        "CHI_allows": 14.1,
+        "league_game_spread": 5.8,
+        "minutes_missing": {
+          "CHI": 0.111,
+          "BKN": 0.0
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "CHI": 18,
+        "BKN": 9
+      }
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "CHI",
+      "line": null,
+      "statement": "CHI attempts more threes than BKN.",
+      "probability": 0.531,
+      "basis": {
+        "CHI": {
+          "averages": 40.9,
+          "expected": 39.1
+        },
+        "BKN": {
+          "averages": 39.9,
+          "expected": 38.4
+        },
+        "BKN_allows": 39.3,
+        "CHI_allows": 37.2,
+        "league_game_spread": 9.7,
+        "minutes_missing": {
+          "CHI": 0.111,
+          "BKN": 0.0
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "CHI": 46,
+        "BKN": 41
+      }
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "CHI",
+      "line": null,
+      "statement": "CHI attempts more free throws than BKN.",
+      "probability": 0.524,
+      "basis": {
+        "CHI": {
+          "averages": 28.9,
+          "expected": 27.3
+        },
+        "BKN": {
+          "averages": 28.7,
+          "expected": 26.8
+        },
+        "BKN_allows": 29.8,
+        "CHI_allows": 28.1,
+        "league_game_spread": 8.9,
+        "minutes_missing": {
+          "CHI": 0.111,
+          "BKN": 0.0
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "CHI": 12,
+        "BKN": 19
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "turnovers",
+      "statement": "BKN commits fewer turnovers than CHI.",
+      "probability": 0.521,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "assists",
+      "statement": "CHI records more assists than BKN.",
+      "probability": 0.511,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "fast_break",
+      "statement": "BKN scores more fast break points than CHI.",
+      "probability": 0.507,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "paint",
+      "statement": "BKN outscores CHI in the paint.",
+      "probability": 0.506,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-19T12:57:53+00:00",
+  "final_score": {
+    "CHI": 137,
+    "BKN": 107
+  }
+}

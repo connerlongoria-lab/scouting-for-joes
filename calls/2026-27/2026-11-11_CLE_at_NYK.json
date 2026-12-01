@@ -1,0 +1,235 @@
+{
+  "slate_key": "2026-11-11_CLE_at_NYK",
+  "season": "2026-27",
+  "game_date": "2026-11-11",
+  "away": "CLE",
+  "home": "NYK",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-11T18:44:14+00:00",
+  "espn_event_id": "401909967",
+  "tip_utc": "2026-11-12T00:00Z",
+  "national": [
+    "ESPN"
+  ],
+  "data_through": "2026-11-10",
+  "record": "preseason",
+  "minutes_missing": {
+    "CLE": 0.117,
+    "NYK": 0.092
+  },
+  "ruled_out": [
+    {
+      "team": "CLE",
+      "player": "Jaylon Tyson",
+      "share": 0.039
+    },
+    {
+      "team": "CLE",
+      "player": "Sam Merrill",
+      "share": 0.078
+    },
+    {
+      "team": "NYK",
+      "player": "Josh Hart",
+      "share": 0.092
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "CLE": 11,
+    "NYK": 10
+  },
+  "calls": [
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 99.5,
+      "statement": "The game is played slower than the league average of 99.5 possessions per 48 minutes.",
+      "probability": 0.645,
+      "basis": {
+        "CLE": {
+          "pace": 100.1
+        },
+        "NYK": {
+          "pace": 95.1
+        },
+        "expected": 97.8,
+        "league_average": 99.5,
+        "league_game_spread": 4.6,
+        "minutes_missing": {
+          "CLE": 0.117,
+          "NYK": 0.092
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": 91.5
+    },
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "NYK",
+      "line": null,
+      "statement": "NYK grabs more offensive rebounds than CLE.",
+      "probability": 0.611,
+      "basis": {
+        "CLE": {
+          "averages": 10.8,
+          "expected": 11.2
+        },
+        "NYK": {
+          "averages": 14.9,
+          "expected": 12.9
+        },
+        "NYK_allows": 9.8,
+        "CLE_allows": 13.2,
+        "league_game_spread": 6.1,
+        "minutes_missing": {
+          "CLE": 0.117,
+          "NYK": 0.092
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "CLE": 11,
+        "NYK": 7
+      }
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "NYK",
+      "line": null,
+      "statement": "NYK scores more fast break points than CLE.",
+      "probability": 0.524,
+      "basis": {
+        "CLE": {
+          "averages": 13.1,
+          "expected": 13.5
+        },
+        "NYK": {
+          "averages": 11.7,
+          "expected": 14.0
+        },
+        "NYK_allows": 11.7,
+        "CLE_allows": 15.5,
+        "league_game_spread": 9.2,
+        "minutes_missing": {
+          "CLE": 0.117,
+          "NYK": 0.092
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "CLE": 14,
+        "NYK": 10
+      }
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "NYK",
+      "line": null,
+      "statement": "NYK outscores CLE in the paint.",
+      "probability": 0.518,
+      "basis": {
+        "CLE": {
+          "averages": 45.6,
+          "expected": 44.5
+        },
+        "NYK": {
+          "averages": 39.2,
+          "expected": 45.0
+        },
+        "NYK_allows": 37.4,
+        "CLE_allows": 46.4,
+        "league_game_spread": 12.9,
+        "minutes_missing": {
+          "CLE": 0.117,
+          "NYK": 0.092
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "CLE": 42,
+        "NYK": 46
+      }
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "CLE",
+      "line": null,
+      "statement": "CLE commits fewer turnovers than NYK.",
+      "probability": 0.518,
+      "basis": {
+        "CLE": {
+          "averages": 13.8,
+          "expected": 14.7
+        },
+        "NYK": {
+          "averages": 14.4,
+          "expected": 14.9
+        },
+        "NYK_allows": 13.1,
+        "CLE_allows": 13.5,
+        "league_game_spread": 5.1,
+        "minutes_missing": {
+          "CLE": 0.117,
+          "NYK": 0.092
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "CLE": 10,
+        "NYK": 12
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "threes",
+      "statement": "CLE attempts more threes than NYK.",
+      "probability": 0.517,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "NYK wins the first quarter.",
+      "probability": 0.507,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "assists",
+      "statement": "NYK records more assists than CLE.",
+      "probability": 0.503,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "free_throws",
+      "statement": "NYK attempts more free throws than CLE.",
+      "probability": 0.501,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-12T17:37:34+00:00",
+  "final_score": {
+    "CLE": 115,
+    "NYK": 107
+  }
+}

@@ -1,0 +1,253 @@
+{
+  "slate_key": "2026-11-25_LAC_at_MEM",
+  "season": "2026-27",
+  "game_date": "2026-11-25",
+  "away": "LAC",
+  "home": "MEM",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-25T09:49:11+00:00",
+  "espn_event_id": "401909321",
+  "tip_utc": "2026-11-26T01:00Z",
+  "national": [],
+  "data_through": "2026-11-24",
+  "record": "preseason",
+  "minutes_missing": {
+    "LAC": 0.028,
+    "MEM": 0.25
+  },
+  "ruled_out": [
+    {
+      "team": "LAC",
+      "player": "Bradley Beal",
+      "share": null
+    },
+    {
+      "team": "LAC",
+      "player": "Jordan Miller",
+      "share": 0.028
+    },
+    {
+      "team": "MEM",
+      "player": "Cameron Boozer",
+      "share": 0.114
+    },
+    {
+      "team": "MEM",
+      "player": "GG Jackson",
+      "share": 0.041
+    },
+    {
+      "team": "MEM",
+      "player": "Jerami Grant",
+      "share": 0.077
+    },
+    {
+      "team": "MEM",
+      "player": "Richie Saunders",
+      "share": null
+    },
+    {
+      "team": "MEM",
+      "player": "Scotty Pippen Jr.",
+      "share": 0.018
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "LAC": 16,
+    "MEM": 18
+  },
+  "calls": [
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MEM",
+      "line": null,
+      "statement": "MEM outscores LAC in the paint.",
+      "probability": 0.586,
+      "basis": {
+        "LAC": {
+          "averages": 42.9,
+          "expected": 46.2
+        },
+        "MEM": {
+          "averages": 49.8,
+          "expected": 49.0
+        },
+        "MEM_allows": 48.9,
+        "LAC_allows": 51.6,
+        "league_game_spread": 13.0,
+        "minutes_missing": {
+          "LAC": 0.028,
+          "MEM": 0.25
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "LAC": 50,
+        "MEM": 60
+      }
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MEM",
+      "line": null,
+      "statement": "MEM records more assists than LAC.",
+      "probability": 0.575,
+      "basis": {
+        "LAC": {
+          "averages": 26.4,
+          "expected": 26.0
+        },
+        "MEM": {
+          "averages": 28.0,
+          "expected": 27.3
+        },
+        "MEM_allows": 24.7,
+        "LAC_allows": 28.2,
+        "league_game_spread": 7.1,
+        "minutes_missing": {
+          "LAC": 0.028,
+          "MEM": 0.25
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "LAC": 20,
+        "MEM": 23
+      }
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MEM",
+      "line": null,
+      "statement": "MEM scores more fast break points than LAC.",
+      "probability": 0.543,
+      "basis": {
+        "LAC": {
+          "averages": 15.2,
+          "expected": 13.9
+        },
+        "MEM": {
+          "averages": 15.1,
+          "expected": 14.9
+        },
+        "MEM_allows": 11.6,
+        "LAC_allows": 15.8,
+        "league_game_spread": 9.4,
+        "minutes_missing": {
+          "LAC": 0.028,
+          "MEM": 0.25
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "LAC": 8,
+        "MEM": 10
+      }
+    },
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MEM",
+      "line": null,
+      "statement": "MEM grabs more offensive rebounds than LAC.",
+      "probability": 0.531,
+      "basis": {
+        "LAC": {
+          "averages": 10.2,
+          "expected": 11.6
+        },
+        "MEM": {
+          "averages": 12.3,
+          "expected": 12.0
+        },
+        "MEM_allows": 12.5,
+        "LAC_allows": 11.9,
+        "league_game_spread": 5.8,
+        "minutes_missing": {
+          "LAC": 0.028,
+          "MEM": 0.25
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "LAC": 13,
+        "MEM": 9
+      }
+    },
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 98.8,
+      "statement": "The game is played slower than the league average of 98.8 possessions per 48 minutes.",
+      "probability": 0.514,
+      "basis": {
+        "LAC": {
+          "pace": 98.6
+        },
+        "MEM": {
+          "pace": 98.7
+        },
+        "expected": 98.6,
+        "league_average": 98.8,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "LAC": 0.028,
+          "MEM": 0.25
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": 96.0
+    }
+  ],
+  "not_made": [
+    {
+      "family": "threes",
+      "statement": "LAC attempts more threes than MEM.",
+      "probability": 0.511,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "turnovers",
+      "statement": "MEM commits fewer turnovers than LAC.",
+      "probability": 0.51,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "MEM wins the first quarter.",
+      "probability": 0.509,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "free_throws",
+      "statement": "MEM attempts more free throws than LAC.",
+      "probability": 0.506,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-26T13:50:48+00:00",
+  "final_score": {
+    "LAC": 97,
+    "MEM": 115
+  }
+}

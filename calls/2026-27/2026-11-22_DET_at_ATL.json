@@ -1,0 +1,258 @@
+{
+  "slate_key": "2026-11-22_DET_at_ATL",
+  "season": "2026-27",
+  "game_date": "2026-11-22",
+  "away": "DET",
+  "home": "ATL",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-22T12:31:56+00:00",
+  "espn_event_id": "401910029",
+  "tip_utc": "2026-11-22T20:30Z",
+  "national": [],
+  "data_through": "2026-11-21",
+  "record": "preseason",
+  "minutes_missing": {
+    "DET": 0.064,
+    "ATL": 0.212
+  },
+  "ruled_out": [
+    {
+      "team": "DET",
+      "player": "Ebuka Okorie",
+      "share": 0.005
+    },
+    {
+      "team": "DET",
+      "player": "Ronald Holland II",
+      "share": 0.052
+    },
+    {
+      "team": "DET",
+      "player": "Taurean Prince",
+      "share": 0.006
+    },
+    {
+      "team": "ATL",
+      "player": "Asa Newell",
+      "share": 0.014
+    },
+    {
+      "team": "ATL",
+      "player": "CJ McCollum",
+      "share": 0.096
+    },
+    {
+      "team": "ATL",
+      "player": "Jock Landale",
+      "share": 0.036
+    },
+    {
+      "team": "ATL",
+      "player": "Kingston Flemings",
+      "share": 0.067
+    },
+    {
+      "team": "ATL",
+      "player": "Mouhamed Gueye",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "DET": 15,
+    "ATL": 16
+  },
+  "calls": [
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "FASTER",
+      "line": 98.9,
+      "statement": "The game is played faster than the league average of 98.9 possessions per 48 minutes.",
+      "probability": 0.583,
+      "basis": {
+        "DET": {
+          "pace": 97.4
+        },
+        "ATL": {
+          "pace": 102.6
+        },
+        "expected": 99.9,
+        "league_average": 98.9,
+        "league_game_spread": 4.6,
+        "minutes_missing": {
+          "DET": 0.064,
+          "ATL": 0.212
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": 101.0
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "ATL",
+      "line": null,
+      "statement": "ATL attempts more threes than DET.",
+      "probability": 0.562,
+      "basis": {
+        "DET": {
+          "averages": 35.5,
+          "expected": 36.9
+        },
+        "ATL": {
+          "averages": 42.9,
+          "expected": 38.5
+        },
+        "ATL_allows": 36.7,
+        "DET_allows": 35.6,
+        "league_game_spread": 9.8,
+        "minutes_missing": {
+          "DET": 0.064,
+          "ATL": 0.212
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "DET": 32,
+        "ATL": 50
+      }
+    },
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "ATL",
+      "line": null,
+      "statement": "ATL grabs more offensive rebounds than DET.",
+      "probability": 0.547,
+      "basis": {
+        "DET": {
+          "averages": 11.9,
+          "expected": 11.9
+        },
+        "ATL": {
+          "averages": 13.4,
+          "expected": 12.6
+        },
+        "ATL_allows": 11.7,
+        "DET_allows": 12.8,
+        "league_game_spread": 5.8,
+        "minutes_missing": {
+          "DET": 0.064,
+          "ATL": 0.212
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "DET": 8,
+        "ATL": 24
+      }
+    },
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DET",
+      "line": null,
+      "statement": "DET wins the first quarter.",
+      "probability": 0.545,
+      "basis": {
+        "DET": {
+          "averages": 28.5,
+          "expected": 29.1
+        },
+        "ATL": {
+          "averages": 26.8,
+          "expected": 28.0
+        },
+        "ATL_allows": 31.4,
+        "DET_allows": 28.9,
+        "league_game_spread": 9.1,
+        "minutes_missing": {
+          "DET": 0.064,
+          "ATL": 0.212
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "DET": 26,
+        "ATL": 29
+      }
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DET",
+      "line": null,
+      "statement": "DET attempts more free throws than ATL.",
+      "probability": 0.535,
+      "basis": {
+        "DET": {
+          "averages": 24.6,
+          "expected": 24.5
+        },
+        "ATL": {
+          "averages": 20.4,
+          "expected": 23.7
+        },
+        "ATL_allows": 24.3,
+        "DET_allows": 25.2,
+        "league_game_spread": 8.9,
+        "minutes_missing": {
+          "DET": 0.064,
+          "ATL": 0.212
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "DET": 14,
+        "ATL": 23
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "paint",
+      "statement": "DET outscores ATL in the paint.",
+      "probability": 0.514,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "fast_break",
+      "statement": "DET scores more fast break points than ATL.",
+      "probability": 0.513,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "assists",
+      "statement": "DET records more assists than ATL.",
+      "probability": 0.511,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "turnovers",
+      "statement": "DET commits fewer turnovers than ATL.",
+      "probability": 0.504,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-23T14:31:33+00:00",
+  "final_score": {
+    "DET": 97,
+    "ATL": 107
+  }
+}

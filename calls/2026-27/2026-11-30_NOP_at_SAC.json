@@ -1,0 +1,248 @@
+{
+  "slate_key": "2026-11-30_NOP_at_SAC",
+  "season": "2026-27",
+  "game_date": "2026-11-30",
+  "away": "NOP",
+  "home": "SAC",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-30T09:53:48+00:00",
+  "espn_event_id": "401910067",
+  "tip_utc": "2026-12-01T03:00Z",
+  "national": [],
+  "data_through": "2026-11-29",
+  "record": "preseason",
+  "minutes_missing": {
+    "NOP": 0.205,
+    "SAC": 0.116
+  },
+  "ruled_out": [
+    {
+      "team": "NOP",
+      "player": "Bennedict Mathurin",
+      "share": 0.036
+    },
+    {
+      "team": "NOP",
+      "player": "Dejounte Murray",
+      "share": 0.055
+    },
+    {
+      "team": "NOP",
+      "player": "Zion Williamson",
+      "share": 0.114
+    },
+    {
+      "team": "SAC",
+      "player": "Ben Simmons",
+      "share": null
+    },
+    {
+      "team": "SAC",
+      "player": "Maxime Raynaud",
+      "share": null
+    },
+    {
+      "team": "SAC",
+      "player": "Zach LaVine",
+      "share": 0.116
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "NOP": 21,
+    "SAC": 19
+  },
+  "calls": [
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "FASTER",
+      "line": 98.5,
+      "statement": "The game is played faster than the league average of 98.5 possessions per 48 minutes.",
+      "probability": 0.625,
+      "basis": {
+        "NOP": {
+          "pace": 100.3
+        },
+        "SAC": {
+          "pace": 99.3
+        },
+        "expected": 99.9,
+        "league_average": 98.5,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "NOP": 0.205,
+          "SAC": 0.116
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": 96.5
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "NOP",
+      "line": null,
+      "statement": "NOP outscores SAC in the paint.",
+      "probability": 0.582,
+      "basis": {
+        "NOP": {
+          "averages": 53.7,
+          "expected": 50.0
+        },
+        "SAC": {
+          "averages": 45.3,
+          "expected": 47.4
+        },
+        "SAC_allows": 51.4,
+        "NOP_allows": 50.4,
+        "league_game_spread": 12.9,
+        "minutes_missing": {
+          "NOP": 0.205,
+          "SAC": 0.116
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "NOP": 48,
+        "SAC": 58
+      }
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "NOP",
+      "line": null,
+      "statement": "NOP attempts more free throws than SAC.",
+      "probability": 0.579,
+      "basis": {
+        "NOP": {
+          "averages": 30.6,
+          "expected": 26.6
+        },
+        "SAC": {
+          "averages": 21.7,
+          "expected": 24.8
+        },
+        "SAC_allows": 26.6,
+        "NOP_allows": 29.4,
+        "league_game_spread": 8.7,
+        "minutes_missing": {
+          "NOP": 0.205,
+          "SAC": 0.116
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "NOP": 37,
+        "SAC": 24
+      }
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "NOP",
+      "line": null,
+      "statement": "NOP commits fewer turnovers than SAC.",
+      "probability": 0.576,
+      "basis": {
+        "NOP": {
+          "averages": 15.7,
+          "expected": 15.0
+        },
+        "SAC": {
+          "averages": 17.2,
+          "expected": 15.9
+        },
+        "SAC_allows": 14.0,
+        "NOP_allows": 15.8,
+        "league_game_spread": 5.0,
+        "minutes_missing": {
+          "NOP": 0.205,
+          "SAC": 0.116
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "NOP": 16,
+        "SAC": 12
+      }
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "SAC",
+      "line": null,
+      "statement": "SAC attempts more threes than NOP.",
+      "probability": 0.566,
+      "basis": {
+        "NOP": {
+          "averages": 30.4,
+          "expected": 36.1
+        },
+        "SAC": {
+          "averages": 35.5,
+          "expected": 37.7
+        },
+        "SAC_allows": 38.6,
+        "NOP_allows": 39.8,
+        "league_game_spread": 9.7,
+        "minutes_missing": {
+          "NOP": 0.205,
+          "SAC": 0.116
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "NOP": 32,
+        "SAC": 30
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "fast_break",
+      "statement": "NOP scores more fast break points than SAC.",
+      "probability": 0.562,
+      "confidence": "lean"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "NOP wins the first quarter.",
+      "probability": 0.539,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "assists",
+      "statement": "SAC records more assists than NOP.",
+      "probability": 0.532,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "NOP grabs more offensive rebounds than SAC.",
+      "probability": 0.506,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-12-01T17:29:55+00:00",
+  "final_score": {
+    "NOP": 113,
+    "SAC": 105
+  }
+}

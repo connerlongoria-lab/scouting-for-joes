@@ -1,0 +1,238 @@
+{
+  "slate_key": "2026-11-18_HOU_at_IND",
+  "season": "2026-27",
+  "game_date": "2026-11-18",
+  "away": "HOU",
+  "home": "IND",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-18T08:31:53+00:00",
+  "espn_event_id": "401910008",
+  "tip_utc": "2026-11-19T00:00Z",
+  "national": [],
+  "data_through": "2026-11-17",
+  "record": "preseason",
+  "minutes_missing": {
+    "HOU": 0.024,
+    "IND": 0.043
+  },
+  "ruled_out": [
+    {
+      "team": "HOU",
+      "player": "Clint Capela",
+      "share": 0.024
+    },
+    {
+      "team": "IND",
+      "player": "Ben Sheppard",
+      "share": 0.004
+    },
+    {
+      "team": "IND",
+      "player": "Johnny Furphy",
+      "share": null
+    },
+    {
+      "team": "IND",
+      "player": "Tyrese Haliburton",
+      "share": 0.039
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "HOU": 15,
+    "IND": 14
+  },
+  "calls": [
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "HOU",
+      "line": null,
+      "statement": "HOU grabs more offensive rebounds than IND.",
+      "probability": 0.571,
+      "basis": {
+        "HOU": {
+          "averages": 14.0,
+          "expected": 12.5
+        },
+        "IND": {
+          "averages": 9.6,
+          "expected": 11.4
+        },
+        "IND_allows": 11.5,
+        "HOU_allows": 12.2,
+        "league_game_spread": 5.8,
+        "minutes_missing": {
+          "HOU": 0.024,
+          "IND": 0.043
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "HOU": 13,
+        "IND": 7
+      }
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "IND",
+      "line": null,
+      "statement": "IND outscores HOU in the paint.",
+      "probability": 0.543,
+      "basis": {
+        "HOU": {
+          "averages": 47.7,
+          "expected": 46.5
+        },
+        "IND": {
+          "averages": 51.1,
+          "expected": 47.9
+        },
+        "IND_allows": 44.7,
+        "HOU_allows": 46.4,
+        "league_game_spread": 13.1,
+        "minutes_missing": {
+          "HOU": 0.024,
+          "IND": 0.043
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "HOU": 40,
+        "IND": 56
+      }
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "HOU",
+      "line": null,
+      "statement": "HOU attempts more free throws than IND.",
+      "probability": 0.54,
+      "basis": {
+        "HOU": {
+          "averages": 25.9,
+          "expected": 24.9
+        },
+        "IND": {
+          "averages": 24.0,
+          "expected": 24.0
+        },
+        "IND_allows": 23.7,
+        "HOU_allows": 22.6,
+        "league_game_spread": 8.9,
+        "minutes_missing": {
+          "HOU": 0.024,
+          "IND": 0.043
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "HOU": 17,
+        "IND": 10
+      }
+    },
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 99.3,
+      "statement": "The game is played slower than the league average of 99.3 possessions per 48 minutes.",
+      "probability": 0.536,
+      "basis": {
+        "HOU": {
+          "pace": 97.4
+        },
+        "IND": {
+          "pace": 100.6
+        },
+        "expected": 98.9,
+        "league_average": 99.3,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "HOU": 0.024,
+          "IND": 0.043
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": 96.0
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "HOU",
+      "line": null,
+      "statement": "HOU records more assists than IND.",
+      "probability": 0.531,
+      "basis": {
+        "HOU": {
+          "averages": 27.4,
+          "expected": 26.6
+        },
+        "IND": {
+          "averages": 27.8,
+          "expected": 26.1
+        },
+        "IND_allows": 26.2,
+        "HOU_allows": 24.0,
+        "league_game_spread": 7.1,
+        "minutes_missing": {
+          "HOU": 0.024,
+          "IND": 0.043
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "HOU": 30,
+        "IND": 25
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "fast_break",
+      "statement": "IND scores more fast break points than HOU.",
+      "probability": 0.523,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "threes",
+      "statement": "IND attempts more threes than HOU.",
+      "probability": 0.523,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "HOU wins the first quarter.",
+      "probability": 0.518,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "turnovers",
+      "statement": "IND commits fewer turnovers than HOU.",
+      "probability": 0.505,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-19T12:57:53+00:00",
+  "final_score": {
+    "HOU": 119,
+    "IND": 104
+  }
+}

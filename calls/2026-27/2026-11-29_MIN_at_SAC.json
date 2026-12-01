@@ -1,0 +1,248 @@
+{
+  "slate_key": "2026-11-29_MIN_at_SAC",
+  "season": "2026-27",
+  "game_date": "2026-11-29",
+  "away": "MIN",
+  "home": "SAC",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-29T08:42:17+00:00",
+  "espn_event_id": "401910060",
+  "tip_utc": "2026-11-30T02:00Z",
+  "national": [],
+  "data_through": "2026-11-28",
+  "record": "preseason",
+  "minutes_missing": {
+    "MIN": 0.174,
+    "SAC": 0.0
+  },
+  "ruled_out": [
+    {
+      "team": "MIN",
+      "player": "Anthony Edwards",
+      "share": 0.028
+    },
+    {
+      "team": "MIN",
+      "player": "Donte DiVincenzo",
+      "share": null
+    },
+    {
+      "team": "MIN",
+      "player": "Jaylen Clark",
+      "share": 0.034
+    },
+    {
+      "team": "MIN",
+      "player": "LaMelo Ball",
+      "share": 0.112
+    },
+    {
+      "team": "SAC",
+      "player": "Ben Simmons",
+      "share": null
+    },
+    {
+      "team": "SAC",
+      "player": "Maxime Raynaud",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "MIN": 20,
+    "SAC": 18
+  },
+  "calls": [
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIN",
+      "line": null,
+      "statement": "MIN attempts more free throws than SAC.",
+      "probability": 0.627,
+      "basis": {
+        "MIN": {
+          "averages": 24.9,
+          "expected": 25.2
+        },
+        "SAC": {
+          "averages": 21.3,
+          "expected": 22.4
+        },
+        "SAC_allows": 26.9,
+        "MIN_allows": 21.1,
+        "league_game_spread": 8.8,
+        "minutes_missing": {
+          "MIN": 0.174,
+          "SAC": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "MIN": 21,
+        "SAC": 29
+      }
+    },
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "FASTER",
+      "line": 98.6,
+      "statement": "The game is played faster than the league average of 98.6 possessions per 48 minutes.",
+      "probability": 0.598,
+      "basis": {
+        "MIN": {
+          "pace": 99.8
+        },
+        "SAC": {
+          "pace": 99.3
+        },
+        "expected": 99.7,
+        "league_average": 98.6,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "MIN": 0.174,
+          "SAC": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": 102.0
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "MIN",
+      "line": null,
+      "statement": "MIN commits fewer turnovers than SAC.",
+      "probability": 0.586,
+      "basis": {
+        "MIN": {
+          "averages": 16.3,
+          "expected": 15.1
+        },
+        "SAC": {
+          "averages": 17.2,
+          "expected": 16.2
+        },
+        "SAC_allows": 13.9,
+        "MIN_allows": 16.4,
+        "league_game_spread": 5.0,
+        "minutes_missing": {
+          "MIN": 0.174,
+          "SAC": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "MIN": 15,
+        "SAC": 17
+      }
+    },
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIN",
+      "line": null,
+      "statement": "MIN wins the first quarter.",
+      "probability": 0.584,
+      "basis": {
+        "MIN": {
+          "averages": 28.9,
+          "expected": 29.2
+        },
+        "SAC": {
+          "averages": 26.8,
+          "expected": 27.2
+        },
+        "SAC_allows": 30.8,
+        "MIN_allows": 26.4,
+        "league_game_spread": 9.2,
+        "minutes_missing": {
+          "MIN": 0.174,
+          "SAC": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "MIN": 25,
+        "SAC": 27
+      }
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIN",
+      "line": null,
+      "statement": "MIN outscores SAC in the paint.",
+      "probability": 0.582,
+      "basis": {
+        "MIN": {
+          "averages": 51.7,
+          "expected": 49.5
+        },
+        "SAC": {
+          "averages": 45.7,
+          "expected": 46.8
+        },
+        "SAC_allows": 50.8,
+        "MIN_allows": 47.9,
+        "league_game_spread": 13.0,
+        "minutes_missing": {
+          "MIN": 0.174,
+          "SAC": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "MIN": 62,
+        "SAC": 38
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "fast_break",
+      "statement": "MIN scores more fast break points than SAC.",
+      "probability": 0.567,
+      "confidence": "lean"
+    },
+    {
+      "family": "assists",
+      "statement": "MIN records more assists than SAC.",
+      "probability": 0.553,
+      "confidence": "lean"
+    },
+    {
+      "family": "threes",
+      "statement": "MIN attempts more threes than SAC.",
+      "probability": 0.551,
+      "confidence": "lean"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "MIN grabs more offensive rebounds than SAC.",
+      "probability": 0.524,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-30T15:18:02+00:00",
+  "final_score": {
+    "MIN": 116,
+    "SAC": 98
+  }
+}

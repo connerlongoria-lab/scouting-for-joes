@@ -1,0 +1,198 @@
+{
+  "slate_key": "2026-11-10_OKC_at_POR",
+  "season": "2026-27",
+  "game_date": "2026-11-10",
+  "away": "OKC",
+  "home": "POR",
+  "model": "calls-v1",
+  "frozen_at": "2026-11-10T16:53:43+00:00",
+  "espn_event_id": "401909965",
+  "tip_utc": "2026-11-11T04:00Z",
+  "national": [
+    "NBC"
+  ],
+  "data_through": "2026-11-09",
+  "record": "preseason",
+  "games_in_sample": {
+    "OKC": 10,
+    "POR": 9
+  },
+  "calls": [
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "POR",
+      "line": null,
+      "statement": "POR attempts more threes than OKC.",
+      "probability": 0.658,
+      "basis": {
+        "OKC": {
+          "averages": 32.4,
+          "expected": 36.2
+        },
+        "POR": {
+          "averages": 42.4,
+          "expected": 40.1
+        },
+        "POR_allows": 36.9,
+        "OKC_allows": 42.7,
+        "league_game_spread": 9.6
+      },
+      "confidence": "strong",
+      "result": "hit",
+      "actual": {
+        "OKC": 22,
+        "POR": 50
+      }
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "OKC",
+      "line": null,
+      "statement": "OKC outscores POR in the paint.",
+      "probability": 0.594,
+      "basis": {
+        "OKC": {
+          "averages": 50.4,
+          "expected": 47.6
+        },
+        "POR": {
+          "averages": 47.3,
+          "expected": 44.5
+        },
+        "POR_allows": 45.3,
+        "OKC_allows": 36.4,
+        "league_game_spread": 12.8
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "OKC": 40,
+        "POR": 34
+      }
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "OKC",
+      "line": null,
+      "statement": "OKC commits fewer turnovers than POR.",
+      "probability": 0.582,
+      "basis": {
+        "OKC": {
+          "averages": 13.2,
+          "expected": 14.7
+        },
+        "POR": {
+          "averages": 16.9,
+          "expected": 15.8
+        },
+        "POR_allows": 14.1,
+        "OKC_allows": 14.8,
+        "league_game_spread": 5.1
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "OKC": 12,
+        "POR": 9
+      }
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "POR",
+      "line": null,
+      "statement": "POR records more assists than OKC.",
+      "probability": 0.55,
+      "basis": {
+        "OKC": {
+          "averages": 23.1,
+          "expected": 24.9
+        },
+        "POR": {
+          "averages": 26.2,
+          "expected": 25.8
+        },
+        "POR_allows": 23.8,
+        "OKC_allows": 24.4,
+        "league_game_spread": 7.2
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "OKC": 20,
+        "POR": 26
+      }
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "POR",
+      "line": null,
+      "statement": "POR attempts more free throws than OKC.",
+      "probability": 0.544,
+      "basis": {
+        "OKC": {
+          "averages": 21.0,
+          "expected": 24.8
+        },
+        "POR": {
+          "averages": 31.7,
+          "expected": 25.7
+        },
+        "POR_allows": 28.1,
+        "OKC_allows": 21.4,
+        "league_game_spread": 8.6
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "OKC": 27,
+        "POR": 26
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "offensive_boards",
+      "statement": "POR grabs more offensive rebounds than OKC.",
+      "probability": 0.533,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "pace",
+      "statement": "The game is played faster than the league average of 99.7 possessions per 48 minutes.",
+      "probability": 0.519,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "OKC wins the first quarter.",
+      "probability": 0.508,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "fast_break",
+      "statement": "POR scores more fast break points than OKC.",
+      "probability": 0.501,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-11T17:08:12+00:00",
+  "final_score": {
+    "OKC": 103,
+    "POR": 123
+  }
+}

@@ -1,0 +1,253 @@
+{
+  "slate_key": "2026-11-18_GSW_at_DAL",
+  "season": "2026-27",
+  "game_date": "2026-11-18",
+  "away": "GSW",
+  "home": "DAL",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-18T08:32:04+00:00",
+  "espn_event_id": "401910016",
+  "tip_utc": "2026-11-19T01:00Z",
+  "national": [],
+  "data_through": "2026-11-17",
+  "record": "preseason",
+  "minutes_missing": {
+    "GSW": 0.125,
+    "DAL": 0.014
+  },
+  "ruled_out": [
+    {
+      "team": "GSW",
+      "player": "Brandon Williams",
+      "share": 0.048
+    },
+    {
+      "team": "GSW",
+      "player": "Kristaps Porzingis",
+      "share": null
+    },
+    {
+      "team": "GSW",
+      "player": "Stephen Curry",
+      "share": 0.078
+    },
+    {
+      "team": "DAL",
+      "player": "Dereck Lively II",
+      "share": null
+    },
+    {
+      "team": "DAL",
+      "player": "Sergio de Larrea",
+      "share": 0.014
+    },
+    {
+      "team": "DAL",
+      "player": "Tarik Biberovic",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "GSW": 14,
+    "DAL": 14
+  },
+  "calls": [
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DAL",
+      "line": null,
+      "statement": "DAL scores more fast break points than GSW.",
+      "probability": 0.582,
+      "basis": {
+        "GSW": {
+          "averages": 11.8,
+          "expected": 13.6
+        },
+        "DAL": {
+          "averages": 17.1,
+          "expected": 15.5
+        },
+        "DAL_allows": 13.7,
+        "GSW_allows": 15.7,
+        "league_game_spread": 9.5,
+        "minutes_missing": {
+          "GSW": 0.125,
+          "DAL": 0.014
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "GSW": 14,
+        "DAL": 20
+      }
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "GSW",
+      "line": null,
+      "statement": "GSW attempts more threes than DAL.",
+      "probability": 0.544,
+      "basis": {
+        "GSW": {
+          "averages": 41.9,
+          "expected": 39.0
+        },
+        "DAL": {
+          "averages": 37.7,
+          "expected": 37.9
+        },
+        "DAL_allows": 37.9,
+        "GSW_allows": 37.9,
+        "league_game_spread": 9.7,
+        "minutes_missing": {
+          "GSW": 0.125,
+          "DAL": 0.014
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "GSW": 38,
+        "DAL": 41
+      }
+    },
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DAL",
+      "line": null,
+      "statement": "DAL wins the first quarter.",
+      "probability": 0.531,
+      "basis": {
+        "GSW": {
+          "averages": 25.0,
+          "expected": 27.7
+        },
+        "DAL": {
+          "averages": 27.2,
+          "expected": 28.4
+        },
+        "DAL_allows": 29.5,
+        "GSW_allows": 30.4,
+        "league_game_spread": 9.3,
+        "minutes_missing": {
+          "GSW": 0.125,
+          "DAL": 0.014
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "GSW": 25,
+        "DAL": 35
+      }
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "GSW",
+      "line": null,
+      "statement": "GSW records more assists than DAL.",
+      "probability": 0.53,
+      "basis": {
+        "GSW": {
+          "averages": 27.5,
+          "expected": 27.0
+        },
+        "DAL": {
+          "averages": 26.1,
+          "expected": 26.5
+        },
+        "DAL_allows": 27.7,
+        "GSW_allows": 27.1,
+        "league_game_spread": 7.1,
+        "minutes_missing": {
+          "GSW": 0.125,
+          "DAL": 0.014
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "GSW": 28,
+        "DAL": 34
+      }
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "GSW",
+      "line": null,
+      "statement": "GSW attempts more free throws than DAL.",
+      "probability": 0.527,
+      "basis": {
+        "GSW": {
+          "averages": 25.4,
+          "expected": 24.6
+        },
+        "DAL": {
+          "averages": 23.1,
+          "expected": 24.0
+        },
+        "DAL_allows": 23.4,
+        "GSW_allows": 23.4,
+        "league_game_spread": 8.9,
+        "minutes_missing": {
+          "GSW": 0.125,
+          "DAL": 0.014
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "GSW": 17,
+        "DAL": 19
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "pace",
+      "statement": "The game is played slower than the league average of 99.3 possessions per 48 minutes.",
+      "probability": 0.522,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "paint",
+      "statement": "DAL outscores GSW in the paint.",
+      "probability": 0.508,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "turnovers",
+      "statement": "GSW commits fewer turnovers than DAL.",
+      "probability": 0.508,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "GSW grabs more offensive rebounds than DAL.",
+      "probability": 0.501,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-19T08:44:51+00:00",
+  "final_score": {
+    "GSW": 94,
+    "DAL": 116
+  }
+}

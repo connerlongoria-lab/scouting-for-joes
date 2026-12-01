@@ -1,0 +1,240 @@
+{
+  "slate_key": "2026-11-16_ORL_at_BOS",
+  "season": "2026-27",
+  "game_date": "2026-11-16",
+  "away": "ORL",
+  "home": "BOS",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-16T12:41:28+00:00",
+  "espn_event_id": "401909994",
+  "tip_utc": "2026-11-17T00:00Z",
+  "national": [
+    "NBCSN"
+  ],
+  "data_through": "2026-11-15",
+  "record": "preseason",
+  "minutes_missing": {
+    "ORL": 0.023,
+    "BOS": 0.0
+  },
+  "ruled_out": [
+    {
+      "team": "ORL",
+      "player": "Izaiyah Nelson",
+      "share": null
+    },
+    {
+      "team": "ORL",
+      "player": "Jonathan Isaac",
+      "share": null
+    },
+    {
+      "team": "ORL",
+      "player": "Noah Penda",
+      "share": null
+    },
+    {
+      "team": "ORL",
+      "player": "Paolo Banchero",
+      "share": 0.023
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "ORL": 12,
+    "BOS": 13
+  },
+  "calls": [
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 99.3,
+      "statement": "The game is played slower than the league average of 99.3 possessions per 48 minutes.",
+      "probability": 0.751,
+      "basis": {
+        "ORL": {
+          "pace": 97.2
+        },
+        "BOS": {
+          "pace": 95.9
+        },
+        "expected": 96.3,
+        "league_average": 99.3,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "ORL": 0.023,
+          "BOS": 0.0
+        }
+      },
+      "confidence": "strong",
+      "result": "hit",
+      "actual": 95.5
+    },
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "BOS",
+      "line": null,
+      "statement": "BOS wins the first quarter.",
+      "probability": 0.599,
+      "basis": {
+        "ORL": {
+          "averages": 26.4,
+          "expected": 26.6
+        },
+        "BOS": {
+          "averages": 31.1,
+          "expected": 28.9
+        },
+        "BOS_allows": 24.2,
+        "ORL_allows": 27.8,
+        "league_game_spread": 9.3,
+        "minutes_missing": {
+          "ORL": 0.023,
+          "BOS": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "ORL": 20,
+        "BOS": 17
+      }
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "BOS",
+      "line": null,
+      "statement": "BOS commits fewer turnovers than ORL.",
+      "probability": 0.581,
+      "basis": {
+        "ORL": {
+          "averages": 16.8,
+          "expected": 16.2
+        },
+        "BOS": {
+          "averages": 14.5,
+          "expected": 15.1
+        },
+        "BOS_allows": 16.8,
+        "ORL_allows": 15.2,
+        "league_game_spread": 5.2,
+        "minutes_missing": {
+          "ORL": 0.023,
+          "BOS": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "ORL": 14,
+        "BOS": 12
+      }
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "ORL",
+      "line": null,
+      "statement": "ORL attempts more threes than BOS.",
+      "probability": 0.558,
+      "basis": {
+        "ORL": {
+          "averages": 41.1,
+          "expected": 40.2
+        },
+        "BOS": {
+          "averages": 43.0,
+          "expected": 38.8
+        },
+        "BOS_allows": 43.0,
+        "ORL_allows": 35.8,
+        "league_game_spread": 9.7,
+        "minutes_missing": {
+          "ORL": 0.023,
+          "BOS": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "ORL": 34,
+        "BOS": 56
+      }
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "BOS",
+      "line": null,
+      "statement": "BOS records more assists than ORL.",
+      "probability": 0.554,
+      "basis": {
+        "ORL": {
+          "averages": 26.0,
+          "expected": 25.9
+        },
+        "BOS": {
+          "averages": 27.4,
+          "expected": 26.9
+        },
+        "BOS_allows": 25.2,
+        "ORL_allows": 27.3,
+        "league_game_spread": 7.1,
+        "minutes_missing": {
+          "ORL": 0.023,
+          "BOS": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "ORL": 31,
+        "BOS": 24
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "free_throws",
+      "statement": "BOS attempts more free throws than ORL.",
+      "probability": 0.55,
+      "confidence": "lean"
+    },
+    {
+      "family": "fast_break",
+      "statement": "ORL scores more fast break points than BOS.",
+      "probability": 0.531,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "paint",
+      "statement": "BOS outscores ORL in the paint.",
+      "probability": 0.515,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "BOS grabs more offensive rebounds than ORL.",
+      "probability": 0.504,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-17T13:17:54+00:00",
+  "final_score": {
+    "ORL": 115,
+    "BOS": 105
+  }
+}

@@ -1,0 +1,243 @@
+{
+  "slate_key": "2026-11-20_ORL_at_BKN",
+  "season": "2026-27",
+  "game_date": "2026-11-20",
+  "away": "ORL",
+  "home": "BKN",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-20T08:30:23+00:00",
+  "espn_event_id": "401909306",
+  "tip_utc": "2026-11-21T00:30Z",
+  "national": [],
+  "data_through": "2026-11-19",
+  "record": "preseason",
+  "minutes_missing": {
+    "ORL": 0.02,
+    "BKN": 0.0
+  },
+  "ruled_out": [
+    {
+      "team": "ORL",
+      "player": "Izaiyah Nelson",
+      "share": null
+    },
+    {
+      "team": "ORL",
+      "player": "Jonathan Isaac",
+      "share": null
+    },
+    {
+      "team": "ORL",
+      "player": "Noah Penda",
+      "share": null
+    },
+    {
+      "team": "ORL",
+      "player": "Paolo Banchero",
+      "share": 0.02
+    },
+    {
+      "team": "BKN",
+      "player": "Grant Nelson",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "ORL": 14,
+    "BKN": 14
+  },
+  "calls": [
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 99.1,
+      "statement": "The game is played slower than the league average of 99.1 possessions per 48 minutes.",
+      "probability": 0.642,
+      "basis": {
+        "ORL": {
+          "pace": 96.8
+        },
+        "BKN": {
+          "pace": 98.5
+        },
+        "expected": 97.4,
+        "league_average": 99.1,
+        "league_game_spread": 4.6,
+        "minutes_missing": {
+          "ORL": 0.02,
+          "BKN": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": 95.5
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "ORL",
+      "line": null,
+      "statement": "ORL outscores BKN in the paint.",
+      "probability": 0.591,
+      "basis": {
+        "ORL": {
+          "averages": 45.7,
+          "expected": 47.1
+        },
+        "BKN": {
+          "averages": 42.4,
+          "expected": 44.0
+        },
+        "BKN_allows": 48.7,
+        "ORL_allows": 41.6,
+        "league_game_spread": 13.1,
+        "minutes_missing": {
+          "ORL": 0.02,
+          "BKN": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "ORL": 36,
+        "BKN": 48
+      }
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "ORL",
+      "line": null,
+      "statement": "ORL records more assists than BKN.",
+      "probability": 0.55,
+      "basis": {
+        "ORL": {
+          "averages": 26.7,
+          "expected": 26.9
+        },
+        "BKN": {
+          "averages": 24.4,
+          "expected": 26.0
+        },
+        "BKN_allows": 27.8,
+        "ORL_allows": 27.1,
+        "league_game_spread": 7.1,
+        "minutes_missing": {
+          "ORL": 0.02,
+          "BKN": 0.0
+        }
+      },
+      "confidence": "lean",
+      "result": "push",
+      "actual": {
+        "ORL": 24,
+        "BKN": 24
+      }
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "ORL",
+      "line": null,
+      "statement": "ORL scores more fast break points than BKN.",
+      "probability": 0.537,
+      "basis": {
+        "ORL": {
+          "averages": 12.5,
+          "expected": 14.0
+        },
+        "BKN": {
+          "averages": 11.9,
+          "expected": 13.1
+        },
+        "BKN_allows": 14.8,
+        "ORL_allows": 12.4,
+        "league_game_spread": 9.5,
+        "minutes_missing": {
+          "ORL": 0.02,
+          "BKN": 0.0
+        }
+      },
+      "confidence": "toss-up",
+      "result": "miss",
+      "actual": {
+        "ORL": 9,
+        "BKN": 14
+      }
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "ORL",
+      "line": null,
+      "statement": "ORL attempts more threes than BKN.",
+      "probability": 0.535,
+      "basis": {
+        "ORL": {
+          "averages": 40.3,
+          "expected": 39.2
+        },
+        "BKN": {
+          "averages": 40.0,
+          "expected": 38.3
+        },
+        "BKN_allows": 39.8,
+        "ORL_allows": 37.1,
+        "league_game_spread": 9.6,
+        "minutes_missing": {
+          "ORL": 0.02,
+          "BKN": 0.0
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "ORL": 43,
+        "BKN": 38
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "free_throws",
+      "statement": "BKN attempts more free throws than ORL.",
+      "probability": 0.53,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "ORL wins the first quarter.",
+      "probability": 0.522,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "ORL grabs more offensive rebounds than BKN.",
+      "probability": 0.517,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "turnovers",
+      "statement": "ORL commits fewer turnovers than BKN.",
+      "probability": 0.504,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-21T15:18:06+00:00",
+  "final_score": {
+    "ORL": 113,
+    "BKN": 111
+  }
+}

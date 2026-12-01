@@ -1,0 +1,225 @@
+{
+  "slate_key": "2026-11-30_LAL_at_HOU",
+  "season": "2026-27",
+  "game_date": "2026-11-30",
+  "away": "LAL",
+  "home": "HOU",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-30T09:53:43+00:00",
+  "espn_event_id": "401910064",
+  "tip_utc": "2026-12-01T00:30Z",
+  "national": [
+    "NBCSN"
+  ],
+  "data_through": "2026-11-29",
+  "record": "preseason",
+  "minutes_missing": {
+    "LAL": 0.0,
+    "HOU": 0.017
+  },
+  "ruled_out": [
+    {
+      "team": "HOU",
+      "player": "Steven Adams",
+      "share": 0.017
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "LAL": 20,
+    "HOU": 20
+  },
+  "calls": [
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "HOU",
+      "line": null,
+      "statement": "HOU records more assists than LAL.",
+      "probability": 0.616,
+      "basis": {
+        "LAL": {
+          "averages": 23.9,
+          "expected": 25.1
+        },
+        "HOU": {
+          "averages": 28.7,
+          "expected": 27.2
+        },
+        "HOU_allows": 24.9,
+        "LAL_allows": 26.5,
+        "league_game_spread": 7.1,
+        "minutes_missing": {
+          "LAL": 0.0,
+          "HOU": 0.017
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "LAL": 22,
+        "HOU": 30
+      }
+    },
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "HOU",
+      "line": null,
+      "statement": "HOU grabs more offensive rebounds than LAL.",
+      "probability": 0.583,
+      "basis": {
+        "LAL": {
+          "averages": 12.1,
+          "expected": 11.8
+        },
+        "HOU": {
+          "averages": 13.5,
+          "expected": 13.0
+        },
+        "HOU_allows": 11.2,
+        "LAL_allows": 13.4,
+        "league_game_spread": 5.7,
+        "minutes_missing": {
+          "LAL": 0.0,
+          "HOU": 0.017
+        }
+      },
+      "confidence": "lean",
+      "result": "miss",
+      "actual": {
+        "LAL": 13,
+        "HOU": 7
+      }
+    },
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 98.5,
+      "statement": "The game is played slower than the league average of 98.5 possessions per 48 minutes.",
+      "probability": 0.577,
+      "basis": {
+        "LAL": {
+          "pace": 98.8
+        },
+        "HOU": {
+          "pace": 96.9
+        },
+        "expected": 97.6,
+        "league_average": 98.5,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "LAL": 0.0,
+          "HOU": 0.017
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": 91.5
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "LAL",
+      "line": null,
+      "statement": "LAL commits fewer turnovers than HOU.",
+      "probability": 0.557,
+      "basis": {
+        "LAL": {
+          "averages": 16.5,
+          "expected": 15.2
+        },
+        "HOU": {
+          "averages": 14.2,
+          "expected": 15.9
+        },
+        "HOU_allows": 13.9,
+        "LAL_allows": 18.4,
+        "league_game_spread": 5.0,
+        "minutes_missing": {
+          "LAL": 0.0,
+          "HOU": 0.017
+        }
+      },
+      "confidence": "lean",
+      "result": "push",
+      "actual": {
+        "LAL": 14,
+        "HOU": 14
+      }
+    },
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "LAL",
+      "line": null,
+      "statement": "LAL wins the first quarter.",
+      "probability": 0.546,
+      "basis": {
+        "LAL": {
+          "averages": 31.3,
+          "expected": 28.9
+        },
+        "HOU": {
+          "averages": 29.6,
+          "expected": 27.9
+        },
+        "HOU_allows": 27.4,
+        "LAL_allows": 25.9,
+        "league_game_spread": 9.2,
+        "minutes_missing": {
+          "LAL": 0.0,
+          "HOU": 0.017
+        }
+      },
+      "confidence": "toss-up",
+      "result": "push",
+      "actual": {
+        "LAL": 26,
+        "HOU": 26
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "fast_break",
+      "statement": "LAL scores more fast break points than HOU.",
+      "probability": 0.539,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "threes",
+      "statement": "LAL attempts more threes than HOU.",
+      "probability": 0.516,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "paint",
+      "statement": "LAL outscores HOU in the paint.",
+      "probability": 0.507,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "free_throws",
+      "statement": "HOU attempts more free throws than LAL.",
+      "probability": 0.506,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-12-01T17:29:55+00:00",
+  "final_score": {
+    "LAL": 105,
+    "HOU": 110
+  }
+}

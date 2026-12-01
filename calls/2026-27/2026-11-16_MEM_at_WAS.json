@@ -1,0 +1,263 @@
+{
+  "slate_key": "2026-11-16_MEM_at_WAS",
+  "season": "2026-27",
+  "game_date": "2026-11-16",
+  "away": "MEM",
+  "home": "WAS",
+  "model": "calls-v2",
+  "frozen_at": "2026-11-16T12:41:31+00:00",
+  "espn_event_id": "401909996",
+  "tip_utc": "2026-11-17T00:00Z",
+  "national": [],
+  "data_through": "2026-11-15",
+  "record": "preseason",
+  "minutes_missing": {
+    "MEM": 0.197,
+    "WAS": 0.105
+  },
+  "ruled_out": [
+    {
+      "team": "MEM",
+      "player": "GG Jackson",
+      "share": 0.057
+    },
+    {
+      "team": "MEM",
+      "player": "Quinten Post",
+      "share": 0.033
+    },
+    {
+      "team": "MEM",
+      "player": "Ty Jerome",
+      "share": 0.107
+    },
+    {
+      "team": "WAS",
+      "player": "Jamir Watkins",
+      "share": null
+    },
+    {
+      "team": "WAS",
+      "player": "Justin Champagnie",
+      "share": 0.022
+    },
+    {
+      "team": "WAS",
+      "player": "Reece Beekman",
+      "share": 0.0
+    },
+    {
+      "team": "WAS",
+      "player": "Tre Johnson",
+      "share": 0.083
+    },
+    {
+      "team": "WAS",
+      "player": "Tristan Vukcevic",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "MEM": 13,
+    "WAS": 14
+  },
+  "calls": [
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MEM",
+      "line": null,
+      "statement": "MEM records more assists than WAS.",
+      "probability": 0.603,
+      "basis": {
+        "MEM": {
+          "averages": 27.8,
+          "expected": 27.3
+        },
+        "WAS": {
+          "averages": 23.9,
+          "expected": 25.4
+        },
+        "WAS_allows": 28.5,
+        "MEM_allows": 25.0,
+        "league_game_spread": 7.1,
+        "minutes_missing": {
+          "MEM": 0.197,
+          "WAS": 0.105
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "MEM": 42,
+        "WAS": 25
+      }
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MEM",
+      "line": null,
+      "statement": "MEM scores more fast break points than WAS.",
+      "probability": 0.596,
+      "basis": {
+        "MEM": {
+          "averages": 15.2,
+          "expected": 15.4
+        },
+        "WAS": {
+          "averages": 11.4,
+          "expected": 13.1
+        },
+        "WAS_allows": 17.4,
+        "MEM_allows": 11.8,
+        "league_game_spread": 9.4,
+        "minutes_missing": {
+          "MEM": 0.197,
+          "WAS": 0.105
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "MEM": 19,
+        "WAS": 10
+      }
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MEM",
+      "line": null,
+      "statement": "MEM attempts more threes than WAS.",
+      "probability": 0.575,
+      "basis": {
+        "MEM": {
+          "averages": 39.6,
+          "expected": 38.4
+        },
+        "WAS": {
+          "averages": 32.9,
+          "expected": 36.6
+        },
+        "WAS_allows": 38.1,
+        "MEM_allows": 37.5,
+        "league_game_spread": 9.7,
+        "minutes_missing": {
+          "MEM": 0.197,
+          "WAS": 0.105
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "MEM": 37,
+        "WAS": 32
+      }
+    },
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MEM",
+      "line": null,
+      "statement": "MEM grabs more offensive rebounds than WAS.",
+      "probability": 0.569,
+      "basis": {
+        "MEM": {
+          "averages": 12.5,
+          "expected": 12.7
+        },
+        "WAS": {
+          "averages": 10.9,
+          "expected": 11.7
+        },
+        "WAS_allows": 14.3,
+        "MEM_allows": 12.0,
+        "league_game_spread": 5.8,
+        "minutes_missing": {
+          "MEM": 0.197,
+          "WAS": 0.105
+        }
+      },
+      "confidence": "lean",
+      "result": "hit",
+      "actual": {
+        "MEM": 15,
+        "WAS": 11
+      }
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "WAS",
+      "line": null,
+      "statement": "WAS attempts more free throws than MEM.",
+      "probability": 0.534,
+      "basis": {
+        "MEM": {
+          "averages": 24.7,
+          "expected": 24.3
+        },
+        "WAS": {
+          "averages": 25.9,
+          "expected": 25.0
+        },
+        "WAS_allows": 22.5,
+        "MEM_allows": 24.2,
+        "league_game_spread": 8.8,
+        "minutes_missing": {
+          "MEM": 0.197,
+          "WAS": 0.105
+        }
+      },
+      "confidence": "toss-up",
+      "result": "hit",
+      "actual": {
+        "MEM": 17,
+        "WAS": 36
+      }
+    }
+  ],
+  "not_made": [
+    {
+      "family": "first_quarter",
+      "statement": "MEM wins the first quarter.",
+      "probability": 0.518,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "paint",
+      "statement": "MEM outscores WAS in the paint.",
+      "probability": 0.512,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "pace",
+      "statement": "The game is played faster than the league average of 99.3 possessions per 48 minutes.",
+      "probability": 0.511,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "turnovers",
+      "statement": "WAS commits fewer turnovers than MEM.",
+      "probability": 0.505,
+      "confidence": "toss-up"
+    }
+  ],
+  "graded_at": "2026-11-17T09:11:38+00:00",
+  "final_score": {
+    "MEM": 136,
+    "WAS": 120
+  }
+}
