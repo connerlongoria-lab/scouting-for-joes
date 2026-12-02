@@ -85,8 +85,8 @@
         }
       },
       "confidence": "lean",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": 95.5
     },
     {
       "family": "threes",
@@ -247,7 +247,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-02T07:02:39+00:00",
+  "graded_at": "2026-12-02T11:24:04+00:00",
   "final_score": {
     "MIN": 113,
     "POR": 104

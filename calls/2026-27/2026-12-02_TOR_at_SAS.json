@@ -1,0 +1,325 @@
+{
+  "slate_key": "2026-12-02_TOR_at_SAS",
+  "season": "2026-27",
+  "game_date": "2026-12-02",
+  "away": "TOR",
+  "home": "SAS",
+  "model": "calls-v6",
+  "frozen_at": "2026-12-02T11:24:19+00:00",
+  "espn_event_id": "401910088",
+  "tip_utc": "2026-12-03T01:00Z",
+  "national": [],
+  "data_through": "2026-12-01",
+  "record": "public",
+  "minutes_missing": {
+    "TOR": 0.11,
+    "SAS": 0.128
+  },
+  "ruled_out": [
+    {
+      "team": "TOR",
+      "player": "Kawhi Leonard",
+      "share": 0.011
+    },
+    {
+      "team": "TOR",
+      "player": "RJ Barrett",
+      "share": 0.099
+    },
+    {
+      "team": "SAS",
+      "player": "Jayden Quaintance",
+      "share": null
+    },
+    {
+      "team": "SAS",
+      "player": "Stephon Castle",
+      "share": 0.128
+    },
+    {
+      "team": "SAS",
+      "player": "Tobias Harris",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "TOR": 20,
+    "SAS": 22
+  },
+  "calls": [
+    {
+      "family": "mid_range",
+      "metric": "mid_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "TOR",
+      "line": null,
+      "statement": "TOR attempts more mid-range shots than SAS.",
+      "probability": 0.908,
+      "basis": {
+        "TOR": {
+          "averages": 30.5,
+          "expected": 28.8
+        },
+        "SAS": {
+          "averages": 25.7,
+          "expected": 24.9
+        },
+        "SAS_allows": 31.5,
+        "TOR_allows": 23.1,
+        "league_game_spread": 9.1,
+        "minutes_missing": {
+          "TOR": 0.11,
+          "SAS": 0.128
+        },
+        "last_ten": {
+          "TOR": 30.9,
+          "SAS": 24.7
+        },
+        "lean": {
+          "season": 0.607,
+          "last_ten": 0.295,
+          "home_court": 0.156,
+          "rest": 0.084
+        },
+        "home_court": "SAS",
+        "back_to_back": [
+          "TOR"
+        ]
+      },
+      "confidence": "strong",
+      "simple_pick": "TOR",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 98.4,
+      "statement": "The game is played slower than the league average of 98.4 possessions per 48 minutes.",
+      "probability": 0.747,
+      "basis": {
+        "TOR": {
+          "pace": 96.7
+        },
+        "SAS": {
+          "pace": 98.6
+        },
+        "expected": 97.5,
+        "league_average": 98.4,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "TOR": 0.11,
+          "SAS": 0.128
+        },
+        "last_ten": {
+          "TOR": 93.0,
+          "SAS": 98.0
+        },
+        "lean": {
+          "season": 0.147,
+          "last_ten": 0.423,
+          "home_court": -0.0,
+          "rest": -0.0
+        },
+        "home_court": "SAS",
+        "back_to_back": [
+          "TOR"
+        ]
+      },
+      "confidence": "strong",
+      "simple_pick": null,
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "SAS",
+      "line": null,
+      "statement": "SAS attempts more free throws than TOR.",
+      "probability": 0.734,
+      "basis": {
+        "TOR": {
+          "averages": 24.1,
+          "expected": 22.4
+        },
+        "SAS": {
+          "averages": 24.5,
+          "expected": 25.1
+        },
+        "SAS_allows": 18.7,
+        "TOR_allows": 27.4,
+        "league_game_spread": 8.8,
+        "minutes_missing": {
+          "TOR": 0.11,
+          "SAS": 0.128
+        },
+        "last_ten": {
+          "TOR": 20.6,
+          "SAS": 21.7
+        },
+        "lean": {
+          "season": 0.355,
+          "last_ten": 0.178,
+          "home_court": 0.055,
+          "rest": -0.016
+        },
+        "home_court": "SAS",
+        "back_to_back": [
+          "TOR"
+        ]
+      },
+      "confidence": "strong",
+      "simple_pick": "SAS",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "corner_threes",
+      "metric": "corner3_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "SAS",
+      "line": null,
+      "statement": "SAS attempts more corner threes than TOR.",
+      "probability": 0.703,
+      "basis": {
+        "TOR": {
+          "averages": 9.4,
+          "expected": 9.5
+        },
+        "SAS": {
+          "averages": 12.6,
+          "expected": 10.3
+        },
+        "SAS_allows": 8.5,
+        "TOR_allows": 8.0,
+        "league_game_spread": 5.1,
+        "minutes_missing": {
+          "TOR": 0.11,
+          "SAS": 0.128
+        },
+        "last_ten": {
+          "TOR": 9.9,
+          "SAS": 14.5
+        },
+        "lean": {
+          "season": 0.18,
+          "last_ten": 0.141,
+          "home_court": 0.019,
+          "rest": 0.154
+        },
+        "home_court": "SAS",
+        "back_to_back": [
+          "TOR"
+        ]
+      },
+      "confidence": "strong",
+      "simple_pick": "SAS",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "rim",
+      "metric": "at_rim_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "SAS",
+      "line": null,
+      "statement": "SAS attempts more shots at the rim than TOR.",
+      "probability": 0.681,
+      "basis": {
+        "TOR": {
+          "averages": 24.5,
+          "expected": 23.8
+        },
+        "SAS": {
+          "averages": 27.3,
+          "expected": 25.1
+        },
+        "SAS_allows": 22.5,
+        "TOR_allows": 24.1,
+        "league_game_spread": 8.2,
+        "minutes_missing": {
+          "TOR": 0.11,
+          "SAS": 0.128
+        },
+        "last_ten": {
+          "TOR": 21.8,
+          "SAS": 23.8
+        },
+        "lean": {
+          "season": 0.207,
+          "last_ten": 0.086,
+          "home_court": 0.092,
+          "rest": 0.051
+        },
+        "home_court": "SAS",
+        "back_to_back": [
+          "TOR"
+        ]
+      },
+      "confidence": "strong",
+      "simple_pick": "SAS",
+      "result": null,
+      "actual": null
+    }
+  ],
+  "not_made": [
+    {
+      "family": "top_unit_margin",
+      "statement": "SAS's most-used five in the game has a better plus-minus than TOR's.",
+      "probability": 0.656,
+      "confidence": "strong"
+    },
+    {
+      "family": "paint",
+      "statement": "SAS outscores TOR in the paint.",
+      "probability": 0.629,
+      "confidence": "lean"
+    },
+    {
+      "family": "fast_break",
+      "statement": "SAS scores more fast break points than TOR.",
+      "probability": 0.609,
+      "confidence": "lean"
+    },
+    {
+      "family": "assists",
+      "statement": "SAS records more assists than TOR.",
+      "probability": 0.606,
+      "confidence": "lean"
+    },
+    {
+      "family": "turnovers",
+      "statement": "TOR commits fewer turnovers than SAS.",
+      "probability": 0.586,
+      "confidence": "lean"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "SAS wins the first quarter.",
+      "probability": 0.564,
+      "confidence": "lean"
+    },
+    {
+      "family": "threes",
+      "statement": "SAS attempts more threes than TOR.",
+      "probability": 0.564,
+      "confidence": "lean"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "TOR grabs more offensive rebounds than SAS.",
+      "probability": 0.527,
+      "confidence": "toss-up"
+    }
+  ]
+}

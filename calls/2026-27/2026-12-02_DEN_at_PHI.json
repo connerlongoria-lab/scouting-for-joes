@@ -1,0 +1,324 @@
+{
+  "slate_key": "2026-12-02_DEN_at_PHI",
+  "season": "2026-27",
+  "game_date": "2026-12-02",
+  "away": "DEN",
+  "home": "PHI",
+  "model": "calls-v6",
+  "frozen_at": "2026-12-02T11:24:08+00:00",
+  "espn_event_id": "401910077",
+  "tip_utc": "2026-12-03T00:00Z",
+  "national": [
+    "NBA TV"
+  ],
+  "data_through": "2026-12-01",
+  "record": "public",
+  "minutes_missing": {
+    "DEN": 0.042,
+    "PHI": 0.176
+  },
+  "ruled_out": [
+    {
+      "team": "DEN",
+      "player": "Spencer Jones",
+      "share": 0.042
+    },
+    {
+      "team": "PHI",
+      "player": "Ariel Hukporti",
+      "share": null
+    },
+    {
+      "team": "PHI",
+      "player": "Dean Wade",
+      "share": 0.076
+    },
+    {
+      "team": "PHI",
+      "player": "Jaylen Brown",
+      "share": 0.101
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "DEN": 19,
+    "PHI": 22
+  },
+  "calls": [
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "PHI",
+      "line": null,
+      "statement": "PHI attempts more threes than DEN.",
+      "probability": 0.694,
+      "basis": {
+        "DEN": {
+          "averages": 31.2,
+          "expected": 35.3
+        },
+        "PHI": {
+          "averages": 33.9,
+          "expected": 37.1
+        },
+        "PHI_allows": 36.5,
+        "DEN_allows": 39.2,
+        "league_game_spread": 9.7,
+        "minutes_missing": {
+          "DEN": 0.042,
+          "PHI": 0.176
+        },
+        "last_ten": {
+          "DEN": 30.5,
+          "PHI": 33.5
+        },
+        "lean": {
+          "season": 0.181,
+          "last_ten": 0.238,
+          "home_court": 0.028,
+          "rest": -0.013
+        },
+        "home_court": "PHI",
+        "back_to_back": [
+          "PHI"
+        ]
+      },
+      "confidence": "strong",
+      "simple_pick": "PHI",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "rim",
+      "metric": "at_rim_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DEN",
+      "line": null,
+      "statement": "DEN attempts more shots at the rim than PHI.",
+      "probability": 0.635,
+      "basis": {
+        "DEN": {
+          "averages": 23.9,
+          "expected": 25.9
+        },
+        "PHI": {
+          "averages": 26.5,
+          "expected": 25.2
+        },
+        "PHI_allows": 30.4,
+        "DEN_allows": 25.2,
+        "league_game_spread": 8.2,
+        "minutes_missing": {
+          "DEN": 0.042,
+          "PHI": 0.176
+        },
+        "last_ten": {
+          "DEN": 25.1,
+          "PHI": 25.7
+        },
+        "lean": {
+          "season": 0.108,
+          "last_ten": 0.196,
+          "home_court": -0.092,
+          "rest": 0.108
+        },
+        "home_court": "PHI",
+        "back_to_back": [
+          "PHI"
+        ]
+      },
+      "confidence": "lean",
+      "simple_pick": "PHI",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "top_unit_margin",
+      "metric": "top_unit_margin",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DEN",
+      "line": null,
+      "statement": "DEN's most-used five in the game has a better plus-minus than PHI's.",
+      "probability": 0.608,
+      "basis": {
+        "DEN": {
+          "averages": 4.1,
+          "expected": 1.6
+        },
+        "PHI": {
+          "averages": 0.2,
+          "expected": -0.2
+        },
+        "PHI_allows": -0.1,
+        "DEN_allows": -1.8,
+        "league_game_spread": 14.7,
+        "minutes_missing": {
+          "DEN": 0.042,
+          "PHI": 0.176
+        },
+        "last_ten": {
+          "DEN": 6.4,
+          "PHI": 2.5
+        },
+        "lean": {
+          "season": 0.156,
+          "last_ten": 0.058,
+          "home_court": -0.106,
+          "rest": 0.163
+        },
+        "home_court": "PHI",
+        "back_to_back": [
+          "PHI"
+        ]
+      },
+      "confidence": "lean",
+      "simple_pick": "DEN",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DEN",
+      "line": null,
+      "statement": "DEN wins the first quarter.",
+      "probability": 0.603,
+      "basis": {
+        "DEN": {
+          "averages": 28.5,
+          "expected": 28.6
+        },
+        "PHI": {
+          "averages": 27.5,
+          "expected": 27.6
+        },
+        "PHI_allows": 29.6,
+        "DEN_allows": 27.2,
+        "league_game_spread": 9.2,
+        "minutes_missing": {
+          "DEN": 0.042,
+          "PHI": 0.176
+        },
+        "last_ten": {
+          "DEN": 27.4,
+          "PHI": 28.9
+        },
+        "lean": {
+          "season": 0.181,
+          "last_ten": -0.004,
+          "home_court": -0.087,
+          "rest": 0.167
+        },
+        "home_court": "PHI",
+        "back_to_back": [
+          "PHI"
+        ]
+      },
+      "confidence": "lean",
+      "simple_pick": "DEN",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "PHI",
+      "line": null,
+      "statement": "PHI records more assists than DEN.",
+      "probability": 0.595,
+      "basis": {
+        "DEN": {
+          "averages": 27.1,
+          "expected": 26.5
+        },
+        "PHI": {
+          "averages": 26.7,
+          "expected": 27.4
+        },
+        "PHI_allows": 26.1,
+        "DEN_allows": 29.2,
+        "league_game_spread": 7.1,
+        "minutes_missing": {
+          "DEN": 0.042,
+          "PHI": 0.176
+        },
+        "last_ten": {
+          "DEN": 27.2,
+          "PHI": 28.0
+        },
+        "lean": {
+          "season": 0.187,
+          "last_ten": 0.06,
+          "home_court": 0.093,
+          "rest": -0.11
+        },
+        "home_court": "PHI",
+        "back_to_back": [
+          "PHI"
+        ]
+      },
+      "confidence": "lean",
+      "simple_pick": "DEN",
+      "result": null,
+      "actual": null
+    }
+  ],
+  "not_made": [
+    {
+      "family": "paint",
+      "statement": "DEN outscores PHI in the paint.",
+      "probability": 0.633,
+      "confidence": "lean"
+    },
+    {
+      "family": "free_throws",
+      "statement": "DEN attempts more free throws than PHI.",
+      "probability": 0.574,
+      "confidence": "lean"
+    },
+    {
+      "family": "corner_threes",
+      "statement": "PHI attempts more corner threes than DEN.",
+      "probability": 0.563,
+      "confidence": "lean"
+    },
+    {
+      "family": "fast_break",
+      "statement": "PHI scores more fast break points than DEN.",
+      "probability": 0.552,
+      "confidence": "lean"
+    },
+    {
+      "family": "pace",
+      "statement": "The game is played slower than the league average of 98.4 possessions per 48 minutes.",
+      "probability": 0.525,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "mid_range",
+      "statement": "DEN attempts more mid-range shots than PHI.",
+      "probability": 0.516,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "turnovers",
+      "statement": "PHI commits fewer turnovers than DEN.",
+      "probability": 0.512,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "DEN grabs more offensive rebounds than PHI.",
+      "probability": 0.501,
+      "confidence": "toss-up"
+    }
+  ]
+}

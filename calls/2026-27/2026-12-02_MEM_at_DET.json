@@ -1,0 +1,340 @@
+{
+  "slate_key": "2026-12-02_MEM_at_DET",
+  "season": "2026-27",
+  "game_date": "2026-12-02",
+  "away": "MEM",
+  "home": "DET",
+  "model": "calls-v6",
+  "frozen_at": "2026-12-02T11:24:07+00:00",
+  "espn_event_id": "401910076",
+  "tip_utc": "2026-12-03T00:00Z",
+  "national": [],
+  "data_through": "2026-12-01",
+  "record": "public",
+  "minutes_missing": {
+    "MEM": 0.264,
+    "DET": 0.12
+  },
+  "ruled_out": [
+    {
+      "team": "MEM",
+      "player": "Cameron Boozer",
+      "share": 0.093
+    },
+    {
+      "team": "MEM",
+      "player": "GG Jackson",
+      "share": 0.034
+    },
+    {
+      "team": "MEM",
+      "player": "Jerami Grant",
+      "share": 0.063
+    },
+    {
+      "team": "MEM",
+      "player": "Scotty Pippen Jr.",
+      "share": 0.015
+    },
+    {
+      "team": "MEM",
+      "player": "Zach Edey",
+      "share": 0.06
+    },
+    {
+      "team": "DET",
+      "player": "Cade Cunningham",
+      "share": 0.108
+    },
+    {
+      "team": "DET",
+      "player": "Ebuka Okorie",
+      "share": 0.004
+    },
+    {
+      "team": "DET",
+      "player": "Jalen Duren",
+      "share": 0.008
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "MEM": 22,
+    "DET": 20
+  },
+  "calls": [
+    {
+      "family": "rim",
+      "metric": "at_rim_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DET",
+      "line": null,
+      "statement": "DET attempts more shots at the rim than MEM.",
+      "probability": 0.73,
+      "basis": {
+        "MEM": {
+          "averages": 21.9,
+          "expected": 23.3
+        },
+        "DET": {
+          "averages": 25.0,
+          "expected": 24.7
+        },
+        "DET_allows": 23.0,
+        "MEM_allows": 25.2,
+        "league_game_spread": 8.2,
+        "minutes_missing": {
+          "MEM": 0.264,
+          "DET": 0.12
+        },
+        "last_ten": {
+          "MEM": 24.2,
+          "DET": 28.2
+        },
+        "lean": {
+          "season": 0.226,
+          "last_ten": 0.199,
+          "home_court": 0.092,
+          "rest": 0.051
+        },
+        "home_court": "DET",
+        "back_to_back": [
+          "MEM"
+        ]
+      },
+      "confidence": "strong",
+      "simple_pick": "DET",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "mid_range",
+      "metric": "mid_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MEM",
+      "line": null,
+      "statement": "MEM attempts more mid-range shots than DET.",
+      "probability": 0.722,
+      "basis": {
+        "MEM": {
+          "averages": 28.2,
+          "expected": 26.7
+        },
+        "DET": {
+          "averages": 25.7,
+          "expected": 26.1
+        },
+        "DET_allows": 27.1,
+        "MEM_allows": 27.2,
+        "league_game_spread": 9.1,
+        "minutes_missing": {
+          "MEM": 0.264,
+          "DET": 0.12
+        },
+        "last_ten": {
+          "MEM": 26.1,
+          "DET": 24.0
+        },
+        "lean": {
+          "season": 0.103,
+          "last_ten": 0.161,
+          "home_court": 0.156,
+          "rest": 0.084
+        },
+        "home_court": "DET",
+        "back_to_back": [
+          "MEM"
+        ]
+      },
+      "confidence": "strong",
+      "simple_pick": "MEM",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 98.4,
+      "statement": "The game is played slower than the league average of 98.4 possessions per 48 minutes.",
+      "probability": 0.719,
+      "basis": {
+        "MEM": {
+          "pace": 98.0
+        },
+        "DET": {
+          "pace": 97.2
+        },
+        "expected": 97.5,
+        "league_average": 98.4,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "MEM": 0.264,
+          "DET": 0.12
+        },
+        "last_ten": {
+          "MEM": 95.6,
+          "DET": 95.9
+        },
+        "lean": {
+          "season": 0.145,
+          "last_ten": 0.351,
+          "home_court": -0.0,
+          "rest": -0.0
+        },
+        "home_court": "DET",
+        "back_to_back": [
+          "MEM"
+        ]
+      },
+      "confidence": "strong",
+      "simple_pick": null,
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "DET",
+      "line": null,
+      "statement": "DET commits fewer turnovers than MEM.",
+      "probability": 0.691,
+      "basis": {
+        "MEM": {
+          "averages": 15.5,
+          "expected": 16.0
+        },
+        "DET": {
+          "averages": 14.2,
+          "expected": 14.8
+        },
+        "DET_allows": 17.7,
+        "MEM_allows": 14.8,
+        "league_game_spread": 4.9,
+        "minutes_missing": {
+          "MEM": 0.264,
+          "DET": 0.12
+        },
+        "last_ten": {
+          "MEM": 14.9,
+          "DET": 13.9
+        },
+        "lean": {
+          "season": 0.324,
+          "last_ten": 0.092,
+          "home_court": 0.006,
+          "rest": 0.048
+        },
+        "home_court": "DET",
+        "back_to_back": [
+          "MEM"
+        ]
+      },
+      "confidence": "strong",
+      "simple_pick": "DET",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DET",
+      "line": null,
+      "statement": "DET records more assists than MEM.",
+      "probability": 0.663,
+      "basis": {
+        "MEM": {
+          "averages": 27.0,
+          "expected": 25.8
+        },
+        "DET": {
+          "averages": 27.9,
+          "expected": 26.4
+        },
+        "DET_allows": 23.9,
+        "MEM_allows": 24.5,
+        "league_game_spread": 7.1,
+        "minutes_missing": {
+          "MEM": 0.264,
+          "DET": 0.12
+        },
+        "last_ten": {
+          "MEM": 26.7,
+          "DET": 28.6
+        },
+        "lean": {
+          "season": 0.118,
+          "last_ten": 0.001,
+          "home_court": 0.093,
+          "rest": 0.192
+        },
+        "home_court": "DET",
+        "back_to_back": [
+          "MEM"
+        ]
+      },
+      "confidence": "strong",
+      "simple_pick": "DET",
+      "result": null,
+      "actual": null
+    }
+  ],
+  "not_made": [
+    {
+      "family": "fast_break",
+      "statement": "DET scores more fast break points than MEM.",
+      "probability": 0.654,
+      "confidence": "strong"
+    },
+    {
+      "family": "threes",
+      "statement": "MEM attempts more threes than DET.",
+      "probability": 0.565,
+      "confidence": "lean"
+    },
+    {
+      "family": "free_throws",
+      "statement": "DET attempts more free throws than MEM.",
+      "probability": 0.548,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "DET wins the first quarter.",
+      "probability": 0.545,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "MEM grabs more offensive rebounds than DET.",
+      "probability": 0.537,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "paint",
+      "statement": "DET outscores MEM in the paint.",
+      "probability": 0.527,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "corner_threes",
+      "statement": "MEM attempts more corner threes than DET.",
+      "probability": 0.513,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "top_unit_margin",
+      "statement": "MEM's most-used five in the game has a better plus-minus than DET's.",
+      "probability": 0.504,
+      "confidence": "toss-up"
+    }
+  ]
+}

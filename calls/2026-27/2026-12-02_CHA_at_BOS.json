@@ -1,0 +1,300 @@
+{
+  "slate_key": "2026-12-02_CHA_at_BOS",
+  "season": "2026-27",
+  "game_date": "2026-12-02",
+  "away": "CHA",
+  "home": "BOS",
+  "model": "calls-v6",
+  "frozen_at": "2026-12-02T11:24:10+00:00",
+  "espn_event_id": "401910078",
+  "tip_utc": "2026-12-03T00:30Z",
+  "national": [],
+  "data_through": "2026-12-01",
+  "record": "public",
+  "minutes_missing": {
+    "CHA": 0.06,
+    "BOS": 0.0
+  },
+  "ruled_out": [
+    {
+      "team": "CHA",
+      "player": "Dennis Schroder",
+      "share": 0.059
+    },
+    {
+      "team": "CHA",
+      "player": "Kon Knueppel",
+      "share": 0.001
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "CHA": 19,
+    "BOS": 21
+  },
+  "calls": [
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 98.4,
+      "statement": "The game is played slower than the league average of 98.4 possessions per 48 minutes.",
+      "probability": 0.91,
+      "basis": {
+        "CHA": {
+          "pace": 94.8
+        },
+        "BOS": {
+          "pace": 96.2
+        },
+        "expected": 94.7,
+        "league_average": 98.4,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "CHA": 0.06,
+          "BOS": 0.0
+        },
+        "last_ten": {
+          "CHA": 93.8,
+          "BOS": 96.2
+        },
+        "lean": {
+          "season": 0.614,
+          "last_ten": 0.535,
+          "home_court": -0.0,
+          "rest": -0.0
+        },
+        "home_court": "BOS",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": null,
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "BOS",
+      "line": null,
+      "statement": "BOS commits fewer turnovers than CHA.",
+      "probability": 0.738,
+      "basis": {
+        "CHA": {
+          "averages": 17.7,
+          "expected": 16.5
+        },
+        "BOS": {
+          "averages": 15.0,
+          "expected": 14.8
+        },
+        "BOS_allows": 16.9,
+        "CHA_allows": 13.9,
+        "league_game_spread": 4.9,
+        "minutes_missing": {
+          "CHA": 0.06,
+          "BOS": 0.0
+        },
+        "last_ten": {
+          "CHA": 16.1,
+          "BOS": 15.8
+        },
+        "lean": {
+          "season": 0.476,
+          "last_ten": 0.117,
+          "home_court": 0.006,
+          "rest": -0.0
+        },
+        "home_court": "BOS",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "BOS",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "BOS",
+      "line": null,
+      "statement": "BOS records more assists than CHA.",
+      "probability": 0.703,
+      "basis": {
+        "CHA": {
+          "averages": 22.6,
+          "expected": 24.7
+        },
+        "BOS": {
+          "averages": 26.7,
+          "expected": 26.2
+        },
+        "BOS_allows": 24.9,
+        "CHA_allows": 25.6,
+        "league_game_spread": 7.1,
+        "minutes_missing": {
+          "CHA": 0.06,
+          "BOS": 0.0
+        },
+        "last_ten": {
+          "CHA": 23.9,
+          "BOS": 26.0
+        },
+        "lean": {
+          "season": 0.344,
+          "last_ten": 0.075,
+          "home_court": 0.093,
+          "rest": -0.0
+        },
+        "home_court": "BOS",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "BOS",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "CHA",
+      "line": null,
+      "statement": "CHA grabs more offensive rebounds than BOS.",
+      "probability": 0.694,
+      "basis": {
+        "CHA": {
+          "averages": 15.1,
+          "expected": 13.1
+        },
+        "BOS": {
+          "averages": 13.5,
+          "expected": 11.6
+        },
+        "BOS_allows": 12.4,
+        "CHA_allows": 9.2,
+        "league_game_spread": 5.7,
+        "minutes_missing": {
+          "CHA": 0.06,
+          "BOS": 0.0
+        },
+        "last_ten": {
+          "CHA": 15.7,
+          "BOS": 13.4
+        },
+        "lean": {
+          "season": 0.313,
+          "last_ten": 0.15,
+          "home_court": 0.022,
+          "rest": 0.0
+        },
+        "home_court": "BOS",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "CHA",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "top_unit_margin",
+      "metric": "top_unit_margin",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "BOS",
+      "line": null,
+      "statement": "BOS's most-used five in the game has a better plus-minus than CHA's.",
+      "probability": 0.692,
+      "basis": {
+        "CHA": {
+          "averages": -0.6,
+          "expected": -1.1
+        },
+        "BOS": {
+          "averages": 3.7,
+          "expected": 2.5
+        },
+        "BOS_allows": -3.5,
+        "CHA_allows": 2.8,
+        "league_game_spread": 14.7,
+        "minutes_missing": {
+          "CHA": 0.06,
+          "BOS": 0.0
+        },
+        "last_ten": {
+          "CHA": 1.0,
+          "BOS": 6.8
+        },
+        "lean": {
+          "season": 0.31,
+          "last_ten": 0.082,
+          "home_court": 0.106,
+          "rest": -0.0
+        },
+        "home_court": "BOS",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "BOS",
+      "result": null,
+      "actual": null
+    }
+  ],
+  "not_made": [
+    {
+      "family": "first_quarter",
+      "statement": "BOS wins the first quarter.",
+      "probability": 0.676,
+      "confidence": "strong"
+    },
+    {
+      "family": "corner_threes",
+      "statement": "CHA attempts more corner threes than BOS.",
+      "probability": 0.666,
+      "confidence": "strong"
+    },
+    {
+      "family": "paint",
+      "statement": "BOS outscores CHA in the paint.",
+      "probability": 0.625,
+      "confidence": "lean"
+    },
+    {
+      "family": "rim",
+      "statement": "BOS attempts more shots at the rim than CHA.",
+      "probability": 0.608,
+      "confidence": "lean"
+    },
+    {
+      "family": "mid_range",
+      "statement": "CHA attempts more mid-range shots than BOS.",
+      "probability": 0.564,
+      "confidence": "lean"
+    },
+    {
+      "family": "fast_break",
+      "statement": "BOS scores more fast break points than CHA.",
+      "probability": 0.51,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "threes",
+      "statement": "BOS attempts more threes than CHA.",
+      "probability": 0.505,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "free_throws",
+      "statement": "BOS attempts more free throws than CHA.",
+      "probability": 0.504,
+      "confidence": "toss-up"
+    }
+  ]
+}

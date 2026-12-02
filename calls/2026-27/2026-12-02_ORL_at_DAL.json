@@ -1,0 +1,330 @@
+{
+  "slate_key": "2026-12-02_ORL_at_DAL",
+  "season": "2026-27",
+  "game_date": "2026-12-02",
+  "away": "ORL",
+  "home": "DAL",
+  "model": "calls-v6",
+  "frozen_at": "2026-12-02T11:24:11+00:00",
+  "espn_event_id": "401910079",
+  "tip_utc": "2026-12-03T01:00Z",
+  "national": [],
+  "data_through": "2026-12-01",
+  "record": "public",
+  "minutes_missing": {
+    "ORL": 0.015,
+    "DAL": 0.045
+  },
+  "ruled_out": [
+    {
+      "team": "ORL",
+      "player": "Izaiyah Nelson",
+      "share": null
+    },
+    {
+      "team": "ORL",
+      "player": "Jonathan Isaac",
+      "share": null
+    },
+    {
+      "team": "ORL",
+      "player": "Noah Penda",
+      "share": null
+    },
+    {
+      "team": "ORL",
+      "player": "Paolo Banchero",
+      "share": 0.015
+    },
+    {
+      "team": "DAL",
+      "player": "Dereck Lively II",
+      "share": null
+    },
+    {
+      "team": "DAL",
+      "player": "Marcus Sasser",
+      "share": 0.037
+    },
+    {
+      "team": "DAL",
+      "player": "Tarik Biberovic",
+      "share": null
+    },
+    {
+      "team": "DAL",
+      "player": "Tobi Lawal",
+      "share": 0.008
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "ORL": 19,
+    "DAL": 20
+  },
+  "calls": [
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 98.4,
+      "statement": "The game is played slower than the league average of 98.4 possessions per 48 minutes.",
+      "probability": 0.745,
+      "basis": {
+        "ORL": {
+          "pace": 95.8
+        },
+        "DAL": {
+          "pace": 99.0
+        },
+        "expected": 97.1,
+        "league_average": 98.4,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "ORL": 0.015,
+          "DAL": 0.045
+        },
+        "last_ten": {
+          "ORL": 94.0,
+          "DAL": 98.5
+        },
+        "lean": {
+          "season": 0.216,
+          "last_ten": 0.349,
+          "home_court": -0.0,
+          "rest": -0.0
+        },
+        "home_court": "DAL",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": null,
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "corner_threes",
+      "metric": "corner3_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "ORL",
+      "line": null,
+      "statement": "ORL attempts more corner threes than DAL.",
+      "probability": 0.707,
+      "basis": {
+        "ORL": {
+          "averages": 11.8,
+          "expected": 11.3
+        },
+        "DAL": {
+          "averages": 9.2,
+          "expected": 9.8
+        },
+        "DAL_allows": 11.9,
+        "ORL_allows": 10.0,
+        "league_game_spread": 5.1,
+        "minutes_missing": {
+          "ORL": 0.015,
+          "DAL": 0.045
+        },
+        "last_ten": {
+          "ORL": 11.8,
+          "DAL": 10.2
+        },
+        "lean": {
+          "season": 0.334,
+          "last_ten": 0.188,
+          "home_court": -0.019,
+          "rest": 0.0
+        },
+        "home_court": "DAL",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "ORL",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DAL",
+      "line": null,
+      "statement": "DAL scores more fast break points than ORL.",
+      "probability": 0.693,
+      "basis": {
+        "ORL": {
+          "averages": 11.5,
+          "expected": 12.9
+        },
+        "DAL": {
+          "averages": 18.4,
+          "expected": 15.1
+        },
+        "DAL_allows": 13.2,
+        "ORL_allows": 13.2,
+        "league_game_spread": 9.1,
+        "minutes_missing": {
+          "ORL": 0.015,
+          "DAL": 0.045
+        },
+        "last_ten": {
+          "ORL": 12.6,
+          "DAL": 19.8
+        },
+        "lean": {
+          "season": 0.307,
+          "last_ten": 0.105,
+          "home_court": 0.073,
+          "rest": -0.0
+        },
+        "home_court": "DAL",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "DAL",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DAL",
+      "line": null,
+      "statement": "DAL attempts more free throws than ORL.",
+      "probability": 0.63,
+      "basis": {
+        "ORL": {
+          "averages": 21.1,
+          "expected": 22.7
+        },
+        "DAL": {
+          "averages": 22.8,
+          "expected": 23.7
+        },
+        "DAL_allows": 23.0,
+        "ORL_allows": 24.3,
+        "league_game_spread": 8.8,
+        "minutes_missing": {
+          "ORL": 0.015,
+          "DAL": 0.045
+        },
+        "last_ten": {
+          "ORL": 18.9,
+          "DAL": 22.9
+        },
+        "lean": {
+          "season": 0.128,
+          "last_ten": 0.12,
+          "home_court": 0.055,
+          "rest": -0.0
+        },
+        "home_court": "DAL",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "DAL",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "DAL",
+      "line": null,
+      "statement": "DAL commits fewer turnovers than ORL.",
+      "probability": 0.622,
+      "basis": {
+        "ORL": {
+          "averages": 16.1,
+          "expected": 15.9
+        },
+        "DAL": {
+          "averages": 15.7,
+          "expected": 15.1
+        },
+        "DAL_allows": 16.5,
+        "ORL_allows": 14.5,
+        "league_game_spread": 4.9,
+        "minutes_missing": {
+          "ORL": 0.015,
+          "DAL": 0.045
+        },
+        "last_ten": {
+          "ORL": 14.5,
+          "DAL": 15.0
+        },
+        "lean": {
+          "season": 0.2,
+          "last_ten": 0.086,
+          "home_court": 0.006,
+          "rest": -0.0
+        },
+        "home_court": "DAL",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "DAL",
+      "result": null,
+      "actual": null
+    }
+  ],
+  "not_made": [
+    {
+      "family": "paint",
+      "statement": "ORL outscores DAL in the paint.",
+      "probability": 0.616,
+      "confidence": "lean"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "ORL grabs more offensive rebounds than DAL.",
+      "probability": 0.584,
+      "confidence": "lean"
+    },
+    {
+      "family": "threes",
+      "statement": "ORL attempts more threes than DAL.",
+      "probability": 0.573,
+      "confidence": "lean"
+    },
+    {
+      "family": "top_unit_margin",
+      "statement": "DAL's most-used five in the game has a better plus-minus than ORL's.",
+      "probability": 0.57,
+      "confidence": "lean"
+    },
+    {
+      "family": "rim",
+      "statement": "DAL attempts more shots at the rim than ORL.",
+      "probability": 0.535,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "assists",
+      "statement": "ORL records more assists than DAL.",
+      "probability": 0.532,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "ORL wins the first quarter.",
+      "probability": 0.514,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "mid_range",
+      "statement": "DAL attempts more mid-range shots than ORL.",
+      "probability": 0.511,
+      "confidence": "toss-up"
+    }
+  ]
+}

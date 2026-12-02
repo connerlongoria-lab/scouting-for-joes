@@ -1,0 +1,345 @@
+{
+  "slate_key": "2026-12-02_IND_at_ATL",
+  "season": "2026-27",
+  "game_date": "2026-12-02",
+  "away": "IND",
+  "home": "ATL",
+  "model": "calls-v6",
+  "frozen_at": "2026-12-02T11:24:17+00:00",
+  "espn_event_id": "401910085",
+  "tip_utc": "2026-12-03T01:00Z",
+  "national": [],
+  "data_through": "2026-12-01",
+  "record": "public",
+  "minutes_missing": {
+    "IND": 0.032,
+    "ATL": 0.117
+  },
+  "ruled_out": [
+    {
+      "team": "IND",
+      "player": "Ben Sheppard",
+      "share": 0.002
+    },
+    {
+      "team": "IND",
+      "player": "Johnny Furphy",
+      "share": null
+    },
+    {
+      "team": "IND",
+      "player": "Tyrese Haliburton",
+      "share": 0.029
+    },
+    {
+      "team": "ATL",
+      "player": "Asa Newell",
+      "share": 0.011
+    },
+    {
+      "team": "ATL",
+      "player": "CJ McCollum",
+      "share": 0.077
+    },
+    {
+      "team": "ATL",
+      "player": "Henri Veesaar",
+      "share": null
+    },
+    {
+      "team": "ATL",
+      "player": "Jock Landale",
+      "share": 0.029
+    },
+    {
+      "team": "ATL",
+      "player": "Mouhamed Gueye",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "IND": 21,
+    "ATL": 20
+  },
+  "calls": [
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "ATL",
+      "line": null,
+      "statement": "ATL attempts more threes than IND.",
+      "probability": 0.827,
+      "basis": {
+        "IND": {
+          "averages": 35.1,
+          "expected": 36.6
+        },
+        "ATL": {
+          "averages": 43.1,
+          "expected": 39.8
+        },
+        "ATL_allows": 36.8,
+        "IND_allows": 39.1,
+        "league_game_spread": 9.7,
+        "minutes_missing": {
+          "IND": 0.032,
+          "ATL": 0.117
+        },
+        "last_ten": {
+          "IND": 32.2,
+          "ATL": 42.9
+        },
+        "lean": {
+          "season": 0.319,
+          "last_ten": 0.398,
+          "home_court": 0.028,
+          "rest": 0.061
+        },
+        "home_court": "ATL",
+        "back_to_back": [
+          "IND",
+          "ATL"
+        ]
+      },
+      "confidence": "strong",
+      "simple_pick": "ATL",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "FASTER",
+      "line": 98.4,
+      "statement": "The game is played faster than the league average of 98.4 possessions per 48 minutes.",
+      "probability": 0.819,
+      "basis": {
+        "IND": {
+          "pace": 100.2
+        },
+        "ATL": {
+          "pace": 101.7
+        },
+        "expected": 101.5,
+        "league_average": 98.4,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "IND": 0.032,
+          "ATL": 0.117
+        },
+        "last_ten": {
+          "IND": 99.6,
+          "ATL": 100.7
+        },
+        "lean": {
+          "season": 0.516,
+          "last_ten": 0.264,
+          "home_court": 0.0,
+          "rest": 0.0
+        },
+        "home_court": "ATL",
+        "back_to_back": [
+          "IND",
+          "ATL"
+        ]
+      },
+      "confidence": "strong",
+      "simple_pick": null,
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "rim",
+      "metric": "at_rim_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "IND",
+      "line": null,
+      "statement": "IND attempts more shots at the rim than ATL.",
+      "probability": 0.73,
+      "basis": {
+        "IND": {
+          "averages": 26.9,
+          "expected": 26.6
+        },
+        "ATL": {
+          "averages": 27.2,
+          "expected": 24.7
+        },
+        "ATL_allows": 29.2,
+        "IND_allows": 22.9,
+        "league_game_spread": 8.2,
+        "minutes_missing": {
+          "IND": 0.032,
+          "ATL": 0.117
+        },
+        "last_ten": {
+          "IND": 32.0,
+          "ATL": 27.0
+        },
+        "lean": {
+          "season": 0.3,
+          "last_ten": 0.305,
+          "home_court": -0.092,
+          "rest": 0.057
+        },
+        "home_court": "ATL",
+        "back_to_back": [
+          "IND",
+          "ATL"
+        ]
+      },
+      "confidence": "strong",
+      "simple_pick": "ATL",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "ATL",
+      "line": null,
+      "statement": "ATL records more assists than IND.",
+      "probability": 0.634,
+      "basis": {
+        "IND": {
+          "averages": 27.0,
+          "expected": 26.7
+        },
+        "ATL": {
+          "averages": 29.8,
+          "expected": 27.3
+        },
+        "ATL_allows": 26.8,
+        "IND_allows": 26.2,
+        "league_game_spread": 7.1,
+        "minutes_missing": {
+          "IND": 0.032,
+          "ATL": 0.117
+        },
+        "last_ten": {
+          "IND": 26.3,
+          "ATL": 27.9
+        },
+        "lean": {
+          "season": 0.14,
+          "last_ten": 0.013,
+          "home_court": 0.093,
+          "rest": 0.082
+        },
+        "home_court": "ATL",
+        "back_to_back": [
+          "IND",
+          "ATL"
+        ]
+      },
+      "confidence": "lean",
+      "simple_pick": "ATL",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "mid_range",
+      "metric": "mid_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "ATL",
+      "line": null,
+      "statement": "ATL attempts more mid-range shots than IND.",
+      "probability": 0.625,
+      "basis": {
+        "IND": {
+          "averages": 25.9,
+          "expected": 24.4
+        },
+        "ATL": {
+          "averages": 24.4,
+          "expected": 25.9
+        },
+        "ATL_allows": 21.3,
+        "IND_allows": 27.6,
+        "league_game_spread": 9.1,
+        "minutes_missing": {
+          "IND": 0.032,
+          "ATL": 0.117
+        },
+        "last_ten": {
+          "IND": 25.9,
+          "ATL": 23.1
+        },
+        "lean": {
+          "season": 0.227,
+          "last_ten": 0.156,
+          "home_court": -0.156,
+          "rest": 0.048
+        },
+        "home_court": "ATL",
+        "back_to_back": [
+          "IND",
+          "ATL"
+        ]
+      },
+      "confidence": "lean",
+      "simple_pick": "IND",
+      "result": null,
+      "actual": null
+    }
+  ],
+  "not_made": [
+    {
+      "family": "paint",
+      "statement": "IND outscores ATL in the paint.",
+      "probability": 0.64,
+      "confidence": "lean"
+    },
+    {
+      "family": "free_throws",
+      "statement": "IND attempts more free throws than ATL.",
+      "probability": 0.612,
+      "confidence": "lean"
+    },
+    {
+      "family": "turnovers",
+      "statement": "ATL commits fewer turnovers than IND.",
+      "probability": 0.611,
+      "confidence": "lean"
+    },
+    {
+      "family": "corner_threes",
+      "statement": "ATL attempts more corner threes than IND.",
+      "probability": 0.606,
+      "confidence": "lean"
+    },
+    {
+      "family": "fast_break",
+      "statement": "ATL scores more fast break points than IND.",
+      "probability": 0.58,
+      "confidence": "lean"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "ATL grabs more offensive rebounds than IND.",
+      "probability": 0.577,
+      "confidence": "lean"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "IND wins the first quarter.",
+      "probability": 0.548,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "top_unit_margin",
+      "statement": "ATL's most-used five in the game has a better plus-minus than IND's.",
+      "probability": 0.538,
+      "confidence": "toss-up"
+    }
+  ]
+}

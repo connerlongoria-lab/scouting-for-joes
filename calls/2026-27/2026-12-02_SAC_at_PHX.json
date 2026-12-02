@@ -1,0 +1,317 @@
+{
+  "slate_key": "2026-12-02_SAC_at_PHX",
+  "season": "2026-27",
+  "game_date": "2026-12-02",
+  "away": "SAC",
+  "home": "PHX",
+  "model": "calls-v6",
+  "frozen_at": "2026-12-02T11:24:20+00:00",
+  "espn_event_id": "401910083",
+  "tip_utc": "2026-12-03T02:00Z",
+  "national": [],
+  "data_through": "2026-12-01",
+  "record": "public",
+  "minutes_missing": {
+    "SAC": 0.11,
+    "PHX": 0.0
+  },
+  "ruled_out": [
+    {
+      "team": "SAC",
+      "player": "Ben Simmons",
+      "share": null
+    },
+    {
+      "team": "SAC",
+      "player": "Zach LaVine",
+      "share": 0.11
+    },
+    {
+      "team": "PHX",
+      "player": "Mark Williams",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "SAC": 20,
+    "PHX": 20
+  },
+  "calls": [
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "PHX",
+      "line": null,
+      "statement": "PHX commits fewer turnovers than SAC.",
+      "probability": 0.739,
+      "basis": {
+        "SAC": {
+          "averages": 16.9,
+          "expected": 16.1
+        },
+        "PHX": {
+          "averages": 14.2,
+          "expected": 14.5
+        },
+        "PHX_allows": 16.4,
+        "SAC_allows": 14.1,
+        "league_game_spread": 4.9,
+        "minutes_missing": {
+          "SAC": 0.11,
+          "PHX": 0.0
+        },
+        "last_ten": {
+          "SAC": 16.8,
+          "PHX": 13.9
+        },
+        "lean": {
+          "season": 0.417,
+          "last_ten": 0.185,
+          "home_court": 0.006,
+          "rest": -0.005
+        },
+        "home_court": "PHX",
+        "back_to_back": [
+          "PHX"
+        ]
+      },
+      "confidence": "strong",
+      "simple_pick": "PHX",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "PHX",
+      "line": null,
+      "statement": "PHX attempts more threes than SAC.",
+      "probability": 0.651,
+      "basis": {
+        "SAC": {
+          "averages": 35.2,
+          "expected": 36.7
+        },
+        "PHX": {
+          "averages": 36.6,
+          "expected": 37.5
+        },
+        "PHX_allows": 36.9,
+        "SAC_allows": 38.2,
+        "league_game_spread": 9.7,
+        "minutes_missing": {
+          "SAC": 0.11,
+          "PHX": 0.0
+        },
+        "last_ten": {
+          "SAC": 34.6,
+          "PHX": 36.8
+        },
+        "lean": {
+          "season": 0.083,
+          "last_ten": 0.233,
+          "home_court": 0.028,
+          "rest": -0.013
+        },
+        "home_court": "PHX",
+        "back_to_back": [
+          "PHX"
+        ]
+      },
+      "confidence": "strong",
+      "simple_pick": "PHX",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "top_unit_margin",
+      "metric": "top_unit_margin",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "SAC",
+      "line": null,
+      "statement": "SAC's most-used five in the game has a better plus-minus than PHX's.",
+      "probability": 0.602,
+      "basis": {
+        "SAC": {
+          "averages": -0.6,
+          "expected": 1.5
+        },
+        "PHX": {
+          "averages": -4.0,
+          "expected": 0.5
+        },
+        "PHX_allows": 4.2,
+        "SAC_allows": 5.2,
+        "league_game_spread": 14.7,
+        "minutes_missing": {
+          "SAC": 0.11,
+          "PHX": 0.0
+        },
+        "last_ten": {
+          "SAC": 0.9,
+          "PHX": -6.7
+        },
+        "lean": {
+          "season": 0.089,
+          "last_ten": 0.111,
+          "home_court": -0.106,
+          "rest": 0.163
+        },
+        "home_court": "PHX",
+        "back_to_back": [
+          "PHX"
+        ]
+      },
+      "confidence": "lean",
+      "simple_pick": "SAC",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "rim",
+      "metric": "at_rim_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "SAC",
+      "line": null,
+      "statement": "SAC attempts more shots at the rim than PHX.",
+      "probability": 0.598,
+      "basis": {
+        "SAC": {
+          "averages": 16.8,
+          "expected": 21.8
+        },
+        "PHX": {
+          "averages": 20.7,
+          "expected": 20.7
+        },
+        "PHX_allows": 23.6,
+        "SAC_allows": 16.2,
+        "league_game_spread": 8.2,
+        "minutes_missing": {
+          "SAC": 0.11,
+          "PHX": 0.0
+        },
+        "last_ten": {
+          "SAC": 14.2,
+          "PHX": 20.3
+        },
+        "lean": {
+          "season": 0.178,
+          "last_ten": 0.035,
+          "home_court": -0.092,
+          "rest": 0.108
+        },
+        "home_court": "PHX",
+        "back_to_back": [
+          "PHX"
+        ]
+      },
+      "confidence": "lean",
+      "simple_pick": "PHX",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "SAC",
+      "line": null,
+      "statement": "SAC grabs more offensive rebounds than PHX.",
+      "probability": 0.589,
+      "basis": {
+        "SAC": {
+          "averages": 11.1,
+          "expected": 12.3
+        },
+        "PHX": {
+          "averages": 11.4,
+          "expected": 11.6
+        },
+        "PHX_allows": 13.7,
+        "SAC_allows": 11.2,
+        "league_game_spread": 5.7,
+        "minutes_missing": {
+          "SAC": 0.11,
+          "PHX": 0.0
+        },
+        "last_ten": {
+          "SAC": 11.6,
+          "PHX": 12.0
+        },
+        "lean": {
+          "season": 0.155,
+          "last_ten": 0.025,
+          "home_court": 0.022,
+          "rest": 0.014
+        },
+        "home_court": "PHX",
+        "back_to_back": [
+          "PHX"
+        ]
+      },
+      "confidence": "lean",
+      "simple_pick": "PHX",
+      "result": null,
+      "actual": null
+    }
+  ],
+  "not_made": [
+    {
+      "family": "corner_threes",
+      "statement": "PHX attempts more corner threes than SAC.",
+      "probability": 0.646,
+      "confidence": "lean"
+    },
+    {
+      "family": "pace",
+      "statement": "The game is played slower than the league average of 98.4 possessions per 48 minutes.",
+      "probability": 0.587,
+      "confidence": "lean"
+    },
+    {
+      "family": "assists",
+      "statement": "PHX records more assists than SAC.",
+      "probability": 0.573,
+      "confidence": "lean"
+    },
+    {
+      "family": "paint",
+      "statement": "PHX outscores SAC in the paint.",
+      "probability": 0.573,
+      "confidence": "lean"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "PHX wins the first quarter.",
+      "probability": 0.543,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "free_throws",
+      "statement": "PHX attempts more free throws than SAC.",
+      "probability": 0.539,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "fast_break",
+      "statement": "SAC scores more fast break points than PHX.",
+      "probability": 0.518,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "mid_range",
+      "statement": "PHX attempts more mid-range shots than SAC.",
+      "probability": 0.505,
+      "confidence": "toss-up"
+    }
+  ]
+}

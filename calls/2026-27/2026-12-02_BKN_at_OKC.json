@@ -1,0 +1,325 @@
+{
+  "slate_key": "2026-12-02_BKN_at_OKC",
+  "season": "2026-27",
+  "game_date": "2026-12-02",
+  "away": "BKN",
+  "home": "OKC",
+  "model": "calls-v6",
+  "frozen_at": "2026-12-02T11:24:16+00:00",
+  "espn_event_id": "401910082",
+  "tip_utc": "2026-12-03T01:00Z",
+  "national": [],
+  "data_through": "2026-12-01",
+  "record": "public",
+  "minutes_missing": {
+    "BKN": 0.125,
+    "OKC": 0.077
+  },
+  "ruled_out": [
+    {
+      "team": "BKN",
+      "player": "Moritz Wagner",
+      "share": 0.06
+    },
+    {
+      "team": "BKN",
+      "player": "Nolan Traore",
+      "share": 0.065
+    },
+    {
+      "team": "OKC",
+      "player": "Cason Wallace",
+      "share": 0.01
+    },
+    {
+      "team": "OKC",
+      "player": "Chet Holmgren",
+      "share": 0.018
+    },
+    {
+      "team": "OKC",
+      "player": "Jalen Williams",
+      "share": 0.019
+    },
+    {
+      "team": "OKC",
+      "player": "Jaylin Williams",
+      "share": 0.031
+    },
+    {
+      "team": "OKC",
+      "player": "Thomas Sorber",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "BKN": 20,
+    "OKC": 21
+  },
+  "calls": [
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "OKC",
+      "line": null,
+      "statement": "OKC outscores BKN in the paint.",
+      "probability": 0.834,
+      "basis": {
+        "BKN": {
+          "averages": 41.8,
+          "expected": 43.1
+        },
+        "OKC": {
+          "averages": 51.0,
+          "expected": 48.9
+        },
+        "OKC_allows": 39.4,
+        "BKN_allows": 49.2,
+        "league_game_spread": 12.9,
+        "minutes_missing": {
+          "BKN": 0.125,
+          "OKC": 0.077
+        },
+        "last_ten": {
+          "BKN": 44.4,
+          "OKC": 52.8
+        },
+        "lean": {
+          "season": 0.447,
+          "last_ten": 0.393,
+          "home_court": 0.052,
+          "rest": -0.0
+        },
+        "home_court": "OKC",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "OKC",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "mid_range",
+      "metric": "mid_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "OKC",
+      "line": null,
+      "statement": "OKC attempts more mid-range shots than BKN.",
+      "probability": 0.825,
+      "basis": {
+        "BKN": {
+          "averages": 18.9,
+          "expected": 22.6
+        },
+        "OKC": {
+          "averages": 32.0,
+          "expected": 26.3
+        },
+        "OKC_allows": 22.3,
+        "BKN_allows": 21.2,
+        "league_game_spread": 9.1,
+        "minutes_missing": {
+          "BKN": 0.125,
+          "OKC": 0.077
+        },
+        "last_ten": {
+          "BKN": 17.2,
+          "OKC": 31.1
+        },
+        "lean": {
+          "season": 0.573,
+          "last_ten": 0.386,
+          "home_court": -0.156,
+          "rest": -0.0
+        },
+        "home_court": "OKC",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "OKC",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "BKN",
+      "line": null,
+      "statement": "BKN attempts more threes than OKC.",
+      "probability": 0.783,
+      "basis": {
+        "BKN": {
+          "averages": 39.7,
+          "expected": 40.0
+        },
+        "OKC": {
+          "averages": 33.0,
+          "expected": 36.8
+        },
+        "OKC_allows": 43.1,
+        "BKN_allows": 39.4,
+        "league_game_spread": 9.7,
+        "minutes_missing": {
+          "BKN": 0.125,
+          "OKC": 0.077
+        },
+        "last_ten": {
+          "BKN": 39.3,
+          "OKC": 34.7
+        },
+        "lean": {
+          "season": 0.327,
+          "last_ten": 0.37,
+          "home_court": -0.028,
+          "rest": 0.0
+        },
+        "home_court": "OKC",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "BKN",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "OKC",
+      "line": null,
+      "statement": "OKC commits fewer turnovers than BKN.",
+      "probability": 0.706,
+      "basis": {
+        "BKN": {
+          "averages": 17.4,
+          "expected": 15.6
+        },
+        "OKC": {
+          "averages": 12.5,
+          "expected": 14.4
+        },
+        "OKC_allows": 14.5,
+        "BKN_allows": 15.3,
+        "league_game_spread": 4.9,
+        "minutes_missing": {
+          "BKN": 0.125,
+          "OKC": 0.077
+        },
+        "last_ten": {
+          "BKN": 16.7,
+          "OKC": 11.9
+        },
+        "lean": {
+          "season": 0.327,
+          "last_ten": 0.177,
+          "home_court": 0.006,
+          "rest": -0.0
+        },
+        "home_court": "OKC",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "OKC",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 98.4,
+      "statement": "The game is played slower than the league average of 98.4 possessions per 48 minutes.",
+      "probability": 0.628,
+      "basis": {
+        "BKN": {
+          "pace": 97.3
+        },
+        "OKC": {
+          "pace": 98.4
+        },
+        "expected": 97.8,
+        "league_average": 98.4,
+        "league_game_spread": 4.5,
+        "minutes_missing": {
+          "BKN": 0.125,
+          "OKC": 0.077
+        },
+        "last_ten": {
+          "BKN": 95.9,
+          "OKC": 98.4
+        },
+        "lean": {
+          "season": 0.1,
+          "last_ten": 0.18,
+          "home_court": -0.0,
+          "rest": -0.0
+        },
+        "home_court": "OKC",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": null,
+      "result": null,
+      "actual": null
+    }
+  ],
+  "not_made": [
+    {
+      "family": "rim",
+      "statement": "OKC attempts more shots at the rim than BKN.",
+      "probability": 0.661,
+      "confidence": "strong"
+    },
+    {
+      "family": "corner_threes",
+      "statement": "BKN attempts more corner threes than OKC.",
+      "probability": 0.601,
+      "confidence": "lean"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "OKC wins the first quarter.",
+      "probability": 0.55,
+      "confidence": "lean"
+    },
+    {
+      "family": "top_unit_margin",
+      "statement": "OKC's most-used five in the game has a better plus-minus than BKN's.",
+      "probability": 0.544,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "fast_break",
+      "statement": "OKC scores more fast break points than BKN.",
+      "probability": 0.524,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "assists",
+      "statement": "OKC records more assists than BKN.",
+      "probability": 0.52,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "OKC grabs more offensive rebounds than BKN.",
+      "probability": 0.515,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "free_throws",
+      "statement": "OKC attempts more free throws than BKN.",
+      "probability": 0.514,
+      "confidence": "toss-up"
+    }
+  ]
+}
