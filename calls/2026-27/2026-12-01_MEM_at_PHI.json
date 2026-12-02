@@ -85,8 +85,11 @@
         }
       },
       "confidence": "lean",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "MEM": 35,
+        "PHI": 26
+      }
     },
     {
       "family": "paint",
@@ -115,8 +118,11 @@
         }
       },
       "confidence": "lean",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "MEM": 40,
+        "PHI": 60
+      }
     },
     {
       "family": "turnovers",
@@ -145,8 +151,11 @@
         }
       },
       "confidence": "lean",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "MEM": 15,
+        "PHI": 13
+      }
     },
     {
       "family": "fast_break",
@@ -175,8 +184,11 @@
         }
       },
       "confidence": "toss-up",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "MEM": 17,
+        "PHI": 21
+      }
     },
     {
       "family": "first_quarter",
@@ -205,8 +217,11 @@
         }
       },
       "confidence": "toss-up",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "MEM": 25,
+        "PHI": 30
+      }
     }
   ],
   "not_made": [
@@ -234,5 +249,10 @@
       "probability": 0.52,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-02T06:55:29+00:00",
+  "final_score": {
+    "MEM": 97,
+    "PHI": 103
+  }
 }

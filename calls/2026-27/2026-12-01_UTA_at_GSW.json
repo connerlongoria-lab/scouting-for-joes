@@ -75,8 +75,11 @@
         }
       },
       "confidence": "lean",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "UTA": 26,
+        "GSW": 31
+      }
     },
     {
       "family": "turnovers",
@@ -105,8 +108,11 @@
         }
       },
       "confidence": "lean",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "UTA": 24,
+        "GSW": 17
+      }
     },
     {
       "family": "first_quarter",
@@ -135,8 +141,11 @@
         }
       },
       "confidence": "lean",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "UTA": 18,
+        "GSW": 34
+      }
     },
     {
       "family": "assists",
@@ -165,8 +174,11 @@
         }
       },
       "confidence": "toss-up",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "UTA": 31,
+        "GSW": 25
+      }
     },
     {
       "family": "paint",
@@ -195,8 +207,11 @@
         }
       },
       "confidence": "toss-up",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "UTA": 38,
+        "GSW": 40
+      }
     }
   ],
   "not_made": [
@@ -224,5 +239,10 @@
       "probability": 0.5,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-02T06:55:29+00:00",
+  "final_score": {
+    "UTA": 114,
+    "GSW": 110
+  }
 }

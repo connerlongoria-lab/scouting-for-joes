@@ -103,8 +103,11 @@
         }
       },
       "confidence": "lean",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "IND": 8,
+        "CLE": 2
+      }
     },
     {
       "family": "threes",
@@ -133,8 +136,11 @@
         }
       },
       "confidence": "lean",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "IND": 37,
+        "CLE": 39
+      }
     },
     {
       "family": "paint",
@@ -163,8 +169,11 @@
         }
       },
       "confidence": "lean",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "IND": 62,
+        "CLE": 50
+      }
     },
     {
       "family": "assists",
@@ -193,8 +202,11 @@
         }
       },
       "confidence": "toss-up",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "IND": 25,
+        "CLE": 23
+      }
     }
   ],
   "not_made": [
@@ -222,5 +234,10 @@
       "probability": 0.506,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-02T06:55:29+00:00",
+  "final_score": {
+    "IND": 124,
+    "CLE": 107
+  }
 }

@@ -65,8 +65,11 @@
         }
       },
       "confidence": "lean",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "LAC": 15,
+        "PHX": 17
+      }
     },
     {
       "family": "paint",
@@ -95,8 +98,11 @@
         }
       },
       "confidence": "lean",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "LAC": 28,
+        "PHX": 40
+      }
     },
     {
       "family": "free_throws",
@@ -125,8 +131,11 @@
         }
       },
       "confidence": "lean",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "LAC": 15,
+        "PHX": 22
+      }
     },
     {
       "family": "pace",
@@ -183,8 +192,11 @@
         }
       },
       "confidence": "toss-up",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "LAC": 26,
+        "PHX": 20
+      }
     }
   ],
   "not_made": [
@@ -212,5 +224,10 @@
       "probability": 0.506,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-02T06:55:29+00:00",
+  "final_score": {
+    "LAC": 104,
+    "PHX": 94
+  }
 }

@@ -103,8 +103,11 @@
         }
       },
       "confidence": "lean",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "ATL": 20,
+        "MIA": 29
+      }
     },
     {
       "family": "first_quarter",
@@ -133,8 +136,11 @@
         }
       },
       "confidence": "lean",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "ATL": 21,
+        "MIA": 31
+      }
     },
     {
       "family": "offensive_boards",
@@ -163,8 +169,11 @@
         }
       },
       "confidence": "lean",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "ATL": 11,
+        "MIA": 14
+      }
     },
     {
       "family": "threes",
@@ -193,8 +202,11 @@
         }
       },
       "confidence": "lean",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "ATL": 40,
+        "MIA": 41
+      }
     }
   ],
   "not_made": [
@@ -222,5 +234,10 @@
       "probability": 0.524,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-02T06:55:29+00:00",
+  "final_score": {
+    "ATL": 100,
+    "MIA": 105
+  }
 }

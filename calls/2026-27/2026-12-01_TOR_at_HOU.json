@@ -88,8 +88,11 @@
         }
       },
       "confidence": "lean",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "TOR": 16,
+        "HOU": 23
+      }
     },
     {
       "family": "free_throws",
@@ -118,8 +121,11 @@
         }
       },
       "confidence": "lean",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "TOR": 14,
+        "HOU": 39
+      }
     },
     {
       "family": "threes",
@@ -148,8 +154,11 @@
         }
       },
       "confidence": "lean",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "TOR": 26,
+        "HOU": 23
+      }
     },
     {
       "family": "fast_break",
@@ -178,8 +187,11 @@
         }
       },
       "confidence": "lean",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "TOR": 22,
+        "HOU": 23
+      }
     }
   ],
   "not_made": [
@@ -207,5 +219,10 @@
       "probability": 0.502,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-02T06:55:29+00:00",
+  "final_score": {
+    "TOR": 114,
+    "HOU": 119
+  }
 }
