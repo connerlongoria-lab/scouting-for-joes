@@ -1,0 +1,317 @@
+{
+  "slate_key": "2026-12-03_CLE_at_CHI",
+  "season": "2026-27",
+  "game_date": "2026-12-03",
+  "away": "CLE",
+  "home": "CHI",
+  "model": "calls-v6",
+  "frozen_at": "2026-12-03T11:36:45+00:00",
+  "espn_event_id": "401910087",
+  "tip_utc": "2026-12-04T01:00Z",
+  "national": [
+    "NBA TV"
+  ],
+  "data_through": "2026-12-02",
+  "record": "public",
+  "minutes_missing": {
+    "CLE": 0.093,
+    "CHI": 0.142
+  },
+  "ruled_out": [
+    {
+      "team": "CLE",
+      "player": "Evan Mobley",
+      "share": 0.076
+    },
+    {
+      "team": "CLE",
+      "player": "Nae'Qwan Tomlin",
+      "share": null
+    },
+    {
+      "team": "CLE",
+      "player": "Norchad Omier",
+      "share": 0.017
+    },
+    {
+      "team": "CHI",
+      "player": "Caleb Wilson",
+      "share": 0.063
+    },
+    {
+      "team": "CHI",
+      "player": "Norman Powell",
+      "share": 0.079
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "CLE": 21,
+    "CHI": 20
+  },
+  "calls": [
+    {
+      "family": "mid_range",
+      "metric": "mid_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "CLE",
+      "line": null,
+      "statement": "CLE attempts more mid-range shots than CHI.",
+      "probability": 0.761,
+      "basis": {
+        "CLE": {
+          "averages": 21.2,
+          "expected": 23.7
+        },
+        "CHI": {
+          "averages": 16.8,
+          "expected": 22.6
+        },
+        "CHI_allows": 23.5,
+        "CLE_allows": 23.9,
+        "league_game_spread": 9.1,
+        "minutes_missing": {
+          "CLE": 0.093,
+          "CHI": 0.142
+        },
+        "last_ten": {
+          "CLE": 22.2,
+          "CHI": 16.1
+        },
+        "lean": {
+          "season": 0.167,
+          "last_ten": 0.287,
+          "home_court": 0.156,
+          "rest": 0.0
+        },
+        "home_court": "CHI",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "CLE",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "CHI",
+      "line": null,
+      "statement": "CHI attempts more threes than CLE.",
+      "probability": 0.73,
+      "basis": {
+        "CLE": {
+          "averages": 40.0,
+          "expected": 37.8
+        },
+        "CHI": {
+          "averages": 41.5,
+          "expected": 39.4
+        },
+        "CHI_allows": 35.4,
+        "CLE_allows": 39.4,
+        "league_game_spread": 9.8,
+        "minutes_missing": {
+          "CLE": 0.093,
+          "CHI": 0.142
+        },
+        "last_ten": {
+          "CLE": 38.2,
+          "CHI": 42.3
+        },
+        "lean": {
+          "season": 0.159,
+          "last_ten": 0.337,
+          "home_court": 0.028,
+          "rest": -0.0
+        },
+        "home_court": "CHI",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "CHI",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "FASTER",
+      "line": 98.4,
+      "statement": "The game is played faster than the league average of 98.4 possessions per 48 minutes.",
+      "probability": 0.705,
+      "basis": {
+        "CLE": {
+          "pace": 99.4
+        },
+        "CHI": {
+          "pace": 101.2
+        },
+        "expected": 100.7,
+        "league_average": 98.4,
+        "league_game_spread": 4.4,
+        "minutes_missing": {
+          "CLE": 0.093,
+          "CHI": 0.142
+        },
+        "last_ten": {
+          "CLE": 98.7,
+          "CHI": 99.3
+        },
+        "lean": {
+          "season": 0.378,
+          "last_ten": 0.085,
+          "home_court": 0.0,
+          "rest": 0.0
+        },
+        "home_court": "CHI",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": null,
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "CHI",
+      "line": null,
+      "statement": "CHI records more assists than CLE.",
+      "probability": 0.673,
+      "basis": {
+        "CLE": {
+          "averages": 26.6,
+          "expected": 27.0
+        },
+        "CHI": {
+          "averages": 28.6,
+          "expected": 27.6
+        },
+        "CHI_allows": 28.2,
+        "CLE_allows": 28.4,
+        "league_game_spread": 7.0,
+        "minutes_missing": {
+          "CLE": 0.093,
+          "CHI": 0.142
+        },
+        "last_ten": {
+          "CLE": 26.2,
+          "CHI": 31.1
+        },
+        "lean": {
+          "season": 0.146,
+          "last_ten": 0.192,
+          "home_court": 0.093,
+          "rest": -0.0
+        },
+        "home_court": "CHI",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "CHI",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "CLE",
+      "line": null,
+      "statement": "CLE outscores CHI in the paint.",
+      "probability": 0.619,
+      "basis": {
+        "CLE": {
+          "averages": 47.9,
+          "expected": 49.7
+        },
+        "CHI": {
+          "averages": 49.3,
+          "expected": 47.9
+        },
+        "CHI_allows": 55.7,
+        "CLE_allows": 47.8,
+        "league_game_spread": 12.9,
+        "minutes_missing": {
+          "CLE": 0.093,
+          "CHI": 0.142
+        },
+        "last_ten": {
+          "CLE": 50.4,
+          "CHI": 49.2
+        },
+        "lean": {
+          "season": 0.144,
+          "last_ten": 0.186,
+          "home_court": -0.052,
+          "rest": 0.0
+        },
+        "home_court": "CHI",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "CHI",
+      "result": null,
+      "actual": null
+    }
+  ],
+  "not_made": [
+    {
+      "family": "corner_threes",
+      "statement": "CHI attempts more corner threes than CLE.",
+      "probability": 0.64,
+      "confidence": "lean"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "CLE wins the first quarter.",
+      "probability": 0.563,
+      "confidence": "lean"
+    },
+    {
+      "family": "top_unit_margin",
+      "statement": "CLE's most-used five in the game has a better plus-minus than CHI's.",
+      "probability": 0.558,
+      "confidence": "lean"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "CLE grabs more offensive rebounds than CHI.",
+      "probability": 0.553,
+      "confidence": "lean"
+    },
+    {
+      "family": "fast_break",
+      "statement": "CLE scores more fast break points than CHI.",
+      "probability": 0.54,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "turnovers",
+      "statement": "CHI commits fewer turnovers than CLE.",
+      "probability": 0.523,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "rim",
+      "statement": "CLE attempts more shots at the rim than CHI.",
+      "probability": 0.512,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "free_throws",
+      "statement": "CLE attempts more free throws than CHI.",
+      "probability": 0.511,
+      "confidence": "toss-up"
+    }
+  ]
+}

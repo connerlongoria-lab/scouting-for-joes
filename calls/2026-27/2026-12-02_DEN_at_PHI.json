@@ -87,8 +87,11 @@
       },
       "confidence": "strong",
       "simple_pick": "PHI",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "DEN": 33,
+        "PHI": 41
+      }
     },
     {
       "family": "rim",
@@ -132,8 +135,11 @@
       },
       "confidence": "lean",
       "simple_pick": "PHI",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "DEN": 20,
+        "PHI": 34
+      }
     },
     {
       "family": "top_unit_margin",
@@ -177,8 +183,11 @@
       },
       "confidence": "lean",
       "simple_pick": "DEN",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "DEN": 2,
+        "PHI": -8
+      }
     },
     {
       "family": "first_quarter",
@@ -222,8 +231,11 @@
       },
       "confidence": "lean",
       "simple_pick": "DEN",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "DEN": 27,
+        "PHI": 36
+      }
     },
     {
       "family": "assists",
@@ -267,8 +279,11 @@
       },
       "confidence": "lean",
       "simple_pick": "DEN",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "DEN": 26,
+        "PHI": 21
+      }
     }
   ],
   "not_made": [
@@ -320,5 +335,10 @@
       "probability": 0.501,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-03T11:36:41+00:00",
+  "final_score": {
+    "DEN": 103,
+    "PHI": 119
+  }
 }

@@ -106,8 +106,11 @@
       },
       "confidence": "strong",
       "simple_pick": "ATL",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "IND": 37,
+        "ATL": 35
+      }
     },
     {
       "family": "pace",
@@ -150,8 +153,8 @@
       },
       "confidence": "strong",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": 100.5
     },
     {
       "family": "rim",
@@ -196,8 +199,11 @@
       },
       "confidence": "strong",
       "simple_pick": "ATL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "IND": 30,
+        "ATL": 22
+      }
     },
     {
       "family": "assists",
@@ -242,8 +248,11 @@
       },
       "confidence": "lean",
       "simple_pick": "ATL",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "IND": 40,
+        "ATL": 24
+      }
     },
     {
       "family": "mid_range",
@@ -288,8 +297,11 @@
       },
       "confidence": "lean",
       "simple_pick": "IND",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "IND": 14,
+        "ATL": 32
+      }
     }
   ],
   "not_made": [
@@ -341,5 +353,10 @@
       "probability": 0.538,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-03T11:36:41+00:00",
+  "final_score": {
+    "IND": 127,
+    "ATL": 119
+  }
 }

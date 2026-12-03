@@ -90,8 +90,11 @@
       },
       "confidence": "strong",
       "simple_pick": "NYK",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "NYK": 23,
+        "MIL": 16
+      }
     },
     {
       "family": "paint",
@@ -135,8 +138,11 @@
       },
       "confidence": "strong",
       "simple_pick": "MIL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "NYK": 26,
+        "MIL": 50
+      }
     },
     {
       "family": "corner_threes",
@@ -180,8 +186,11 @@
       },
       "confidence": "lean",
       "simple_pick": "MIL",
-      "result": null,
-      "actual": null
+      "result": "push",
+      "actual": {
+        "NYK": 13,
+        "MIL": 13
+      }
     },
     {
       "family": "pace",
@@ -223,8 +232,8 @@
       },
       "confidence": "lean",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": 95.5
     },
     {
       "family": "first_quarter",
@@ -268,8 +277,11 @@
       },
       "confidence": "lean",
       "simple_pick": "NYK",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "NYK": 36,
+        "MIL": 27
+      }
     }
   ],
   "not_made": [
@@ -321,5 +333,10 @@
       "probability": 0.507,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-03T11:36:41+00:00",
+  "final_score": {
+    "NYK": 103,
+    "MIL": 114
+  }
 }

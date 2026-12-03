@@ -80,8 +80,11 @@
       },
       "confidence": "strong",
       "simple_pick": "PHX",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "SAC": 15,
+        "PHX": 21
+      }
     },
     {
       "family": "threes",
@@ -125,8 +128,11 @@
       },
       "confidence": "strong",
       "simple_pick": "PHX",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "SAC": 37,
+        "PHX": 35
+      }
     },
     {
       "family": "top_unit_margin",
@@ -170,8 +176,11 @@
       },
       "confidence": "lean",
       "simple_pick": "SAC",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "SAC": -3,
+        "PHX": 9
+      }
     },
     {
       "family": "rim",
@@ -215,8 +224,11 @@
       },
       "confidence": "lean",
       "simple_pick": "PHX",
-      "result": null,
-      "actual": null
+      "result": "push",
+      "actual": {
+        "SAC": 13,
+        "PHX": 13
+      }
     },
     {
       "family": "offensive_boards",
@@ -260,8 +272,11 @@
       },
       "confidence": "lean",
       "simple_pick": "PHX",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "SAC": 11,
+        "PHX": 16
+      }
     }
   ],
   "not_made": [
@@ -313,5 +328,10 @@
       "probability": 0.505,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-03T11:36:41+00:00",
+  "final_score": {
+    "SAC": 101,
+    "PHX": 116
+  }
 }

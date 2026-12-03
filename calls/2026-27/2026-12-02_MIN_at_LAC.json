@@ -103,8 +103,11 @@
       },
       "confidence": "strong",
       "simple_pick": "MIN",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "MIN": 48,
+        "LAC": 42
+      }
     },
     {
       "family": "corner_threes",
@@ -149,8 +152,11 @@
       },
       "confidence": "strong",
       "simple_pick": "MIN",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "MIN": 4,
+        "LAC": 3
+      }
     },
     {
       "family": "fast_break",
@@ -195,8 +201,11 @@
       },
       "confidence": "lean",
       "simple_pick": "MIN",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "MIN": 19,
+        "LAC": 12
+      }
     },
     {
       "family": "free_throws",
@@ -241,8 +250,11 @@
       },
       "confidence": "lean",
       "simple_pick": "MIN",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "MIN": 31,
+        "LAC": 30
+      }
     },
     {
       "family": "top_unit_margin",
@@ -287,8 +299,11 @@
       },
       "confidence": "lean",
       "simple_pick": "MIN",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "MIN": 5,
+        "LAC": 7
+      }
     }
   ],
   "not_made": [
@@ -340,5 +355,10 @@
       "probability": 0.508,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-03T11:36:41+00:00",
+  "final_score": {
+    "MIN": 124,
+    "LAC": 122
+  }
 }

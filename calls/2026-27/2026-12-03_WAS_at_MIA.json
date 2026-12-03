@@ -1,0 +1,307 @@
+{
+  "slate_key": "2026-12-03_WAS_at_MIA",
+  "season": "2026-27",
+  "game_date": "2026-12-03",
+  "away": "WAS",
+  "home": "MIA",
+  "model": "calls-v6",
+  "frozen_at": "2026-12-03T11:36:44+00:00",
+  "espn_event_id": "401910086",
+  "tip_utc": "2026-12-04T00:30Z",
+  "national": [],
+  "data_through": "2026-12-02",
+  "record": "public",
+  "minutes_missing": {
+    "WAS": 0.014,
+    "MIA": 0.0
+  },
+  "ruled_out": [
+    {
+      "team": "WAS",
+      "player": "Jamir Watkins",
+      "share": null
+    },
+    {
+      "team": "WAS",
+      "player": "Justin Champagnie",
+      "share": 0.014
+    },
+    {
+      "team": "WAS",
+      "player": "Tristan Vukcevic",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "WAS": 21,
+    "MIA": 20
+  },
+  "calls": [
+    {
+      "family": "mid_range",
+      "metric": "mid_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "WAS",
+      "line": null,
+      "statement": "WAS attempts more mid-range shots than MIA.",
+      "probability": 0.764,
+      "basis": {
+        "WAS": {
+          "averages": 29.1,
+          "expected": 27.0
+        },
+        "MIA": {
+          "averages": 23.8,
+          "expected": 25.5
+        },
+        "MIA_allows": 26.1,
+        "WAS_allows": 27.1,
+        "league_game_spread": 9.1,
+        "minutes_missing": {
+          "WAS": 0.014,
+          "MIA": 0.0
+        },
+        "last_ten": {
+          "WAS": 30.6,
+          "MIA": 19.2
+        },
+        "lean": {
+          "season": 0.22,
+          "last_ten": 0.24,
+          "home_court": 0.156,
+          "rest": 0.0
+        },
+        "home_court": "MIA",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "WAS",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIA",
+      "line": null,
+      "statement": "MIA records more assists than WAS.",
+      "probability": 0.759,
+      "basis": {
+        "WAS": {
+          "averages": 24.1,
+          "expected": 26.4
+        },
+        "MIA": {
+          "averages": 28.9,
+          "expected": 28.1
+        },
+        "MIA_allows": 28.6,
+        "WAS_allows": 29.2,
+        "league_game_spread": 7.0,
+        "minutes_missing": {
+          "WAS": 0.014,
+          "MIA": 0.0
+        },
+        "last_ten": {
+          "WAS": 24.5,
+          "MIA": 28.6
+        },
+        "lean": {
+          "season": 0.397,
+          "last_ten": 0.184,
+          "home_court": 0.093,
+          "rest": -0.0
+        },
+        "home_court": "MIA",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "MIA",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIA",
+      "line": null,
+      "statement": "MIA attempts more threes than WAS.",
+      "probability": 0.737,
+      "basis": {
+        "WAS": {
+          "averages": 32.8,
+          "expected": 36.5
+        },
+        "MIA": {
+          "averages": 39.9,
+          "expected": 38.7
+        },
+        "MIA_allows": 39.0,
+        "WAS_allows": 38.5,
+        "league_game_spread": 9.8,
+        "minutes_missing": {
+          "WAS": 0.014,
+          "MIA": 0.0
+        },
+        "last_ten": {
+          "WAS": 33.8,
+          "MIA": 40.0
+        },
+        "lean": {
+          "season": 0.219,
+          "last_ten": 0.294,
+          "home_court": 0.028,
+          "rest": -0.0
+        },
+        "home_court": "MIA",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "MIA",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "rim",
+      "metric": "at_rim_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIA",
+      "line": null,
+      "statement": "MIA attempts more shots at the rim than WAS.",
+      "probability": 0.675,
+      "basis": {
+        "WAS": {
+          "averages": 23.7,
+          "expected": 23.9
+        },
+        "MIA": {
+          "averages": 24.5,
+          "expected": 25.3
+        },
+        "MIA_allows": 23.7,
+        "WAS_allows": 27.0,
+        "league_game_spread": 8.3,
+        "minutes_missing": {
+          "WAS": 0.014,
+          "MIA": 0.0
+        },
+        "last_ten": {
+          "WAS": 21.4,
+          "MIA": 27.2
+        },
+        "lean": {
+          "season": 0.216,
+          "last_ten": 0.112,
+          "home_court": 0.092,
+          "rest": -0.0
+        },
+        "home_court": "MIA",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "MIA",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "MIA",
+      "line": null,
+      "statement": "MIA commits fewer turnovers than WAS.",
+      "probability": 0.656,
+      "basis": {
+        "WAS": {
+          "averages": 14.2,
+          "expected": 15.2
+        },
+        "MIA": {
+          "averages": 14.5,
+          "expected": 14.2
+        },
+        "MIA_allows": 16.2,
+        "WAS_allows": 13.0,
+        "league_game_spread": 5.0,
+        "minutes_missing": {
+          "WAS": 0.014,
+          "MIA": 0.0
+        },
+        "last_ten": {
+          "WAS": 13.4,
+          "MIA": 13.4
+        },
+        "lean": {
+          "season": 0.257,
+          "last_ten": 0.114,
+          "home_court": 0.006,
+          "rest": -0.0
+        },
+        "home_court": "MIA",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "WAS",
+      "result": null,
+      "actual": null
+    }
+  ],
+  "not_made": [
+    {
+      "family": "paint",
+      "statement": "MIA outscores WAS in the paint.",
+      "probability": 0.668,
+      "confidence": "strong"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "MIA wins the first quarter.",
+      "probability": 0.644,
+      "confidence": "lean"
+    },
+    {
+      "family": "fast_break",
+      "statement": "MIA scores more fast break points than WAS.",
+      "probability": 0.634,
+      "confidence": "lean"
+    },
+    {
+      "family": "top_unit_margin",
+      "statement": "MIA's most-used five in the game has a better plus-minus than WAS's.",
+      "probability": 0.621,
+      "confidence": "lean"
+    },
+    {
+      "family": "corner_threes",
+      "statement": "MIA attempts more corner threes than WAS.",
+      "probability": 0.606,
+      "confidence": "lean"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "MIA grabs more offensive rebounds than WAS.",
+      "probability": 0.568,
+      "confidence": "lean"
+    },
+    {
+      "family": "free_throws",
+      "statement": "MIA attempts more free throws than WAS.",
+      "probability": 0.542,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "pace",
+      "statement": "The game is played faster than the league average of 98.4 possessions per 48 minutes.",
+      "probability": 0.51,
+      "confidence": "toss-up"
+    }
+  ]
+}

@@ -105,8 +105,11 @@
       },
       "confidence": "strong",
       "simple_pick": "DET",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "MEM": 21,
+        "DET": 24
+      }
     },
     {
       "family": "mid_range",
@@ -150,8 +153,11 @@
       },
       "confidence": "strong",
       "simple_pick": "MEM",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "MEM": 21,
+        "DET": 15
+      }
     },
     {
       "family": "pace",
@@ -193,8 +199,8 @@
       },
       "confidence": "strong",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": 94.5
     },
     {
       "family": "turnovers",
@@ -238,8 +244,11 @@
       },
       "confidence": "strong",
       "simple_pick": "DET",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "MEM": 25,
+        "DET": 13
+      }
     },
     {
       "family": "assists",
@@ -283,8 +292,11 @@
       },
       "confidence": "strong",
       "simple_pick": "DET",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "MEM": 18,
+        "DET": 23
+      }
     }
   ],
   "not_made": [
@@ -336,5 +348,10 @@
       "probability": 0.504,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-03T11:36:41+00:00",
+  "final_score": {
+    "MEM": 89,
+    "DET": 97
+  }
 }

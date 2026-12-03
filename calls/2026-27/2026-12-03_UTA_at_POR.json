@@ -1,0 +1,332 @@
+{
+  "slate_key": "2026-12-03_UTA_at_POR",
+  "season": "2026-27",
+  "game_date": "2026-12-03",
+  "away": "UTA",
+  "home": "POR",
+  "model": "calls-v6",
+  "frozen_at": "2026-12-03T11:36:47+00:00",
+  "espn_event_id": "401910089",
+  "tip_utc": "2026-12-04T03:00Z",
+  "national": [],
+  "data_through": "2026-12-02",
+  "record": "public",
+  "minutes_missing": {
+    "UTA": 0.216,
+    "POR": 0.155
+  },
+  "ruled_out": [
+    {
+      "team": "UTA",
+      "player": "Jaren Jackson Jr.",
+      "share": 0.02
+    },
+    {
+      "team": "UTA",
+      "player": "Josh Green",
+      "share": 0.075
+    },
+    {
+      "team": "UTA",
+      "player": "Lauri Markkanen",
+      "share": 0.046
+    },
+    {
+      "team": "UTA",
+      "player": "Svi Mykhailiuk",
+      "share": 0.075
+    },
+    {
+      "team": "POR",
+      "player": "Chris Youngblood",
+      "share": 0.016
+    },
+    {
+      "team": "POR",
+      "player": "Damian Lillard",
+      "share": 0.107
+    },
+    {
+      "team": "POR",
+      "player": "Vit Krejci",
+      "share": 0.014
+    },
+    {
+      "team": "POR",
+      "player": "Yang Hansen",
+      "share": 0.018
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "UTA": 22,
+    "POR": 21
+  },
+  "calls": [
+    {
+      "family": "mid_range",
+      "metric": "mid_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "UTA",
+      "line": null,
+      "statement": "UTA attempts more mid-range shots than POR.",
+      "probability": 0.857,
+      "basis": {
+        "UTA": {
+          "averages": 31.7,
+          "expected": 28.3
+        },
+        "POR": {
+          "averages": 17.6,
+          "expected": 24.8
+        },
+        "POR_allows": 29.1,
+        "UTA_allows": 31.2,
+        "league_game_spread": 9.1,
+        "minutes_missing": {
+          "UTA": 0.216,
+          "POR": 0.155
+        },
+        "last_ten": {
+          "UTA": 29.4,
+          "POR": 15.3
+        },
+        "lean": {
+          "season": 0.528,
+          "last_ten": 0.234,
+          "home_court": 0.156,
+          "rest": 0.0
+        },
+        "home_court": "POR",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "UTA",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "rim",
+      "metric": "at_rim_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "POR",
+      "line": null,
+      "statement": "POR attempts more shots at the rim than UTA.",
+      "probability": 0.735,
+      "basis": {
+        "UTA": {
+          "averages": 16.2,
+          "expected": 21.7
+        },
+        "POR": {
+          "averages": 26.0,
+          "expected": 23.7
+        },
+        "POR_allows": 22.9,
+        "UTA_allows": 20.2,
+        "league_game_spread": 8.3,
+        "minutes_missing": {
+          "UTA": 0.216,
+          "POR": 0.155
+        },
+        "last_ten": {
+          "UTA": 15.5,
+          "POR": 30.3
+        },
+        "lean": {
+          "season": 0.308,
+          "last_ten": 0.182,
+          "home_court": 0.092,
+          "rest": -0.0
+        },
+        "home_court": "POR",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "POR",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "POR",
+      "line": null,
+      "statement": "POR attempts more threes than UTA.",
+      "probability": 0.662,
+      "basis": {
+        "UTA": {
+          "averages": 37.4,
+          "expected": 37.2
+        },
+        "POR": {
+          "averages": 43.5,
+          "expected": 39.0
+        },
+        "POR_allows": 36.0,
+        "UTA_allows": 36.1,
+        "league_game_spread": 9.8,
+        "minutes_missing": {
+          "UTA": 0.216,
+          "POR": 0.155
+        },
+        "last_ten": {
+          "UTA": 38.9,
+          "POR": 43.2
+        },
+        "lean": {
+          "season": 0.178,
+          "last_ten": 0.15,
+          "home_court": 0.028,
+          "rest": -0.0
+        },
+        "home_court": "POR",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "POR",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "POR",
+      "line": null,
+      "statement": "POR attempts more free throws than UTA.",
+      "probability": 0.655,
+      "basis": {
+        "UTA": {
+          "averages": 23.9,
+          "expected": 24.8
+        },
+        "POR": {
+          "averages": 28.1,
+          "expected": 26.6
+        },
+        "POR_allows": 27.0,
+        "UTA_allows": 29.5,
+        "league_game_spread": 8.7,
+        "minutes_missing": {
+          "UTA": 0.216,
+          "POR": 0.155
+        },
+        "last_ten": {
+          "UTA": 21.6,
+          "POR": 25.3
+        },
+        "lean": {
+          "season": 0.245,
+          "last_ten": 0.065,
+          "home_court": 0.055,
+          "rest": -0.0
+        },
+        "home_court": "POR",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "POR",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "POR",
+      "line": null,
+      "statement": "POR scores more fast break points than UTA.",
+      "probability": 0.649,
+      "basis": {
+        "UTA": {
+          "averages": 10.1,
+          "expected": 12.6
+        },
+        "POR": {
+          "averages": 12.2,
+          "expected": 14.1
+        },
+        "POR_allows": 12.9,
+        "UTA_allows": 16.3,
+        "league_game_spread": 9.1,
+        "minutes_missing": {
+          "UTA": 0.216,
+          "POR": 0.155
+        },
+        "last_ten": {
+          "UTA": 9.7,
+          "POR": 11.7
+        },
+        "lean": {
+          "season": 0.207,
+          "last_ten": 0.089,
+          "home_court": 0.073,
+          "rest": -0.0
+        },
+        "home_court": "POR",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "POR",
+      "result": null,
+      "actual": null
+    }
+  ],
+  "not_made": [
+    {
+      "family": "paint",
+      "statement": "POR outscores UTA in the paint.",
+      "probability": 0.64,
+      "confidence": "lean"
+    },
+    {
+      "family": "turnovers",
+      "statement": "POR commits fewer turnovers than UTA.",
+      "probability": 0.62,
+      "confidence": "lean"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "POR wins the first quarter.",
+      "probability": 0.585,
+      "confidence": "lean"
+    },
+    {
+      "family": "corner_threes",
+      "statement": "UTA attempts more corner threes than POR.",
+      "probability": 0.584,
+      "confidence": "lean"
+    },
+    {
+      "family": "top_unit_margin",
+      "statement": "POR's most-used five in the game has a better plus-minus than UTA's.",
+      "probability": 0.561,
+      "confidence": "lean"
+    },
+    {
+      "family": "assists",
+      "statement": "POR records more assists than UTA.",
+      "probability": 0.553,
+      "confidence": "lean"
+    },
+    {
+      "family": "pace",
+      "statement": "The game is played faster than the league average of 98.4 possessions per 48 minutes.",
+      "probability": 0.55,
+      "confidence": "lean"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "UTA grabs more offensive rebounds than POR.",
+      "probability": 0.504,
+      "confidence": "toss-up"
+    }
+  ]
+}

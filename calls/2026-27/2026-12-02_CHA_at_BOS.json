@@ -71,8 +71,8 @@
       },
       "confidence": "strong",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": 93.0
     },
     {
       "family": "turnovers",
@@ -114,8 +114,11 @@
       },
       "confidence": "strong",
       "simple_pick": "BOS",
-      "result": null,
-      "actual": null
+      "result": "push",
+      "actual": {
+        "CHA": 14,
+        "BOS": 14
+      }
     },
     {
       "family": "assists",
@@ -157,8 +160,11 @@
       },
       "confidence": "strong",
       "simple_pick": "BOS",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "CHA": 22,
+        "BOS": 26
+      }
     },
     {
       "family": "offensive_boards",
@@ -200,8 +206,11 @@
       },
       "confidence": "strong",
       "simple_pick": "CHA",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "CHA": 15,
+        "BOS": 9
+      }
     },
     {
       "family": "top_unit_margin",
@@ -243,8 +252,11 @@
       },
       "confidence": "strong",
       "simple_pick": "BOS",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "CHA": 4,
+        "BOS": -2
+      }
     }
   ],
   "not_made": [
@@ -296,5 +308,10 @@
       "probability": 0.504,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-03T11:36:41+00:00",
+  "final_score": {
+    "CHA": 99,
+    "BOS": 105
+  }
 }
