@@ -90,8 +90,11 @@
       },
       "confidence": "strong",
       "simple_pick": "CLE",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "CLE": 18,
+        "CHI": 17
+      }
     },
     {
       "family": "threes",
@@ -133,8 +136,11 @@
       },
       "confidence": "strong",
       "simple_pick": "CHI",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "CLE": 37,
+        "CHI": 43
+      }
     },
     {
       "family": "pace",
@@ -174,8 +180,8 @@
       },
       "confidence": "strong",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": 99.5
     },
     {
       "family": "assists",
@@ -217,8 +223,11 @@
       },
       "confidence": "strong",
       "simple_pick": "CHI",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "CLE": 24,
+        "CHI": 23
+      }
     },
     {
       "family": "paint",
@@ -260,8 +269,11 @@
       },
       "confidence": "lean",
       "simple_pick": "CHI",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "CLE": 54,
+        "CHI": 30
+      }
     }
   ],
   "not_made": [
@@ -313,5 +325,10 @@
       "probability": 0.511,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-04T17:57:31+00:00",
+  "final_score": {
+    "CLE": 116,
+    "CHI": 104
+  }
 }

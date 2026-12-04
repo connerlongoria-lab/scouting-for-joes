@@ -1,0 +1,319 @@
+{
+  "slate_key": "2026-12-04_SAS_at_DAL",
+  "season": "2026-27",
+  "game_date": "2026-12-04",
+  "away": "SAS",
+  "home": "DAL",
+  "model": "calls-v6",
+  "frozen_at": "2026-12-04T17:57:35+00:00",
+  "espn_event_id": "401909451",
+  "tip_utc": "2026-12-05T02:30Z",
+  "national": [
+    "Prime Video"
+  ],
+  "data_through": "2026-12-03",
+  "record": "public",
+  "minutes_missing": {
+    "SAS": 0.0,
+    "DAL": 0.007
+  },
+  "ruled_out": [
+    {
+      "team": "SAS",
+      "player": "Jayden Quaintance",
+      "share": null
+    },
+    {
+      "team": "SAS",
+      "player": "Tobias Harris",
+      "share": null
+    },
+    {
+      "team": "DAL",
+      "player": "Dereck Lively II",
+      "share": null
+    },
+    {
+      "team": "DAL",
+      "player": "Tarik Biberovic",
+      "share": null
+    },
+    {
+      "team": "DAL",
+      "player": "Tobi Lawal",
+      "share": 0.007
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "SAS": 23,
+    "DAL": 21
+  },
+  "calls": [
+    {
+      "family": "corner_threes",
+      "metric": "corner3_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "SAS",
+      "line": null,
+      "statement": "SAS attempts more corner threes than DAL.",
+      "probability": 0.843,
+      "basis": {
+        "SAS": {
+          "averages": 12.3,
+          "expected": 11.6
+        },
+        "DAL": {
+          "averages": 9.3,
+          "expected": 9.2
+        },
+        "DAL_allows": 12.2,
+        "SAS_allows": 8.4,
+        "league_game_spread": 5.1,
+        "minutes_missing": {
+          "SAS": 0.0,
+          "DAL": 0.007
+        },
+        "last_ten": {
+          "SAS": 12.9,
+          "DAL": 10.3
+        },
+        "lean": {
+          "season": 0.524,
+          "last_ten": 0.429,
+          "home_court": -0.019,
+          "rest": 0.0
+        },
+        "home_court": "DAL",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "SAS",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "mid_range",
+      "metric": "mid_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DAL",
+      "line": null,
+      "statement": "DAL attempts more mid-range shots than SAS.",
+      "probability": 0.789,
+      "basis": {
+        "SAS": {
+          "averages": 25.3,
+          "expected": 25.1
+        },
+        "DAL": {
+          "averages": 27.8,
+          "expected": 28.5
+        },
+        "DAL_allows": 24.3,
+        "SAS_allows": 31.9,
+        "league_game_spread": 9.1,
+        "minutes_missing": {
+          "SAS": 0.0,
+          "DAL": 0.007
+        },
+        "last_ten": {
+          "SAS": 24.3,
+          "DAL": 25.5
+        },
+        "lean": {
+          "season": 0.534,
+          "last_ten": 0.31,
+          "home_court": -0.156,
+          "rest": -0.0
+        },
+        "home_court": "DAL",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "DAL",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "SAS",
+      "line": null,
+      "statement": "SAS records more assists than DAL.",
+      "probability": 0.621,
+      "basis": {
+        "SAS": {
+          "averages": 28.3,
+          "expected": 27.4
+        },
+        "DAL": {
+          "averages": 26.6,
+          "expected": 26.2
+        },
+        "DAL_allows": 27.5,
+        "SAS_allows": 25.6,
+        "league_game_spread": 7.0,
+        "minutes_missing": {
+          "SAS": 0.0,
+          "DAL": 0.007
+        },
+        "last_ten": {
+          "SAS": 28.7,
+          "DAL": 26.8
+        },
+        "lean": {
+          "season": 0.288,
+          "last_ten": 0.102,
+          "home_court": -0.093,
+          "rest": 0.0
+        },
+        "home_court": "DAL",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "SAS",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "SAS",
+      "line": null,
+      "statement": "SAS attempts more free throws than DAL.",
+      "probability": 0.618,
+      "basis": {
+        "SAS": {
+          "averages": 24.9,
+          "expected": 23.9
+        },
+        "DAL": {
+          "averages": 22.9,
+          "expected": 22.0
+        },
+        "DAL_allows": 23.0,
+        "SAS_allows": 19.2,
+        "league_game_spread": 8.8,
+        "minutes_missing": {
+          "SAS": 0.0,
+          "DAL": 0.007
+        },
+        "last_ten": {
+          "SAS": 22.8,
+          "DAL": 22.0
+        },
+        "lean": {
+          "season": 0.261,
+          "last_ten": 0.07,
+          "home_court": -0.055,
+          "rest": 0.0
+        },
+        "home_court": "DAL",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "SAS",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "rim",
+      "metric": "at_rim_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "SAS",
+      "line": null,
+      "statement": "SAS attempts more shots at the rim than DAL.",
+      "probability": 0.616,
+      "basis": {
+        "SAS": {
+          "averages": 27.4,
+          "expected": 25.4
+        },
+        "DAL": {
+          "averages": 23.3,
+          "expected": 23.4
+        },
+        "DAL_allows": 24.4,
+        "SAS_allows": 22.6,
+        "league_game_spread": 8.3,
+        "minutes_missing": {
+          "SAS": 0.0,
+          "DAL": 0.007
+        },
+        "last_ten": {
+          "SAS": 23.7,
+          "DAL": 24.6
+        },
+        "lean": {
+          "season": 0.321,
+          "last_ten": 0.044,
+          "home_court": -0.092,
+          "rest": 0.0
+        },
+        "home_court": "DAL",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "SAS",
+      "result": null,
+      "actual": null
+    }
+  ],
+  "not_made": [
+    {
+      "family": "threes",
+      "statement": "SAS attempts more threes than DAL.",
+      "probability": 0.66,
+      "confidence": "strong"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "SAS grabs more offensive rebounds than DAL.",
+      "probability": 0.584,
+      "confidence": "lean"
+    },
+    {
+      "family": "top_unit_margin",
+      "statement": "SAS's most-used five in the game has a better plus-minus than DAL's.",
+      "probability": 0.559,
+      "confidence": "lean"
+    },
+    {
+      "family": "paint",
+      "statement": "SAS outscores DAL in the paint.",
+      "probability": 0.545,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "turnovers",
+      "statement": "DAL commits fewer turnovers than SAS.",
+      "probability": 0.527,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "fast_break",
+      "statement": "DAL scores more fast break points than SAS.",
+      "probability": 0.526,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "pace",
+      "statement": "The game is played slower than the league average of 98.4 possessions per 48 minutes.",
+      "probability": 0.509,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "SAS wins the first quarter.",
+      "probability": 0.502,
+      "confidence": "toss-up"
+    }
+  ]
+}

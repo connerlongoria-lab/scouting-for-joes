@@ -1,0 +1,327 @@
+{
+  "slate_key": "2026-12-04_PHI_at_ATL",
+  "season": "2026-27",
+  "game_date": "2026-12-04",
+  "away": "PHI",
+  "home": "ATL",
+  "model": "calls-v6",
+  "frozen_at": "2026-12-04T17:57:34+00:00",
+  "espn_event_id": "401909450",
+  "tip_utc": "2026-12-05T00:00Z",
+  "national": [
+    "Prime Video"
+  ],
+  "data_through": "2026-12-03",
+  "record": "public",
+  "minutes_missing": {
+    "PHI": 0.169,
+    "ATL": 0.084
+  },
+  "ruled_out": [
+    {
+      "team": "PHI",
+      "player": "Ariel Hukporti",
+      "share": null
+    },
+    {
+      "team": "PHI",
+      "player": "Dean Wade",
+      "share": 0.072
+    },
+    {
+      "team": "PHI",
+      "player": "Jaylen Brown",
+      "share": 0.096
+    },
+    {
+      "team": "ATL",
+      "player": "Asa Newell",
+      "share": 0.011
+    },
+    {
+      "team": "ATL",
+      "player": "CJ McCollum",
+      "share": 0.073
+    },
+    {
+      "team": "ATL",
+      "player": "Henri Veesaar",
+      "share": null
+    },
+    {
+      "team": "ATL",
+      "player": "Mouhamed Gueye",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "PHI": 23,
+    "ATL": 21
+  },
+  "calls": [
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "FASTER",
+      "line": 98.4,
+      "statement": "The game is played faster than the league average of 98.4 possessions per 48 minutes.",
+      "probability": 0.695,
+      "basis": {
+        "PHI": {
+          "pace": 98.8
+        },
+        "ATL": {
+          "pace": 101.6
+        },
+        "expected": 100.6,
+        "league_average": 98.4,
+        "league_game_spread": 4.4,
+        "minutes_missing": {
+          "PHI": 0.169,
+          "ATL": 0.084
+        },
+        "last_ten": {
+          "PHI": 97.5,
+          "ATL": 100.1
+        },
+        "lean": {
+          "season": 0.367,
+          "last_ten": 0.069,
+          "home_court": 0.0,
+          "rest": 0.0
+        },
+        "home_court": "ATL",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": null,
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "ATL",
+      "line": null,
+      "statement": "ATL attempts more threes than PHI.",
+      "probability": 0.679,
+      "basis": {
+        "PHI": {
+          "averages": 34.2,
+          "expected": 36.4
+        },
+        "ATL": {
+          "averages": 42.7,
+          "expected": 38.9
+        },
+        "ATL_allows": 36.8,
+        "PHI_allows": 36.3,
+        "league_game_spread": 9.8,
+        "minutes_missing": {
+          "PHI": 0.169,
+          "ATL": 0.084
+        },
+        "last_ten": {
+          "PHI": 34.6,
+          "ATL": 41.8
+        },
+        "lean": {
+          "season": 0.247,
+          "last_ten": 0.122,
+          "home_court": 0.028,
+          "rest": -0.0
+        },
+        "home_court": "ATL",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "ATL",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "ATL",
+      "line": null,
+      "statement": "ATL scores more fast break points than PHI.",
+      "probability": 0.655,
+      "basis": {
+        "PHI": {
+          "averages": 17.1,
+          "expected": 14.5
+        },
+        "ATL": {
+          "averages": 18.0,
+          "expected": 15.9
+        },
+        "ATL_allows": 12.8,
+        "PHI_allows": 16.1,
+        "league_game_spread": 9.1,
+        "minutes_missing": {
+          "PHI": 0.169,
+          "ATL": 0.084
+        },
+        "last_ten": {
+          "PHI": 17.2,
+          "ATL": 19.5
+        },
+        "lean": {
+          "season": 0.186,
+          "last_ten": 0.125,
+          "home_court": 0.073,
+          "rest": -0.0
+        },
+        "home_court": "ATL",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "ATL",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "mid_range",
+      "metric": "mid_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "PHI",
+      "line": null,
+      "statement": "PHI attempts more mid-range shots than ATL.",
+      "probability": 0.626,
+      "basis": {
+        "PHI": {
+          "averages": 27.0,
+          "expected": 24.6
+        },
+        "ATL": {
+          "averages": 24.7,
+          "expected": 24.1
+        },
+        "ATL_allows": 21.0,
+        "PHI_allows": 21.4,
+        "league_game_spread": 9.1,
+        "minutes_missing": {
+          "PHI": 0.169,
+          "ATL": 0.084
+        },
+        "last_ten": {
+          "PHI": 27.5,
+          "ATL": 23.3
+        },
+        "lean": {
+          "season": 0.07,
+          "last_ten": 0.05,
+          "home_court": 0.156,
+          "rest": 0.0
+        },
+        "home_court": "ATL",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "PHI",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "ATL",
+      "line": null,
+      "statement": "ATL outscores PHI in the paint.",
+      "probability": 0.605,
+      "basis": {
+        "PHI": {
+          "averages": 47.2,
+          "expected": 48.1
+        },
+        "ATL": {
+          "averages": 51.0,
+          "expected": 49.4
+        },
+        "ATL_allows": 50.5,
+        "PHI_allows": 51.1,
+        "league_game_spread": 12.9,
+        "minutes_missing": {
+          "PHI": 0.169,
+          "ATL": 0.084
+        },
+        "last_ten": {
+          "PHI": 50.2,
+          "ATL": 48.2
+        },
+        "lean": {
+          "season": 0.101,
+          "last_ten": 0.092,
+          "home_court": 0.052,
+          "rest": -0.0
+        },
+        "home_court": "ATL",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "ATL",
+      "result": null,
+      "actual": null
+    }
+  ],
+  "not_made": [
+    {
+      "family": "assists",
+      "statement": "ATL records more assists than PHI.",
+      "probability": 0.597,
+      "confidence": "lean"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "ATL grabs more offensive rebounds than PHI.",
+      "probability": 0.593,
+      "confidence": "lean"
+    },
+    {
+      "family": "corner_threes",
+      "statement": "PHI attempts more corner threes than ATL.",
+      "probability": 0.584,
+      "confidence": "lean"
+    },
+    {
+      "family": "rim",
+      "statement": "ATL attempts more shots at the rim than PHI.",
+      "probability": 0.574,
+      "confidence": "lean"
+    },
+    {
+      "family": "free_throws",
+      "statement": "PHI attempts more free throws than ATL.",
+      "probability": 0.567,
+      "confidence": "lean"
+    },
+    {
+      "family": "turnovers",
+      "statement": "ATL commits fewer turnovers than PHI.",
+      "probability": 0.551,
+      "confidence": "lean"
+    },
+    {
+      "family": "top_unit_margin",
+      "statement": "ATL's most-used five in the game has a better plus-minus than PHI's.",
+      "probability": 0.532,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "PHI wins the first quarter.",
+      "probability": 0.518,
+      "confidence": "toss-up"
+    }
+  ]
+}

@@ -78,8 +78,11 @@
       },
       "confidence": "strong",
       "simple_pick": "WAS",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "WAS": 39,
+        "MIA": 27
+      }
     },
     {
       "family": "assists",
@@ -121,8 +124,11 @@
       },
       "confidence": "strong",
       "simple_pick": "MIA",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "WAS": 32,
+        "MIA": 34
+      }
     },
     {
       "family": "threes",
@@ -164,8 +170,11 @@
       },
       "confidence": "strong",
       "simple_pick": "MIA",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "WAS": 41,
+        "MIA": 38
+      }
     },
     {
       "family": "rim",
@@ -207,8 +216,11 @@
       },
       "confidence": "strong",
       "simple_pick": "MIA",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "WAS": 18,
+        "MIA": 22
+      }
     },
     {
       "family": "turnovers",
@@ -250,8 +262,11 @@
       },
       "confidence": "strong",
       "simple_pick": "WAS",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "WAS": 13,
+        "MIA": 11
+      }
     }
   ],
   "not_made": [
@@ -303,5 +318,10 @@
       "probability": 0.51,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-04T17:57:31+00:00",
+  "final_score": {
+    "WAS": 121,
+    "MIA": 125
+  }
 }
