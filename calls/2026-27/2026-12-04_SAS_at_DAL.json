@@ -90,8 +90,11 @@
       },
       "confidence": "strong",
       "simple_pick": "SAS",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "SAS": 12,
+        "DAL": 13
+      }
     },
     {
       "family": "mid_range",
@@ -133,8 +136,11 @@
       },
       "confidence": "strong",
       "simple_pick": "DAL",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "SAS": 27,
+        "DAL": 21
+      }
     },
     {
       "family": "assists",
@@ -268,8 +274,11 @@
       },
       "confidence": "lean",
       "simple_pick": "SAS",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "SAS": 26,
+        "DAL": 33
+      }
     }
   ],
   "not_made": [
@@ -322,7 +331,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-05T08:59:23+00:00",
+  "graded_at": "2026-12-05T13:15:55+00:00",
   "final_score": {
     "SAS": 129,
     "DAL": 122

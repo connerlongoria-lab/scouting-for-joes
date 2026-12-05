@@ -98,8 +98,8 @@
       },
       "confidence": "strong",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": 95.5
     },
     {
       "family": "threes",
@@ -233,8 +233,11 @@
       },
       "confidence": "lean",
       "simple_pick": "PHI",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "PHI": 26,
+        "ATL": 30
+      }
     },
     {
       "family": "paint",
@@ -333,7 +336,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-05T08:59:23+00:00",
+  "graded_at": "2026-12-05T13:15:55+00:00",
   "final_score": {
     "PHI": 98,
     "ATL": 107
