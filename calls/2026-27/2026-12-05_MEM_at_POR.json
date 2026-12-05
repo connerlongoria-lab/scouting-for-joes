@@ -1,0 +1,337 @@
+{
+  "slate_key": "2026-12-05_MEM_at_POR",
+  "season": "2026-27",
+  "game_date": "2026-12-05",
+  "away": "MEM",
+  "home": "POR",
+  "model": "calls-v6",
+  "frozen_at": "2026-12-05T08:59:27+00:00",
+  "espn_event_id": "401909453",
+  "tip_utc": "2026-12-06T03:00Z",
+  "national": [
+    "Prime Video"
+  ],
+  "data_through": "2026-12-04",
+  "record": "public",
+  "minutes_missing": {
+    "MEM": 0.196,
+    "POR": 0.183
+  },
+  "ruled_out": [
+    {
+      "team": "MEM",
+      "player": "Cameron Boozer",
+      "share": 0.089
+    },
+    {
+      "team": "MEM",
+      "player": "GG Jackson",
+      "share": 0.032
+    },
+    {
+      "team": "MEM",
+      "player": "Jerami Grant",
+      "share": 0.06
+    },
+    {
+      "team": "MEM",
+      "player": "Richie Saunders",
+      "share": null
+    },
+    {
+      "team": "MEM",
+      "player": "Scotty Pippen Jr.",
+      "share": 0.014
+    },
+    {
+      "team": "POR",
+      "player": "Damian Lillard",
+      "share": 0.102
+    },
+    {
+      "team": "POR",
+      "player": "Robert Williams III",
+      "share": 0.05
+    },
+    {
+      "team": "POR",
+      "player": "Vit Krejci",
+      "share": 0.014
+    },
+    {
+      "team": "POR",
+      "player": "Yang Hansen",
+      "share": 0.017
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "MEM": 23,
+    "POR": 22
+  },
+  "calls": [
+    {
+      "family": "mid_range",
+      "metric": "mid_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MEM",
+      "line": null,
+      "statement": "MEM attempts more mid-range shots than POR.",
+      "probability": 0.896,
+      "basis": {
+        "MEM": {
+          "averages": 27.9,
+          "expected": 27.2
+        },
+        "POR": {
+          "averages": 17.6,
+          "expected": 23.7
+        },
+        "POR_allows": 29.1,
+        "MEM_allows": 26.7,
+        "league_game_spread": 9.1,
+        "minutes_missing": {
+          "MEM": 0.196,
+          "POR": 0.183
+        },
+        "last_ten": {
+          "MEM": 26.3,
+          "POR": 14.1
+        },
+        "lean": {
+          "season": 0.549,
+          "last_ten": 0.375,
+          "home_court": 0.156,
+          "rest": 0.0
+        },
+        "home_court": "POR",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "MEM",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "rim",
+      "metric": "at_rim_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "POR",
+      "line": null,
+      "statement": "POR attempts more shots at the rim than MEM.",
+      "probability": 0.744,
+      "basis": {
+        "MEM": {
+          "averages": 21.8,
+          "expected": 23.2
+        },
+        "POR": {
+          "averages": 26.1,
+          "expected": 25.1
+        },
+        "POR_allows": 22.8,
+        "MEM_allows": 25.1,
+        "league_game_spread": 8.3,
+        "minutes_missing": {
+          "MEM": 0.196,
+          "POR": 0.183
+        },
+        "last_ten": {
+          "MEM": 23.0,
+          "POR": 32.8
+        },
+        "lean": {
+          "season": 0.291,
+          "last_ten": 0.225,
+          "home_court": 0.092,
+          "rest": -0.0
+        },
+        "home_court": "POR",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "POR",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "POR",
+      "line": null,
+      "statement": "POR attempts more threes than MEM.",
+      "probability": 0.609,
+      "basis": {
+        "MEM": {
+          "averages": 38.7,
+          "expected": 37.5
+        },
+        "POR": {
+          "averages": 43.4,
+          "expected": 38.7
+        },
+        "POR_allows": 35.7,
+        "MEM_allows": 35.5,
+        "league_game_spread": 9.7,
+        "minutes_missing": {
+          "MEM": 0.196,
+          "POR": 0.183
+        },
+        "last_ten": {
+          "MEM": 37.6,
+          "POR": 43.2
+        },
+        "lean": {
+          "season": 0.127,
+          "last_ten": 0.081,
+          "home_court": 0.028,
+          "rest": -0.0
+        },
+        "home_court": "POR",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "POR",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "POR",
+      "line": null,
+      "statement": "POR attempts more free throws than MEM.",
+      "probability": 0.586,
+      "basis": {
+        "MEM": {
+          "averages": 22.4,
+          "expected": 24.5
+        },
+        "POR": {
+          "averages": 28.0,
+          "expected": 25.3
+        },
+        "POR_allows": 27.5,
+        "MEM_allows": 24.5,
+        "league_game_spread": 8.8,
+        "minutes_missing": {
+          "MEM": 0.196,
+          "POR": 0.183
+        },
+        "last_ten": {
+          "MEM": 19.4,
+          "POR": 24.7
+        },
+        "lean": {
+          "season": 0.097,
+          "last_ten": 0.046,
+          "home_court": 0.055,
+          "rest": -0.0
+        },
+        "home_court": "POR",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "POR",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 98.4,
+      "statement": "The game is played slower than the league average of 98.4 possessions per 48 minutes.",
+      "probability": 0.566,
+      "basis": {
+        "MEM": {
+          "pace": 97.8
+        },
+        "POR": {
+          "pace": 99.5
+        },
+        "expected": 98.7,
+        "league_average": 98.4,
+        "league_game_spread": 4.4,
+        "minutes_missing": {
+          "MEM": 0.196,
+          "POR": 0.183
+        },
+        "last_ten": {
+          "MEM": 95.5,
+          "POR": 98.4
+        },
+        "lean": {
+          "season": -0.049,
+          "last_ten": 0.192,
+          "home_court": -0.0,
+          "rest": -0.0
+        },
+        "home_court": "POR",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": null,
+      "result": null,
+      "actual": null
+    }
+  ],
+  "not_made": [
+    {
+      "family": "paint",
+      "statement": "POR outscores MEM in the paint.",
+      "probability": 0.609,
+      "confidence": "lean"
+    },
+    {
+      "family": "corner_threes",
+      "statement": "POR attempts more corner threes than MEM.",
+      "probability": 0.575,
+      "confidence": "lean"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "POR wins the first quarter.",
+      "probability": 0.554,
+      "confidence": "lean"
+    },
+    {
+      "family": "assists",
+      "statement": "POR records more assists than MEM.",
+      "probability": 0.548,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "POR grabs more offensive rebounds than MEM.",
+      "probability": 0.53,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "turnovers",
+      "statement": "MEM commits fewer turnovers than POR.",
+      "probability": 0.52,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "fast_break",
+      "statement": "MEM scores more fast break points than POR.",
+      "probability": 0.514,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "top_unit_margin",
+      "statement": "MEM's most-used five in the game has a better plus-minus than POR's.",
+      "probability": 0.503,
+      "confidence": "toss-up"
+    }
+  ]
+}

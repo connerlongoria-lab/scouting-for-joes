@@ -141,8 +141,11 @@
       },
       "confidence": "strong",
       "simple_pick": "ATL",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "PHI": 33,
+        "ATL": 29
+      }
     },
     {
       "family": "fast_break",
@@ -184,8 +187,11 @@
       },
       "confidence": "strong",
       "simple_pick": "ATL",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "PHI": 17,
+        "ATL": 12
+      }
     },
     {
       "family": "mid_range",
@@ -270,8 +276,11 @@
       },
       "confidence": "lean",
       "simple_pick": "ATL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "PHI": 40,
+        "ATL": 58
+      }
     }
   ],
   "not_made": [
@@ -323,5 +332,10 @@
       "probability": 0.518,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-05T08:59:23+00:00",
+  "final_score": {
+    "PHI": 98,
+    "ATL": 107
+  }
 }

@@ -1,0 +1,312 @@
+{
+  "slate_key": "2026-12-05_BOS_at_DET",
+  "season": "2026-27",
+  "game_date": "2026-12-05",
+  "away": "BOS",
+  "home": "DET",
+  "model": "calls-v6",
+  "frozen_at": "2026-12-05T08:59:26+00:00",
+  "espn_event_id": "401909452",
+  "tip_utc": "2026-12-06T00:30Z",
+  "national": [
+    "Prime Video"
+  ],
+  "data_through": "2026-12-04",
+  "record": "public",
+  "minutes_missing": {
+    "BOS": 0.0,
+    "DET": 0.118
+  },
+  "ruled_out": [
+    {
+      "team": "DET",
+      "player": "Cade Cunningham",
+      "share": 0.103
+    },
+    {
+      "team": "DET",
+      "player": "Ebuka Okorie",
+      "share": 0.004
+    },
+    {
+      "team": "DET",
+      "player": "Jalen Duren",
+      "share": 0.007
+    },
+    {
+      "team": "DET",
+      "player": "Taurean Prince",
+      "share": 0.004
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "BOS": 22,
+    "DET": 21
+  },
+  "calls": [
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 98.4,
+      "statement": "The game is played slower than the league average of 98.4 possessions per 48 minutes.",
+      "probability": 0.817,
+      "basis": {
+        "BOS": {
+          "pace": 96.0
+        },
+        "DET": {
+          "pace": 97.1
+        },
+        "expected": 96.0,
+        "league_average": 98.4,
+        "league_game_spread": 4.4,
+        "minutes_missing": {
+          "BOS": 0.0,
+          "DET": 0.118
+        },
+        "last_ten": {
+          "BOS": 96.1,
+          "DET": 95.8
+        },
+        "lean": {
+          "season": 0.396,
+          "last_ten": 0.38,
+          "home_court": -0.0,
+          "rest": -0.0
+        },
+        "home_court": "DET",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": null,
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DET",
+      "line": null,
+      "statement": "DET scores more fast break points than BOS.",
+      "probability": 0.742,
+      "basis": {
+        "BOS": {
+          "averages": 10.5,
+          "expected": 12.4
+        },
+        "DET": {
+          "averages": 18.1,
+          "expected": 15.2
+        },
+        "DET_allows": 12.5,
+        "BOS_allows": 14.0,
+        "league_game_spread": 9.1,
+        "minutes_missing": {
+          "BOS": 0.0,
+          "DET": 0.118
+        },
+        "last_ten": {
+          "BOS": 10.3,
+          "DET": 17.3
+        },
+        "lean": {
+          "season": 0.401,
+          "last_ten": 0.153,
+          "home_court": 0.073,
+          "rest": -0.0
+        },
+        "home_court": "DET",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "DET",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "BOS",
+      "line": null,
+      "statement": "BOS attempts more threes than DET.",
+      "probability": 0.692,
+      "basis": {
+        "BOS": {
+          "averages": 44.0,
+          "expected": 39.4
+        },
+        "DET": {
+          "averages": 36.2,
+          "expected": 38.5
+        },
+        "DET_allows": 36.1,
+        "BOS_allows": 41.1,
+        "league_game_spread": 9.7,
+        "minutes_missing": {
+          "BOS": 0.0,
+          "DET": 0.118
+        },
+        "last_ten": {
+          "BOS": 46.5,
+          "DET": 35.3
+        },
+        "lean": {
+          "season": 0.098,
+          "last_ten": 0.359,
+          "home_court": -0.028,
+          "rest": 0.0
+        },
+        "home_court": "DET",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "BOS",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "BOS",
+      "line": null,
+      "statement": "BOS grabs more offensive rebounds than DET.",
+      "probability": 0.632,
+      "basis": {
+        "BOS": {
+          "averages": 13.3,
+          "expected": 12.8
+        },
+        "DET": {
+          "averages": 11.3,
+          "expected": 11.9
+        },
+        "DET_allows": 13.4,
+        "BOS_allows": 12.5,
+        "league_game_spread": 5.7,
+        "minutes_missing": {
+          "BOS": 0.0,
+          "DET": 0.118
+        },
+        "last_ten": {
+          "BOS": 13.4,
+          "DET": 11.3
+        },
+        "lean": {
+          "season": 0.189,
+          "last_ten": 0.112,
+          "home_court": 0.022,
+          "rest": 0.0
+        },
+        "home_court": "DET",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "BOS",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "BOS",
+      "line": null,
+      "statement": "BOS wins the first quarter.",
+      "probability": 0.619,
+      "basis": {
+        "BOS": {
+          "averages": 29.0,
+          "expected": 28.4
+        },
+        "DET": {
+          "averages": 26.8,
+          "expected": 26.2
+        },
+        "DET_allows": 28.2,
+        "BOS_allows": 23.8,
+        "league_game_spread": 9.1,
+        "minutes_missing": {
+          "BOS": 0.0,
+          "DET": 0.118
+        },
+        "last_ten": {
+          "BOS": 27.6,
+          "DET": 25.5
+        },
+        "lean": {
+          "season": 0.4,
+          "last_ten": -0.015,
+          "home_court": -0.087,
+          "rest": 0.0
+        },
+        "home_court": "DET",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "BOS",
+      "result": null,
+      "actual": null
+    }
+  ],
+  "not_made": [
+    {
+      "family": "assists",
+      "statement": "DET records more assists than BOS.",
+      "probability": 0.599,
+      "confidence": "lean"
+    },
+    {
+      "family": "mid_range",
+      "statement": "BOS attempts more mid-range shots than DET.",
+      "probability": 0.599,
+      "confidence": "lean"
+    },
+    {
+      "family": "turnovers",
+      "statement": "DET commits fewer turnovers than BOS.",
+      "probability": 0.597,
+      "confidence": "lean"
+    },
+    {
+      "family": "corner_threes",
+      "statement": "BOS attempts more corner threes than DET.",
+      "probability": 0.584,
+      "confidence": "lean"
+    },
+    {
+      "family": "free_throws",
+      "statement": "DET attempts more free throws than BOS.",
+      "probability": 0.583,
+      "confidence": "lean"
+    },
+    {
+      "family": "top_unit_margin",
+      "statement": "BOS's most-used five in the game has a better plus-minus than DET's.",
+      "probability": 0.574,
+      "confidence": "lean"
+    },
+    {
+      "family": "rim",
+      "statement": "DET attempts more shots at the rim than BOS.",
+      "probability": 0.569,
+      "confidence": "lean"
+    },
+    {
+      "family": "paint",
+      "statement": "DET outscores BOS in the paint.",
+      "probability": 0.519,
+      "confidence": "toss-up"
+    }
+  ]
+}

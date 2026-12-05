@@ -176,8 +176,11 @@
       },
       "confidence": "lean",
       "simple_pick": "SAS",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "SAS": 28,
+        "DAL": 30
+      }
     },
     {
       "family": "free_throws",
@@ -219,8 +222,11 @@
       },
       "confidence": "lean",
       "simple_pick": "SAS",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "SAS": 30,
+        "DAL": 22
+      }
     },
     {
       "family": "rim",
@@ -315,5 +321,10 @@
       "probability": 0.502,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-05T08:59:23+00:00",
+  "final_score": {
+    "SAS": 129,
+    "DAL": 122
+  }
 }
