@@ -1,0 +1,310 @@
+{
+  "slate_key": "2026-12-06_WAS_at_NYK",
+  "season": "2026-27",
+  "game_date": "2026-12-06",
+  "away": "WAS",
+  "home": "NYK",
+  "model": "calls-v6",
+  "frozen_at": "2026-12-06T08:50:03+00:00",
+  "espn_event_id": "401937099",
+  "tip_utc": "2026-12-06T23:00Z",
+  "national": [],
+  "data_through": "2026-12-05",
+  "record": "public",
+  "minutes_missing": {
+    "WAS": 0.014,
+    "NYK": 0.024
+  },
+  "ruled_out": [
+    {
+      "team": "WAS",
+      "player": "Jamir Watkins",
+      "share": null
+    },
+    {
+      "team": "WAS",
+      "player": "Justin Champagnie",
+      "share": 0.014
+    },
+    {
+      "team": "WAS",
+      "player": "Tristan Vukcevic",
+      "share": null
+    },
+    {
+      "team": "NYK",
+      "player": "Jordan Clarkson",
+      "share": 0.024
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "WAS": 22,
+    "NYK": 22
+  },
+  "calls": [
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 98.4,
+      "statement": "The game is played slower than the league average of 98.4 possessions per 48 minutes.",
+      "probability": 0.809,
+      "basis": {
+        "WAS": {
+          "pace": 98.3
+        },
+        "NYK": {
+          "pace": 95.2
+        },
+        "expected": 96.2,
+        "league_average": 98.4,
+        "league_game_spread": 4.4,
+        "minutes_missing": {
+          "WAS": 0.014,
+          "NYK": 0.024
+        },
+        "last_ten": {
+          "WAS": 97.3,
+          "NYK": 94.8
+        },
+        "lean": {
+          "season": 0.365,
+          "last_ten": 0.382,
+          "home_court": -0.0,
+          "rest": -0.0
+        },
+        "home_court": "NYK",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": null,
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "NYK",
+      "line": null,
+      "statement": "NYK records more assists than WAS.",
+      "probability": 0.786,
+      "basis": {
+        "WAS": {
+          "averages": 24.5,
+          "expected": 25.4
+        },
+        "NYK": {
+          "averages": 27.3,
+          "expected": 27.7
+        },
+        "NYK_allows": 25.5,
+        "WAS_allows": 29.4,
+        "league_game_spread": 7.0,
+        "minutes_missing": {
+          "WAS": 0.014,
+          "NYK": 0.024
+        },
+        "last_ten": {
+          "WAS": 26.5,
+          "NYK": 27.9
+        },
+        "lean": {
+          "season": 0.513,
+          "last_ten": 0.157,
+          "home_court": 0.093,
+          "rest": -0.0
+        },
+        "home_court": "NYK",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "NYK",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "NYK",
+      "line": null,
+      "statement": "NYK attempts more threes than WAS.",
+      "probability": 0.664,
+      "basis": {
+        "WAS": {
+          "averages": 33.2,
+          "expected": 36.7
+        },
+        "NYK": {
+          "averages": 39.7,
+          "expected": 38.6
+        },
+        "NYK_allows": 39.1,
+        "WAS_allows": 38.5,
+        "league_game_spread": 9.8,
+        "minutes_missing": {
+          "WAS": 0.014,
+          "NYK": 0.024
+        },
+        "last_ten": {
+          "WAS": 34.4,
+          "NYK": 38.0
+        },
+        "lean": {
+          "season": 0.198,
+          "last_ten": 0.136,
+          "home_court": 0.028,
+          "rest": -0.0
+        },
+        "home_court": "NYK",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "NYK",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "WAS",
+      "line": null,
+      "statement": "WAS attempts more free throws than NYK.",
+      "probability": 0.627,
+      "basis": {
+        "WAS": {
+          "averages": 25.0,
+          "expected": 23.7
+        },
+        "NYK": {
+          "averages": 20.1,
+          "expected": 21.9
+        },
+        "NYK_allows": 22.2,
+        "WAS_allows": 21.6,
+        "league_game_spread": 8.8,
+        "minutes_missing": {
+          "WAS": 0.014,
+          "NYK": 0.024
+        },
+        "last_ten": {
+          "WAS": 25.1,
+          "NYK": 18.0
+        },
+        "lean": {
+          "season": 0.243,
+          "last_ten": 0.111,
+          "home_court": -0.055,
+          "rest": 0.0
+        },
+        "home_court": "NYK",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "WAS",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "NYK",
+      "line": null,
+      "statement": "NYK grabs more offensive rebounds than WAS.",
+      "probability": 0.623,
+      "basis": {
+        "WAS": {
+          "averages": 10.3,
+          "expected": 10.9
+        },
+        "NYK": {
+          "averages": 11.9,
+          "expected": 12.3
+        },
+        "NYK_allows": 10.6,
+        "WAS_allows": 13.0,
+        "league_game_spread": 5.7,
+        "minutes_missing": {
+          "WAS": 0.014,
+          "NYK": 0.024
+        },
+        "last_ten": {
+          "WAS": 10.1,
+          "NYK": 9.8
+        },
+        "lean": {
+          "season": 0.295,
+          "last_ten": 0.026,
+          "home_court": -0.022,
+          "rest": -0.0
+        },
+        "home_court": "NYK",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "NYK",
+      "result": null,
+      "actual": null
+    }
+  ],
+  "not_made": [
+    {
+      "family": "corner_threes",
+      "statement": "WAS attempts more corner threes than NYK.",
+      "probability": 0.604,
+      "confidence": "lean"
+    },
+    {
+      "family": "rim",
+      "statement": "NYK attempts more shots at the rim than WAS.",
+      "probability": 0.584,
+      "confidence": "lean"
+    },
+    {
+      "family": "fast_break",
+      "statement": "NYK scores more fast break points than WAS.",
+      "probability": 0.578,
+      "confidence": "lean"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "NYK wins the first quarter.",
+      "probability": 0.575,
+      "confidence": "lean"
+    },
+    {
+      "family": "mid_range",
+      "statement": "WAS attempts more mid-range shots than NYK.",
+      "probability": 0.569,
+      "confidence": "lean"
+    },
+    {
+      "family": "paint",
+      "statement": "NYK outscores WAS in the paint.",
+      "probability": 0.551,
+      "confidence": "lean"
+    },
+    {
+      "family": "top_unit_margin",
+      "statement": "NYK's most-used five in the game has a better plus-minus than WAS's.",
+      "probability": 0.533,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "turnovers",
+      "statement": "NYK commits fewer turnovers than WAS.",
+      "probability": 0.506,
+      "confidence": "toss-up"
+    }
+  ]
+}

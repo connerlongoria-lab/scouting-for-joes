@@ -126,8 +126,11 @@
       },
       "confidence": "strong",
       "simple_pick": "DET",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "BOS": 12,
+        "DET": 15
+      }
     },
     {
       "family": "threes",
@@ -169,8 +172,11 @@
       },
       "confidence": "strong",
       "simple_pick": "BOS",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "BOS": 29,
+        "DET": 33
+      }
     },
     {
       "family": "offensive_boards",
@@ -212,8 +218,11 @@
       },
       "confidence": "lean",
       "simple_pick": "BOS",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "BOS": 11,
+        "DET": 8
+      }
     },
     {
       "family": "first_quarter",
@@ -255,8 +264,11 @@
       },
       "confidence": "lean",
       "simple_pick": "BOS",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "BOS": 25,
+        "DET": 28
+      }
     }
   ],
   "not_made": [
@@ -308,5 +320,10 @@
       "probability": 0.519,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-06T08:49:56+00:00",
+  "final_score": {
+    "BOS": 117,
+    "DET": 103
+  }
 }

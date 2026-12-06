@@ -196,8 +196,11 @@
       },
       "confidence": "lean",
       "simple_pick": "POR",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "MEM": 30,
+        "POR": 47
+      }
     },
     {
       "family": "free_throws",
@@ -239,8 +242,11 @@
       },
       "confidence": "lean",
       "simple_pick": "POR",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "MEM": 16,
+        "POR": 14
+      }
     },
     {
       "family": "pace",
@@ -333,5 +339,10 @@
       "probability": 0.503,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-06T08:49:56+00:00",
+  "final_score": {
+    "MEM": 102,
+    "POR": 88
+  }
 }

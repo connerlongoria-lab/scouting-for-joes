@@ -1,0 +1,320 @@
+{
+  "slate_key": "2026-12-06_MIL_at_UTA",
+  "season": "2026-27",
+  "game_date": "2026-12-06",
+  "away": "MIL",
+  "home": "UTA",
+  "model": "calls-v6",
+  "frozen_at": "2026-12-06T08:50:00+00:00",
+  "espn_event_id": "401937097",
+  "tip_utc": "2026-12-06T22:00Z",
+  "national": [],
+  "data_through": "2026-12-05",
+  "record": "public",
+  "minutes_missing": {
+    "MIL": 0.147,
+    "UTA": 0.207
+  },
+  "ruled_out": [
+    {
+      "team": "MIL",
+      "player": "Kasparas Jakucionis",
+      "share": 0.057
+    },
+    {
+      "team": "MIL",
+      "player": "Myles Turner",
+      "share": 0.09
+    },
+    {
+      "team": "UTA",
+      "player": "Jaren Jackson Jr.",
+      "share": 0.019
+    },
+    {
+      "team": "UTA",
+      "player": "Josh Green",
+      "share": 0.071
+    },
+    {
+      "team": "UTA",
+      "player": "Lauri Markkanen",
+      "share": 0.044
+    },
+    {
+      "team": "UTA",
+      "player": "Svi Mykhailiuk",
+      "share": 0.072
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "MIL": 23,
+    "UTA": 23
+  },
+  "calls": [
+    {
+      "family": "corner_threes",
+      "metric": "corner3_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "UTA",
+      "line": null,
+      "statement": "UTA attempts more corner threes than MIL.",
+      "probability": 0.665,
+      "basis": {
+        "MIL": {
+          "averages": 11.8,
+          "expected": 10.0
+        },
+        "UTA": {
+          "averages": 10.7,
+          "expected": 10.8
+        },
+        "UTA_allows": 7.8,
+        "MIL_allows": 11.8,
+        "league_game_spread": 5.1,
+        "minutes_missing": {
+          "MIL": 0.147,
+          "UTA": 0.207
+        },
+        "last_ten": {
+          "MIL": 11.4,
+          "UTA": 12.5
+        },
+        "lean": {
+          "season": 0.182,
+          "last_ten": 0.194,
+          "home_court": 0.019,
+          "rest": -0.0
+        },
+        "home_court": "UTA",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "MIL",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "FASTER",
+      "line": 98.4,
+      "statement": "The game is played faster than the league average of 98.4 possessions per 48 minutes.",
+      "probability": 0.645,
+      "basis": {
+        "MIL": {
+          "pace": 99.7
+        },
+        "UTA": {
+          "pace": 99.3
+        },
+        "expected": 99.7,
+        "league_average": 98.4,
+        "league_game_spread": 4.4,
+        "minutes_missing": {
+          "MIL": 0.147,
+          "UTA": 0.207
+        },
+        "last_ten": {
+          "MIL": 99.7,
+          "UTA": 98.6
+        },
+        "lean": {
+          "season": 0.213,
+          "last_ten": 0.106,
+          "home_court": 0.0,
+          "rest": 0.0
+        },
+        "home_court": "UTA",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": null,
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "UTA",
+      "line": null,
+      "statement": "UTA records more assists than MIL.",
+      "probability": 0.642,
+      "basis": {
+        "MIL": {
+          "averages": 25.6,
+          "expected": 25.5
+        },
+        "UTA": {
+          "averages": 25.4,
+          "expected": 26.5
+        },
+        "UTA_allows": 24.1,
+        "MIL_allows": 27.7,
+        "league_game_spread": 7.0,
+        "minutes_missing": {
+          "MIL": 0.147,
+          "UTA": 0.207
+        },
+        "last_ten": {
+          "MIL": 26.7,
+          "UTA": 27.3
+        },
+        "lean": {
+          "season": 0.223,
+          "last_ten": 0.034,
+          "home_court": 0.093,
+          "rest": -0.0
+        },
+        "home_court": "UTA",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "MIL",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIL",
+      "line": null,
+      "statement": "MIL scores more fast break points than UTA.",
+      "probability": 0.598,
+      "basis": {
+        "MIL": {
+          "averages": 13.2,
+          "expected": 14.4
+        },
+        "UTA": {
+          "averages": 9.8,
+          "expected": 13.0
+        },
+        "UTA_allows": 16.4,
+        "MIL_allows": 14.5,
+        "league_game_spread": 9.1,
+        "minutes_missing": {
+          "MIL": 0.147,
+          "UTA": 0.207
+        },
+        "last_ten": {
+          "MIL": 12.9,
+          "UTA": 8.2
+        },
+        "lean": {
+          "season": 0.205,
+          "last_ten": 0.107,
+          "home_court": -0.073,
+          "rest": 0.0
+        },
+        "home_court": "UTA",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "MIL",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIL",
+      "line": null,
+      "statement": "MIL outscores UTA in the paint.",
+      "probability": 0.586,
+      "basis": {
+        "MIL": {
+          "averages": 44.9,
+          "expected": 46.0
+        },
+        "UTA": {
+          "averages": 43.9,
+          "expected": 45.4
+        },
+        "UTA_allows": 45.8,
+        "MIL_allows": 44.6,
+        "league_game_spread": 12.9,
+        "minutes_missing": {
+          "MIL": 0.147,
+          "UTA": 0.207
+        },
+        "last_ten": {
+          "MIL": 49.2,
+          "UTA": 44.6
+        },
+        "lean": {
+          "season": 0.047,
+          "last_ten": 0.205,
+          "home_court": -0.052,
+          "rest": 0.0
+        },
+        "home_court": "UTA",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "MIL",
+      "result": null,
+      "actual": null
+    }
+  ],
+  "not_made": [
+    {
+      "family": "mid_range",
+      "statement": "MIL attempts more mid-range shots than UTA.",
+      "probability": 0.558,
+      "confidence": "lean"
+    },
+    {
+      "family": "rim",
+      "statement": "MIL attempts more shots at the rim than UTA.",
+      "probability": 0.557,
+      "confidence": "lean"
+    },
+    {
+      "family": "free_throws",
+      "statement": "UTA attempts more free throws than MIL.",
+      "probability": 0.543,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "UTA wins the first quarter.",
+      "probability": 0.54,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "threes",
+      "statement": "UTA attempts more threes than MIL.",
+      "probability": 0.54,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "MIL grabs more offensive rebounds than UTA.",
+      "probability": 0.537,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "turnovers",
+      "statement": "MIL commits fewer turnovers than UTA.",
+      "probability": 0.53,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "top_unit_margin",
+      "statement": "UTA's most-used five in the game has a better plus-minus than MIL's.",
+      "probability": 0.526,
+      "confidence": "toss-up"
+    }
+  ]
+}

@@ -1,0 +1,327 @@
+{
+  "slate_key": "2026-12-06_LAC_at_MIN",
+  "season": "2026-27",
+  "game_date": "2026-12-06",
+  "away": "LAC",
+  "home": "MIN",
+  "model": "calls-v6",
+  "frozen_at": "2026-12-06T08:50:05+00:00",
+  "espn_event_id": "401937100",
+  "tip_utc": "2026-12-07T00:00Z",
+  "national": [],
+  "data_through": "2026-12-05",
+  "record": "public",
+  "minutes_missing": {
+    "LAC": 0.041,
+    "MIN": 0.151
+  },
+  "ruled_out": [
+    {
+      "team": "LAC",
+      "player": "Bradley Beal",
+      "share": null
+    },
+    {
+      "team": "LAC",
+      "player": "Jordan Miller",
+      "share": 0.028
+    },
+    {
+      "team": "LAC",
+      "player": "Yanic Konan Niederhauser",
+      "share": 0.012
+    },
+    {
+      "team": "MIN",
+      "player": "Anthony Edwards",
+      "share": 0.024
+    },
+    {
+      "team": "MIN",
+      "player": "Donte DiVincenzo",
+      "share": null
+    },
+    {
+      "team": "MIN",
+      "player": "Jaylen Clark",
+      "share": 0.029
+    },
+    {
+      "team": "MIN",
+      "player": "LaMelo Ball",
+      "share": 0.097
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "LAC": 21,
+    "MIN": 23
+  },
+  "calls": [
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIN",
+      "line": null,
+      "statement": "MIN outscores LAC in the paint.",
+      "probability": 0.79,
+      "basis": {
+        "LAC": {
+          "averages": 42.5,
+          "expected": 45.7
+        },
+        "MIN": {
+          "averages": 51.9,
+          "expected": 49.9
+        },
+        "MIN_allows": 47.7,
+        "LAC_allows": 51.7,
+        "league_game_spread": 12.9,
+        "minutes_missing": {
+          "LAC": 0.041,
+          "MIN": 0.151
+        },
+        "last_ten": {
+          "LAC": 39.6,
+          "MIN": 51.0
+        },
+        "lean": {
+          "season": 0.328,
+          "last_ten": 0.363,
+          "home_court": 0.052,
+          "rest": -0.0
+        },
+        "home_court": "MIN",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "MIN",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "corner_threes",
+      "metric": "corner3_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIN",
+      "line": null,
+      "statement": "MIN attempts more corner threes than LAC.",
+      "probability": 0.739,
+      "basis": {
+        "LAC": {
+          "averages": 6.9,
+          "expected": 8.5
+        },
+        "MIN": {
+          "averages": 10.6,
+          "expected": 9.8
+        },
+        "MIN_allows": 8.2,
+        "LAC_allows": 8.6,
+        "league_game_spread": 5.1,
+        "minutes_missing": {
+          "LAC": 0.041,
+          "MIN": 0.151
+        },
+        "last_ten": {
+          "LAC": 5.8,
+          "MIN": 10.2
+        },
+        "lean": {
+          "season": 0.286,
+          "last_ten": 0.289,
+          "home_court": 0.019,
+          "rest": -0.0
+        },
+        "home_court": "MIN",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "MIN",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIN",
+      "line": null,
+      "statement": "MIN scores more fast break points than LAC.",
+      "probability": 0.665,
+      "basis": {
+        "LAC": {
+          "averages": 14.6,
+          "expected": 14.0
+        },
+        "MIN": {
+          "averages": 16.8,
+          "expected": 15.3
+        },
+        "MIN_allows": 13.5,
+        "LAC_allows": 15.4,
+        "league_game_spread": 9.1,
+        "minutes_missing": {
+          "LAC": 0.041,
+          "MIN": 0.151
+        },
+        "last_ten": {
+          "LAC": 13.6,
+          "MIN": 17.1
+        },
+        "lean": {
+          "season": 0.178,
+          "last_ten": 0.161,
+          "home_court": 0.073,
+          "rest": -0.0
+        },
+        "home_court": "MIN",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "MIN",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIN",
+      "line": null,
+      "statement": "MIN records more assists than LAC.",
+      "probability": 0.652,
+      "basis": {
+        "LAC": {
+          "averages": 26.4,
+          "expected": 25.6
+        },
+        "MIN": {
+          "averages": 25.6,
+          "expected": 26.5
+        },
+        "MIN_allows": 23.8,
+        "LAC_allows": 27.4,
+        "league_game_spread": 7.0,
+        "minutes_missing": {
+          "LAC": 0.041,
+          "MIN": 0.151
+        },
+        "last_ten": {
+          "LAC": 25.9,
+          "MIN": 25.1
+        },
+        "lean": {
+          "season": 0.191,
+          "last_ten": 0.09,
+          "home_court": 0.093,
+          "rest": -0.0
+        },
+        "home_court": "MIN",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "LAC",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "top_unit_margin",
+      "metric": "top_unit_margin",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIN",
+      "line": null,
+      "statement": "MIN's most-used five in the game has a better plus-minus than LAC's.",
+      "probability": 0.617,
+      "basis": {
+        "LAC": {
+          "averages": 0.3,
+          "expected": 0.1
+        },
+        "MIN": {
+          "averages": 2.8,
+          "expected": 1.9
+        },
+        "MIN_allows": -1.3,
+        "LAC_allows": 2.4,
+        "league_game_spread": 14.6,
+        "minutes_missing": {
+          "LAC": 0.041,
+          "MIN": 0.151
+        },
+        "last_ten": {
+          "LAC": 0.9,
+          "MIN": 1.3
+        },
+        "lean": {
+          "season": 0.166,
+          "last_ten": 0.024,
+          "home_court": 0.106,
+          "rest": -0.0
+        },
+        "home_court": "MIN",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "MIN",
+      "result": null,
+      "actual": null
+    }
+  ],
+  "not_made": [
+    {
+      "family": "rim",
+      "statement": "MIN attempts more shots at the rim than LAC.",
+      "probability": 0.641,
+      "confidence": "lean"
+    },
+    {
+      "family": "free_throws",
+      "statement": "MIN attempts more free throws than LAC.",
+      "probability": 0.612,
+      "confidence": "lean"
+    },
+    {
+      "family": "mid_range",
+      "statement": "LAC attempts more mid-range shots than MIN.",
+      "probability": 0.61,
+      "confidence": "lean"
+    },
+    {
+      "family": "turnovers",
+      "statement": "MIN commits fewer turnovers than LAC.",
+      "probability": 0.563,
+      "confidence": "lean"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "MIN wins the first quarter.",
+      "probability": 0.546,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "MIN grabs more offensive rebounds than LAC.",
+      "probability": 0.546,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "threes",
+      "statement": "LAC attempts more threes than MIN.",
+      "probability": 0.525,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "pace",
+      "statement": "The game is played faster than the league average of 98.4 possessions per 48 minutes.",
+      "probability": 0.523,
+      "confidence": "toss-up"
+    }
+  ]
+}

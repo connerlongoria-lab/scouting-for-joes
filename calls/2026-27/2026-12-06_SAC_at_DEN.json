@@ -1,0 +1,307 @@
+{
+  "slate_key": "2026-12-06_SAC_at_DEN",
+  "season": "2026-27",
+  "game_date": "2026-12-06",
+  "away": "SAC",
+  "home": "DEN",
+  "model": "calls-v6",
+  "frozen_at": "2026-12-06T08:50:08+00:00",
+  "espn_event_id": "401937102",
+  "tip_utc": "2026-12-07T02:00Z",
+  "national": [],
+  "data_through": "2026-12-05",
+  "record": "public",
+  "minutes_missing": {
+    "SAC": 0.105,
+    "DEN": 0.04
+  },
+  "ruled_out": [
+    {
+      "team": "SAC",
+      "player": "Ben Simmons",
+      "share": null
+    },
+    {
+      "team": "SAC",
+      "player": "Zach LaVine",
+      "share": 0.105
+    },
+    {
+      "team": "DEN",
+      "player": "Spencer Jones",
+      "share": 0.04
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "SAC": 21,
+    "DEN": 20
+  },
+  "calls": [
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DEN",
+      "line": null,
+      "statement": "DEN attempts more free throws than SAC.",
+      "probability": 0.725,
+      "basis": {
+        "SAC": {
+          "averages": 21.8,
+          "expected": 22.2
+        },
+        "DEN": {
+          "averages": 25.3,
+          "expected": 25.2
+        },
+        "DEN_allows": 20.6,
+        "SAC_allows": 26.6,
+        "league_game_spread": 8.8,
+        "minutes_missing": {
+          "SAC": 0.105,
+          "DEN": 0.04
+        },
+        "last_ten": {
+          "SAC": 20.8,
+          "DEN": 25.2
+        },
+        "lean": {
+          "season": 0.389,
+          "last_ten": 0.104,
+          "home_court": 0.055,
+          "rest": -0.0
+        },
+        "home_court": "DEN",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "DEN",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "top_unit_margin",
+      "metric": "top_unit_margin",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DEN",
+      "line": null,
+      "statement": "DEN's most-used five in the game has a better plus-minus than SAC's.",
+      "probability": 0.707,
+      "basis": {
+        "SAC": {
+          "averages": -0.7,
+          "expected": -0.6
+        },
+        "DEN": {
+          "averages": 4.0,
+          "expected": 3.2
+        },
+        "DEN_allows": -2.1,
+        "SAC_allows": 5.3,
+        "league_game_spread": 14.6,
+        "minutes_missing": {
+          "SAC": 0.105,
+          "DEN": 0.04
+        },
+        "last_ten": {
+          "SAC": 1.4,
+          "DEN": 6.1
+        },
+        "lean": {
+          "season": 0.336,
+          "last_ten": 0.098,
+          "home_court": 0.106,
+          "rest": -0.0
+        },
+        "home_court": "DEN",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "DEN",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "SAC",
+      "line": null,
+      "statement": "SAC attempts more threes than DEN.",
+      "probability": 0.653,
+      "basis": {
+        "SAC": {
+          "averages": 35.3,
+          "expected": 37.5
+        },
+        "DEN": {
+          "averages": 31.2,
+          "expected": 35.8
+        },
+        "DEN_allows": 39.3,
+        "SAC_allows": 38.1,
+        "league_game_spread": 9.8,
+        "minutes_missing": {
+          "SAC": 0.105,
+          "DEN": 0.04
+        },
+        "last_ten": {
+          "SAC": 34.9,
+          "DEN": 30.0
+        },
+        "lean": {
+          "season": 0.174,
+          "last_ten": 0.192,
+          "home_court": -0.028,
+          "rest": 0.0
+        },
+        "home_court": "DEN",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "SAC",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DEN",
+      "line": null,
+      "statement": "DEN wins the first quarter.",
+      "probability": 0.634,
+      "basis": {
+        "SAC": {
+          "averages": 26.4,
+          "expected": 27.4
+        },
+        "DEN": {
+          "averages": 28.4,
+          "expected": 28.8
+        },
+        "DEN_allows": 27.6,
+        "SAC_allows": 30.2,
+        "league_game_spread": 9.0,
+        "minutes_missing": {
+          "SAC": 0.105,
+          "DEN": 0.04
+        },
+        "last_ten": {
+          "SAC": 25.2,
+          "DEN": 26.6
+        },
+        "lean": {
+          "season": 0.258,
+          "last_ten": -0.005,
+          "home_court": 0.087,
+          "rest": -0.0
+        },
+        "home_court": "DEN",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "DEN",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "DEN",
+      "line": null,
+      "statement": "DEN commits fewer turnovers than SAC.",
+      "probability": 0.633,
+      "basis": {
+        "SAC": {
+          "averages": 16.9,
+          "expected": 15.5
+        },
+        "DEN": {
+          "averages": 13.9,
+          "expected": 14.5
+        },
+        "DEN_allows": 14.6,
+        "SAC_allows": 14.4,
+        "league_game_spread": 5.0,
+        "minutes_missing": {
+          "SAC": 0.105,
+          "DEN": 0.04
+        },
+        "last_ten": {
+          "SAC": 16.2,
+          "DEN": 14.5
+        },
+        "lean": {
+          "season": 0.256,
+          "last_ten": 0.057,
+          "home_court": 0.006,
+          "rest": -0.0
+        },
+        "home_court": "DEN",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "DEN",
+      "result": null,
+      "actual": null
+    }
+  ],
+  "not_made": [
+    {
+      "family": "offensive_boards",
+      "statement": "SAC grabs more offensive rebounds than DEN.",
+      "probability": 0.602,
+      "confidence": "lean"
+    },
+    {
+      "family": "paint",
+      "statement": "DEN outscores SAC in the paint.",
+      "probability": 0.591,
+      "confidence": "lean"
+    },
+    {
+      "family": "fast_break",
+      "statement": "SAC scores more fast break points than DEN.",
+      "probability": 0.581,
+      "confidence": "lean"
+    },
+    {
+      "family": "corner_threes",
+      "statement": "DEN attempts more corner threes than SAC.",
+      "probability": 0.575,
+      "confidence": "lean"
+    },
+    {
+      "family": "mid_range",
+      "statement": "DEN attempts more mid-range shots than SAC.",
+      "probability": 0.551,
+      "confidence": "lean"
+    },
+    {
+      "family": "assists",
+      "statement": "DEN records more assists than SAC.",
+      "probability": 0.546,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "rim",
+      "statement": "SAC attempts more shots at the rim than DEN.",
+      "probability": 0.526,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "pace",
+      "statement": "The game is played faster than the league average of 98.4 possessions per 48 minutes.",
+      "probability": 0.52,
+      "confidence": "toss-up"
+    }
+  ]
+}

@@ -1,0 +1,325 @@
+{
+  "slate_key": "2026-12-06_ORL_at_CLE",
+  "season": "2026-27",
+  "game_date": "2026-12-06",
+  "away": "ORL",
+  "home": "CLE",
+  "model": "calls-v6",
+  "frozen_at": "2026-12-06T08:50:02+00:00",
+  "espn_event_id": "401937098",
+  "tip_utc": "2026-12-06T23:00Z",
+  "national": [],
+  "data_through": "2026-12-05",
+  "record": "public",
+  "minutes_missing": {
+    "ORL": 0.014,
+    "CLE": 0.089
+  },
+  "ruled_out": [
+    {
+      "team": "ORL",
+      "player": "Izaiyah Nelson",
+      "share": null
+    },
+    {
+      "team": "ORL",
+      "player": "Jonathan Isaac",
+      "share": null
+    },
+    {
+      "team": "ORL",
+      "player": "Noah Penda",
+      "share": null
+    },
+    {
+      "team": "ORL",
+      "player": "Paolo Banchero",
+      "share": 0.014
+    },
+    {
+      "team": "CLE",
+      "player": "Evan Mobley",
+      "share": 0.072
+    },
+    {
+      "team": "CLE",
+      "player": "Nae'Qwan Tomlin",
+      "share": null
+    },
+    {
+      "team": "CLE",
+      "player": "Norchad Omier",
+      "share": 0.016
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "ORL": 20,
+    "CLE": 22
+  },
+  "calls": [
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 98.4,
+      "statement": "The game is played slower than the league average of 98.4 possessions per 48 minutes.",
+      "probability": 0.678,
+      "basis": {
+        "ORL": {
+          "pace": 95.9
+        },
+        "CLE": {
+          "pace": 99.5
+        },
+        "expected": 97.4,
+        "league_average": 98.4,
+        "league_game_spread": 4.4,
+        "minutes_missing": {
+          "ORL": 0.014,
+          "CLE": 0.089
+        },
+        "last_ten": {
+          "ORL": 94.4,
+          "CLE": 99.6
+        },
+        "lean": {
+          "season": 0.159,
+          "last_ten": 0.236,
+          "home_court": -0.0,
+          "rest": -0.0
+        },
+        "home_court": "CLE",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": null,
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "rim",
+      "metric": "at_rim_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "CLE",
+      "line": null,
+      "statement": "CLE attempts more shots at the rim than ORL.",
+      "probability": 0.649,
+      "basis": {
+        "ORL": {
+          "averages": 17.9,
+          "expected": 23.1
+        },
+        "CLE": {
+          "averages": 28.2,
+          "expected": 24.0
+        },
+        "CLE_allows": 27.1,
+        "ORL_allows": 19.5,
+        "league_game_spread": 8.3,
+        "minutes_missing": {
+          "ORL": 0.014,
+          "CLE": 0.089
+        },
+        "last_ten": {
+          "ORL": 17.6,
+          "CLE": 30.2
+        },
+        "lean": {
+          "season": 0.136,
+          "last_ten": 0.128,
+          "home_court": 0.092,
+          "rest": -0.0
+        },
+        "home_court": "CLE",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "CLE",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "mid_range",
+      "metric": "mid_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "ORL",
+      "line": null,
+      "statement": "ORL attempts more mid-range shots than CLE.",
+      "probability": 0.644,
+      "basis": {
+        "ORL": {
+          "averages": 27.4,
+          "expected": 25.6
+        },
+        "CLE": {
+          "averages": 21.1,
+          "expected": 25.0
+        },
+        "CLE_allows": 23.6,
+        "ORL_allows": 28.2,
+        "league_game_spread": 9.1,
+        "minutes_missing": {
+          "ORL": 0.014,
+          "CLE": 0.089
+        },
+        "last_ten": {
+          "ORL": 27.1,
+          "CLE": 21.4
+        },
+        "lean": {
+          "season": 0.084,
+          "last_ten": 0.078,
+          "home_court": 0.156,
+          "rest": 0.0
+        },
+        "home_court": "CLE",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "ORL",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "CLE",
+      "line": null,
+      "statement": "CLE attempts more free throws than ORL.",
+      "probability": 0.618,
+      "basis": {
+        "ORL": {
+          "averages": 21.1,
+          "expected": 23.0
+        },
+        "CLE": {
+          "averages": 24.5,
+          "expected": 24.2
+        },
+        "CLE_allows": 23.8,
+        "ORL_allows": 24.3,
+        "league_game_spread": 8.8,
+        "minutes_missing": {
+          "ORL": 0.014,
+          "CLE": 0.089
+        },
+        "last_ten": {
+          "ORL": 19.3,
+          "CLE": 24.1
+        },
+        "lean": {
+          "season": 0.167,
+          "last_ten": 0.053,
+          "home_court": 0.055,
+          "rest": -0.0
+        },
+        "home_court": "CLE",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "CLE",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "ORL",
+      "line": null,
+      "statement": "ORL records more assists than CLE.",
+      "probability": 0.583,
+      "basis": {
+        "ORL": {
+          "averages": 26.8,
+          "expected": 27.1
+        },
+        "CLE": {
+          "averages": 26.5,
+          "expected": 26.4
+        },
+        "CLE_allows": 28.2,
+        "ORL_allows": 26.5,
+        "league_game_spread": 7.0,
+        "minutes_missing": {
+          "ORL": 0.014,
+          "CLE": 0.089
+        },
+        "last_ten": {
+          "ORL": 27.7,
+          "CLE": 26.3
+        },
+        "lean": {
+          "season": 0.14,
+          "last_ten": 0.156,
+          "home_court": -0.093,
+          "rest": 0.0
+        },
+        "home_court": "CLE",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "ORL",
+      "result": null,
+      "actual": null
+    }
+  ],
+  "not_made": [
+    {
+      "family": "offensive_boards",
+      "statement": "ORL grabs more offensive rebounds than CLE.",
+      "probability": 0.575,
+      "confidence": "lean"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "CLE wins the first quarter.",
+      "probability": 0.567,
+      "confidence": "lean"
+    },
+    {
+      "family": "threes",
+      "statement": "ORL attempts more threes than CLE.",
+      "probability": 0.567,
+      "confidence": "lean"
+    },
+    {
+      "family": "corner_threes",
+      "statement": "ORL attempts more corner threes than CLE.",
+      "probability": 0.558,
+      "confidence": "lean"
+    },
+    {
+      "family": "turnovers",
+      "statement": "CLE commits fewer turnovers than ORL.",
+      "probability": 0.556,
+      "confidence": "lean"
+    },
+    {
+      "family": "top_unit_margin",
+      "statement": "CLE's most-used five in the game has a better plus-minus than ORL's.",
+      "probability": 0.546,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "paint",
+      "statement": "ORL outscores CLE in the paint.",
+      "probability": 0.515,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "fast_break",
+      "statement": "ORL scores more fast break points than CLE.",
+      "probability": 0.501,
+      "confidence": "toss-up"
+    }
+  ]
+}

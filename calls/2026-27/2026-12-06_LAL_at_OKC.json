@@ -1,0 +1,317 @@
+{
+  "slate_key": "2026-12-06_LAL_at_OKC",
+  "season": "2026-27",
+  "game_date": "2026-12-06",
+  "away": "LAL",
+  "home": "OKC",
+  "model": "calls-v6",
+  "frozen_at": "2026-12-06T08:50:06+00:00",
+  "espn_event_id": "401937101",
+  "tip_utc": "2026-12-07T00:00Z",
+  "national": [],
+  "data_through": "2026-12-05",
+  "record": "public",
+  "minutes_missing": {
+    "LAL": 0.0,
+    "OKC": 0.073
+  },
+  "ruled_out": [
+    {
+      "team": "OKC",
+      "player": "Cason Wallace",
+      "share": 0.009
+    },
+    {
+      "team": "OKC",
+      "player": "Chet Holmgren",
+      "share": 0.017
+    },
+    {
+      "team": "OKC",
+      "player": "Jalen Williams",
+      "share": 0.018
+    },
+    {
+      "team": "OKC",
+      "player": "Jaylin Williams",
+      "share": 0.029
+    },
+    {
+      "team": "OKC",
+      "player": "Thomas Sorber",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "LAL": 22,
+    "OKC": 22
+  },
+  "calls": [
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "LAL",
+      "line": null,
+      "statement": "LAL attempts more threes than OKC.",
+      "probability": 0.798,
+      "basis": {
+        "LAL": {
+          "averages": 38.4,
+          "expected": 39.8
+        },
+        "OKC": {
+          "averages": 32.9,
+          "expected": 36.8
+        },
+        "OKC_allows": 43.5,
+        "LAL_allows": 39.5,
+        "league_game_spread": 9.8,
+        "minutes_missing": {
+          "LAL": 0.0,
+          "OKC": 0.073
+        },
+        "last_ten": {
+          "LAL": 40.6,
+          "OKC": 34.2
+        },
+        "lean": {
+          "season": 0.297,
+          "last_ten": 0.444,
+          "home_court": -0.028,
+          "rest": 0.0
+        },
+        "home_court": "OKC",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "LAL",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "OKC",
+      "line": null,
+      "statement": "OKC outscores LAL in the paint.",
+      "probability": 0.762,
+      "basis": {
+        "LAL": {
+          "averages": 47.2,
+          "expected": 44.7
+        },
+        "OKC": {
+          "averages": 51.0,
+          "expected": 48.0
+        },
+        "OKC_allows": 39.7,
+        "LAL_allows": 46.2,
+        "league_game_spread": 12.9,
+        "minutes_missing": {
+          "LAL": 0.0,
+          "OKC": 0.073
+        },
+        "last_ten": {
+          "LAL": 44.8,
+          "OKC": 53.6
+        },
+        "lean": {
+          "season": 0.252,
+          "last_ten": 0.352,
+          "home_court": 0.052,
+          "rest": -0.0
+        },
+        "home_court": "OKC",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "OKC",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "mid_range",
+      "metric": "mid_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "OKC",
+      "line": null,
+      "statement": "OKC attempts more mid-range shots than LAL.",
+      "probability": 0.713,
+      "basis": {
+        "LAL": {
+          "averages": 23.1,
+          "expected": 23.7
+        },
+        "OKC": {
+          "averages": 31.6,
+          "expected": 26.5
+        },
+        "OKC_allows": 22.2,
+        "LAL_allows": 22.7,
+        "league_game_spread": 9.1,
+        "minutes_missing": {
+          "LAL": 0.0,
+          "OKC": 0.073
+        },
+        "last_ten": {
+          "LAL": 22.5,
+          "OKC": 30.7
+        },
+        "lean": {
+          "season": 0.438,
+          "last_ten": 0.2,
+          "home_court": -0.156,
+          "rest": -0.0
+        },
+        "home_court": "OKC",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "OKC",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "LAL",
+      "line": null,
+      "statement": "LAL scores more fast break points than OKC.",
+      "probability": 0.592,
+      "basis": {
+        "LAL": {
+          "averages": 16.0,
+          "expected": 14.3
+        },
+        "OKC": {
+          "averages": 11.5,
+          "expected": 13.1
+        },
+        "OKC_allows": 12.7,
+        "LAL_allows": 13.6,
+        "league_game_spread": 9.1,
+        "minutes_missing": {
+          "LAL": 0.0,
+          "OKC": 0.073
+        },
+        "last_ten": {
+          "LAL": 16.0,
+          "OKC": 11.2
+        },
+        "lean": {
+          "season": 0.169,
+          "last_ten": 0.13,
+          "home_court": -0.073,
+          "rest": 0.0
+        },
+        "home_court": "OKC",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "LAL",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "LAL",
+      "line": null,
+      "statement": "LAL wins the first quarter.",
+      "probability": 0.579,
+      "basis": {
+        "LAL": {
+          "averages": 31.0,
+          "expected": 29.1
+        },
+        "OKC": {
+          "averages": 28.3,
+          "expected": 27.5
+        },
+        "OKC_allows": 28.4,
+        "LAL_allows": 26.4,
+        "league_game_spread": 9.0,
+        "minutes_missing": {
+          "LAL": 0.0,
+          "OKC": 0.073
+        },
+        "last_ten": {
+          "LAL": 30.1,
+          "OKC": 27.0
+        },
+        "lean": {
+          "season": 0.296,
+          "last_ten": -0.014,
+          "home_court": -0.087,
+          "rest": 0.0
+        },
+        "home_court": "OKC",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "LAL",
+      "result": null,
+      "actual": null
+    }
+  ],
+  "not_made": [
+    {
+      "family": "rim",
+      "statement": "OKC attempts more shots at the rim than LAL.",
+      "probability": 0.67,
+      "confidence": "strong"
+    },
+    {
+      "family": "corner_threes",
+      "statement": "LAL attempts more corner threes than OKC.",
+      "probability": 0.624,
+      "confidence": "lean"
+    },
+    {
+      "family": "top_unit_margin",
+      "statement": "LAL's most-used five in the game has a better plus-minus than OKC's.",
+      "probability": 0.554,
+      "confidence": "lean"
+    },
+    {
+      "family": "pace",
+      "statement": "The game is played slower than the league average of 98.4 possessions per 48 minutes.",
+      "probability": 0.546,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "free_throws",
+      "statement": "LAL attempts more free throws than OKC.",
+      "probability": 0.542,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "assists",
+      "statement": "OKC records more assists than LAL.",
+      "probability": 0.528,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "turnovers",
+      "statement": "OKC commits fewer turnovers than LAL.",
+      "probability": 0.519,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "LAL grabs more offensive rebounds than OKC.",
+      "probability": 0.518,
+      "confidence": "toss-up"
+    }
+  ]
+}
