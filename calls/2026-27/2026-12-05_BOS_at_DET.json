@@ -83,8 +83,8 @@
       },
       "confidence": "strong",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": 93.0
     },
     {
       "family": "fast_break",
@@ -321,7 +321,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-06T08:49:56+00:00",
+  "graded_at": "2026-12-06T17:52:55+00:00",
   "final_score": {
     "BOS": 117,
     "DET": 103

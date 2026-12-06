@@ -110,8 +110,11 @@
       },
       "confidence": "strong",
       "simple_pick": "MEM",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "MEM": 32,
+        "POR": 18
+      }
     },
     {
       "family": "rim",
@@ -153,8 +156,11 @@
       },
       "confidence": "strong",
       "simple_pick": "POR",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "MEM": 24,
+        "POR": 29
+      }
     },
     {
       "family": "threes",
@@ -286,8 +292,8 @@
       },
       "confidence": "lean",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": 93.0
     }
   ],
   "not_made": [
@@ -340,7 +346,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-06T08:49:56+00:00",
+  "graded_at": "2026-12-06T17:52:55+00:00",
   "final_score": {
     "MEM": 102,
     "POR": 88
