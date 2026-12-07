@@ -144,8 +144,11 @@
       },
       "confidence": "strong",
       "simple_pick": "MIN",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "LAC": 3,
+        "MIN": 9
+      }
     },
     {
       "family": "fast_break",
@@ -279,8 +282,11 @@
       },
       "confidence": "lean",
       "simple_pick": "MIN",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "LAC": -3,
+        "MIN": 1
+      }
     }
   ],
   "not_made": [
@@ -333,7 +339,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-07T09:47:44+00:00",
+  "graded_at": "2026-12-07T15:10:21+00:00",
   "final_score": {
     "LAC": 104,
     "MIN": 105

@@ -96,8 +96,8 @@
       },
       "confidence": "strong",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": 95.5
     },
     {
       "family": "rim",
@@ -139,8 +139,11 @@
       },
       "confidence": "lean",
       "simple_pick": "CLE",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "ORL": 25,
+        "CLE": 19
+      }
     },
     {
       "family": "mid_range",
@@ -182,8 +185,11 @@
       },
       "confidence": "lean",
       "simple_pick": "ORL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "ORL": 25,
+        "CLE": 23
+      }
     },
     {
       "family": "free_throws",
@@ -328,7 +334,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-07T09:47:44+00:00",
+  "graded_at": "2026-12-07T15:10:21+00:00",
   "final_score": {
     "ORL": 118,
     "CLE": 105

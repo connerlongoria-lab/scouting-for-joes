@@ -81,8 +81,8 @@
       },
       "confidence": "strong",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": 95.0
     },
     {
       "family": "assists",
@@ -319,7 +319,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-07T09:47:44+00:00",
+  "graded_at": "2026-12-07T15:10:21+00:00",
   "final_score": {
     "WAS": 115,
     "NYK": 112

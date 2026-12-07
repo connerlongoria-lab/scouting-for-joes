@@ -124,8 +124,11 @@
       },
       "confidence": "strong",
       "simple_pick": "DEN",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "SAC": -2,
+        "DEN": 1
+      }
     },
     {
       "family": "threes",
@@ -316,7 +319,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-07T09:47:44+00:00",
+  "graded_at": "2026-12-07T15:10:21+00:00",
   "final_score": {
     "SAC": 102,
     "DEN": 115
