@@ -1,0 +1,312 @@
+{
+  "slate_key": "2026-12-07_BKN_at_CHI",
+  "season": "2026-27",
+  "game_date": "2026-12-07",
+  "away": "BKN",
+  "home": "CHI",
+  "model": "calls-v6",
+  "frozen_at": "2026-12-07T09:47:49+00:00",
+  "espn_event_id": "401937105",
+  "tip_utc": "2026-12-08T01:00Z",
+  "national": [],
+  "data_through": "2026-12-06",
+  "record": "public",
+  "minutes_missing": {
+    "BKN": 0.119,
+    "CHI": 0.136
+  },
+  "ruled_out": [
+    {
+      "team": "BKN",
+      "player": "Moritz Wagner",
+      "share": 0.057
+    },
+    {
+      "team": "BKN",
+      "player": "Nolan Traore",
+      "share": 0.062
+    },
+    {
+      "team": "CHI",
+      "player": "Caleb Wilson",
+      "share": 0.06
+    },
+    {
+      "team": "CHI",
+      "player": "Norman Powell",
+      "share": 0.075
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "BKN": 21,
+    "CHI": 21
+  },
+  "calls": [
+    {
+      "family": "corner_threes",
+      "metric": "corner3_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "CHI",
+      "line": null,
+      "statement": "CHI attempts more corner threes than BKN.",
+      "probability": 0.701,
+      "basis": {
+        "BKN": {
+          "averages": 10.2,
+          "expected": 10.2
+        },
+        "CHI": {
+          "averages": 12.4,
+          "expected": 11.2
+        },
+        "CHI_allows": 10.1,
+        "BKN_allows": 11.4,
+        "league_game_spread": 5.1,
+        "minutes_missing": {
+          "BKN": 0.119,
+          "CHI": 0.136
+        },
+        "last_ten": {
+          "BKN": 10.0,
+          "CHI": 12.5
+        },
+        "lean": {
+          "season": 0.233,
+          "last_ten": 0.237,
+          "home_court": 0.019,
+          "rest": -0.0
+        },
+        "home_court": "CHI",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "CHI",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "mid_range",
+      "metric": "mid_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "BKN",
+      "line": null,
+      "statement": "BKN attempts more mid-range shots than CHI.",
+      "probability": 0.698,
+      "basis": {
+        "BKN": {
+          "averages": 18.9,
+          "expected": 22.9
+        },
+        "CHI": {
+          "averages": 16.8,
+          "expected": 21.8
+        },
+        "CHI_allows": 23.2,
+        "BKN_allows": 21.3,
+        "league_game_spread": 9.1,
+        "minutes_missing": {
+          "BKN": 0.119,
+          "CHI": 0.136
+        },
+        "last_ten": {
+          "BKN": 17.9,
+          "CHI": 16.4
+        },
+        "lean": {
+          "season": 0.178,
+          "last_ten": 0.111,
+          "home_court": 0.156,
+          "rest": 0.0
+        },
+        "home_court": "CHI",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "BKN",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "CHI",
+      "line": null,
+      "statement": "CHI records more assists than BKN.",
+      "probability": 0.664,
+      "basis": {
+        "BKN": {
+          "averages": 25.1,
+          "expected": 26.5
+        },
+        "CHI": {
+          "averages": 28.3,
+          "expected": 27.3
+        },
+        "CHI_allows": 28.0,
+        "BKN_allows": 27.6,
+        "league_game_spread": 6.9,
+        "minutes_missing": {
+          "BKN": 0.119,
+          "CHI": 0.136
+        },
+        "last_ten": {
+          "BKN": 26.3,
+          "CHI": 30.0
+        },
+        "lean": {
+          "season": 0.185,
+          "last_ten": 0.129,
+          "home_court": 0.093,
+          "rest": -0.0
+        },
+        "home_court": "CHI",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "CHI",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "top_unit_margin",
+      "metric": "top_unit_margin",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "BKN",
+      "line": null,
+      "statement": "BKN's most-used five in the game has a better plus-minus than CHI's.",
+      "probability": 0.6,
+      "basis": {
+        "BKN": {
+          "averages": 1.0,
+          "expected": 2.5
+        },
+        "CHI": {
+          "averages": -3.8,
+          "expected": -0.7
+        },
+        "CHI_allows": 6.4,
+        "BKN_allows": 0.1,
+        "league_game_spread": 14.5,
+        "minutes_missing": {
+          "BKN": 0.119,
+          "CHI": 0.136
+        },
+        "last_ten": {
+          "BKN": -1.1,
+          "CHI": -6.5
+        },
+        "lean": {
+          "season": 0.288,
+          "last_ten": 0.069,
+          "home_court": -0.106,
+          "rest": 0.0
+        },
+        "home_court": "CHI",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "BKN",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "CHI",
+      "line": null,
+      "statement": "CHI commits fewer turnovers than BKN.",
+      "probability": 0.56,
+      "basis": {
+        "BKN": {
+          "averages": 17.1,
+          "expected": 15.6
+        },
+        "CHI": {
+          "averages": 16.2,
+          "expected": 15.4
+        },
+        "CHI_allows": 14.7,
+        "BKN_allows": 15.0,
+        "league_game_spread": 4.9,
+        "minutes_missing": {
+          "BKN": 0.119,
+          "CHI": 0.136
+        },
+        "last_ten": {
+          "BKN": 16.3,
+          "CHI": 15.2
+        },
+        "lean": {
+          "season": 0.044,
+          "last_ten": 0.092,
+          "home_court": 0.006,
+          "rest": -0.0
+        },
+        "home_court": "CHI",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "CHI",
+      "result": null,
+      "actual": null
+    }
+  ],
+  "not_made": [
+    {
+      "family": "threes",
+      "statement": "CHI attempts more threes than BKN.",
+      "probability": 0.673,
+      "confidence": "strong"
+    },
+    {
+      "family": "rim",
+      "statement": "CHI attempts more shots at the rim than BKN.",
+      "probability": 0.545,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "paint",
+      "statement": "CHI outscores BKN in the paint.",
+      "probability": 0.535,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "free_throws",
+      "statement": "CHI attempts more free throws than BKN.",
+      "probability": 0.529,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "CHI grabs more offensive rebounds than BKN.",
+      "probability": 0.516,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "pace",
+      "statement": "The game is played faster than the league average of 98.4 possessions per 48 minutes.",
+      "probability": 0.508,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "fast_break",
+      "statement": "CHI scores more fast break points than BKN.",
+      "probability": 0.504,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "CHI wins the first quarter.",
+      "probability": 0.504,
+      "confidence": "toss-up"
+    }
+  ]
+}

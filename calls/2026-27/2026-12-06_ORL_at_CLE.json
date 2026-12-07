@@ -225,8 +225,11 @@
       },
       "confidence": "lean",
       "simple_pick": "CLE",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "ORL": 32,
+        "CLE": 18
+      }
     },
     {
       "family": "assists",
@@ -268,8 +271,11 @@
       },
       "confidence": "lean",
       "simple_pick": "ORL",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "ORL": 20,
+        "CLE": 24
+      }
     }
   ],
   "not_made": [
@@ -321,5 +327,10 @@
       "probability": 0.501,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-07T09:47:44+00:00",
+  "final_score": {
+    "ORL": 118,
+    "CLE": 105
+  }
 }

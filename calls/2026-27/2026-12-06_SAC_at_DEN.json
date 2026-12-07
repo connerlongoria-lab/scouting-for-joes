@@ -78,8 +78,11 @@
       },
       "confidence": "strong",
       "simple_pick": "DEN",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "SAC": 17,
+        "DEN": 13
+      }
     },
     {
       "family": "top_unit_margin",
@@ -164,8 +167,11 @@
       },
       "confidence": "strong",
       "simple_pick": "SAC",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "SAC": 30,
+        "DEN": 37
+      }
     },
     {
       "family": "first_quarter",
@@ -207,8 +213,11 @@
       },
       "confidence": "lean",
       "simple_pick": "DEN",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "SAC": 21,
+        "DEN": 34
+      }
     },
     {
       "family": "turnovers",
@@ -250,8 +259,11 @@
       },
       "confidence": "lean",
       "simple_pick": "DEN",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "SAC": 13,
+        "DEN": 9
+      }
     }
   ],
   "not_made": [
@@ -303,5 +315,10 @@
       "probability": 0.52,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-07T09:47:44+00:00",
+  "final_score": {
+    "SAC": 102,
+    "DEN": 115
+  }
 }

@@ -177,8 +177,11 @@
       },
       "confidence": "lean",
       "simple_pick": "MIL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "MIL": 25,
+        "UTA": 35
+      }
     },
     {
       "family": "fast_break",
@@ -220,8 +223,11 @@
       },
       "confidence": "lean",
       "simple_pick": "MIL",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "MIL": 15,
+        "UTA": 20
+      }
     },
     {
       "family": "paint",
@@ -263,8 +269,11 @@
       },
       "confidence": "lean",
       "simple_pick": "MIL",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "MIL": 38,
+        "UTA": 60
+      }
     }
   ],
   "not_made": [
@@ -316,5 +325,10 @@
       "probability": 0.526,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-07T09:47:44+00:00",
+  "final_score": {
+    "MIL": 109,
+    "UTA": 136
+  }
 }

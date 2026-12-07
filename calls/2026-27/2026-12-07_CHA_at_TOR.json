@@ -1,0 +1,310 @@
+{
+  "slate_key": "2026-12-07_CHA_at_TOR",
+  "season": "2026-27",
+  "game_date": "2026-12-07",
+  "away": "CHA",
+  "home": "TOR",
+  "model": "calls-v6",
+  "frozen_at": "2026-12-07T09:47:48+00:00",
+  "espn_event_id": "401937104",
+  "tip_utc": "2026-12-08T00:30Z",
+  "national": [],
+  "data_through": "2026-12-06",
+  "record": "public",
+  "minutes_missing": {
+    "CHA": 0.001,
+    "TOR": 0.13
+  },
+  "ruled_out": [
+    {
+      "team": "CHA",
+      "player": "Kon Knueppel",
+      "share": 0.001
+    },
+    {
+      "team": "TOR",
+      "player": "Kawhi Leonard",
+      "share": 0.01
+    },
+    {
+      "team": "TOR",
+      "player": "RJ Barrett",
+      "share": 0.094
+    },
+    {
+      "team": "TOR",
+      "player": "Trayce Jackson-Davis",
+      "share": 0.026
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "CHA": 20,
+    "TOR": 21
+  },
+  "calls": [
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 98.4,
+      "statement": "The game is played slower than the league average of 98.4 possessions per 48 minutes.",
+      "probability": 0.94,
+      "basis": {
+        "CHA": {
+          "pace": 94.7
+        },
+        "TOR": {
+          "pace": 96.7
+        },
+        "expected": 94.9,
+        "league_average": 98.4,
+        "league_game_spread": 4.4,
+        "minutes_missing": {
+          "CHA": 0.001,
+          "TOR": 0.13
+        },
+        "last_ten": {
+          "CHA": 93.6,
+          "TOR": 93.4
+        },
+        "lean": {
+          "season": 0.576,
+          "last_ten": 0.754,
+          "home_court": -0.0,
+          "rest": -0.0
+        },
+        "home_court": "TOR",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": null,
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "TOR",
+      "line": null,
+      "statement": "TOR commits fewer turnovers than CHA.",
+      "probability": 0.798,
+      "basis": {
+        "CHA": {
+          "averages": 17.5,
+          "expected": 16.6
+        },
+        "TOR": {
+          "averages": 13.6,
+          "expected": 14.3
+        },
+        "TOR_allows": 17.4,
+        "CHA_allows": 13.9,
+        "league_game_spread": 4.9,
+        "minutes_missing": {
+          "CHA": 0.001,
+          "TOR": 0.13
+        },
+        "last_ten": {
+          "CHA": 15.8,
+          "TOR": 12.5
+        },
+        "lean": {
+          "season": 0.621,
+          "last_ten": 0.158,
+          "home_court": 0.006,
+          "rest": -0.0
+        },
+        "home_court": "TOR",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "TOR",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "mid_range",
+      "metric": "mid_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "TOR",
+      "line": null,
+      "statement": "TOR attempts more mid-range shots than CHA.",
+      "probability": 0.757,
+      "basis": {
+        "CHA": {
+          "averages": 21.9,
+          "expected": 23.6
+        },
+        "TOR": {
+          "averages": 31.0,
+          "expected": 26.7
+        },
+        "TOR_allows": 22.8,
+        "CHA_allows": 24.1,
+        "league_game_spread": 9.1,
+        "minutes_missing": {
+          "CHA": 0.001,
+          "TOR": 0.13
+        },
+        "last_ten": {
+          "CHA": 23.4,
+          "TOR": 33.2
+        },
+        "lean": {
+          "season": 0.48,
+          "last_ten": 0.274,
+          "home_court": -0.156,
+          "rest": -0.0
+        },
+        "home_court": "TOR",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "TOR",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "TOR",
+      "line": null,
+      "statement": "TOR records more assists than CHA.",
+      "probability": 0.737,
+      "basis": {
+        "CHA": {
+          "averages": 22.6,
+          "expected": 24.7
+        },
+        "TOR": {
+          "averages": 28.0,
+          "expected": 26.6
+        },
+        "TOR_allows": 25.0,
+        "CHA_allows": 25.6,
+        "league_game_spread": 6.9,
+        "minutes_missing": {
+          "CHA": 0.001,
+          "TOR": 0.13
+        },
+        "last_ten": {
+          "CHA": 24.3,
+          "TOR": 27.7
+        },
+        "lean": {
+          "season": 0.432,
+          "last_ten": 0.086,
+          "home_court": 0.093,
+          "rest": -0.0
+        },
+        "home_court": "TOR",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "TOR",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "CHA",
+      "line": null,
+      "statement": "CHA attempts more threes than TOR.",
+      "probability": 0.721,
+      "basis": {
+        "CHA": {
+          "averages": 44.4,
+          "expected": 38.5
+        },
+        "TOR": {
+          "averages": 33.8,
+          "expected": 36.0
+        },
+        "TOR_allows": 32.9,
+        "CHA_allows": 36.2,
+        "league_game_spread": 9.7,
+        "minutes_missing": {
+          "CHA": 0.001,
+          "TOR": 0.13
+        },
+        "last_ten": {
+          "CHA": 44.3,
+          "TOR": 31.5
+        },
+        "lean": {
+          "season": 0.247,
+          "last_ten": 0.283,
+          "home_court": -0.028,
+          "rest": 0.0
+        },
+        "home_court": "TOR",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "CHA",
+      "result": null,
+      "actual": null
+    }
+  ],
+  "not_made": [
+    {
+      "family": "fast_break",
+      "statement": "TOR scores more fast break points than CHA.",
+      "probability": 0.705,
+      "confidence": "strong"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "CHA grabs more offensive rebounds than TOR.",
+      "probability": 0.658,
+      "confidence": "strong"
+    },
+    {
+      "family": "paint",
+      "statement": "TOR outscores CHA in the paint.",
+      "probability": 0.631,
+      "confidence": "lean"
+    },
+    {
+      "family": "corner_threes",
+      "statement": "CHA attempts more corner threes than TOR.",
+      "probability": 0.571,
+      "confidence": "lean"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "TOR wins the first quarter.",
+      "probability": 0.565,
+      "confidence": "lean"
+    },
+    {
+      "family": "rim",
+      "statement": "TOR attempts more shots at the rim than CHA.",
+      "probability": 0.553,
+      "confidence": "lean"
+    },
+    {
+      "family": "top_unit_margin",
+      "statement": "TOR's most-used five in the game has a better plus-minus than CHA's.",
+      "probability": 0.553,
+      "confidence": "lean"
+    },
+    {
+      "family": "free_throws",
+      "statement": "CHA attempts more free throws than TOR.",
+      "probability": 0.525,
+      "confidence": "toss-up"
+    }
+  ]
+}

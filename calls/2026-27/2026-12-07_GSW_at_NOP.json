@@ -1,0 +1,312 @@
+{
+  "slate_key": "2026-12-07_GSW_at_NOP",
+  "season": "2026-27",
+  "game_date": "2026-12-07",
+  "away": "GSW",
+  "home": "NOP",
+  "model": "calls-v6",
+  "frozen_at": "2026-12-07T09:47:51+00:00",
+  "espn_event_id": "401937106",
+  "tip_utc": "2026-12-08T01:00Z",
+  "national": [],
+  "data_through": "2026-12-06",
+  "record": "public",
+  "minutes_missing": {
+    "GSW": 0.052,
+    "NOP": 0.0
+  },
+  "ruled_out": [
+    {
+      "team": "GSW",
+      "player": "Jimmy Butler III",
+      "share": null
+    },
+    {
+      "team": "GSW",
+      "player": "Kristaps Porzingis",
+      "share": null
+    },
+    {
+      "team": "GSW",
+      "player": "Moses Moody",
+      "share": null
+    },
+    {
+      "team": "GSW",
+      "player": "Stephen Curry",
+      "share": 0.052
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "GSW": 21,
+    "NOP": 23
+  },
+  "calls": [
+    {
+      "family": "rim",
+      "metric": "at_rim_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "NOP",
+      "line": null,
+      "statement": "NOP attempts more shots at the rim than GSW.",
+      "probability": 0.852,
+      "basis": {
+        "GSW": {
+          "averages": 19.4,
+          "expected": 23.0
+        },
+        "NOP": {
+          "averages": 33.9,
+          "expected": 26.5
+        },
+        "NOP_allows": 25.0,
+        "GSW_allows": 20.8,
+        "league_game_spread": 8.3,
+        "minutes_missing": {
+          "GSW": 0.052,
+          "NOP": 0.0
+        },
+        "last_ten": {
+          "GSW": 19.2,
+          "NOP": 33.0
+        },
+        "lean": {
+          "season": 0.555,
+          "last_ten": 0.322,
+          "home_court": 0.092,
+          "rest": -0.0
+        },
+        "home_court": "NOP",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "NOP",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "GSW",
+      "line": null,
+      "statement": "GSW attempts more threes than NOP.",
+      "probability": 0.817,
+      "basis": {
+        "GSW": {
+          "averages": 42.0,
+          "expected": 39.7
+        },
+        "NOP": {
+          "averages": 30.5,
+          "expected": 35.5
+        },
+        "NOP_allows": 39.6,
+        "GSW_allows": 38.7,
+        "league_game_spread": 9.7,
+        "minutes_missing": {
+          "GSW": 0.052,
+          "NOP": 0.0
+        },
+        "last_ten": {
+          "GSW": 43.3,
+          "NOP": 33.2
+        },
+        "lean": {
+          "season": 0.427,
+          "last_ten": 0.373,
+          "home_court": -0.028,
+          "rest": 0.0
+        },
+        "home_court": "NOP",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "GSW",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "NOP",
+      "line": null,
+      "statement": "NOP scores more fast break points than GSW.",
+      "probability": 0.676,
+      "basis": {
+        "GSW": {
+          "averages": 11.6,
+          "expected": 14.1
+        },
+        "NOP": {
+          "averages": 17.5,
+          "expected": 15.8
+        },
+        "NOP_allows": 16.4,
+        "GSW_allows": 15.8,
+        "league_game_spread": 9.0,
+        "minutes_missing": {
+          "GSW": 0.052,
+          "NOP": 0.0
+        },
+        "last_ten": {
+          "GSW": 10.0,
+          "NOP": 16.6
+        },
+        "lean": {
+          "season": 0.241,
+          "last_ten": 0.127,
+          "home_court": 0.073,
+          "rest": -0.0
+        },
+        "home_court": "NOP",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "NOP",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "NOP",
+      "line": null,
+      "statement": "NOP wins the first quarter.",
+      "probability": 0.617,
+      "basis": {
+        "GSW": {
+          "averages": 25.6,
+          "expected": 27.6
+        },
+        "NOP": {
+          "averages": 29.1,
+          "expected": 28.8
+        },
+        "NOP_allows": 29.1,
+        "GSW_allows": 29.4,
+        "league_game_spread": 9.0,
+        "minutes_missing": {
+          "GSW": 0.052,
+          "NOP": 0.0
+        },
+        "last_ten": {
+          "GSW": 23.2,
+          "NOP": 30.6
+        },
+        "lean": {
+          "season": 0.225,
+          "last_ten": -0.017,
+          "home_court": 0.087,
+          "rest": -0.0
+        },
+        "home_court": "NOP",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "NOP",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "top_unit_margin",
+      "metric": "top_unit_margin",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "NOP",
+      "line": null,
+      "statement": "NOP's most-used five in the game has a better plus-minus than GSW's.",
+      "probability": 0.603,
+      "basis": {
+        "GSW": {
+          "averages": -4.1,
+          "expected": 0.2
+        },
+        "NOP": {
+          "averages": -0.6,
+          "expected": 1.1
+        },
+        "NOP_allows": 3.6,
+        "GSW_allows": 3.1,
+        "league_game_spread": 14.5,
+        "minutes_missing": {
+          "GSW": 0.052,
+          "NOP": 0.0
+        },
+        "last_ten": {
+          "GSW": -7.7,
+          "NOP": -0.7
+        },
+        "lean": {
+          "season": 0.076,
+          "last_ten": 0.076,
+          "home_court": 0.106,
+          "rest": -0.0
+        },
+        "home_court": "NOP",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "NOP",
+      "result": null,
+      "actual": null
+    }
+  ],
+  "not_made": [
+    {
+      "family": "paint",
+      "statement": "NOP outscores GSW in the paint.",
+      "probability": 0.722,
+      "confidence": "strong"
+    },
+    {
+      "family": "corner_threes",
+      "statement": "GSW attempts more corner threes than NOP.",
+      "probability": 0.713,
+      "confidence": "strong"
+    },
+    {
+      "family": "assists",
+      "statement": "GSW records more assists than NOP.",
+      "probability": 0.545,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "mid_range",
+      "statement": "NOP attempts more mid-range shots than GSW.",
+      "probability": 0.54,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "turnovers",
+      "statement": "NOP commits fewer turnovers than GSW.",
+      "probability": 0.539,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "pace",
+      "statement": "The game is played faster than the league average of 98.4 possessions per 48 minutes.",
+      "probability": 0.526,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "free_throws",
+      "statement": "NOP attempts more free throws than GSW.",
+      "probability": 0.523,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "NOP grabs more offensive rebounds than GSW.",
+      "probability": 0.52,
+      "confidence": "toss-up"
+    }
+  ]
+}

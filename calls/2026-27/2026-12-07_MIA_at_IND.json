@@ -1,0 +1,308 @@
+{
+  "slate_key": "2026-12-07_MIA_at_IND",
+  "season": "2026-27",
+  "game_date": "2026-12-07",
+  "away": "MIA",
+  "home": "IND",
+  "model": "calls-v6",
+  "frozen_at": "2026-12-07T09:47:46+00:00",
+  "espn_event_id": "401937103",
+  "tip_utc": "2026-12-08T00:00Z",
+  "national": [
+    "NBCSN",
+    "Peacock"
+  ],
+  "data_through": "2026-12-06",
+  "record": "public",
+  "minutes_missing": {
+    "MIA": 0.0,
+    "IND": 0.086
+  },
+  "ruled_out": [
+    {
+      "team": "IND",
+      "player": "Ben Sheppard",
+      "share": 0.002
+    },
+    {
+      "team": "IND",
+      "player": "Johnny Furphy",
+      "share": null
+    },
+    {
+      "team": "IND",
+      "player": "Quenton Jackson",
+      "share": 0.084
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "MIA": 21,
+    "IND": 22
+  },
+  "calls": [
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "FASTER",
+      "line": 98.4,
+      "statement": "The game is played faster than the league average of 98.4 possessions per 48 minutes.",
+      "probability": 0.78,
+      "basis": {
+        "MIA": {
+          "pace": 100.8
+        },
+        "IND": {
+          "pace": 100.3
+        },
+        "expected": 101.2,
+        "league_average": 98.4,
+        "league_game_spread": 4.4,
+        "minutes_missing": {
+          "MIA": 0.0,
+          "IND": 0.086
+        },
+        "last_ten": {
+          "MIA": 99.2,
+          "IND": 100.1
+        },
+        "lean": {
+          "season": 0.465,
+          "last_ten": 0.195,
+          "home_court": 0.0,
+          "rest": 0.0
+        },
+        "home_court": "IND",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": null,
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIA",
+      "line": null,
+      "statement": "MIA attempts more threes than IND.",
+      "probability": 0.708,
+      "basis": {
+        "MIA": {
+          "averages": 39.8,
+          "expected": 38.8
+        },
+        "IND": {
+          "averages": 35.2,
+          "expected": 37.4
+        },
+        "IND_allows": 38.9,
+        "MIA_allows": 39.1,
+        "league_game_spread": 9.7,
+        "minutes_missing": {
+          "MIA": 0.0,
+          "IND": 0.086
+        },
+        "last_ten": {
+          "MIA": 39.7,
+          "IND": 32.9
+        },
+        "lean": {
+          "season": 0.141,
+          "last_ten": 0.356,
+          "home_court": -0.028,
+          "rest": 0.0
+        },
+        "home_court": "IND",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "MIA",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "rim",
+      "metric": "at_rim_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "IND",
+      "line": null,
+      "statement": "IND attempts more shots at the rim than MIA.",
+      "probability": 0.68,
+      "basis": {
+        "MIA": {
+          "averages": 24.4,
+          "expected": 23.9
+        },
+        "IND": {
+          "averages": 27.0,
+          "expected": 24.9
+        },
+        "IND_allows": 22.9,
+        "MIA_allows": 23.4,
+        "league_game_spread": 8.3,
+        "minutes_missing": {
+          "MIA": 0.0,
+          "IND": 0.086
+        },
+        "last_ten": {
+          "MIA": 28.7,
+          "IND": 31.3
+        },
+        "lean": {
+          "season": 0.153,
+          "last_ten": 0.189,
+          "home_court": 0.092,
+          "rest": -0.0
+        },
+        "home_court": "IND",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "IND",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIA",
+      "line": null,
+      "statement": "MIA attempts more free throws than IND.",
+      "probability": 0.579,
+      "basis": {
+        "MIA": {
+          "averages": 29.0,
+          "expected": 25.2
+        },
+        "IND": {
+          "averages": 23.9,
+          "expected": 23.8
+        },
+        "IND_allows": 22.5,
+        "MIA_allows": 23.6,
+        "league_game_spread": 8.7,
+        "minutes_missing": {
+          "MIA": 0.0,
+          "IND": 0.086
+        },
+        "last_ten": {
+          "MIA": 31.4,
+          "IND": 23.8
+        },
+        "lean": {
+          "season": 0.185,
+          "last_ten": 0.053,
+          "home_court": -0.055,
+          "rest": 0.0
+        },
+        "home_court": "IND",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "MIA",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIA",
+      "line": null,
+      "statement": "MIA wins the first quarter.",
+      "probability": 0.572,
+      "basis": {
+        "MIA": {
+          "averages": 31.6,
+          "expected": 29.6
+        },
+        "IND": {
+          "averages": 28.3,
+          "expected": 28.1
+        },
+        "IND_allows": 29.4,
+        "MIA_allows": 28.1,
+        "league_game_spread": 9.0,
+        "minutes_missing": {
+          "MIA": 0.0,
+          "IND": 0.086
+        },
+        "last_ten": {
+          "MIA": 32.3,
+          "IND": 28.1
+        },
+        "lean": {
+          "season": 0.279,
+          "last_ten": -0.014,
+          "home_court": -0.087,
+          "rest": 0.0
+        },
+        "home_court": "IND",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "MIA",
+      "result": null,
+      "actual": null
+    }
+  ],
+  "not_made": [
+    {
+      "family": "corner_threes",
+      "statement": "MIA attempts more corner threes than IND.",
+      "probability": 0.695,
+      "confidence": "strong"
+    },
+    {
+      "family": "paint",
+      "statement": "IND outscores MIA in the paint.",
+      "probability": 0.614,
+      "confidence": "lean"
+    },
+    {
+      "family": "fast_break",
+      "statement": "IND scores more fast break points than MIA.",
+      "probability": 0.561,
+      "confidence": "lean"
+    },
+    {
+      "family": "assists",
+      "statement": "IND records more assists than MIA.",
+      "probability": 0.56,
+      "confidence": "lean"
+    },
+    {
+      "family": "top_unit_margin",
+      "statement": "MIA's most-used five in the game has a better plus-minus than IND's.",
+      "probability": 0.554,
+      "confidence": "lean"
+    },
+    {
+      "family": "turnovers",
+      "statement": "MIA commits fewer turnovers than IND.",
+      "probability": 0.533,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "IND grabs more offensive rebounds than MIA.",
+      "probability": 0.528,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "mid_range",
+      "statement": "IND attempts more mid-range shots than MIA.",
+      "probability": 0.501,
+      "confidence": "toss-up"
+    }
+  ]
+}
