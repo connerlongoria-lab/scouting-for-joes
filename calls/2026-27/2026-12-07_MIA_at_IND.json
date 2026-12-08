@@ -79,8 +79,8 @@
       },
       "confidence": "strong",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": 99.5
     },
     {
       "family": "threes",
@@ -122,8 +122,11 @@
       },
       "confidence": "strong",
       "simple_pick": "MIA",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "MIA": 35,
+        "IND": 37
+      }
     },
     {
       "family": "rim",
@@ -165,8 +168,11 @@
       },
       "confidence": "strong",
       "simple_pick": "IND",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "MIA": 23,
+        "IND": 11
+      }
     },
     {
       "family": "free_throws",
@@ -208,8 +214,11 @@
       },
       "confidence": "lean",
       "simple_pick": "MIA",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "MIA": 24,
+        "IND": 31
+      }
     },
     {
       "family": "first_quarter",
@@ -251,8 +260,11 @@
       },
       "confidence": "lean",
       "simple_pick": "MIA",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "MIA": 34,
+        "IND": 33
+      }
     }
   ],
   "not_made": [
@@ -304,5 +316,10 @@
       "probability": 0.501,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-08T15:18:37+00:00",
+  "final_score": {
+    "MIA": 110,
+    "IND": 138
+  }
 }

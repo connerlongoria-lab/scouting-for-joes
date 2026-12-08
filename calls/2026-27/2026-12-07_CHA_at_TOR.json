@@ -81,8 +81,8 @@
       },
       "confidence": "strong",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": 94.5
     },
     {
       "family": "turnovers",
@@ -124,8 +124,11 @@
       },
       "confidence": "strong",
       "simple_pick": "TOR",
-      "result": null,
-      "actual": null
+      "result": "push",
+      "actual": {
+        "CHA": 18,
+        "TOR": 18
+      }
     },
     {
       "family": "mid_range",
@@ -167,8 +170,11 @@
       },
       "confidence": "strong",
       "simple_pick": "TOR",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "CHA": 29,
+        "TOR": 40
+      }
     },
     {
       "family": "assists",
@@ -210,8 +216,11 @@
       },
       "confidence": "strong",
       "simple_pick": "TOR",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "CHA": 15,
+        "TOR": 33
+      }
     },
     {
       "family": "threes",
@@ -253,8 +262,11 @@
       },
       "confidence": "strong",
       "simple_pick": "CHA",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "CHA": 32,
+        "TOR": 23
+      }
     }
   ],
   "not_made": [
@@ -306,5 +318,10 @@
       "probability": 0.525,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-08T15:18:37+00:00",
+  "final_score": {
+    "CHA": 111,
+    "TOR": 117
+  }
 }

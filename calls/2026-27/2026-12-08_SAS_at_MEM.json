@@ -1,0 +1,317 @@
+{
+  "slate_key": "2026-12-08_SAS_at_MEM",
+  "season": "2026-27",
+  "game_date": "2026-12-08",
+  "away": "SAS",
+  "home": "MEM",
+  "model": "calls-v6",
+  "frozen_at": "2026-12-08T15:18:41+00:00",
+  "espn_event_id": "401937080",
+  "tip_utc": "2026-12-09T02:30Z",
+  "national": [
+    "Prime Video"
+  ],
+  "data_through": "2026-12-07",
+  "record": "public",
+  "minutes_missing": {
+    "SAS": 0.0,
+    "MEM": 0.157
+  },
+  "ruled_out": [
+    {
+      "team": "SAS",
+      "player": "Jayden Quaintance",
+      "share": null
+    },
+    {
+      "team": "SAS",
+      "player": "Tobias Harris",
+      "share": null
+    },
+    {
+      "team": "MEM",
+      "player": "Cameron Boozer",
+      "share": 0.085
+    },
+    {
+      "team": "MEM",
+      "player": "Jerami Grant",
+      "share": 0.058
+    },
+    {
+      "team": "MEM",
+      "player": "Scotty Pippen Jr.",
+      "share": 0.014
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "SAS": 24,
+    "MEM": 24
+  },
+  "calls": [
+    {
+      "family": "mid_range",
+      "metric": "mid_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MEM",
+      "line": null,
+      "statement": "MEM attempts more mid-range shots than SAS.",
+      "probability": 0.736,
+      "basis": {
+        "SAS": {
+          "averages": 25.4,
+          "expected": 25.8
+        },
+        "MEM": {
+          "averages": 28.0,
+          "expected": 28.4
+        },
+        "MEM_allows": 26.3,
+        "SAS_allows": 31.4,
+        "league_game_spread": 9.1,
+        "minutes_missing": {
+          "SAS": 0.0,
+          "MEM": 0.157
+        },
+        "last_ten": {
+          "SAS": 22.8,
+          "MEM": 26.1
+        },
+        "lean": {
+          "season": 0.408,
+          "last_ten": 0.289,
+          "home_court": -0.156,
+          "rest": -0.0
+        },
+        "home_court": "MEM",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "MEM",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "corner_threes",
+      "metric": "corner3_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "SAS",
+      "line": null,
+      "statement": "SAS attempts more corner threes than MEM.",
+      "probability": 0.721,
+      "basis": {
+        "SAS": {
+          "averages": 12.3,
+          "expected": 11.0
+        },
+        "MEM": {
+          "averages": 10.2,
+          "expected": 9.6
+        },
+        "MEM_allows": 10.5,
+        "SAS_allows": 8.6,
+        "league_game_spread": 5.0,
+        "minutes_missing": {
+          "SAS": 0.0,
+          "MEM": 0.157
+        },
+        "last_ten": {
+          "SAS": 13.3,
+          "MEM": 9.6
+        },
+        "lean": {
+          "season": 0.318,
+          "last_ten": 0.245,
+          "home_court": -0.019,
+          "rest": 0.0
+        },
+        "home_court": "MEM",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "SAS",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "rim",
+      "metric": "at_rim_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "SAS",
+      "line": null,
+      "statement": "SAS attempts more shots at the rim than MEM.",
+      "probability": 0.681,
+      "basis": {
+        "SAS": {
+          "averages": 27.3,
+          "expected": 25.7
+        },
+        "MEM": {
+          "averages": 21.9,
+          "expected": 23.2
+        },
+        "MEM_allows": 25.3,
+        "SAS_allows": 23.1,
+        "league_game_spread": 8.3,
+        "minutes_missing": {
+          "SAS": 0.0,
+          "MEM": 0.157
+        },
+        "last_ten": {
+          "SAS": 25.3,
+          "MEM": 23.0
+        },
+        "lean": {
+          "season": 0.393,
+          "last_ten": 0.134,
+          "home_court": -0.092,
+          "rest": 0.0
+        },
+        "home_court": "MEM",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "SAS",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "SAS",
+      "line": null,
+      "statement": "SAS attempts more free throws than MEM.",
+      "probability": 0.68,
+      "basis": {
+        "SAS": {
+          "averages": 25.1,
+          "expected": 24.4
+        },
+        "MEM": {
+          "averages": 22.1,
+          "expected": 21.8
+        },
+        "MEM_allows": 24.1,
+        "SAS_allows": 19.3,
+        "league_game_spread": 8.8,
+        "minutes_missing": {
+          "SAS": 0.0,
+          "MEM": 0.157
+        },
+        "last_ten": {
+          "SAS": 23.8,
+          "MEM": 19.3
+        },
+        "lean": {
+          "season": 0.345,
+          "last_ten": 0.14,
+          "home_court": -0.055,
+          "rest": 0.0
+        },
+        "home_court": "MEM",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "SAS",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 98.4,
+      "statement": "The game is played slower than the league average of 98.4 possessions per 48 minutes.",
+      "probability": 0.656,
+      "basis": {
+        "SAS": {
+          "pace": 98.5
+        },
+        "MEM": {
+          "pace": 97.6
+        },
+        "expected": 98.0,
+        "league_average": 98.4,
+        "league_game_spread": 4.4,
+        "minutes_missing": {
+          "SAS": 0.0,
+          "MEM": 0.157
+        },
+        "last_ten": {
+          "SAS": 98.2,
+          "MEM": 94.6
+        },
+        "lean": {
+          "season": 0.06,
+          "last_ten": 0.285,
+          "home_court": -0.0,
+          "rest": -0.0
+        },
+        "home_court": "MEM",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": null,
+      "result": null,
+      "actual": null
+    }
+  ],
+  "not_made": [
+    {
+      "family": "turnovers",
+      "statement": "SAS commits fewer turnovers than MEM.",
+      "probability": 0.606,
+      "confidence": "lean"
+    },
+    {
+      "family": "top_unit_margin",
+      "statement": "MEM's most-used five in the game has a better plus-minus than SAS's.",
+      "probability": 0.557,
+      "confidence": "lean"
+    },
+    {
+      "family": "paint",
+      "statement": "SAS outscores MEM in the paint.",
+      "probability": 0.553,
+      "confidence": "lean"
+    },
+    {
+      "family": "fast_break",
+      "statement": "SAS scores more fast break points than MEM.",
+      "probability": 0.541,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "SAS grabs more offensive rebounds than MEM.",
+      "probability": 0.538,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "MEM wins the first quarter.",
+      "probability": 0.514,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "threes",
+      "statement": "MEM attempts more threes than SAS.",
+      "probability": 0.508,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "assists",
+      "statement": "SAS records more assists than MEM.",
+      "probability": 0.504,
+      "confidence": "toss-up"
+    }
+  ]
+}

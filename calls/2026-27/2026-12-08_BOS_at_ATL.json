@@ -1,0 +1,317 @@
+{
+  "slate_key": "2026-12-08_BOS_at_ATL",
+  "season": "2026-27",
+  "game_date": "2026-12-08",
+  "away": "BOS",
+  "home": "ATL",
+  "model": "calls-v6",
+  "frozen_at": "2026-12-08T15:18:40+00:00",
+  "espn_event_id": "401937079",
+  "tip_utc": "2026-12-09T00:00Z",
+  "national": [
+    "Prime Video"
+  ],
+  "data_through": "2026-12-07",
+  "record": "public",
+  "minutes_missing": {
+    "BOS": 0.0,
+    "ATL": 0.181
+  },
+  "ruled_out": [
+    {
+      "team": "ATL",
+      "player": "Asa Newell",
+      "share": 0.01
+    },
+    {
+      "team": "ATL",
+      "player": "CJ McCollum",
+      "share": 0.07
+    },
+    {
+      "team": "ATL",
+      "player": "Henri Veesaar",
+      "share": null
+    },
+    {
+      "team": "ATL",
+      "player": "Luguentz Dort",
+      "share": 0.101
+    },
+    {
+      "team": "ATL",
+      "player": "Mouhamed Gueye",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "BOS": 23,
+    "ATL": 22
+  },
+  "calls": [
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "ATL",
+      "line": null,
+      "statement": "ATL scores more fast break points than BOS.",
+      "probability": 0.742,
+      "basis": {
+        "BOS": {
+          "averages": 10.5,
+          "expected": 12.5
+        },
+        "ATL": {
+          "averages": 17.7,
+          "expected": 15.0
+        },
+        "ATL_allows": 13.0,
+        "BOS_allows": 14.0,
+        "league_game_spread": 9.0,
+        "minutes_missing": {
+          "BOS": 0.0,
+          "ATL": 0.181
+        },
+        "last_ten": {
+          "BOS": 10.5,
+          "ATL": 18.7
+        },
+        "lean": {
+          "season": 0.36,
+          "last_ten": 0.194,
+          "home_court": 0.073,
+          "rest": -0.0
+        },
+        "home_court": "ATL",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "ATL",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "BOS",
+      "line": null,
+      "statement": "BOS wins the first quarter.",
+      "probability": 0.661,
+      "basis": {
+        "BOS": {
+          "averages": 28.8,
+          "expected": 29.0
+        },
+        "ATL": {
+          "averages": 26.9,
+          "expected": 26.3
+        },
+        "ATL_allows": 30.7,
+        "BOS_allows": 24.0,
+        "league_game_spread": 8.9,
+        "minutes_missing": {
+          "BOS": 0.0,
+          "ATL": 0.181
+        },
+        "last_ten": {
+          "BOS": 25.9,
+          "ATL": 26.0
+        },
+        "lean": {
+          "season": 0.506,
+          "last_ten": -0.01,
+          "home_court": -0.087,
+          "rest": 0.0
+        },
+        "home_court": "ATL",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "BOS",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "top_unit_margin",
+      "metric": "top_unit_margin",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "BOS",
+      "line": null,
+      "statement": "BOS's most-used five in the game has a better plus-minus than ATL's.",
+      "probability": 0.58,
+      "basis": {
+        "BOS": {
+          "averages": 3.2,
+          "expected": 1.8
+        },
+        "ATL": {
+          "averages": 1.0,
+          "expected": -0.6
+        },
+        "ATL_allows": 1.5,
+        "BOS_allows": -3.3,
+        "league_game_spread": 14.6,
+        "minutes_missing": {
+          "BOS": 0.0,
+          "ATL": 0.181
+        },
+        "last_ten": {
+          "BOS": 3.5,
+          "ATL": -2.1
+        },
+        "lean": {
+          "season": 0.212,
+          "last_ten": 0.093,
+          "home_court": -0.106,
+          "rest": 0.0
+        },
+        "home_court": "ATL",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "BOS",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 98.4,
+      "statement": "The game is played slower than the league average of 98.4 possessions per 48 minutes.",
+      "probability": 0.572,
+      "basis": {
+        "BOS": {
+          "pace": 95.9
+        },
+        "ATL": {
+          "pace": 101.3
+        },
+        "expected": 98.3,
+        "league_average": 98.4,
+        "league_game_spread": 4.4,
+        "minutes_missing": {
+          "BOS": 0.0,
+          "ATL": 0.181
+        },
+        "last_ten": {
+          "BOS": 95.9,
+          "ATL": 99.4
+        },
+        "lean": {
+          "season": 0.015,
+          "last_ten": 0.14,
+          "home_court": -0.0,
+          "rest": -0.0
+        },
+        "home_court": "ATL",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": null,
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "ATL",
+      "line": null,
+      "statement": "ATL outscores BOS in the paint.",
+      "probability": 0.56,
+      "basis": {
+        "BOS": {
+          "averages": 40.0,
+          "expected": 45.4
+        },
+        "ATL": {
+          "averages": 51.4,
+          "expected": 45.1
+        },
+        "ATL_allows": 50.0,
+        "BOS_allows": 38.1,
+        "league_game_spread": 12.9,
+        "minutes_missing": {
+          "BOS": 0.0,
+          "ATL": 0.181
+        },
+        "last_ten": {
+          "BOS": 41.2,
+          "ATL": 49.8
+        },
+        "lean": {
+          "season": -0.022,
+          "last_ten": 0.11,
+          "home_court": 0.052,
+          "rest": -0.0
+        },
+        "home_court": "ATL",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "ATL",
+      "result": null,
+      "actual": null
+    }
+  ],
+  "not_made": [
+    {
+      "family": "threes",
+      "statement": "BOS attempts more threes than ATL.",
+      "probability": 0.56,
+      "confidence": "lean"
+    },
+    {
+      "family": "turnovers",
+      "statement": "ATL commits fewer turnovers than BOS.",
+      "probability": 0.557,
+      "confidence": "lean"
+    },
+    {
+      "family": "mid_range",
+      "statement": "ATL attempts more mid-range shots than BOS.",
+      "probability": 0.55,
+      "confidence": "lean"
+    },
+    {
+      "family": "rim",
+      "statement": "BOS attempts more shots at the rim than ATL.",
+      "probability": 0.548,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "free_throws",
+      "statement": "ATL attempts more free throws than BOS.",
+      "probability": 0.524,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "ATL grabs more offensive rebounds than BOS.",
+      "probability": 0.522,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "assists",
+      "statement": "ATL records more assists than BOS.",
+      "probability": 0.518,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "corner_threes",
+      "statement": "ATL attempts more corner threes than BOS.",
+      "probability": 0.504,
+      "confidence": "toss-up"
+    }
+  ]
+}
