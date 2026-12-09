@@ -90,8 +90,11 @@
       },
       "confidence": "strong",
       "simple_pick": "ATL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "BOS": 6,
+        "ATL": 15
+      }
     },
     {
       "family": "first_quarter",
@@ -133,8 +136,11 @@
       },
       "confidence": "strong",
       "simple_pick": "BOS",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "BOS": 32,
+        "ATL": 23
+      }
     },
     {
       "family": "top_unit_margin",
@@ -176,8 +182,11 @@
       },
       "confidence": "lean",
       "simple_pick": "BOS",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "BOS": -1,
+        "ATL": -6
+      }
     },
     {
       "family": "pace",
@@ -217,8 +226,8 @@
       },
       "confidence": "lean",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": 98.5
     },
     {
       "family": "paint",
@@ -260,8 +269,11 @@
       },
       "confidence": "lean",
       "simple_pick": "ATL",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "BOS": 38,
+        "ATL": 32
+      }
     }
   ],
   "not_made": [
@@ -313,5 +325,10 @@
       "probability": 0.504,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-09T12:43:35+00:00",
+  "final_score": {
+    "BOS": 111,
+    "ATL": 97
+  }
 }

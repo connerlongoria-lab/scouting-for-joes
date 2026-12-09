@@ -90,8 +90,11 @@
       },
       "confidence": "strong",
       "simple_pick": "MEM",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "SAS": 26,
+        "MEM": 27
+      }
     },
     {
       "family": "corner_threes",
@@ -133,8 +136,11 @@
       },
       "confidence": "strong",
       "simple_pick": "SAS",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "SAS": 16,
+        "MEM": 13
+      }
     },
     {
       "family": "rim",
@@ -176,8 +182,11 @@
       },
       "confidence": "strong",
       "simple_pick": "SAS",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "SAS": 18,
+        "MEM": 24
+      }
     },
     {
       "family": "free_throws",
@@ -219,8 +228,11 @@
       },
       "confidence": "strong",
       "simple_pick": "SAS",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "SAS": 32,
+        "MEM": 17
+      }
     },
     {
       "family": "pace",
@@ -260,8 +272,8 @@
       },
       "confidence": "strong",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": 98.0
     }
   ],
   "not_made": [
@@ -313,5 +325,10 @@
       "probability": 0.504,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-09T12:43:35+00:00",
+  "final_score": {
+    "SAS": 109,
+    "MEM": 91
+  }
 }
