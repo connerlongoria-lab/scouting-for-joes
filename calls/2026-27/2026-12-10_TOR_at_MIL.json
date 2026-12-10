@@ -1,0 +1,310 @@
+{
+  "slate_key": "2026-12-10_TOR_at_MIL",
+  "season": "2026-27",
+  "game_date": "2026-12-10",
+  "away": "TOR",
+  "home": "MIL",
+  "model": "calls-v6",
+  "frozen_at": "2026-12-10T15:21:08+00:00",
+  "espn_event_id": "401937112",
+  "tip_utc": "2026-12-11T01:00Z",
+  "national": [],
+  "data_through": "2026-12-08",
+  "record": "public",
+  "minutes_missing": {
+    "TOR": 0.124,
+    "MIL": 0.086
+  },
+  "ruled_out": [
+    {
+      "team": "TOR",
+      "player": "Kawhi Leonard",
+      "share": 0.01
+    },
+    {
+      "team": "TOR",
+      "player": "RJ Barrett",
+      "share": 0.09
+    },
+    {
+      "team": "TOR",
+      "player": "Trayce Jackson-Davis",
+      "share": 0.025
+    },
+    {
+      "team": "MIL",
+      "player": "Myles Turner",
+      "share": 0.086
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "TOR": 22,
+    "MIL": 24
+  },
+  "calls": [
+    {
+      "family": "mid_range",
+      "metric": "mid_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "TOR",
+      "line": null,
+      "statement": "TOR attempts more mid-range shots than MIL.",
+      "probability": 0.837,
+      "basis": {
+        "TOR": {
+          "averages": 31.4,
+          "expected": 26.4
+        },
+        "MIL": {
+          "averages": 21.8,
+          "expected": 23.6
+        },
+        "MIL_allows": 22.4,
+        "TOR_allows": 23.0,
+        "league_game_spread": 9.1,
+        "minutes_missing": {
+          "TOR": 0.124,
+          "MIL": 0.086
+        },
+        "last_ten": {
+          "TOR": 35.2,
+          "MIL": 23.9
+        },
+        "lean": {
+          "season": 0.421,
+          "last_ten": 0.267,
+          "home_court": 0.156,
+          "rest": 0.0
+        },
+        "home_court": "MIL",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "TOR",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "TOR",
+      "line": null,
+      "statement": "TOR commits fewer turnovers than MIL.",
+      "probability": 0.781,
+      "basis": {
+        "TOR": {
+          "averages": 13.8,
+          "expected": 14.0
+        },
+        "MIL": {
+          "averages": 16.0,
+          "expected": 16.1
+        },
+        "MIL_allows": 12.9,
+        "TOR_allows": 17.5,
+        "league_game_spread": 4.9,
+        "minutes_missing": {
+          "TOR": 0.124,
+          "MIL": 0.086
+        },
+        "last_ten": {
+          "TOR": 13.1,
+          "MIL": 14.9
+        },
+        "lean": {
+          "season": 0.571,
+          "last_ten": 0.165,
+          "home_court": -0.006,
+          "rest": 0.0
+        },
+        "home_court": "MIL",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "TOR",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "TOR",
+      "line": null,
+      "statement": "TOR records more assists than MIL.",
+      "probability": 0.688,
+      "basis": {
+        "TOR": {
+          "averages": 28.2,
+          "expected": 27.4
+        },
+        "MIL": {
+          "averages": 25.6,
+          "expected": 25.5
+        },
+        "MIL_allows": 28.0,
+        "TOR_allows": 24.5,
+        "league_game_spread": 7.0,
+        "minutes_missing": {
+          "TOR": 0.124,
+          "MIL": 0.086
+        },
+        "last_ten": {
+          "TOR": 28.4,
+          "MIL": 26.9
+        },
+        "lean": {
+          "season": 0.424,
+          "last_ten": 0.141,
+          "home_court": -0.093,
+          "rest": 0.0
+        },
+        "home_court": "MIL",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "TOR",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 98.4,
+      "statement": "The game is played slower than the league average of 98.4 possessions per 48 minutes.",
+      "probability": 0.651,
+      "basis": {
+        "TOR": {
+          "pace": 96.6
+        },
+        "MIL": {
+          "pace": 99.8
+        },
+        "expected": 98.2,
+        "league_average": 98.4,
+        "league_game_spread": 4.4,
+        "minutes_missing": {
+          "TOR": 0.124,
+          "MIL": 0.086
+        },
+        "last_ten": {
+          "TOR": 93.3,
+          "MIL": 99.4
+        },
+        "lean": {
+          "season": 0.035,
+          "last_ten": 0.297,
+          "home_court": -0.0,
+          "rest": -0.0
+        },
+        "home_court": "MIL",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": null,
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "TOR",
+      "line": null,
+      "statement": "TOR scores more fast break points than MIL.",
+      "probability": 0.61,
+      "basis": {
+        "TOR": {
+          "averages": 15.0,
+          "expected": 14.5
+        },
+        "MIL": {
+          "averages": 13.3,
+          "expected": 12.8
+        },
+        "MIL_allows": 14.7,
+        "TOR_allows": 11.0,
+        "league_game_spread": 9.0,
+        "minutes_missing": {
+          "TOR": 0.124,
+          "MIL": 0.086
+        },
+        "last_ten": {
+          "TOR": 13.6,
+          "MIL": 13.0
+        },
+        "lean": {
+          "season": 0.235,
+          "last_ten": 0.106,
+          "home_court": -0.073,
+          "rest": 0.0
+        },
+        "home_court": "MIL",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "TOR",
+      "result": null,
+      "actual": null
+    }
+  ],
+  "not_made": [
+    {
+      "family": "offensive_boards",
+      "statement": "TOR grabs more offensive rebounds than MIL.",
+      "probability": 0.589,
+      "confidence": "lean"
+    },
+    {
+      "family": "top_unit_margin",
+      "statement": "MIL's most-used five in the game has a better plus-minus than TOR's.",
+      "probability": 0.565,
+      "confidence": "lean"
+    },
+    {
+      "family": "corner_threes",
+      "statement": "TOR attempts more corner threes than MIL.",
+      "probability": 0.564,
+      "confidence": "lean"
+    },
+    {
+      "family": "rim",
+      "statement": "MIL attempts more shots at the rim than TOR.",
+      "probability": 0.546,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "paint",
+      "statement": "MIL outscores TOR in the paint.",
+      "probability": 0.524,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "threes",
+      "statement": "MIL attempts more threes than TOR.",
+      "probability": 0.506,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "MIL wins the first quarter.",
+      "probability": 0.503,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "free_throws",
+      "statement": "MIL attempts more free throws than TOR.",
+      "probability": 0.503,
+      "confidence": "toss-up"
+    }
+  ]
+}

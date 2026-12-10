@@ -1,0 +1,330 @@
+{
+  "slate_key": "2026-12-10_DET_at_PHI",
+  "season": "2026-27",
+  "game_date": "2026-12-10",
+  "away": "DET",
+  "home": "PHI",
+  "model": "calls-v6",
+  "frozen_at": "2026-12-10T15:21:04+00:00",
+  "espn_event_id": "401938680",
+  "tip_utc": "2026-12-11T00:00Z",
+  "national": [],
+  "data_through": "2026-12-08",
+  "record": "public",
+  "minutes_missing": {
+    "DET": 0.284,
+    "PHI": 0.162
+  },
+  "ruled_out": [
+    {
+      "team": "DET",
+      "player": "Cade Cunningham",
+      "share": 0.098
+    },
+    {
+      "team": "DET",
+      "player": "Jalen Duren",
+      "share": 0.007
+    },
+    {
+      "team": "DET",
+      "player": "Javonte Green",
+      "share": 0.076
+    },
+    {
+      "team": "DET",
+      "player": "Paul Reed",
+      "share": 0.099
+    },
+    {
+      "team": "DET",
+      "player": "Taurean Prince",
+      "share": 0.004
+    },
+    {
+      "team": "PHI",
+      "player": "Ariel Hukporti",
+      "share": null
+    },
+    {
+      "team": "PHI",
+      "player": "Dean Wade",
+      "share": 0.069
+    },
+    {
+      "team": "PHI",
+      "player": "Jaylen Brown",
+      "share": 0.092
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "DET": 22,
+    "PHI": 24
+  },
+  "calls": [
+    {
+      "family": "mid_range",
+      "metric": "mid_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "PHI",
+      "line": null,
+      "statement": "PHI attempts more mid-range shots than DET.",
+      "probability": 0.688,
+      "basis": {
+        "DET": {
+          "averages": 25.2,
+          "expected": 24.4
+        },
+        "PHI": {
+          "averages": 27.0,
+          "expected": 26.5
+        },
+        "PHI_allows": 21.8,
+        "DET_allows": 27.3,
+        "league_game_spread": 9.1,
+        "minutes_missing": {
+          "DET": 0.284,
+          "PHI": 0.162
+        },
+        "last_ten": {
+          "DET": 23.6,
+          "PHI": 27.7
+        },
+        "lean": {
+          "season": 0.318,
+          "last_ten": 0.257,
+          "home_court": -0.156,
+          "rest": -0.0
+        },
+        "home_court": "PHI",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "PHI",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 98.4,
+      "statement": "The game is played slower than the league average of 98.4 possessions per 48 minutes.",
+      "probability": 0.687,
+      "basis": {
+        "DET": {
+          "pace": 97.0
+        },
+        "PHI": {
+          "pace": 98.7
+        },
+        "expected": 97.8,
+        "league_average": 98.4,
+        "league_game_spread": 4.4,
+        "minutes_missing": {
+          "DET": 0.284,
+          "PHI": 0.162
+        },
+        "last_ten": {
+          "DET": 94.9,
+          "PHI": 96.8
+        },
+        "lean": {
+          "season": 0.093,
+          "last_ten": 0.324,
+          "home_court": -0.0,
+          "rest": -0.0
+        },
+        "home_court": "PHI",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": null,
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "corner_threes",
+      "metric": "corner3_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "PHI",
+      "line": null,
+      "statement": "PHI attempts more corner threes than DET.",
+      "probability": 0.645,
+      "basis": {
+        "DET": {
+          "averages": 10.8,
+          "expected": 9.8
+        },
+        "PHI": {
+          "averages": 9.5,
+          "expected": 10.4
+        },
+        "PHI_allows": 8.4,
+        "DET_allows": 12.1,
+        "league_game_spread": 5.0,
+        "minutes_missing": {
+          "DET": 0.284,
+          "PHI": 0.162
+        },
+        "last_ten": {
+          "DET": 10.2,
+          "PHI": 10.2
+        },
+        "lean": {
+          "season": 0.144,
+          "last_ten": 0.182,
+          "home_court": 0.019,
+          "rest": -0.0
+        },
+        "home_court": "PHI",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "DET",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "rim",
+      "metric": "at_rim_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DET",
+      "line": null,
+      "statement": "DET attempts more shots at the rim than PHI.",
+      "probability": 0.624,
+      "basis": {
+        "DET": {
+          "averages": 25.1,
+          "expected": 26.1
+        },
+        "PHI": {
+          "averages": 26.8,
+          "expected": 24.7
+        },
+        "PHI_allows": 29.6,
+        "DET_allows": 22.7,
+        "league_game_spread": 8.3,
+        "minutes_missing": {
+          "DET": 0.284,
+          "PHI": 0.162
+        },
+        "last_ten": {
+          "DET": 25.2,
+          "PHI": 26.6
+        },
+        "lean": {
+          "season": 0.224,
+          "last_ten": 0.162,
+          "home_court": -0.092,
+          "rest": 0.0
+        },
+        "home_court": "PHI",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "PHI",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "PHI",
+      "line": null,
+      "statement": "PHI attempts more free throws than DET.",
+      "probability": 0.581,
+      "basis": {
+        "DET": {
+          "averages": 23.0,
+          "expected": 23.4
+        },
+        "PHI": {
+          "averages": 24.9,
+          "expected": 24.1
+        },
+        "PHI_allows": 22.9,
+        "DET_allows": 23.5,
+        "league_game_spread": 8.8,
+        "minutes_missing": {
+          "DET": 0.284,
+          "PHI": 0.162
+        },
+        "last_ten": {
+          "DET": 19.6,
+          "PHI": 23.5
+        },
+        "lean": {
+          "season": 0.096,
+          "last_ten": 0.036,
+          "home_court": 0.055,
+          "rest": -0.0
+        },
+        "home_court": "PHI",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "PHI",
+      "result": null,
+      "actual": null
+    }
+  ],
+  "not_made": [
+    {
+      "family": "assists",
+      "statement": "DET records more assists than PHI.",
+      "probability": 0.574,
+      "confidence": "lean"
+    },
+    {
+      "family": "turnovers",
+      "statement": "DET commits fewer turnovers than PHI.",
+      "probability": 0.567,
+      "confidence": "lean"
+    },
+    {
+      "family": "fast_break",
+      "statement": "DET scores more fast break points than PHI.",
+      "probability": 0.562,
+      "confidence": "lean"
+    },
+    {
+      "family": "top_unit_margin",
+      "statement": "PHI's most-used five in the game has a better plus-minus than DET's.",
+      "probability": 0.556,
+      "confidence": "lean"
+    },
+    {
+      "family": "paint",
+      "statement": "DET outscores PHI in the paint.",
+      "probability": 0.552,
+      "confidence": "lean"
+    },
+    {
+      "family": "threes",
+      "statement": "DET attempts more threes than PHI.",
+      "probability": 0.547,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "PHI grabs more offensive rebounds than DET.",
+      "probability": 0.542,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "PHI wins the first quarter.",
+      "probability": 0.521,
+      "confidence": "toss-up"
+    }
+  ]
+}

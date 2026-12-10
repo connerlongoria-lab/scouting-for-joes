@@ -1,0 +1,317 @@
+{
+  "slate_key": "2026-12-10_MIN_at_SAC",
+  "season": "2026-27",
+  "game_date": "2026-12-10",
+  "away": "MIN",
+  "home": "SAC",
+  "model": "calls-v6",
+  "frozen_at": "2026-12-10T15:21:15+00:00",
+  "espn_event_id": "401937116",
+  "tip_utc": "2026-12-11T03:00Z",
+  "national": [],
+  "data_through": "2026-12-08",
+  "record": "public",
+  "minutes_missing": {
+    "MIN": 0.121,
+    "SAC": 0.1
+  },
+  "ruled_out": [
+    {
+      "team": "MIN",
+      "player": "Donte DiVincenzo",
+      "share": null
+    },
+    {
+      "team": "MIN",
+      "player": "Jaylen Clark",
+      "share": 0.028
+    },
+    {
+      "team": "MIN",
+      "player": "LaMelo Ball",
+      "share": 0.093
+    },
+    {
+      "team": "SAC",
+      "player": "Ben Simmons",
+      "share": null
+    },
+    {
+      "team": "SAC",
+      "player": "Zach LaVine",
+      "share": 0.1
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "MIN": 24,
+    "SAC": 22
+  },
+  "calls": [
+    {
+      "family": "corner_threes",
+      "metric": "corner3_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIN",
+      "line": null,
+      "statement": "MIN attempts more corner threes than SAC.",
+      "probability": 0.753,
+      "basis": {
+        "MIN": {
+          "averages": 10.5,
+          "expected": 10.0
+        },
+        "SAC": {
+          "averages": 7.4,
+          "expected": 8.6
+        },
+        "SAC_allows": 9.2,
+        "MIN_allows": 8.0,
+        "league_game_spread": 5.0,
+        "minutes_missing": {
+          "MIN": 0.121,
+          "SAC": 0.1
+        },
+        "last_ten": {
+          "MIN": 9.9,
+          "SAC": 6.7
+        },
+        "lean": {
+          "season": 0.305,
+          "last_ten": 0.348,
+          "home_court": -0.019,
+          "rest": 0.0
+        },
+        "home_court": "SAC",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "MIN",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIN",
+      "line": null,
+      "statement": "MIN outscores SAC in the paint.",
+      "probability": 0.671,
+      "basis": {
+        "MIN": {
+          "averages": 51.8,
+          "expected": 49.7
+        },
+        "SAC": {
+          "averages": 45.8,
+          "expected": 46.9
+        },
+        "SAC_allows": 50.9,
+        "MIN_allows": 48.0,
+        "league_game_spread": 12.9,
+        "minutes_missing": {
+          "MIN": 0.121,
+          "SAC": 0.1
+        },
+        "last_ten": {
+          "MIN": 51.6,
+          "SAC": 46.2
+        },
+        "lean": {
+          "season": 0.214,
+          "last_ten": 0.247,
+          "home_court": -0.052,
+          "rest": 0.0
+        },
+        "home_court": "SAC",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "MIN",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "mid_range",
+      "metric": "mid_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "SAC",
+      "line": null,
+      "statement": "SAC attempts more mid-range shots than MIN.",
+      "probability": 0.649,
+      "basis": {
+        "MIN": {
+          "averages": 22.4,
+          "expected": 26.8
+        },
+        "SAC": {
+          "averages": 35.0,
+          "expected": 28.6
+        },
+        "SAC_allows": 32.5,
+        "MIN_allows": 25.9,
+        "league_game_spread": 9.1,
+        "minutes_missing": {
+          "MIN": 0.121,
+          "SAC": 0.1
+        },
+        "last_ten": {
+          "MIN": 22.1,
+          "SAC": 36.7
+        },
+        "lean": {
+          "season": 0.284,
+          "last_ten": 0.2,
+          "home_court": -0.156,
+          "rest": -0.0
+        },
+        "home_court": "SAC",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "SAC",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "MIN",
+      "line": null,
+      "statement": "MIN commits fewer turnovers than SAC.",
+      "probability": 0.646,
+      "basis": {
+        "MIN": {
+          "averages": 15.9,
+          "expected": 15.1
+        },
+        "SAC": {
+          "averages": 16.7,
+          "expected": 16.0
+        },
+        "SAC_allows": 14.2,
+        "MIN_allows": 16.6,
+        "league_game_spread": 4.9,
+        "minutes_missing": {
+          "MIN": 0.121,
+          "SAC": 0.1
+        },
+        "last_ten": {
+          "MIN": 16.2,
+          "SAC": 16.2
+        },
+        "lean": {
+          "season": 0.264,
+          "last_ten": 0.094,
+          "home_court": -0.006,
+          "rest": 0.0
+        },
+        "home_court": "SAC",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "MIN",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIN",
+      "line": null,
+      "statement": "MIN attempts more free throws than SAC.",
+      "probability": 0.629,
+      "basis": {
+        "MIN": {
+          "averages": 25.0,
+          "expected": 24.9
+        },
+        "SAC": {
+          "averages": 21.5,
+          "expected": 22.7
+        },
+        "SAC_allows": 26.0,
+        "MIN_allows": 22.1,
+        "league_game_spread": 8.8,
+        "minutes_missing": {
+          "MIN": 0.121,
+          "SAC": 0.1
+        },
+        "last_ten": {
+          "MIN": 22.8,
+          "SAC": 20.2
+        },
+        "lean": {
+          "season": 0.295,
+          "last_ten": 0.063,
+          "home_court": -0.055,
+          "rest": 0.0
+        },
+        "home_court": "SAC",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "MIN",
+      "result": null,
+      "actual": null
+    }
+  ],
+  "not_made": [
+    {
+      "family": "assists",
+      "statement": "MIN records more assists than SAC.",
+      "probability": 0.626,
+      "confidence": "lean"
+    },
+    {
+      "family": "threes",
+      "statement": "MIN attempts more threes than SAC.",
+      "probability": 0.619,
+      "confidence": "lean"
+    },
+    {
+      "family": "fast_break",
+      "statement": "MIN scores more fast break points than SAC.",
+      "probability": 0.613,
+      "confidence": "lean"
+    },
+    {
+      "family": "top_unit_margin",
+      "statement": "MIN's most-used five in the game has a better plus-minus than SAC's.",
+      "probability": 0.584,
+      "confidence": "lean"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "MIN wins the first quarter.",
+      "probability": 0.583,
+      "confidence": "lean"
+    },
+    {
+      "family": "pace",
+      "statement": "The game is played faster than the league average of 98.4 possessions per 48 minutes.",
+      "probability": 0.583,
+      "confidence": "lean"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "MIN grabs more offensive rebounds than SAC.",
+      "probability": 0.53,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "rim",
+      "statement": "MIN attempts more shots at the rim than SAC.",
+      "probability": 0.512,
+      "confidence": "toss-up"
+    }
+  ]
+}

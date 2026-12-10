@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Scouting for Joes: Thursday, December 10, 2026</title><meta name="description" content="Calls and grades for Thursday, December 10, 2026."><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;600&display=swap"><style>
+/* Layout: one reading column. A record strip, then last night's results as a scorer's
+   sheet, then today's games as blocks divided by rules, each with its preview folded in. */
+:root {
+  --bg: #F3F6F9; --surface: #FFFFFF; --ink: #15202B; --muted: #566676; --line: #D5DDE5;
+  --accent: #1B57B0; --accent-soft: #E3ECF8;
+  --hit: #1B7A4B; --miss: #B23A31; --hold: #7D6220;
+  --display: "Barlow Condensed", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
+  --text: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0E141B; --surface: #161F29; --ink: #E7EDF3; --muted: #93A3B4; --line: #2A3643;
+    --accent: #86B4F7; --accent-soft: #1B2B40;
+    --hit: #5FC58F; --miss: #F08A81; --hold: #D6B463; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0E141B; --surface: #161F29; --ink: #E7EDF3; --muted: #93A3B4; --line: #2A3643;
+  --accent: #86B4F7; --accent-soft: #1B2B40;
+  --hit: #5FC58F; --miss: #F08A81; --hold: #D6B463; color-scheme: dark;
+}
+body { background: var(--bg); color: var(--ink); font-family: var(--text); font-size: 16px;
+  line-height: 1.5; font-variant-numeric: tabular-nums;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 20px 48px; }
+.page { max-width: 44rem; margin: 0 auto; display: flex; flex-direction: column; gap: 28px; }
+h1, h2, h3 { font-family: var(--display); font-weight: 700; line-height: 1.05; margin: 0;
+  text-wrap: balance; letter-spacing: 0.01em; }
+h1 { font-size: 2.5rem; text-transform: uppercase; }
+h2 { font-size: 1.05rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--muted);
+  padding-bottom: 8px; border-bottom: 2px solid var(--ink); }
+h3 { font-size: 2rem; text-transform: uppercase; }
+p { margin: 0; }
+.built { color: var(--muted); font-size: 0.875rem; margin-top: 4px; }
+section { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+.record { display: flex; flex-wrap: wrap; gap: 8px 28px; }
+.record div { display: flex; flex-direction: column; }
+.record .n { font-family: var(--display); font-weight: 700; font-size: 2.25rem; line-height: 1; }
+.label { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted); }
+.game { display: flex; flex-direction: column; gap: 10px; padding-top: 16px;
+  border-top: 1px solid var(--line); min-width: 0; }
+.game:first-of-type { border-top: 0; padding-top: 0; }
+.meta { color: var(--muted); font-size: 0.875rem; }
+.at { color: var(--muted); font-weight: 600; font-size: 0.6em; padding: 0 0.15em; }
+ol.calls { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+ol.calls li { display: grid; grid-template-columns: 4.25rem 1fr; gap: 10px; align-items: start; }
+ol.calls .say { min-width: 0; }
+.actual { display: block; color: var(--muted); font-size: 0.875rem; }
+.tag { font-family: var(--display); font-weight: 700; font-size: 0.875rem; letter-spacing: 0.08em;
+  text-transform: uppercase; text-align: center; padding: 3px 0; border-radius: 3px;
+  border: 1.5px solid var(--line); color: var(--muted); }
+.tag.strong { background: var(--accent); border-color: var(--accent); color: var(--surface); }
+.tag.lean { border-color: var(--accent); color: var(--accent); }
+.tag.hit { background: var(--hit); border-color: var(--hit); color: var(--surface); }
+.tag.miss { border-color: var(--miss); color: var(--miss); }
+.tag.push, .tag.void { border-color: var(--hold); color: var(--hold); border-style: dashed; }
+.pct { color: var(--muted); font-size: 0.875rem; white-space: nowrap; }
+details { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; min-width: 0; }
+summary { cursor: pointer; padding: 10px 14px; font-weight: 600; color: var(--accent); }
+summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.preview { padding: 4px 14px 16px; display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.preview h4 { font-family: var(--display); font-size: 1.25rem; text-transform: uppercase;
+  letter-spacing: 0.04em; margin: 10px 0 0; }
+.preview ul, .preview ol { margin: 0; padding-left: 1.2rem; display: flex; flex-direction: column; gap: 6px; }
+.preview .sub { display: block; color: var(--muted); font-size: 0.875rem; }
+.preview .note { color: var(--muted); font-size: 0.875rem; }
+.tbl { overflow-x: auto; }
+table { border-collapse: collapse; font-size: 0.875rem; min-width: 100%; }
+th, td { text-align: left; padding: 6px 10px 6px 0; border-bottom: 1px solid var(--line);
+  vertical-align: top; }
+th { color: var(--muted); font-weight: 600; white-space: nowrap; }
+td:first-child { color: var(--muted); }
+.foot { color: var(--muted); font-size: 0.875rem; border-top: 1px solid var(--line); padding-top: 16px; }
+
+body { margin: 0; }
+a { color: var(--accent); }
+.lede { font-size: 1.125rem; max-width: 34rem; }
+.say-so { max-width: 38rem; }
+.chart { max-width: 22rem; width: 100%; height: auto; }
+.chart text { font-family: var(--text); font-size: 10px; fill: var(--muted); }
+.chart .grid { stroke: var(--line); stroke-width: 1; }
+.chart .even { stroke: var(--muted); stroke-width: 1; stroke-dasharray: 4 3; }
+.chart circle { fill: var(--accent); fill-opacity: 0.85; }
+td.num, th.num { text-align: right; padding-right: 14px; white-space: nowrap; }
+td:first-child { color: var(--ink); }
+</style></head>
+<body>
+<div class="page">
+<header><p class="meta"><a href="../index.html">Scouting for Joes</a></p><h1>Thursday, December 10, 2026</h1><p class="built">Not graded yet.</p></header>
+<section>
+<div class="game"><h3>CHI<span class="at">at</span>ORL</h3><p class="meta">4:00 PM PT</p><ol class="calls"><li><span class="tag strong">strong</span><span class="say">ORL outscores CHI in the paint. <span class="pct">75%</span></span></li><li><span class="tag strong">strong</span><span class="say">CHI attempts more threes than ORL. <span class="pct">71%</span></span></li><li><span class="tag strong">strong</span><span class="say">ORL attempts more mid-range shots than CHI. <span class="pct">71%</span></span></li><li><span class="tag strong">strong</span><span class="say">ORL&#x27;s most-used five in the game has a better plus-minus than CHI&#x27;s. <span class="pct">69%</span></span></li><li><span class="tag strong">strong</span><span class="say">The game is played slower than the league average of 98.4 possessions per 48 minutes. <span class="pct">66%</span></span></li></ol><p class="meta"><a href="../calls/2026-27/2026-12-10_CHI_at_ORL.json">The saved calls</a> · <a href="https://github.com/connerlongoria-lab/scouting-for-joes/commits/main/calls/2026-27/2026-12-10_CHI_at_ORL.json">when they were saved</a></p></div>
+<div class="game"><h3>DET<span class="at">at</span>PHI</h3><p class="meta">4:00 PM PT</p><ol class="calls"><li><span class="tag strong">strong</span><span class="say">PHI attempts more mid-range shots than DET. <span class="pct">69%</span></span></li><li><span class="tag strong">strong</span><span class="say">The game is played slower than the league average of 98.4 possessions per 48 minutes. <span class="pct">69%</span></span></li><li><span class="tag lean">lean</span><span class="say">PHI attempts more corner threes than DET. <span class="pct">64%</span></span></li><li><span class="tag lean">lean</span><span class="say">DET attempts more shots at the rim than PHI. <span class="pct">62%</span></span></li><li><span class="tag lean">lean</span><span class="say">PHI attempts more free throws than DET. <span class="pct">58%</span></span></li></ol><p class="meta"><a href="../calls/2026-27/2026-12-10_DET_at_PHI.json">The saved calls</a> · <a href="https://github.com/connerlongoria-lab/scouting-for-joes/commits/main/calls/2026-27/2026-12-10_DET_at_PHI.json">when they were saved</a></p></div>
+<div class="game"><h3>IND<span class="at">at</span>WAS</h3><p class="meta">4:00 PM PT</p><ol class="calls"><li><span class="tag strong">strong</span><span class="say">IND records more assists than WAS. <span class="pct">72%</span></span></li><li><span class="tag strong">strong</span><span class="say">IND outscores WAS in the paint. <span class="pct">70%</span></span></li><li><span class="tag lean">lean</span><span class="say">IND grabs more offensive rebounds than WAS. <span class="pct">59%</span></span></li><li><span class="tag lean">lean</span><span class="say">IND scores more fast break points than WAS. <span class="pct">59%</span></span></li><li><span class="tag lean">lean</span><span class="say">WAS&#x27;s most-used five in the game has a better plus-minus than IND&#x27;s. <span class="pct">59%</span></span></li></ol><p class="meta"><a href="../calls/2026-27/2026-12-10_IND_at_WAS.json">The saved calls</a> · <a href="https://github.com/connerlongoria-lab/scouting-for-joes/commits/main/calls/2026-27/2026-12-10_IND_at_WAS.json">when they were saved</a></p></div>
+<div class="game"><h3>NYK<span class="at">at</span>CHA</h3><p class="meta">4:00 PM PT</p><ol class="calls"><li><span class="tag strong">strong</span><span class="say">The game is played slower than the league average of 98.4 possessions per 48 minutes. <span class="pct">96%</span></span></li><li><span class="tag strong">strong</span><span class="say">NYK attempts more mid-range shots than CHA. <span class="pct">76%</span></span></li><li><span class="tag strong">strong</span><span class="say">CHA attempts more threes than NYK. <span class="pct">75%</span></span></li><li><span class="tag strong">strong</span><span class="say">CHA grabs more offensive rebounds than NYK. <span class="pct">71%</span></span></li><li><span class="tag strong">strong</span><span class="say">NYK records more assists than CHA. <span class="pct">68%</span></span></li></ol><p class="meta"><a href="../calls/2026-27/2026-12-10_NYK_at_CHA.json">The saved calls</a> · <a href="https://github.com/connerlongoria-lab/scouting-for-joes/commits/main/calls/2026-27/2026-12-10_NYK_at_CHA.json">when they were saved</a></p></div>
+<div class="game"><h3>CLE<span class="at">at</span>MIA</h3><p class="meta">4:30 PM PT</p><ol class="calls"><li><span class="tag strong">strong</span><span class="say">The game is played faster than the league average of 98.4 possessions per 48 minutes. <span class="pct">73%</span></span></li><li><span class="tag strong">strong</span><span class="say">CLE attempts more mid-range shots than MIA. <span class="pct">70%</span></span></li><li><span class="tag strong">strong</span><span class="say">MIA attempts more free throws than CLE. <span class="pct">67%</span></span></li><li><span class="tag lean">lean</span><span class="say">MIA scores more fast break points than CLE. <span class="pct">64%</span></span></li><li><span class="tag lean">lean</span><span class="say">MIA attempts more corner threes than CLE. <span class="pct">64%</span></span></li></ol><p class="meta"><a href="../calls/2026-27/2026-12-10_CLE_at_MIA.json">The saved calls</a> · <a href="https://github.com/connerlongoria-lab/scouting-for-joes/commits/main/calls/2026-27/2026-12-10_CLE_at_MIA.json">when they were saved</a></p></div>
+<div class="game"><h3>NOP<span class="at">at</span>BKN</h3><p class="meta">4:30 PM PT</p><ol class="calls"><li><span class="tag strong">strong</span><span class="say">BKN attempts more threes than NOP. <span class="pct">81%</span></span></li><li><span class="tag strong">strong</span><span class="say">NOP attempts more shots at the rim than BKN. <span class="pct">76%</span></span></li><li><span class="tag strong">strong</span><span class="say">NOP attempts more mid-range shots than BKN. <span class="pct">71%</span></span></li><li><span class="tag lean">lean</span><span class="say">BKN&#x27;s most-used five in the game has a better plus-minus than NOP&#x27;s. <span class="pct">64%</span></span></li><li><span class="tag lean">lean</span><span class="say">NOP commits fewer turnovers than BKN. <span class="pct">61%</span></span></li></ol><p class="meta"><a href="../calls/2026-27/2026-12-10_NOP_at_BKN.json">The saved calls</a> · <a href="https://github.com/connerlongoria-lab/scouting-for-joes/commits/main/calls/2026-27/2026-12-10_NOP_at_BKN.json">when they were saved</a></p></div>
+<div class="game"><h3>POR<span class="at">at</span>DAL</h3><p class="meta">5:00 PM PT</p><ol class="calls"><li><span class="tag strong">strong</span><span class="say">DAL attempts more mid-range shots than POR. <span class="pct">85%</span></span></li><li><span class="tag strong">strong</span><span class="say">POR attempts more threes than DAL. <span class="pct">78%</span></span></li><li><span class="tag strong">strong</span><span class="say">DAL scores more fast break points than POR. <span class="pct">66%</span></span></li><li><span class="tag lean">lean</span><span class="say">DAL commits fewer turnovers than POR. <span class="pct">63%</span></span></li><li><span class="tag lean">lean</span><span class="say">POR grabs more offensive rebounds than DAL. <span class="pct">57%</span></span></li></ol><p class="meta"><a href="../calls/2026-27/2026-12-10_POR_at_DAL.json">The saved calls</a> · <a href="https://github.com/connerlongoria-lab/scouting-for-joes/commits/main/calls/2026-27/2026-12-10_POR_at_DAL.json">when they were saved</a></p></div>
+<div class="game"><h3>TOR<span class="at">at</span>MIL</h3><p class="meta">5:00 PM PT</p><ol class="calls"><li><span class="tag strong">strong</span><span class="say">TOR attempts more mid-range shots than MIL. <span class="pct">84%</span></span></li><li><span class="tag strong">strong</span><span class="say">TOR commits fewer turnovers than MIL. <span class="pct">78%</span></span></li><li><span class="tag strong">strong</span><span class="say">TOR records more assists than MIL. <span class="pct">69%</span></span></li><li><span class="tag strong">strong</span><span class="say">The game is played slower than the league average of 98.4 possessions per 48 minutes. <span class="pct">65%</span></span></li><li><span class="tag lean">lean</span><span class="say">TOR scores more fast break points than MIL. <span class="pct">61%</span></span></li></ol><p class="meta"><a href="../calls/2026-27/2026-12-10_TOR_at_MIL.json">The saved calls</a> · <a href="https://github.com/connerlongoria-lab/scouting-for-joes/commits/main/calls/2026-27/2026-12-10_TOR_at_MIL.json">when they were saved</a></p></div>
+<div class="game"><h3>OKC<span class="at">at</span>PHX</h3><p class="meta">6:00 PM PT</p><ol class="calls"><li><span class="tag strong">strong</span><span class="say">PHX attempts more threes than OKC. <span class="pct">81%</span></span></li><li><span class="tag strong">strong</span><span class="say">OKC attempts more mid-range shots than PHX. <span class="pct">78%</span></span></li><li><span class="tag strong">strong</span><span class="say">OKC outscores PHX in the paint. <span class="pct">75%</span></span></li><li><span class="tag lean">lean</span><span class="say">PHX records more assists than OKC. <span class="pct">64%</span></span></li><li><span class="tag lean">lean</span><span class="say">The game is played slower than the league average of 98.4 possessions per 48 minutes. <span class="pct">59%</span></span></li></ol><p class="meta"><a href="../calls/2026-27/2026-12-10_OKC_at_PHX.json">The saved calls</a> · <a href="https://github.com/connerlongoria-lab/scouting-for-joes/commits/main/calls/2026-27/2026-12-10_OKC_at_PHX.json">when they were saved</a></p></div>
+<div class="game"><h3>DEN<span class="at">at</span>GSW</h3><p class="meta">7:00 PM PT</p><ol class="calls"><li><span class="tag strong">strong</span><span class="say">GSW attempts more threes than DEN. <span class="pct">79%</span></span></li><li><span class="tag strong">strong</span><span class="say">DEN attempts more mid-range shots than GSW. <span class="pct">75%</span></span></li><li><span class="tag strong">strong</span><span class="say">DEN&#x27;s most-used five in the game has a better plus-minus than GSW&#x27;s. <span class="pct">68%</span></span></li><li><span class="tag strong">strong</span><span class="say">GSW grabs more offensive rebounds than DEN. <span class="pct">65%</span></span></li><li><span class="tag lean">lean</span><span class="say">DEN outscores GSW in the paint. <span class="pct">60%</span></span></li></ol><p class="meta"><a href="../calls/2026-27/2026-12-10_DEN_at_GSW.json">The saved calls</a> · <a href="https://github.com/connerlongoria-lab/scouting-for-joes/commits/main/calls/2026-27/2026-12-10_DEN_at_GSW.json">when they were saved</a></p></div>
+<div class="game"><h3>MIN<span class="at">at</span>SAC</h3><p class="meta">7:00 PM PT</p><ol class="calls"><li><span class="tag strong">strong</span><span class="say">MIN attempts more corner threes than SAC. <span class="pct">75%</span></span></li><li><span class="tag strong">strong</span><span class="say">MIN outscores SAC in the paint. <span class="pct">67%</span></span></li><li><span class="tag lean">lean</span><span class="say">SAC attempts more mid-range shots than MIN. <span class="pct">65%</span></span></li><li><span class="tag lean">lean</span><span class="say">MIN commits fewer turnovers than SAC. <span class="pct">65%</span></span></li><li><span class="tag lean">lean</span><span class="say">MIN attempts more free throws than SAC. <span class="pct">63%</span></span></li></ol><p class="meta"><a href="../calls/2026-27/2026-12-10_MIN_at_SAC.json">The saved calls</a> · <a href="https://github.com/connerlongoria-lab/scouting-for-joes/commits/main/calls/2026-27/2026-12-10_MIN_at_SAC.json">when they were saved</a></p></div>
+<div class="game"><h3>UTA<span class="at">at</span>LAL</h3><p class="meta">7:00 PM PT</p><ol class="calls"><li><span class="tag strong">strong</span><span class="say">UTA attempts more corner threes than LAL. <span class="pct">75%</span></span></li><li><span class="tag strong">strong</span><span class="say">LAL scores more fast break points than UTA. <span class="pct">74%</span></span></li><li><span class="tag strong">strong</span><span class="say">LAL commits fewer turnovers than UTA. <span class="pct">73%</span></span></li><li><span class="tag strong">strong</span><span class="say">LAL attempts more free throws than UTA. <span class="pct">67%</span></span></li><li><span class="tag lean">lean</span><span class="say">LAL wins the first quarter. <span class="pct">64%</span></span></li></ol><p class="meta"><a href="../calls/2026-27/2026-12-10_UTA_at_LAL.json">The saved calls</a> · <a href="https://github.com/connerlongoria-lab/scouting-for-joes/commits/main/calls/2026-27/2026-12-10_UTA_at_LAL.json">when they were saved</a></p></div>
+<div class="game"><h3>HOU<span class="at">at</span>LAC</h3><p class="meta">7:30 PM PT</p><ol class="calls"><li><span class="tag strong">strong</span><span class="say">HOU outscores LAC in the paint. <span class="pct">74%</span></span></li><li><span class="tag strong">strong</span><span class="say">The game is played slower than the league average of 98.4 possessions per 48 minutes. <span class="pct">72%</span></span></li><li><span class="tag strong">strong</span><span class="say">LAC attempts more threes than HOU. <span class="pct">69%</span></span></li><li><span class="tag strong">strong</span><span class="say">HOU records more assists than LAC. <span class="pct">68%</span></span></li><li><span class="tag strong">strong</span><span class="say">HOU grabs more offensive rebounds than LAC. <span class="pct">65%</span></span></li></ol><p class="meta"><a href="../calls/2026-27/2026-12-10_HOU_at_LAC.json">The saved calls</a> · <a href="https://github.com/connerlongoria-lab/scouting-for-joes/commits/main/calls/2026-27/2026-12-10_HOU_at_LAC.json">when they were saved</a></p></div>
+</section>
+<p class="foot">Built automatically from public data (NBA.com stats, pbpstats.com, ESPN). Scouting, not picks: nothing here says who wins or by how much.</p>
+</div>
+</body></html>

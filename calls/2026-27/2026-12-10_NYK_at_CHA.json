@@ -1,0 +1,300 @@
+{
+  "slate_key": "2026-12-10_NYK_at_CHA",
+  "season": "2026-27",
+  "game_date": "2026-12-10",
+  "away": "NYK",
+  "home": "CHA",
+  "model": "calls-v6",
+  "frozen_at": "2026-12-10T15:20:59+00:00",
+  "espn_event_id": "401937107",
+  "tip_utc": "2026-12-11T00:00Z",
+  "national": [],
+  "data_through": "2026-12-08",
+  "record": "public",
+  "minutes_missing": {
+    "NYK": 0.023,
+    "CHA": 0.001
+  },
+  "ruled_out": [
+    {
+      "team": "NYK",
+      "player": "Jordan Clarkson",
+      "share": 0.023
+    },
+    {
+      "team": "CHA",
+      "player": "Kon Knueppel",
+      "share": 0.001
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "NYK": 23,
+    "CHA": 21
+  },
+  "calls": [
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 98.4,
+      "statement": "The game is played slower than the league average of 98.4 possessions per 48 minutes.",
+      "probability": 0.963,
+      "basis": {
+        "NYK": {
+          "pace": 95.2
+        },
+        "CHA": {
+          "pace": 94.7
+        },
+        "expected": 93.7,
+        "league_average": 98.4,
+        "league_game_spread": 4.4,
+        "minutes_missing": {
+          "NYK": 0.023,
+          "CHA": 0.001
+        },
+        "last_ten": {
+          "NYK": 94.9,
+          "CHA": 93.0
+        },
+        "lean": {
+          "season": 0.79,
+          "last_ten": 0.736,
+          "home_court": -0.0,
+          "rest": -0.0
+        },
+        "home_court": "CHA",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": null,
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "mid_range",
+      "metric": "mid_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "NYK",
+      "line": null,
+      "statement": "NYK attempts more mid-range shots than CHA.",
+      "probability": 0.761,
+      "basis": {
+        "NYK": {
+          "averages": 23.6,
+          "expected": 24.7
+        },
+        "CHA": {
+          "averages": 22.3,
+          "expected": 23.3
+        },
+        "CHA_allows": 24.8,
+        "NYK_allows": 22.0,
+        "league_game_spread": 9.1,
+        "minutes_missing": {
+          "NYK": 0.023,
+          "CHA": 0.001
+        },
+        "last_ten": {
+          "NYK": 25.9,
+          "CHA": 23.5
+        },
+        "lean": {
+          "season": 0.216,
+          "last_ten": 0.238,
+          "home_court": 0.156,
+          "rest": 0.0
+        },
+        "home_court": "CHA",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "NYK",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "CHA",
+      "line": null,
+      "statement": "CHA attempts more threes than NYK.",
+      "probability": 0.748,
+      "basis": {
+        "NYK": {
+          "averages": 39.5,
+          "expected": 37.6
+        },
+        "CHA": {
+          "averages": 43.8,
+          "expected": 40.1
+        },
+        "CHA_allows": 35.6,
+        "NYK_allows": 38.7,
+        "league_game_spread": 9.7,
+        "minutes_missing": {
+          "NYK": 0.023,
+          "CHA": 0.001
+        },
+        "last_ten": {
+          "NYK": 38.0,
+          "CHA": 42.9
+        },
+        "lean": {
+          "season": 0.253,
+          "last_ten": 0.29,
+          "home_court": 0.028,
+          "rest": -0.0
+        },
+        "home_court": "CHA",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "CHA",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "CHA",
+      "line": null,
+      "statement": "CHA grabs more offensive rebounds than NYK.",
+      "probability": 0.712,
+      "basis": {
+        "NYK": {
+          "averages": 11.7,
+          "expected": 11.0
+        },
+        "CHA": {
+          "averages": 15.5,
+          "expected": 12.6
+        },
+        "CHA_allows": 9.5,
+        "NYK_allows": 10.5,
+        "league_game_spread": 5.7,
+        "minutes_missing": {
+          "NYK": 0.023,
+          "CHA": 0.001
+        },
+        "last_ten": {
+          "NYK": 9.3,
+          "CHA": 16.0
+        },
+        "lean": {
+          "season": 0.343,
+          "last_ten": 0.216,
+          "home_court": -0.022,
+          "rest": -0.0
+        },
+        "home_court": "CHA",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "CHA",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "NYK",
+      "line": null,
+      "statement": "NYK records more assists than CHA.",
+      "probability": 0.675,
+      "basis": {
+        "NYK": {
+          "averages": 27.3,
+          "expected": 26.5
+        },
+        "CHA": {
+          "averages": 22.2,
+          "expected": 24.7
+        },
+        "CHA_allows": 26.0,
+        "NYK_allows": 25.5,
+        "league_game_spread": 7.0,
+        "minutes_missing": {
+          "NYK": 0.023,
+          "CHA": 0.001
+        },
+        "last_ten": {
+          "NYK": 27.9,
+          "CHA": 22.9
+        },
+        "lean": {
+          "season": 0.423,
+          "last_ten": 0.106,
+          "home_court": -0.093,
+          "rest": 0.0
+        },
+        "home_court": "CHA",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "NYK",
+      "result": null,
+      "actual": null
+    }
+  ],
+  "not_made": [
+    {
+      "family": "corner_threes",
+      "statement": "CHA attempts more corner threes than NYK.",
+      "probability": 0.71,
+      "confidence": "strong"
+    },
+    {
+      "family": "free_throws",
+      "statement": "CHA attempts more free throws than NYK.",
+      "probability": 0.61,
+      "confidence": "lean"
+    },
+    {
+      "family": "turnovers",
+      "statement": "NYK commits fewer turnovers than CHA.",
+      "probability": 0.596,
+      "confidence": "lean"
+    },
+    {
+      "family": "rim",
+      "statement": "CHA attempts more shots at the rim than NYK.",
+      "probability": 0.584,
+      "confidence": "lean"
+    },
+    {
+      "family": "fast_break",
+      "statement": "NYK scores more fast break points than CHA.",
+      "probability": 0.541,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "top_unit_margin",
+      "statement": "CHA's most-used five in the game has a better plus-minus than NYK's.",
+      "probability": 0.519,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "CHA wins the first quarter.",
+      "probability": 0.516,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "paint",
+      "statement": "CHA outscores NYK in the paint.",
+      "probability": 0.503,
+      "confidence": "toss-up"
+    }
+  ]
+}

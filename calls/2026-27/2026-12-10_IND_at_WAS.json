@@ -1,0 +1,322 @@
+{
+  "slate_key": "2026-12-10_IND_at_WAS",
+  "season": "2026-27",
+  "game_date": "2026-12-10",
+  "away": "IND",
+  "home": "WAS",
+  "model": "calls-v6",
+  "frozen_at": "2026-12-10T15:21:02+00:00",
+  "espn_event_id": "401937109",
+  "tip_utc": "2026-12-11T00:00Z",
+  "national": [],
+  "data_through": "2026-12-08",
+  "record": "public",
+  "minutes_missing": {
+    "IND": 0.082,
+    "WAS": 0.013
+  },
+  "ruled_out": [
+    {
+      "team": "IND",
+      "player": "Ben Sheppard",
+      "share": 0.002
+    },
+    {
+      "team": "IND",
+      "player": "Johnny Furphy",
+      "share": null
+    },
+    {
+      "team": "IND",
+      "player": "Quenton Jackson",
+      "share": 0.08
+    },
+    {
+      "team": "WAS",
+      "player": "Jamir Watkins",
+      "share": null
+    },
+    {
+      "team": "WAS",
+      "player": "Justin Champagnie",
+      "share": 0.013
+    },
+    {
+      "team": "WAS",
+      "player": "Tristan Vukcevic",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "IND": 23,
+    "WAS": 23
+  },
+  "calls": [
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "IND",
+      "line": null,
+      "statement": "IND records more assists than WAS.",
+      "probability": 0.717,
+      "basis": {
+        "IND": {
+          "averages": 27.8,
+          "expected": 27.8
+        },
+        "WAS": {
+          "averages": 24.6,
+          "expected": 25.7
+        },
+        "WAS_allows": 29.3,
+        "IND_allows": 26.2,
+        "league_game_spread": 7.0,
+        "minutes_missing": {
+          "IND": 0.082,
+          "WAS": 0.013
+        },
+        "last_ten": {
+          "IND": 28.3,
+          "WAS": 25.9
+        },
+        "lean": {
+          "season": 0.475,
+          "last_ten": 0.169,
+          "home_court": -0.093,
+          "rest": 0.0
+        },
+        "home_court": "WAS",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "IND",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "IND",
+      "line": null,
+      "statement": "IND outscores WAS in the paint.",
+      "probability": 0.695,
+      "basis": {
+        "IND": {
+          "averages": 52.3,
+          "expected": 49.9
+        },
+        "WAS": {
+          "averages": 47.1,
+          "expected": 46.9
+        },
+        "WAS_allows": 50.4,
+        "IND_allows": 46.7,
+        "league_game_spread": 12.9,
+        "minutes_missing": {
+          "IND": 0.082,
+          "WAS": 0.013
+        },
+        "last_ten": {
+          "IND": 55.0,
+          "WAS": 42.6
+        },
+        "lean": {
+          "season": 0.228,
+          "last_ten": 0.295,
+          "home_court": -0.052,
+          "rest": 0.0
+        },
+        "home_court": "WAS",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "IND",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "IND",
+      "line": null,
+      "statement": "IND grabs more offensive rebounds than WAS.",
+      "probability": 0.594,
+      "basis": {
+        "IND": {
+          "averages": 10.2,
+          "expected": 11.7
+        },
+        "WAS": {
+          "averages": 10.2,
+          "expected": 11.1
+        },
+        "WAS_allows": 12.8,
+        "IND_allows": 11.1,
+        "league_game_spread": 5.7,
+        "minutes_missing": {
+          "IND": 0.082,
+          "WAS": 0.013
+        },
+        "last_ten": {
+          "IND": 10.8,
+          "WAS": 9.6
+        },
+        "lean": {
+          "season": 0.128,
+          "last_ten": 0.076,
+          "home_court": 0.022,
+          "rest": 0.0
+        },
+        "home_court": "WAS",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": null,
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "IND",
+      "line": null,
+      "statement": "IND scores more fast break points than WAS.",
+      "probability": 0.593,
+      "basis": {
+        "IND": {
+          "averages": 14.6,
+          "expected": 14.3
+        },
+        "WAS": {
+          "averages": 12.1,
+          "expected": 12.4
+        },
+        "WAS_allows": 14.4,
+        "IND_allows": 11.0,
+        "league_game_spread": 9.0,
+        "minutes_missing": {
+          "IND": 0.082,
+          "WAS": 0.013
+        },
+        "last_ten": {
+          "IND": 13.5,
+          "WAS": 13.2
+        },
+        "lean": {
+          "season": 0.278,
+          "last_ten": 0.023,
+          "home_court": -0.073,
+          "rest": 0.0
+        },
+        "home_court": "WAS",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "IND",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "top_unit_margin",
+      "metric": "top_unit_margin",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "WAS",
+      "line": null,
+      "statement": "WAS's most-used five in the game has a better plus-minus than IND's.",
+      "probability": 0.593,
+      "basis": {
+        "IND": {
+          "averages": -0.5,
+          "expected": 0.0
+        },
+        "WAS": {
+          "averages": 2.1,
+          "expected": 1.4
+        },
+        "WAS_allows": -0.3,
+        "IND_allows": 1.1,
+        "league_game_spread": 14.6,
+        "minutes_missing": {
+          "IND": 0.082,
+          "WAS": 0.013
+        },
+        "last_ten": {
+          "IND": 4.0,
+          "WAS": 2.0
+        },
+        "lean": {
+          "season": 0.119,
+          "last_ten": 0.01,
+          "home_court": 0.106,
+          "rest": -0.0
+        },
+        "home_court": "WAS",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "WAS",
+      "result": null,
+      "actual": null
+    }
+  ],
+  "not_made": [
+    {
+      "family": "rim",
+      "statement": "IND attempts more shots at the rim than WAS.",
+      "probability": 0.67,
+      "confidence": "strong"
+    },
+    {
+      "family": "turnovers",
+      "statement": "IND commits fewer turnovers than WAS.",
+      "probability": 0.586,
+      "confidence": "lean"
+    },
+    {
+      "family": "mid_range",
+      "statement": "WAS attempts more mid-range shots than IND.",
+      "probability": 0.585,
+      "confidence": "lean"
+    },
+    {
+      "family": "pace",
+      "statement": "The game is played faster than the league average of 98.4 possessions per 48 minutes.",
+      "probability": 0.58,
+      "confidence": "lean"
+    },
+    {
+      "family": "free_throws",
+      "statement": "WAS attempts more free throws than IND.",
+      "probability": 0.576,
+      "confidence": "lean"
+    },
+    {
+      "family": "corner_threes",
+      "statement": "WAS attempts more corner threes than IND.",
+      "probability": 0.559,
+      "confidence": "lean"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "WAS wins the first quarter.",
+      "probability": 0.531,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "threes",
+      "statement": "IND attempts more threes than WAS.",
+      "probability": 0.528,
+      "confidence": "toss-up"
+    }
+  ]
+}

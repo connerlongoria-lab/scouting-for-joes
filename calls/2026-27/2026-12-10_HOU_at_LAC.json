@@ -1,0 +1,305 @@
+{
+  "slate_key": "2026-12-10_HOU_at_LAC",
+  "season": "2026-27",
+  "game_date": "2026-12-10",
+  "away": "HOU",
+  "home": "LAC",
+  "model": "calls-v6",
+  "frozen_at": "2026-12-10T15:21:17+00:00",
+  "espn_event_id": "401937117",
+  "tip_utc": "2026-12-11T03:30Z",
+  "national": [],
+  "data_through": "2026-12-08",
+  "record": "public",
+  "minutes_missing": {
+    "HOU": 0.0,
+    "LAC": 0.039
+  },
+  "ruled_out": [
+    {
+      "team": "LAC",
+      "player": "Bradley Beal",
+      "share": null
+    },
+    {
+      "team": "LAC",
+      "player": "Jordan Miller",
+      "share": 0.027
+    },
+    {
+      "team": "LAC",
+      "player": "Yanic Konan Niederhauser",
+      "share": 0.012
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "HOU": 23,
+    "LAC": 22
+  },
+  "calls": [
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "HOU",
+      "line": null,
+      "statement": "HOU outscores LAC in the paint.",
+      "probability": 0.744,
+      "basis": {
+        "HOU": {
+          "averages": 50.1,
+          "expected": 49.6
+        },
+        "LAC": {
+          "averages": 43.0,
+          "expected": 45.9
+        },
+        "LAC_allows": 51.6,
+        "HOU_allows": 47.7,
+        "league_game_spread": 12.9,
+        "minutes_missing": {
+          "HOU": 0.0,
+          "LAC": 0.039
+        },
+        "last_ten": {
+          "HOU": 54.4,
+          "LAC": 40.8
+        },
+        "lean": {
+          "season": 0.287,
+          "last_ten": 0.37,
+          "home_court": -0.052,
+          "rest": 0.0
+        },
+        "home_court": "LAC",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "HOU",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 98.4,
+      "statement": "The game is played slower than the league average of 98.4 possessions per 48 minutes.",
+      "probability": 0.722,
+      "basis": {
+        "HOU": {
+          "pace": 96.7
+        },
+        "LAC": {
+          "pace": 98.4
+        },
+        "expected": 97.2,
+        "league_average": 98.4,
+        "league_game_spread": 4.4,
+        "minutes_missing": {
+          "HOU": 0.0,
+          "LAC": 0.039
+        },
+        "last_ten": {
+          "HOU": 95.6,
+          "LAC": 97.6
+        },
+        "lean": {
+          "season": 0.204,
+          "last_ten": 0.299,
+          "home_court": -0.0,
+          "rest": -0.0
+        },
+        "home_court": "LAC",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": null,
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "LAC",
+      "line": null,
+      "statement": "LAC attempts more threes than HOU.",
+      "probability": 0.686,
+      "basis": {
+        "HOU": {
+          "averages": 33.0,
+          "expected": 35.2
+        },
+        "LAC": {
+          "averages": 36.1,
+          "expected": 36.9
+        },
+        "LAC_allows": 35.2,
+        "HOU_allows": 37.0,
+        "league_game_spread": 9.7,
+        "minutes_missing": {
+          "HOU": 0.0,
+          "LAC": 0.039
+        },
+        "last_ten": {
+          "HOU": 31.2,
+          "LAC": 35.3
+        },
+        "lean": {
+          "season": 0.175,
+          "last_ten": 0.212,
+          "home_court": 0.028,
+          "rest": -0.0
+        },
+        "home_court": "LAC",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "LAC",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "HOU",
+      "line": null,
+      "statement": "HOU records more assists than LAC.",
+      "probability": 0.679,
+      "basis": {
+        "HOU": {
+          "averages": 28.8,
+          "expected": 27.4
+        },
+        "LAC": {
+          "averages": 26.2,
+          "expected": 25.8
+        },
+        "LAC_allows": 27.0,
+        "HOU_allows": 24.8,
+        "league_game_spread": 7.0,
+        "minutes_missing": {
+          "HOU": 0.0,
+          "LAC": 0.039
+        },
+        "last_ten": {
+          "HOU": 31.4,
+          "LAC": 24.9
+        },
+        "lean": {
+          "season": 0.37,
+          "last_ten": 0.17,
+          "home_court": -0.093,
+          "rest": 0.0
+        },
+        "home_court": "LAC",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "HOU",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "HOU",
+      "line": null,
+      "statement": "HOU grabs more offensive rebounds than LAC.",
+      "probability": 0.65,
+      "basis": {
+        "HOU": {
+          "averages": 13.0,
+          "expected": 12.4
+        },
+        "LAC": {
+          "averages": 10.4,
+          "expected": 11.3
+        },
+        "LAC_allows": 12.2,
+        "HOU_allows": 11.5,
+        "league_game_spread": 5.7,
+        "minutes_missing": {
+          "HOU": 0.0,
+          "LAC": 0.039
+        },
+        "last_ten": {
+          "HOU": 12.7,
+          "LAC": 10.8
+        },
+        "lean": {
+          "season": 0.234,
+          "last_ten": 0.113,
+          "home_court": 0.022,
+          "rest": 0.0
+        },
+        "home_court": "LAC",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "HOU",
+      "result": null,
+      "actual": null
+    }
+  ],
+  "not_made": [
+    {
+      "family": "rim",
+      "statement": "HOU attempts more shots at the rim than LAC.",
+      "probability": 0.671,
+      "confidence": "strong"
+    },
+    {
+      "family": "corner_threes",
+      "statement": "HOU attempts more corner threes than LAC.",
+      "probability": 0.644,
+      "confidence": "lean"
+    },
+    {
+      "family": "free_throws",
+      "statement": "HOU attempts more free throws than LAC.",
+      "probability": 0.63,
+      "confidence": "lean"
+    },
+    {
+      "family": "mid_range",
+      "statement": "HOU attempts more mid-range shots than LAC.",
+      "probability": 0.536,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "HOU wins the first quarter.",
+      "probability": 0.513,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "fast_break",
+      "statement": "HOU scores more fast break points than LAC.",
+      "probability": 0.509,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "top_unit_margin",
+      "statement": "HOU's most-used five in the game has a better plus-minus than LAC's.",
+      "probability": 0.508,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "turnovers",
+      "statement": "LAC commits fewer turnovers than HOU.",
+      "probability": 0.505,
+      "confidence": "toss-up"
+    }
+  ]
+}

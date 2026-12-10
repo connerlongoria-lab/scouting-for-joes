@@ -1,0 +1,310 @@
+{
+  "slate_key": "2026-12-10_CLE_at_MIA",
+  "season": "2026-27",
+  "game_date": "2026-12-10",
+  "away": "CLE",
+  "home": "MIA",
+  "model": "calls-v6",
+  "frozen_at": "2026-12-10T15:21:06+00:00",
+  "espn_event_id": "401937111",
+  "tip_utc": "2026-12-11T00:30Z",
+  "national": [],
+  "data_through": "2026-12-08",
+  "record": "public",
+  "minutes_missing": {
+    "CLE": 0.114,
+    "MIA": 0.0
+  },
+  "ruled_out": [
+    {
+      "team": "CLE",
+      "player": "Craig Porter Jr.",
+      "share": 0.03
+    },
+    {
+      "team": "CLE",
+      "player": "Evan Mobley",
+      "share": 0.069
+    },
+    {
+      "team": "CLE",
+      "player": "Nae'Qwan Tomlin",
+      "share": null
+    },
+    {
+      "team": "CLE",
+      "player": "Norchad Omier",
+      "share": 0.015
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "CLE": 23,
+    "MIA": 22
+  },
+  "calls": [
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "FASTER",
+      "line": 98.4,
+      "statement": "The game is played faster than the league average of 98.4 possessions per 48 minutes.",
+      "probability": 0.73,
+      "basis": {
+        "CLE": {
+          "pace": 99.3
+        },
+        "MIA": {
+          "pace": 100.8
+        },
+        "expected": 100.6,
+        "league_average": 98.4,
+        "league_game_spread": 4.4,
+        "minutes_missing": {
+          "CLE": 0.114,
+          "MIA": 0.0
+        },
+        "last_ten": {
+          "CLE": 99.3,
+          "MIA": 99.5
+        },
+        "lean": {
+          "season": 0.365,
+          "last_ten": 0.159,
+          "home_court": 0.0,
+          "rest": 0.0
+        },
+        "home_court": "MIA",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": null,
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "mid_range",
+      "metric": "mid_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "CLE",
+      "line": null,
+      "statement": "CLE attempts more mid-range shots than MIA.",
+      "probability": 0.696,
+      "basis": {
+        "CLE": {
+          "averages": 21.2,
+          "expected": 24.7
+        },
+        "MIA": {
+          "averages": 24.3,
+          "expected": 24.6
+        },
+        "MIA_allows": 27.0,
+        "CLE_allows": 23.7,
+        "league_game_spread": 9.1,
+        "minutes_missing": {
+          "CLE": 0.114,
+          "MIA": 0.0
+        },
+        "last_ten": {
+          "CLE": 21.8,
+          "MIA": 18.3
+        },
+        "lean": {
+          "season": 0.023,
+          "last_ten": 0.26,
+          "home_court": 0.156,
+          "rest": 0.0
+        },
+        "home_court": "MIA",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "MIA",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIA",
+      "line": null,
+      "statement": "MIA attempts more free throws than CLE.",
+      "probability": 0.668,
+      "basis": {
+        "CLE": {
+          "averages": 24.2,
+          "expected": 24.0
+        },
+        "MIA": {
+          "averages": 28.8,
+          "expected": 25.7
+        },
+        "MIA_allows": 23.9,
+        "CLE_allows": 24.1,
+        "league_game_spread": 8.8,
+        "minutes_missing": {
+          "CLE": 0.114,
+          "MIA": 0.0
+        },
+        "last_ten": {
+          "CLE": 23.4,
+          "MIA": 30.1
+        },
+        "lean": {
+          "season": 0.221,
+          "last_ten": 0.123,
+          "home_court": 0.055,
+          "rest": -0.0
+        },
+        "home_court": "MIA",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "MIA",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIA",
+      "line": null,
+      "statement": "MIA scores more fast break points than CLE.",
+      "probability": 0.643,
+      "basis": {
+        "CLE": {
+          "averages": 12.5,
+          "expected": 13.2
+        },
+        "MIA": {
+          "averages": 15.0,
+          "expected": 14.6
+        },
+        "MIA_allows": 13.0,
+        "CLE_allows": 14.7,
+        "league_game_spread": 9.0,
+        "minutes_missing": {
+          "CLE": 0.114,
+          "MIA": 0.0
+        },
+        "last_ten": {
+          "CLE": 11.4,
+          "MIA": 14.0
+        },
+        "lean": {
+          "season": 0.196,
+          "last_ten": 0.084,
+          "home_court": 0.073,
+          "rest": -0.0
+        },
+        "home_court": "MIA",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "MIA",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "corner_threes",
+      "metric": "corner3_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIA",
+      "line": null,
+      "statement": "MIA attempts more corner threes than CLE.",
+      "probability": 0.641,
+      "basis": {
+        "CLE": {
+          "averages": 11.0,
+          "expected": 10.4
+        },
+        "MIA": {
+          "averages": 12.1,
+          "expected": 11.0
+        },
+        "MIA_allows": 10.3,
+        "CLE_allows": 10.8,
+        "league_game_spread": 5.0,
+        "minutes_missing": {
+          "CLE": 0.114,
+          "MIA": 0.0
+        },
+        "last_ten": {
+          "CLE": 12.4,
+          "MIA": 14.1
+        },
+        "lean": {
+          "season": 0.133,
+          "last_ten": 0.183,
+          "home_court": 0.019,
+          "rest": -0.0
+        },
+        "home_court": "MIA",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "MIA",
+      "result": null,
+      "actual": null
+    }
+  ],
+  "not_made": [
+    {
+      "family": "turnovers",
+      "statement": "MIA commits fewer turnovers than CLE.",
+      "probability": 0.619,
+      "confidence": "lean"
+    },
+    {
+      "family": "assists",
+      "statement": "MIA records more assists than CLE.",
+      "probability": 0.61,
+      "confidence": "lean"
+    },
+    {
+      "family": "threes",
+      "statement": "MIA attempts more threes than CLE.",
+      "probability": 0.594,
+      "confidence": "lean"
+    },
+    {
+      "family": "top_unit_margin",
+      "statement": "MIA's most-used five in the game has a better plus-minus than CLE's.",
+      "probability": 0.582,
+      "confidence": "lean"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "MIA wins the first quarter.",
+      "probability": 0.569,
+      "confidence": "lean"
+    },
+    {
+      "family": "rim",
+      "statement": "MIA attempts more shots at the rim than CLE.",
+      "probability": 0.536,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "CLE grabs more offensive rebounds than MIA.",
+      "probability": 0.525,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "paint",
+      "statement": "MIA outscores CLE in the paint.",
+      "probability": 0.502,
+      "confidence": "toss-up"
+    }
+  ]
+}

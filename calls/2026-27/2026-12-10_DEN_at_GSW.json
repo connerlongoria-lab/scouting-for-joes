@@ -1,0 +1,312 @@
+{
+  "slate_key": "2026-12-10_DEN_at_GSW",
+  "season": "2026-27",
+  "game_date": "2026-12-10",
+  "away": "DEN",
+  "home": "GSW",
+  "model": "calls-v6",
+  "frozen_at": "2026-12-10T15:21:12+00:00",
+  "espn_event_id": "401937114",
+  "tip_utc": "2026-12-11T03:00Z",
+  "national": [],
+  "data_through": "2026-12-08",
+  "record": "public",
+  "minutes_missing": {
+    "DEN": 0.038,
+    "GSW": 0.0
+  },
+  "ruled_out": [
+    {
+      "team": "DEN",
+      "player": "Spencer Jones",
+      "share": 0.038
+    },
+    {
+      "team": "GSW",
+      "player": "Jimmy Butler III",
+      "share": null
+    },
+    {
+      "team": "GSW",
+      "player": "Kristaps Porzingis",
+      "share": null
+    },
+    {
+      "team": "GSW",
+      "player": "Moses Moody",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "DEN": 21,
+    "GSW": 22
+  },
+  "calls": [
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "GSW",
+      "line": null,
+      "statement": "GSW attempts more threes than DEN.",
+      "probability": 0.788,
+      "basis": {
+        "DEN": {
+          "averages": 31.5,
+          "expected": 36.0
+        },
+        "GSW": {
+          "averages": 41.7,
+          "expected": 39.4
+        },
+        "GSW_allows": 38.7,
+        "DEN_allows": 38.9,
+        "league_game_spread": 9.7,
+        "minutes_missing": {
+          "DEN": 0.038,
+          "GSW": 0.0
+        },
+        "last_ten": {
+          "DEN": 32.1,
+          "GSW": 41.7
+        },
+        "lean": {
+          "season": 0.345,
+          "last_ten": 0.309,
+          "home_court": 0.028,
+          "rest": -0.0
+        },
+        "home_court": "GSW",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "GSW",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "mid_range",
+      "metric": "mid_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DEN",
+      "line": null,
+      "statement": "DEN attempts more mid-range shots than GSW.",
+      "probability": 0.747,
+      "basis": {
+        "DEN": {
+          "averages": 31.0,
+          "expected": 28.3
+        },
+        "GSW": {
+          "averages": 25.6,
+          "expected": 25.8
+        },
+        "GSW_allows": 28.1,
+        "DEN_allows": 26.2,
+        "league_game_spread": 9.1,
+        "minutes_missing": {
+          "DEN": 0.038,
+          "GSW": 0.0
+        },
+        "last_ten": {
+          "DEN": 30.6,
+          "GSW": 25.5
+        },
+        "lean": {
+          "season": 0.378,
+          "last_ten": 0.038,
+          "home_court": 0.156,
+          "rest": 0.0
+        },
+        "home_court": "GSW",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "DEN",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "top_unit_margin",
+      "metric": "top_unit_margin",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DEN",
+      "line": null,
+      "statement": "DEN's most-used five in the game has a better plus-minus than GSW's.",
+      "probability": 0.678,
+      "basis": {
+        "DEN": {
+          "averages": 3.9,
+          "expected": 2.5
+        },
+        "GSW": {
+          "averages": -3.7,
+          "expected": -1.7
+        },
+        "GSW_allows": 2.7,
+        "DEN_allows": -2.1,
+        "league_game_spread": 14.6,
+        "minutes_missing": {
+          "DEN": 0.038,
+          "GSW": 0.0
+        },
+        "last_ten": {
+          "DEN": 6.1,
+          "GSW": -7.4
+        },
+        "lean": {
+          "season": 0.368,
+          "last_ten": 0.194,
+          "home_court": -0.106,
+          "rest": 0.0
+        },
+        "home_court": "GSW",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "DEN",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "GSW",
+      "line": null,
+      "statement": "GSW grabs more offensive rebounds than DEN.",
+      "probability": 0.654,
+      "basis": {
+        "DEN": {
+          "averages": 10.0,
+          "expected": 11.4
+        },
+        "GSW": {
+          "averages": 13.4,
+          "expected": 12.6
+        },
+        "GSW_allows": 12.1,
+        "DEN_allows": 12.5,
+        "league_game_spread": 5.7,
+        "minutes_missing": {
+          "DEN": 0.038,
+          "GSW": 0.0
+        },
+        "last_ten": {
+          "DEN": 9.9,
+          "GSW": 14.2
+        },
+        "lean": {
+          "season": 0.271,
+          "last_ten": 0.132,
+          "home_court": -0.022,
+          "rest": -0.0
+        },
+        "home_court": "GSW",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "GSW",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DEN",
+      "line": null,
+      "statement": "DEN outscores GSW in the paint.",
+      "probability": 0.598,
+      "basis": {
+        "DEN": {
+          "averages": 49.9,
+          "expected": 48.0
+        },
+        "GSW": {
+          "averages": 43.4,
+          "expected": 46.4
+        },
+        "GSW_allows": 47.3,
+        "DEN_allows": 49.2,
+        "league_game_spread": 12.9,
+        "minutes_missing": {
+          "DEN": 0.038,
+          "GSW": 0.0
+        },
+        "last_ten": {
+          "DEN": 50.4,
+          "GSW": 42.2
+        },
+        "lean": {
+          "season": 0.121,
+          "last_ten": 0.159,
+          "home_court": -0.052,
+          "rest": 0.0
+        },
+        "home_court": "GSW",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "DEN",
+      "result": null,
+      "actual": null
+    }
+  ],
+  "not_made": [
+    {
+      "family": "turnovers",
+      "statement": "DEN commits fewer turnovers than GSW.",
+      "probability": 0.593,
+      "confidence": "lean"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "DEN wins the first quarter.",
+      "probability": 0.584,
+      "confidence": "lean"
+    },
+    {
+      "family": "corner_threes",
+      "statement": "GSW attempts more corner threes than DEN.",
+      "probability": 0.56,
+      "confidence": "lean"
+    },
+    {
+      "family": "assists",
+      "statement": "GSW records more assists than DEN.",
+      "probability": 0.559,
+      "confidence": "lean"
+    },
+    {
+      "family": "pace",
+      "statement": "The game is played slower than the league average of 98.4 possessions per 48 minutes.",
+      "probability": 0.557,
+      "confidence": "lean"
+    },
+    {
+      "family": "free_throws",
+      "statement": "DEN attempts more free throws than GSW.",
+      "probability": 0.514,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "rim",
+      "statement": "GSW attempts more shots at the rim than DEN.",
+      "probability": 0.511,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "fast_break",
+      "statement": "GSW scores more fast break points than DEN.",
+      "probability": 0.507,
+      "confidence": "toss-up"
+    }
+  ]
+}

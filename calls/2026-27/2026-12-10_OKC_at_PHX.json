@@ -1,0 +1,320 @@
+{
+  "slate_key": "2026-12-10_OKC_at_PHX",
+  "season": "2026-27",
+  "game_date": "2026-12-10",
+  "away": "OKC",
+  "home": "PHX",
+  "model": "calls-v6",
+  "frozen_at": "2026-12-10T15:21:11+00:00",
+  "espn_event_id": "401937113",
+  "tip_utc": "2026-12-11T02:00Z",
+  "national": [],
+  "data_through": "2026-12-08",
+  "record": "public",
+  "minutes_missing": {
+    "OKC": 0.07,
+    "PHX": 0.0
+  },
+  "ruled_out": [
+    {
+      "team": "OKC",
+      "player": "Cason Wallace",
+      "share": 0.009
+    },
+    {
+      "team": "OKC",
+      "player": "Chet Holmgren",
+      "share": 0.016
+    },
+    {
+      "team": "OKC",
+      "player": "Jalen Williams",
+      "share": 0.017
+    },
+    {
+      "team": "OKC",
+      "player": "Jaylin Williams",
+      "share": 0.028
+    },
+    {
+      "team": "OKC",
+      "player": "Thomas Sorber",
+      "share": null
+    },
+    {
+      "team": "PHX",
+      "player": "Mark Williams",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "OKC": 23,
+    "PHX": 22
+  },
+  "calls": [
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "PHX",
+      "line": null,
+      "statement": "PHX attempts more threes than OKC.",
+      "probability": 0.812,
+      "basis": {
+        "OKC": {
+          "averages": 32.9,
+          "expected": 35.7
+        },
+        "PHX": {
+          "averages": 36.1,
+          "expected": 39.0
+        },
+        "PHX_allows": 36.4,
+        "OKC_allows": 43.5,
+        "league_game_spread": 9.7,
+        "minutes_missing": {
+          "OKC": 0.07,
+          "PHX": 0.0
+        },
+        "last_ten": {
+          "OKC": 33.9,
+          "PHX": 34.2
+        },
+        "lean": {
+          "season": 0.341,
+          "last_ten": 0.388,
+          "home_court": 0.028,
+          "rest": -0.0
+        },
+        "home_court": "PHX",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "PHX",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "mid_range",
+      "metric": "mid_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "OKC",
+      "line": null,
+      "statement": "OKC attempts more mid-range shots than PHX.",
+      "probability": 0.776,
+      "basis": {
+        "OKC": {
+          "averages": 31.7,
+          "expected": 28.3
+        },
+        "PHX": {
+          "averages": 31.6,
+          "expected": 26.6
+        },
+        "PHX_allows": 27.7,
+        "OKC_allows": 22.1,
+        "league_game_spread": 9.1,
+        "minutes_missing": {
+          "OKC": 0.07,
+          "PHX": 0.0
+        },
+        "last_ten": {
+          "OKC": 30.7,
+          "PHX": 34.0
+        },
+        "lean": {
+          "season": 0.272,
+          "last_ten": 0.223,
+          "home_court": 0.156,
+          "rest": 0.0
+        },
+        "home_court": "PHX",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "OKC",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "OKC",
+      "line": null,
+      "statement": "OKC outscores PHX in the paint.",
+      "probability": 0.75,
+      "basis": {
+        "OKC": {
+          "averages": 51.2,
+          "expected": 48.5
+        },
+        "PHX": {
+          "averages": 45.2,
+          "expected": 44.0
+        },
+        "PHX_allows": 47.5,
+        "OKC_allows": 39.9,
+        "league_game_spread": 12.9,
+        "minutes_missing": {
+          "OKC": 0.07,
+          "PHX": 0.0
+        },
+        "last_ten": {
+          "OKC": 53.4,
+          "PHX": 44.8
+        },
+        "lean": {
+          "season": 0.346,
+          "last_ten": 0.328,
+          "home_court": -0.052,
+          "rest": 0.0
+        },
+        "home_court": "PHX",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "OKC",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "PHX",
+      "line": null,
+      "statement": "PHX records more assists than OKC.",
+      "probability": 0.637,
+      "basis": {
+        "OKC": {
+          "averages": 23.5,
+          "expected": 25.5
+        },
+        "PHX": {
+          "averages": 26.5,
+          "expected": 26.3
+        },
+        "PHX_allows": 26.5,
+        "OKC_allows": 26.1,
+        "league_game_spread": 7.0,
+        "minutes_missing": {
+          "OKC": 0.07,
+          "PHX": 0.0
+        },
+        "last_ten": {
+          "OKC": 24.3,
+          "PHX": 25.5
+        },
+        "lean": {
+          "season": 0.193,
+          "last_ten": 0.051,
+          "home_court": 0.093,
+          "rest": -0.0
+        },
+        "home_court": "PHX",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "PHX",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 98.4,
+      "statement": "The game is played slower than the league average of 98.4 possessions per 48 minutes.",
+      "probability": 0.587,
+      "basis": {
+        "OKC": {
+          "pace": 98.5
+        },
+        "PHX": {
+          "pace": 97.7
+        },
+        "expected": 98.0,
+        "league_average": 98.4,
+        "league_game_spread": 4.4,
+        "minutes_missing": {
+          "OKC": 0.07,
+          "PHX": 0.0
+        },
+        "last_ten": {
+          "OKC": 98.8,
+          "PHX": 96.6
+        },
+        "lean": {
+          "season": 0.065,
+          "last_ten": 0.123,
+          "home_court": -0.0,
+          "rest": -0.0
+        },
+        "home_court": "PHX",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": null,
+      "result": null,
+      "actual": null
+    }
+  ],
+  "not_made": [
+    {
+      "family": "corner_threes",
+      "statement": "PHX attempts more corner threes than OKC.",
+      "probability": 0.757,
+      "confidence": "strong"
+    },
+    {
+      "family": "rim",
+      "statement": "OKC attempts more shots at the rim than PHX.",
+      "probability": 0.661,
+      "confidence": "strong"
+    },
+    {
+      "family": "top_unit_margin",
+      "statement": "OKC's most-used five in the game has a better plus-minus than PHX's.",
+      "probability": 0.557,
+      "confidence": "lean"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "OKC grabs more offensive rebounds than PHX.",
+      "probability": 0.556,
+      "confidence": "lean"
+    },
+    {
+      "family": "fast_break",
+      "statement": "PHX scores more fast break points than OKC.",
+      "probability": 0.55,
+      "confidence": "lean"
+    },
+    {
+      "family": "turnovers",
+      "statement": "OKC commits fewer turnovers than PHX.",
+      "probability": 0.545,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "free_throws",
+      "statement": "OKC attempts more free throws than PHX.",
+      "probability": 0.543,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "PHX wins the first quarter.",
+      "probability": 0.522,
+      "confidence": "toss-up"
+    }
+  ]
+}
