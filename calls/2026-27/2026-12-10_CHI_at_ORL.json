@@ -88,8 +88,11 @@
       },
       "confidence": "strong",
       "simple_pick": "CHI",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "CHI": 44,
+        "ORL": 52
+      }
     },
     {
       "family": "threes",
@@ -131,8 +134,11 @@
       },
       "confidence": "strong",
       "simple_pick": "CHI",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "CHI": 38,
+        "ORL": 33
+      }
     },
     {
       "family": "mid_range",
@@ -174,8 +180,11 @@
       },
       "confidence": "strong",
       "simple_pick": "ORL",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "CHI": 22,
+        "ORL": 21
+      }
     },
     {
       "family": "top_unit_margin",
@@ -217,8 +226,11 @@
       },
       "confidence": "strong",
       "simple_pick": "ORL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "CHI": -7,
+        "ORL": 3
+      }
     },
     {
       "family": "pace",
@@ -258,8 +270,8 @@
       },
       "confidence": "strong",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": 94.5
     }
   ],
   "not_made": [
@@ -311,5 +323,10 @@
       "probability": 0.513,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-11T16:23:17+00:00",
+  "final_score": {
+    "CHI": 106,
+    "ORL": 101
+  }
 }

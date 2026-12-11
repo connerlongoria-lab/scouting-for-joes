@@ -1,0 +1,307 @@
+{
+  "slate_key": "2026-12-11_SAS_at_BOS",
+  "season": "2026-27",
+  "game_date": "2026-12-11",
+  "away": "SAS",
+  "home": "BOS",
+  "model": "calls-v6",
+  "frozen_at": "2026-12-11T16:23:20+00:00",
+  "espn_event_id": "401909456",
+  "tip_utc": "2026-12-12T01:00Z",
+  "national": [
+    "Prime Video"
+  ],
+  "data_through": "2026-12-10",
+  "record": "public",
+  "minutes_missing": {
+    "SAS": 0.157,
+    "BOS": 0.0
+  },
+  "ruled_out": [
+    {
+      "team": "SAS",
+      "player": "Keldon Johnson",
+      "share": 0.097
+    },
+    {
+      "team": "SAS",
+      "player": "Luke Kornet",
+      "share": 0.06
+    },
+    {
+      "team": "SAS",
+      "player": "Tobias Harris",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "SAS": 25,
+    "BOS": 24
+  },
+  "calls": [
+    {
+      "family": "corner_threes",
+      "metric": "corner3_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "SAS",
+      "line": null,
+      "statement": "SAS attempts more corner threes than BOS.",
+      "probability": 0.731,
+      "basis": {
+        "SAS": {
+          "averages": 12.4,
+          "expected": 11.5
+        },
+        "BOS": {
+          "averages": 10.5,
+          "expected": 9.8
+        },
+        "BOS_allows": 12.2,
+        "SAS_allows": 8.8,
+        "league_game_spread": 5.1,
+        "minutes_missing": {
+          "SAS": 0.157,
+          "BOS": 0.0
+        },
+        "last_ten": {
+          "SAS": 13.1,
+          "BOS": 10.6
+        },
+        "lean": {
+          "season": 0.379,
+          "last_ten": 0.209,
+          "home_court": -0.019,
+          "rest": 0.0
+        },
+        "home_court": "BOS",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "SAS",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 98.3,
+      "statement": "The game is played slower than the league average of 98.3 possessions per 48 minutes.",
+      "probability": 0.676,
+      "basis": {
+        "SAS": {
+          "pace": 98.5
+        },
+        "BOS": {
+          "pace": 96.0
+        },
+        "expected": 96.8,
+        "league_average": 98.3,
+        "league_game_spread": 4.4,
+        "minutes_missing": {
+          "SAS": 0.157,
+          "BOS": 0.0
+        },
+        "last_ten": {
+          "SAS": 98.8,
+          "BOS": 96.2
+        },
+        "lean": {
+          "season": 0.25,
+          "last_ten": 0.14,
+          "home_court": -0.0,
+          "rest": -0.0
+        },
+        "home_court": "BOS",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": null,
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "SAS",
+      "line": null,
+      "statement": "SAS scores more fast break points than BOS.",
+      "probability": 0.673,
+      "basis": {
+        "SAS": {
+          "averages": 17.4,
+          "expected": 15.0
+        },
+        "BOS": {
+          "averages": 10.3,
+          "expected": 12.2
+        },
+        "BOS_allows": 14.0,
+        "SAS_allows": 12.3,
+        "league_game_spread": 9.0,
+        "minutes_missing": {
+          "SAS": 0.157,
+          "BOS": 0.0
+        },
+        "last_ten": {
+          "SAS": 14.1,
+          "BOS": 10.4
+        },
+        "lean": {
+          "season": 0.401,
+          "last_ten": 0.105,
+          "home_court": -0.073,
+          "rest": 0.0
+        },
+        "home_court": "BOS",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "SAS",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "SAS",
+      "line": null,
+      "statement": "SAS attempts more free throws than BOS.",
+      "probability": 0.652,
+      "basis": {
+        "SAS": {
+          "averages": 25.4,
+          "expected": 23.8
+        },
+        "BOS": {
+          "averages": 21.3,
+          "expected": 21.6
+        },
+        "BOS_allows": 22.2,
+        "SAS_allows": 19.2,
+        "league_game_spread": 8.8,
+        "minutes_missing": {
+          "SAS": 0.157,
+          "BOS": 0.0
+        },
+        "last_ten": {
+          "SAS": 25.6,
+          "BOS": 19.3
+        },
+        "lean": {
+          "season": 0.281,
+          "last_ten": 0.134,
+          "home_court": -0.055,
+          "rest": 0.0
+        },
+        "home_court": "BOS",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "SAS",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "mid_range",
+      "metric": "mid_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "BOS",
+      "line": null,
+      "statement": "BOS attempts more mid-range shots than SAS.",
+      "probability": 0.638,
+      "basis": {
+        "SAS": {
+          "averages": 25.4,
+          "expected": 25.1
+        },
+        "BOS": {
+          "averages": 24.8,
+          "expected": 27.1
+        },
+        "BOS_allows": 24.3,
+        "SAS_allows": 31.2,
+        "league_game_spread": 9.2,
+        "minutes_missing": {
+          "SAS": 0.157,
+          "BOS": 0.0
+        },
+        "last_ten": {
+          "SAS": 23.3,
+          "BOS": 28.6
+        },
+        "lean": {
+          "season": 0.294,
+          "last_ten": 0.164,
+          "home_court": -0.156,
+          "rest": -0.0
+        },
+        "home_court": "BOS",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "SAS",
+      "result": null,
+      "actual": null
+    }
+  ],
+  "not_made": [
+    {
+      "family": "first_quarter",
+      "statement": "BOS wins the first quarter.",
+      "probability": 0.637,
+      "confidence": "lean"
+    },
+    {
+      "family": "top_unit_margin",
+      "statement": "BOS's most-used five in the game has a better plus-minus than SAS's.",
+      "probability": 0.566,
+      "confidence": "lean"
+    },
+    {
+      "family": "threes",
+      "statement": "BOS attempts more threes than SAS.",
+      "probability": 0.564,
+      "confidence": "lean"
+    },
+    {
+      "family": "rim",
+      "statement": "SAS attempts more shots at the rim than BOS.",
+      "probability": 0.536,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "assists",
+      "statement": "BOS records more assists than SAS.",
+      "probability": 0.52,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "turnovers",
+      "statement": "BOS commits fewer turnovers than SAS.",
+      "probability": 0.502,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "BOS grabs more offensive rebounds than SAS.",
+      "probability": 0.501,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "paint",
+      "statement": "BOS outscores SAS in the paint.",
+      "probability": 0.501,
+      "confidence": "toss-up"
+    }
+  ]
+}

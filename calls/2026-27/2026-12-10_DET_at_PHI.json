@@ -103,8 +103,11 @@
       },
       "confidence": "strong",
       "simple_pick": "PHI",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "DET": 9,
+        "PHI": 21
+      }
     },
     {
       "family": "pace",
@@ -144,8 +147,8 @@
       },
       "confidence": "strong",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": 95.5
     },
     {
       "family": "corner_threes",
@@ -187,8 +190,11 @@
       },
       "confidence": "lean",
       "simple_pick": "DET",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "DET": 17,
+        "PHI": 5
+      }
     },
     {
       "family": "rim",
@@ -230,8 +236,11 @@
       },
       "confidence": "lean",
       "simple_pick": "PHI",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "DET": 36,
+        "PHI": 34
+      }
     },
     {
       "family": "free_throws",
@@ -273,8 +282,11 @@
       },
       "confidence": "lean",
       "simple_pick": "PHI",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "DET": 18,
+        "PHI": 26
+      }
     }
   ],
   "not_made": [
@@ -326,5 +338,10 @@
       "probability": 0.521,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-11T16:23:17+00:00",
+  "final_score": {
+    "DET": 110,
+    "PHI": 93
+  }
 }

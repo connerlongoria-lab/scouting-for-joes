@@ -93,8 +93,11 @@
       },
       "confidence": "strong",
       "simple_pick": "PHX",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "OKC": 29,
+        "PHX": 31
+      }
     },
     {
       "family": "mid_range",
@@ -136,8 +139,11 @@
       },
       "confidence": "strong",
       "simple_pick": "OKC",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "OKC": 37,
+        "PHX": 39
+      }
     },
     {
       "family": "paint",
@@ -179,8 +185,11 @@
       },
       "confidence": "strong",
       "simple_pick": "OKC",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "OKC": 60,
+        "PHX": 36
+      }
     },
     {
       "family": "assists",
@@ -222,8 +231,11 @@
       },
       "confidence": "lean",
       "simple_pick": "PHX",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "OKC": 16,
+        "PHX": 19
+      }
     },
     {
       "family": "pace",
@@ -263,8 +275,8 @@
       },
       "confidence": "lean",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": 92.5
     }
   ],
   "not_made": [
@@ -316,5 +328,10 @@
       "probability": 0.522,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-11T16:23:17+00:00",
+  "final_score": {
+    "OKC": 123,
+    "PHX": 104
+  }
 }

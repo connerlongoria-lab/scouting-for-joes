@@ -98,8 +98,11 @@
       },
       "confidence": "strong",
       "simple_pick": "DAL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "POR": 23,
+        "DAL": 27
+      }
     },
     {
       "family": "threes",
@@ -141,8 +144,11 @@
       },
       "confidence": "strong",
       "simple_pick": "POR",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "POR": 54,
+        "DAL": 31
+      }
     },
     {
       "family": "fast_break",
@@ -184,8 +190,11 @@
       },
       "confidence": "strong",
       "simple_pick": "DAL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "POR": 5,
+        "DAL": 21
+      }
     },
     {
       "family": "turnovers",
@@ -227,8 +236,11 @@
       },
       "confidence": "lean",
       "simple_pick": "DAL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "POR": 26,
+        "DAL": 15
+      }
     },
     {
       "family": "offensive_boards",
@@ -270,8 +282,11 @@
       },
       "confidence": "lean",
       "simple_pick": "POR",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "POR": 26,
+        "DAL": 10
+      }
     }
   ],
   "not_made": [
@@ -323,5 +338,10 @@
       "probability": 0.507,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-11T16:23:17+00:00",
+  "final_score": {
+    "POR": 95,
+    "DAL": 129
+  }
 }

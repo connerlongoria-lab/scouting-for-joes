@@ -78,8 +78,11 @@
       },
       "confidence": "strong",
       "simple_pick": "HOU",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "HOU": 42,
+        "LAC": 48
+      }
     },
     {
       "family": "pace",
@@ -119,8 +122,8 @@
       },
       "confidence": "strong",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": 101.0
     },
     {
       "family": "threes",
@@ -162,8 +165,11 @@
       },
       "confidence": "strong",
       "simple_pick": "LAC",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "HOU": 45,
+        "LAC": 36
+      }
     },
     {
       "family": "assists",
@@ -205,8 +211,11 @@
       },
       "confidence": "strong",
       "simple_pick": "HOU",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "HOU": 33,
+        "LAC": 25
+      }
     },
     {
       "family": "offensive_boards",
@@ -248,8 +257,11 @@
       },
       "confidence": "strong",
       "simple_pick": "HOU",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "HOU": 10,
+        "LAC": 12
+      }
     }
   ],
   "not_made": [
@@ -301,5 +313,10 @@
       "probability": 0.505,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-11T16:23:17+00:00",
+  "final_score": {
+    "HOU": 127,
+    "LAC": 113
+  }
 }
