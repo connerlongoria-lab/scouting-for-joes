@@ -1,0 +1,335 @@
+{
+  "slate_key": "2026-12-12_ATL_at_POR",
+  "season": "2026-27",
+  "game_date": "2026-12-12",
+  "away": "ATL",
+  "home": "POR",
+  "model": "calls-v6",
+  "frozen_at": "2026-12-12T15:34:17+00:00",
+  "espn_event_id": "401910097",
+  "tip_utc": "2026-12-13T03:00Z",
+  "national": [],
+  "data_through": "2026-12-10",
+  "record": "public",
+  "minutes_missing": {
+    "ATL": 0.173,
+    "POR": 0.213
+  },
+  "ruled_out": [
+    {
+      "team": "ATL",
+      "player": "Asa Newell",
+      "share": 0.01
+    },
+    {
+      "team": "ATL",
+      "player": "CJ McCollum",
+      "share": 0.067
+    },
+    {
+      "team": "ATL",
+      "player": "Henri Veesaar",
+      "share": null
+    },
+    {
+      "team": "ATL",
+      "player": "Luguentz Dort",
+      "share": 0.097
+    },
+    {
+      "team": "ATL",
+      "player": "Mouhamed Gueye",
+      "share": null
+    },
+    {
+      "team": "POR",
+      "player": "Damian Lillard",
+      "share": 0.093
+    },
+    {
+      "team": "POR",
+      "player": "Jrue Holiday",
+      "share": 0.107
+    },
+    {
+      "team": "POR",
+      "player": "Shaedon Sharpe",
+      "share": null
+    },
+    {
+      "team": "POR",
+      "player": "Vit Krejci",
+      "share": 0.013
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "ATL": 23,
+    "POR": 24
+  },
+  "calls": [
+    {
+      "family": "mid_range",
+      "metric": "mid_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "ATL",
+      "line": null,
+      "statement": "ATL attempts more mid-range shots than POR.",
+      "probability": 0.899,
+      "basis": {
+        "ATL": {
+          "averages": 24.7,
+          "expected": 26.4
+        },
+        "POR": {
+          "averages": 17.8,
+          "expected": 22.3
+        },
+        "POR_allows": 29.2,
+        "ATL_allows": 21.6,
+        "league_game_spread": 9.2,
+        "minutes_missing": {
+          "ATL": 0.173,
+          "POR": 0.213
+        },
+        "last_ten": {
+          "ATL": 23.3,
+          "POR": 14.8
+        },
+        "lean": {
+          "season": 0.619,
+          "last_ten": 0.32,
+          "home_court": 0.156,
+          "rest": 0.0
+        },
+        "home_court": "POR",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "ATL",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "rim",
+      "metric": "at_rim_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "POR",
+      "line": null,
+      "statement": "POR attempts more shots at the rim than ATL.",
+      "probability": 0.68,
+      "basis": {
+        "ATL": {
+          "averages": 26.6,
+          "expected": 24.6
+        },
+        "POR": {
+          "averages": 26.2,
+          "expected": 26.0
+        },
+        "POR_allows": 23.0,
+        "ATL_allows": 28.3,
+        "league_game_spread": 8.3,
+        "minutes_missing": {
+          "ATL": 0.173,
+          "POR": 0.213
+        },
+        "last_ten": {
+          "ATL": 24.5,
+          "POR": 30.9
+        },
+        "lean": {
+          "season": 0.218,
+          "last_ten": 0.124,
+          "home_court": 0.092,
+          "rest": -0.0
+        },
+        "home_court": "POR",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "ATL",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "FASTER",
+      "line": 98.3,
+      "statement": "The game is played faster than the league average of 98.3 possessions per 48 minutes.",
+      "probability": 0.673,
+      "basis": {
+        "ATL": {
+          "pace": 101.2
+        },
+        "POR": {
+          "pace": 99.3
+        },
+        "expected": 100.5,
+        "league_average": 98.3,
+        "league_game_spread": 4.4,
+        "minutes_missing": {
+          "ATL": 0.173,
+          "POR": 0.213
+        },
+        "last_ten": {
+          "ATL": 98.8,
+          "POR": 97.9
+        },
+        "lean": {
+          "season": 0.375,
+          "last_ten": 0.009,
+          "home_court": 0.0,
+          "rest": 0.0
+        },
+        "home_court": "POR",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": null,
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "ATL",
+      "line": null,
+      "statement": "ATL commits fewer turnovers than POR.",
+      "probability": 0.672,
+      "basis": {
+        "ATL": {
+          "averages": 15.3,
+          "expected": 14.9
+        },
+        "POR": {
+          "averages": 16.1,
+          "expected": 16.1
+        },
+        "POR_allows": 14.1,
+        "ATL_allows": 17.7,
+        "league_game_spread": 5.0,
+        "minutes_missing": {
+          "ATL": 0.173,
+          "POR": 0.213
+        },
+        "last_ten": {
+          "ATL": 15.3,
+          "POR": 15.9
+        },
+        "lean": {
+          "season": 0.333,
+          "last_ten": 0.091,
+          "home_court": -0.006,
+          "rest": 0.0
+        },
+        "home_court": "POR",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "ATL",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "POR",
+      "line": null,
+      "statement": "POR attempts more threes than ATL.",
+      "probability": 0.659,
+      "basis": {
+        "ATL": {
+          "averages": 42.3,
+          "expected": 38.3
+        },
+        "POR": {
+          "averages": 44.0,
+          "expected": 39.2
+        },
+        "POR_allows": 35.3,
+        "ATL_allows": 36.8,
+        "league_game_spread": 9.8,
+        "minutes_missing": {
+          "ATL": 0.173,
+          "POR": 0.213
+        },
+        "last_ten": {
+          "ATL": 41.0,
+          "POR": 44.8
+        },
+        "lean": {
+          "season": 0.084,
+          "last_ten": 0.238,
+          "home_court": 0.028,
+          "rest": -0.0
+        },
+        "home_court": "POR",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "POR",
+      "result": null,
+      "actual": null
+    }
+  ],
+  "not_made": [
+    {
+      "family": "first_quarter",
+      "statement": "POR wins the first quarter.",
+      "probability": 0.636,
+      "confidence": "lean"
+    },
+    {
+      "family": "corner_threes",
+      "statement": "POR attempts more corner threes than ATL.",
+      "probability": 0.63,
+      "confidence": "lean"
+    },
+    {
+      "family": "fast_break",
+      "statement": "ATL scores more fast break points than POR.",
+      "probability": 0.61,
+      "confidence": "lean"
+    },
+    {
+      "family": "top_unit_margin",
+      "statement": "POR's most-used five in the game has a better plus-minus than ATL's.",
+      "probability": 0.59,
+      "confidence": "lean"
+    },
+    {
+      "family": "free_throws",
+      "statement": "POR attempts more free throws than ATL.",
+      "probability": 0.567,
+      "confidence": "lean"
+    },
+    {
+      "family": "paint",
+      "statement": "POR outscores ATL in the paint.",
+      "probability": 0.54,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "assists",
+      "statement": "POR records more assists than ATL.",
+      "probability": 0.526,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "ATL grabs more offensive rebounds than POR.",
+      "probability": 0.518,
+      "confidence": "toss-up"
+    }
+  ]
+}

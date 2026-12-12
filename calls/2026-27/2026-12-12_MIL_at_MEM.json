@@ -1,0 +1,324 @@
+{
+  "slate_key": "2026-12-12_MIL_at_MEM",
+  "season": "2026-27",
+  "game_date": "2026-12-12",
+  "away": "MIL",
+  "home": "MEM",
+  "model": "calls-v6",
+  "frozen_at": "2026-12-12T15:34:06+00:00",
+  "espn_event_id": "401910090",
+  "tip_utc": "2026-12-12T22:00Z",
+  "national": [
+    "NBA TV"
+  ],
+  "data_through": "2026-12-10",
+  "record": "public",
+  "minutes_missing": {
+    "MIL": 0.188,
+    "MEM": 0.204
+  },
+  "ruled_out": [
+    {
+      "team": "MIL",
+      "player": "Kyle Kuzma",
+      "share": 0.105
+    },
+    {
+      "team": "MIL",
+      "player": "Myles Turner",
+      "share": 0.083
+    },
+    {
+      "team": "MEM",
+      "player": "Cameron Boozer",
+      "share": 0.082
+    },
+    {
+      "team": "MEM",
+      "player": "GG Jackson",
+      "share": 0.03
+    },
+    {
+      "team": "MEM",
+      "player": "Richie Saunders",
+      "share": null
+    },
+    {
+      "team": "MEM",
+      "player": "Ty Jerome",
+      "share": 0.092
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "MIL": 25,
+    "MEM": 25
+  },
+  "calls": [
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MEM",
+      "line": null,
+      "statement": "MEM records more assists than MIL.",
+      "probability": 0.672,
+      "basis": {
+        "MIL": {
+          "averages": 25.5,
+          "expected": 25.5
+        },
+        "MEM": {
+          "averages": 26.2,
+          "expected": 26.8
+        },
+        "MEM_allows": 24.2,
+        "MIL_allows": 28.2,
+        "league_game_spread": 7.1,
+        "minutes_missing": {
+          "MIL": 0.188,
+          "MEM": 0.204
+        },
+        "last_ten": {
+          "MIL": 26.6,
+          "MEM": 22.1
+        },
+        "lean": {
+          "season": 0.303,
+          "last_ten": 0.033,
+          "home_court": 0.093,
+          "rest": -0.0
+        },
+        "home_court": "MEM",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "MEM",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MEM",
+      "line": null,
+      "statement": "MEM scores more fast break points than MIL.",
+      "probability": 0.628,
+      "basis": {
+        "MIL": {
+          "averages": 13.2,
+          "expected": 12.9
+        },
+        "MEM": {
+          "averages": 14.0,
+          "expected": 14.1
+        },
+        "MEM_allows": 11.2,
+        "MIL_allows": 14.6,
+        "league_game_spread": 9.0,
+        "minutes_missing": {
+          "MIL": 0.188,
+          "MEM": 0.204
+        },
+        "last_ten": {
+          "MIL": 12.7,
+          "MEM": 11.5
+        },
+        "lean": {
+          "season": 0.171,
+          "last_ten": 0.072,
+          "home_court": 0.073,
+          "rest": -0.0
+        },
+        "home_court": "MEM",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "MEM",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "MEM",
+      "line": null,
+      "statement": "MEM commits fewer turnovers than MIL.",
+      "probability": 0.605,
+      "basis": {
+        "MIL": {
+          "averages": 16.0,
+          "expected": 15.2
+        },
+        "MEM": {
+          "averages": 15.8,
+          "expected": 14.6
+        },
+        "MEM_allows": 14.4,
+        "MIL_allows": 12.7,
+        "league_game_spread": 5.0,
+        "minutes_missing": {
+          "MIL": 0.188,
+          "MEM": 0.204
+        },
+        "last_ten": {
+          "MIL": 14.7,
+          "MEM": 15.6
+        },
+        "lean": {
+          "season": 0.153,
+          "last_ten": 0.093,
+          "home_court": 0.006,
+          "rest": -0.0
+        },
+        "home_court": "MEM",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "MEM",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "top_unit_margin",
+      "metric": "top_unit_margin",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MEM",
+      "line": null,
+      "statement": "MEM's most-used five in the game has a better plus-minus than MIL's.",
+      "probability": 0.599,
+      "basis": {
+        "MIL": {
+          "averages": 0.6,
+          "expected": 0.3
+        },
+        "MEM": {
+          "averages": 4.3,
+          "expected": 1.6
+        },
+        "MEM_allows": -0.9,
+        "MIL_allows": 0.2,
+        "league_game_spread": 14.8,
+        "minutes_missing": {
+          "MIL": 0.188,
+          "MEM": 0.204
+        },
+        "last_ten": {
+          "MIL": -1.3,
+          "MEM": 0.6
+        },
+        "lean": {
+          "season": 0.119,
+          "last_ten": 0.022,
+          "home_court": 0.106,
+          "rest": -0.0
+        },
+        "home_court": "MEM",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "MEM",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MEM",
+      "line": null,
+      "statement": "MEM attempts more threes than MIL.",
+      "probability": 0.588,
+      "basis": {
+        "MIL": {
+          "averages": 42.6,
+          "expected": 38.7
+        },
+        "MEM": {
+          "averages": 38.4,
+          "expected": 39.2
+        },
+        "MEM_allows": 36.3,
+        "MIL_allows": 42.1,
+        "league_game_spread": 9.8,
+        "minutes_missing": {
+          "MIL": 0.188,
+          "MEM": 0.204
+        },
+        "last_ten": {
+          "MIL": 40.8,
+          "MEM": 37.0
+        },
+        "lean": {
+          "season": 0.048,
+          "last_ten": 0.113,
+          "home_court": 0.028,
+          "rest": -0.0
+        },
+        "home_court": "MEM",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "MIL",
+      "result": null,
+      "actual": null
+    }
+  ],
+  "not_made": [
+    {
+      "family": "pace",
+      "statement": "The game is played slower than the league average of 98.3 possessions per 48 minutes.",
+      "probability": 0.551,
+      "confidence": "lean"
+    },
+    {
+      "family": "mid_range",
+      "statement": "MEM attempts more mid-range shots than MIL.",
+      "probability": 0.549,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "MEM wins the first quarter.",
+      "probability": 0.544,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "free_throws",
+      "statement": "MEM attempts more free throws than MIL.",
+      "probability": 0.532,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "paint",
+      "statement": "MEM outscores MIL in the paint.",
+      "probability": 0.516,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "rim",
+      "statement": "MIL attempts more shots at the rim than MEM.",
+      "probability": 0.51,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "MIL grabs more offensive rebounds than MEM.",
+      "probability": 0.506,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "corner_threes",
+      "statement": "MIL attempts more corner threes than MEM.",
+      "probability": 0.502,
+      "confidence": "toss-up"
+    }
+  ]
+}

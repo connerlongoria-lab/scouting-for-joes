@@ -1,0 +1,317 @@
+{
+  "slate_key": "2026-12-12_MIN_at_PHX",
+  "season": "2026-27",
+  "game_date": "2026-12-12",
+  "away": "MIN",
+  "home": "PHX",
+  "model": "calls-v6",
+  "frozen_at": "2026-12-12T15:34:14+00:00",
+  "espn_event_id": "401910095",
+  "tip_utc": "2026-12-13T02:00Z",
+  "national": [],
+  "data_through": "2026-12-10",
+  "record": "public",
+  "minutes_missing": {
+    "MIN": 0.139,
+    "PHX": 0.0
+  },
+  "ruled_out": [
+    {
+      "team": "MIN",
+      "player": "Anthony Edwards",
+      "share": 0.022
+    },
+    {
+      "team": "MIN",
+      "player": "Donte DiVincenzo",
+      "share": null
+    },
+    {
+      "team": "MIN",
+      "player": "Jaylen Clark",
+      "share": 0.027
+    },
+    {
+      "team": "MIN",
+      "player": "LaMelo Ball",
+      "share": 0.09
+    },
+    {
+      "team": "PHX",
+      "player": "Mark Williams",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "MIN": 25,
+    "PHX": 23
+  },
+  "calls": [
+    {
+      "family": "mid_range",
+      "metric": "mid_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "PHX",
+      "line": null,
+      "statement": "PHX attempts more mid-range shots than MIN.",
+      "probability": 0.679,
+      "basis": {
+        "MIN": {
+          "averages": 22.5,
+          "expected": 25.6
+        },
+        "PHX": {
+          "averages": 32.0,
+          "expected": 27.9
+        },
+        "PHX_allows": 28.1,
+        "MIN_allows": 25.9,
+        "league_game_spread": 9.2,
+        "minutes_missing": {
+          "MIN": 0.139,
+          "PHX": 0.0
+        },
+        "last_ten": {
+          "MIN": 22.0,
+          "PHX": 34.6
+        },
+        "lean": {
+          "season": 0.365,
+          "last_ten": 0.19,
+          "home_court": -0.156,
+          "rest": -0.0
+        },
+        "home_court": "PHX",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "PHX",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIN",
+      "line": null,
+      "statement": "MIN outscores PHX in the paint.",
+      "probability": 0.661,
+      "basis": {
+        "MIN": {
+          "averages": 51.2,
+          "expected": 48.6
+        },
+        "PHX": {
+          "averages": 44.8,
+          "expected": 46.5
+        },
+        "PHX_allows": 48.1,
+        "MIN_allows": 48.0,
+        "league_game_spread": 12.9,
+        "minutes_missing": {
+          "MIN": 0.139,
+          "PHX": 0.0
+        },
+        "last_ten": {
+          "MIN": 51.6,
+          "PHX": 44.0
+        },
+        "lean": {
+          "season": 0.165,
+          "last_ten": 0.27,
+          "home_court": -0.052,
+          "rest": 0.0
+        },
+        "home_court": "PHX",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "MIN",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIN",
+      "line": null,
+      "statement": "MIN grabs more offensive rebounds than PHX.",
+      "probability": 0.609,
+      "basis": {
+        "MIN": {
+          "averages": 12.6,
+          "expected": 12.8
+        },
+        "PHX": {
+          "averages": 11.7,
+          "expected": 11.9
+        },
+        "PHX_allows": 13.8,
+        "MIN_allows": 12.1,
+        "league_game_spread": 5.8,
+        "minutes_missing": {
+          "MIN": 0.139,
+          "PHX": 0.0
+        },
+        "last_ten": {
+          "MIN": 11.3,
+          "PHX": 12.0
+        },
+        "lean": {
+          "season": 0.187,
+          "last_ten": 0.057,
+          "home_court": 0.022,
+          "rest": 0.0
+        },
+        "home_court": "PHX",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "MIN",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIN",
+      "line": null,
+      "statement": "MIN attempts more free throws than PHX.",
+      "probability": 0.606,
+      "basis": {
+        "MIN": {
+          "averages": 25.3,
+          "expected": 24.8
+        },
+        "PHX": {
+          "averages": 21.7,
+          "expected": 22.7
+        },
+        "PHX_allows": 25.2,
+        "MIN_allows": 22.3,
+        "league_game_spread": 8.8,
+        "minutes_missing": {
+          "MIN": 0.139,
+          "PHX": 0.0
+        },
+        "last_ten": {
+          "MIN": 23.7,
+          "PHX": 22.4
+        },
+        "lean": {
+          "season": 0.277,
+          "last_ten": 0.026,
+          "home_court": -0.055,
+          "rest": 0.0
+        },
+        "home_court": "PHX",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "MIN",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "top_unit_margin",
+      "metric": "top_unit_margin",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIN",
+      "line": null,
+      "statement": "MIN's most-used five in the game has a better plus-minus than PHX's.",
+      "probability": 0.605,
+      "basis": {
+        "MIN": {
+          "averages": 2.4,
+          "expected": 2.3
+        },
+        "PHX": {
+          "averages": -3.1,
+          "expected": -1.2
+        },
+        "PHX_allows": 3.6,
+        "MIN_allows": -1.2,
+        "league_game_spread": 14.8,
+        "minutes_missing": {
+          "MIN": 0.139,
+          "PHX": 0.0
+        },
+        "last_ten": {
+          "MIN": 0.5,
+          "PHX": -1.9
+        },
+        "lean": {
+          "season": 0.302,
+          "last_ten": 0.068,
+          "home_court": -0.106,
+          "rest": 0.0
+        },
+        "home_court": "PHX",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "MIN",
+      "result": null,
+      "actual": null
+    }
+  ],
+  "not_made": [
+    {
+      "family": "rim",
+      "statement": "MIN attempts more shots at the rim than PHX.",
+      "probability": 0.624,
+      "confidence": "lean"
+    },
+    {
+      "family": "fast_break",
+      "statement": "MIN scores more fast break points than PHX.",
+      "probability": 0.604,
+      "confidence": "lean"
+    },
+    {
+      "family": "corner_threes",
+      "statement": "MIN attempts more corner threes than PHX.",
+      "probability": 0.584,
+      "confidence": "lean"
+    },
+    {
+      "family": "pace",
+      "statement": "The game is played slower than the league average of 98.3 possessions per 48 minutes.",
+      "probability": 0.555,
+      "confidence": "lean"
+    },
+    {
+      "family": "assists",
+      "statement": "MIN records more assists than PHX.",
+      "probability": 0.534,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "turnovers",
+      "statement": "PHX commits fewer turnovers than MIN.",
+      "probability": 0.531,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "threes",
+      "statement": "MIN attempts more threes than PHX.",
+      "probability": 0.528,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "MIN wins the first quarter.",
+      "probability": 0.501,
+      "confidence": "toss-up"
+    }
+  ]
+}

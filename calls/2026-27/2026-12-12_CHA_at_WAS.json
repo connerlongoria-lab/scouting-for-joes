@@ -1,0 +1,310 @@
+{
+  "slate_key": "2026-12-12_CHA_at_WAS",
+  "season": "2026-27",
+  "game_date": "2026-12-12",
+  "away": "CHA",
+  "home": "WAS",
+  "model": "calls-v6",
+  "frozen_at": "2026-12-12T15:34:08+00:00",
+  "espn_event_id": "401910091",
+  "tip_utc": "2026-12-13T00:00Z",
+  "national": [],
+  "data_through": "2026-12-10",
+  "record": "public",
+  "minutes_missing": {
+    "CHA": 0.001,
+    "WAS": 0.013
+  },
+  "ruled_out": [
+    {
+      "team": "CHA",
+      "player": "Kon Knueppel",
+      "share": 0.001
+    },
+    {
+      "team": "WAS",
+      "player": "Jamir Watkins",
+      "share": null
+    },
+    {
+      "team": "WAS",
+      "player": "Justin Champagnie",
+      "share": 0.013
+    },
+    {
+      "team": "WAS",
+      "player": "Tristan Vukcevic",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "CHA": 22,
+    "WAS": 24
+  },
+  "calls": [
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 98.3,
+      "statement": "The game is played slower than the league average of 98.3 possessions per 48 minutes.",
+      "probability": 0.902,
+      "basis": {
+        "CHA": {
+          "pace": 94.4
+        },
+        "WAS": {
+          "pace": 98.2
+        },
+        "expected": 95.5,
+        "league_average": 98.3,
+        "league_game_spread": 4.4,
+        "minutes_missing": {
+          "CHA": 0.001,
+          "WAS": 0.013
+        },
+        "last_ten": {
+          "CHA": 92.3,
+          "WAS": 96.6
+        },
+        "lean": {
+          "season": 0.467,
+          "last_ten": 0.64,
+          "home_court": -0.0,
+          "rest": -0.0
+        },
+        "home_court": "WAS",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": null,
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "CHA",
+      "line": null,
+      "statement": "CHA attempts more threes than WAS.",
+      "probability": 0.878,
+      "basis": {
+        "CHA": {
+          "averages": 43.9,
+          "expected": 40.0
+        },
+        "WAS": {
+          "averages": 33.1,
+          "expected": 35.3
+        },
+        "WAS_allows": 38.2,
+        "CHA_allows": 35.5,
+        "league_game_spread": 9.8,
+        "minutes_missing": {
+          "CHA": 0.001,
+          "WAS": 0.013
+        },
+        "last_ten": {
+          "CHA": 43.5,
+          "WAS": 33.4
+        },
+        "lean": {
+          "season": 0.465,
+          "last_ten": 0.559,
+          "home_court": -0.028,
+          "rest": 0.0
+        },
+        "home_court": "WAS",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "CHA",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "CHA",
+      "line": null,
+      "statement": "CHA grabs more offensive rebounds than WAS.",
+      "probability": 0.816,
+      "basis": {
+        "CHA": {
+          "averages": 15.3,
+          "expected": 13.4
+        },
+        "WAS": {
+          "averages": 10.1,
+          "expected": 10.5
+        },
+        "WAS_allows": 12.8,
+        "CHA_allows": 9.5,
+        "league_game_spread": 5.8,
+        "minutes_missing": {
+          "CHA": 0.001,
+          "WAS": 0.013
+        },
+        "last_ten": {
+          "CHA": 15.6,
+          "WAS": 9.1
+        },
+        "lean": {
+          "season": 0.613,
+          "last_ten": 0.227,
+          "home_court": 0.022,
+          "rest": 0.0
+        },
+        "home_court": "WAS",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "CHA",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "WAS",
+      "line": null,
+      "statement": "WAS attempts more free throws than CHA.",
+      "probability": 0.64,
+      "basis": {
+        "CHA": {
+          "averages": 20.8,
+          "expected": 21.9
+        },
+        "WAS": {
+          "averages": 24.9,
+          "expected": 23.6
+        },
+        "WAS_allows": 21.2,
+        "CHA_allows": 22.0,
+        "league_game_spread": 8.8,
+        "minutes_missing": {
+          "CHA": 0.001,
+          "WAS": 0.013
+        },
+        "last_ten": {
+          "CHA": 23.4,
+          "WAS": 23.5
+        },
+        "lean": {
+          "season": 0.222,
+          "last_ten": 0.053,
+          "home_court": 0.055,
+          "rest": -0.0
+        },
+        "home_court": "WAS",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "WAS",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "top_unit_margin",
+      "metric": "top_unit_margin",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "WAS",
+      "line": null,
+      "statement": "WAS's most-used five in the game has a better plus-minus than CHA's.",
+      "probability": 0.636,
+      "basis": {
+        "CHA": {
+          "averages": -1.0,
+          "expected": -0.2
+        },
+        "WAS": {
+          "averages": 2.0,
+          "expected": 2.0
+        },
+        "WAS_allows": -0.3,
+        "CHA_allows": 3.0,
+        "league_game_spread": 14.8,
+        "minutes_missing": {
+          "CHA": 0.001,
+          "WAS": 0.013
+        },
+        "last_ten": {
+          "CHA": -1.1,
+          "WAS": 2.9
+        },
+        "lean": {
+          "season": 0.192,
+          "last_ten": 0.048,
+          "home_court": 0.106,
+          "rest": -0.0
+        },
+        "home_court": "WAS",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "WAS",
+      "result": null,
+      "actual": null
+    }
+  ],
+  "not_made": [
+    {
+      "family": "corner_threes",
+      "statement": "CHA attempts more corner threes than WAS.",
+      "probability": 0.66,
+      "confidence": "strong"
+    },
+    {
+      "family": "fast_break",
+      "statement": "WAS scores more fast break points than CHA.",
+      "probability": 0.625,
+      "confidence": "lean"
+    },
+    {
+      "family": "paint",
+      "statement": "WAS outscores CHA in the paint.",
+      "probability": 0.594,
+      "confidence": "lean"
+    },
+    {
+      "family": "turnovers",
+      "statement": "WAS commits fewer turnovers than CHA.",
+      "probability": 0.587,
+      "confidence": "lean"
+    },
+    {
+      "family": "mid_range",
+      "statement": "WAS attempts more mid-range shots than CHA.",
+      "probability": 0.586,
+      "confidence": "lean"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "WAS wins the first quarter.",
+      "probability": 0.512,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "rim",
+      "statement": "CHA attempts more shots at the rim than WAS.",
+      "probability": 0.503,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "assists",
+      "statement": "WAS records more assists than CHA.",
+      "probability": 0.502,
+      "confidence": "toss-up"
+    }
+  ]
+}

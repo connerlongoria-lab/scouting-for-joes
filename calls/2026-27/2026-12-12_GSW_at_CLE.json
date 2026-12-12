@@ -1,0 +1,312 @@
+{
+  "slate_key": "2026-12-12_GSW_at_CLE",
+  "season": "2026-27",
+  "game_date": "2026-12-12",
+  "away": "GSW",
+  "home": "CLE",
+  "model": "calls-v6",
+  "frozen_at": "2026-12-12T15:34:11+00:00",
+  "espn_event_id": "401910093",
+  "tip_utc": "2026-12-13T01:00Z",
+  "national": [],
+  "data_through": "2026-12-10",
+  "record": "public",
+  "minutes_missing": {
+    "GSW": 0.0,
+    "CLE": 0.018
+  },
+  "ruled_out": [
+    {
+      "team": "GSW",
+      "player": "Jimmy Butler III",
+      "share": null
+    },
+    {
+      "team": "GSW",
+      "player": "Moses Moody",
+      "share": null
+    },
+    {
+      "team": "CLE",
+      "player": "Nae'Qwan Tomlin",
+      "share": null
+    },
+    {
+      "team": "CLE",
+      "player": "Norchad Omier",
+      "share": 0.018
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "GSW": 23,
+    "CLE": 24
+  },
+  "calls": [
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "CLE",
+      "line": null,
+      "statement": "CLE wins the first quarter.",
+      "probability": 0.635,
+      "basis": {
+        "GSW": {
+          "averages": 25.9,
+          "expected": 27.1
+        },
+        "CLE": {
+          "averages": 28.7,
+          "expected": 28.5
+        },
+        "CLE_allows": 27.6,
+        "GSW_allows": 28.8,
+        "league_game_spread": 8.9,
+        "minutes_missing": {
+          "GSW": 0.0,
+          "CLE": 0.018
+        },
+        "last_ten": {
+          "GSW": 25.6,
+          "CLE": 27.7
+        },
+        "lean": {
+          "season": 0.257,
+          "last_ten": -0.003,
+          "home_court": 0.087,
+          "rest": -0.0
+        },
+        "home_court": "CLE",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "CLE",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "rim",
+      "metric": "at_rim_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "CLE",
+      "line": null,
+      "statement": "CLE attempts more shots at the rim than GSW.",
+      "probability": 0.63,
+      "basis": {
+        "GSW": {
+          "averages": 20.1,
+          "expected": 23.8
+        },
+        "CLE": {
+          "averages": 28.0,
+          "expected": 24.4
+        },
+        "CLE_allows": 27.0,
+        "GSW_allows": 20.8,
+        "league_game_spread": 8.3,
+        "minutes_missing": {
+          "GSW": 0.0,
+          "CLE": 0.018
+        },
+        "last_ten": {
+          "GSW": 20.9,
+          "CLE": 30.7
+        },
+        "lean": {
+          "season": 0.089,
+          "last_ten": 0.127,
+          "home_court": 0.092,
+          "rest": -0.0
+        },
+        "home_court": "CLE",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "CLE",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "top_unit_margin",
+      "metric": "top_unit_margin",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "CLE",
+      "line": null,
+      "statement": "CLE's most-used five in the game has a better plus-minus than GSW's.",
+      "probability": 0.603,
+      "basis": {
+        "GSW": {
+          "averages": -2.9,
+          "expected": -0.6
+        },
+        "CLE": {
+          "averages": -1.1,
+          "expected": 0.5
+        },
+        "CLE_allows": 0.4,
+        "GSW_allows": 1.9,
+        "league_game_spread": 14.8,
+        "minutes_missing": {
+          "GSW": 0.0,
+          "CLE": 0.018
+        },
+        "last_ten": {
+          "GSW": -3.8,
+          "CLE": -0.6
+        },
+        "lean": {
+          "season": 0.099,
+          "last_ten": 0.053,
+          "home_court": 0.106,
+          "rest": -0.0
+        },
+        "home_court": "CLE",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "CLE",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "CLE",
+      "line": null,
+      "statement": "CLE scores more fast break points than GSW.",
+      "probability": 0.598,
+      "basis": {
+        "GSW": {
+          "averages": 11.3,
+          "expected": 13.3
+        },
+        "CLE": {
+          "averages": 12.2,
+          "expected": 14.0
+        },
+        "CLE_allows": 14.7,
+        "GSW_allows": 15.9,
+        "league_game_spread": 9.0,
+        "minutes_missing": {
+          "GSW": 0.0,
+          "CLE": 0.018
+        },
+        "last_ten": {
+          "GSW": 10.6,
+          "CLE": 10.3
+        },
+        "lean": {
+          "season": 0.104,
+          "last_ten": 0.062,
+          "home_court": 0.073,
+          "rest": -0.0
+        },
+        "home_court": "CLE",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "CLE",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "GSW",
+      "line": null,
+      "statement": "GSW attempts more threes than CLE.",
+      "probability": 0.596,
+      "basis": {
+        "GSW": {
+          "averages": 41.7,
+          "expected": 39.6
+        },
+        "CLE": {
+          "averages": 39.8,
+          "expected": 38.7
+        },
+        "CLE_allows": 39.3,
+        "GSW_allows": 38.7,
+        "league_game_spread": 9.8,
+        "minutes_missing": {
+          "GSW": 0.0,
+          "CLE": 0.018
+        },
+        "last_ten": {
+          "GSW": 41.8,
+          "CLE": 37.1
+        },
+        "lean": {
+          "season": 0.091,
+          "last_ten": 0.144,
+          "home_court": -0.028,
+          "rest": 0.0
+        },
+        "home_court": "CLE",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "GSW",
+      "result": null,
+      "actual": null
+    }
+  ],
+  "not_made": [
+    {
+      "family": "paint",
+      "statement": "CLE outscores GSW in the paint.",
+      "probability": 0.628,
+      "confidence": "lean"
+    },
+    {
+      "family": "pace",
+      "statement": "The game is played faster than the league average of 98.3 possessions per 48 minutes.",
+      "probability": 0.587,
+      "confidence": "lean"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "GSW grabs more offensive rebounds than CLE.",
+      "probability": 0.572,
+      "confidence": "lean"
+    },
+    {
+      "family": "assists",
+      "statement": "GSW records more assists than CLE.",
+      "probability": 0.57,
+      "confidence": "lean"
+    },
+    {
+      "family": "free_throws",
+      "statement": "GSW attempts more free throws than CLE.",
+      "probability": 0.546,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "mid_range",
+      "statement": "GSW attempts more mid-range shots than CLE.",
+      "probability": 0.521,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "corner_threes",
+      "statement": "GSW attempts more corner threes than CLE.",
+      "probability": 0.512,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "turnovers",
+      "statement": "CLE commits fewer turnovers than GSW.",
+      "probability": 0.5,
+      "confidence": "toss-up"
+    }
+  ]
+}

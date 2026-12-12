@@ -1,0 +1,312 @@
+{
+  "slate_key": "2026-12-12_DEN_at_UTA",
+  "season": "2026-27",
+  "game_date": "2026-12-12",
+  "away": "DEN",
+  "home": "UTA",
+  "model": "calls-v6",
+  "frozen_at": "2026-12-12T15:34:15+00:00",
+  "espn_event_id": "401910096",
+  "tip_utc": "2026-12-13T02:30Z",
+  "national": [],
+  "data_through": "2026-12-10",
+  "record": "public",
+  "minutes_missing": {
+    "DEN": 0.037,
+    "UTA": 0.149
+  },
+  "ruled_out": [
+    {
+      "team": "DEN",
+      "player": "Spencer Jones",
+      "share": 0.037
+    },
+    {
+      "team": "UTA",
+      "player": "Jaren Jackson Jr.",
+      "share": 0.017
+    },
+    {
+      "team": "UTA",
+      "player": "Josh Green",
+      "share": 0.066
+    },
+    {
+      "team": "UTA",
+      "player": "Svi Mykhailiuk",
+      "share": 0.066
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "DEN": 22,
+    "UTA": 25
+  },
+  "calls": [
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "DEN",
+      "line": null,
+      "statement": "DEN commits fewer turnovers than UTA.",
+      "probability": 0.717,
+      "basis": {
+        "DEN": {
+          "averages": 13.7,
+          "expected": 14.3
+        },
+        "UTA": {
+          "averages": 17.4,
+          "expected": 15.7
+        },
+        "UTA_allows": 13.9,
+        "DEN_allows": 14.7,
+        "league_game_spread": 5.0,
+        "minutes_missing": {
+          "DEN": 0.037,
+          "UTA": 0.149
+        },
+        "last_ten": {
+          "DEN": 13.6,
+          "UTA": 18.7
+        },
+        "lean": {
+          "season": 0.372,
+          "last_ten": 0.174,
+          "home_court": -0.006,
+          "rest": 0.0
+        },
+        "home_court": "UTA",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "DEN",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "mid_range",
+      "metric": "mid_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DEN",
+      "line": null,
+      "statement": "DEN attempts more mid-range shots than UTA.",
+      "probability": 0.713,
+      "basis": {
+        "DEN": {
+          "averages": 31.1,
+          "expected": 29.2
+        },
+        "UTA": {
+          "averages": 31.9,
+          "expected": 27.9
+        },
+        "UTA_allows": 31.1,
+        "DEN_allows": 26.6,
+        "league_game_spread": 9.2,
+        "minutes_missing": {
+          "DEN": 0.037,
+          "UTA": 0.149
+        },
+        "last_ten": {
+          "DEN": 30.8,
+          "UTA": 30.1
+        },
+        "lean": {
+          "season": 0.193,
+          "last_ten": 0.134,
+          "home_court": 0.156,
+          "rest": 0.0
+        },
+        "home_court": "UTA",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "UTA",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "UTA",
+      "line": null,
+      "statement": "UTA attempts more threes than DEN.",
+      "probability": 0.703,
+      "basis": {
+        "DEN": {
+          "averages": 31.8,
+          "expected": 35.4
+        },
+        "UTA": {
+          "averages": 36.6,
+          "expected": 37.8
+        },
+        "UTA_allows": 36.5,
+        "DEN_allows": 39.0,
+        "league_game_spread": 9.8,
+        "minutes_missing": {
+          "DEN": 0.037,
+          "UTA": 0.149
+        },
+        "last_ten": {
+          "DEN": 32.9,
+          "UTA": 36.3
+        },
+        "lean": {
+          "season": 0.242,
+          "last_ten": 0.184,
+          "home_court": 0.028,
+          "rest": -0.0
+        },
+        "home_court": "UTA",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "UTA",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "UTA",
+      "line": null,
+      "statement": "UTA records more assists than DEN.",
+      "probability": 0.694,
+      "basis": {
+        "DEN": {
+          "averages": 27.3,
+          "expected": 26.0
+        },
+        "UTA": {
+          "averages": 26.2,
+          "expected": 27.2
+        },
+        "UTA_allows": 24.2,
+        "DEN_allows": 29.2,
+        "league_game_spread": 7.1,
+        "minutes_missing": {
+          "DEN": 0.037,
+          "UTA": 0.149
+        },
+        "last_ten": {
+          "DEN": 27.4,
+          "UTA": 28.2
+        },
+        "lean": {
+          "season": 0.274,
+          "last_ten": 0.119,
+          "home_court": 0.093,
+          "rest": -0.0
+        },
+        "home_court": "UTA",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "DEN",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DEN",
+      "line": null,
+      "statement": "DEN attempts more free throws than UTA.",
+      "probability": 0.693,
+      "basis": {
+        "DEN": {
+          "averages": 24.9,
+          "expected": 26.0
+        },
+        "UTA": {
+          "averages": 24.4,
+          "expected": 22.9
+        },
+        "UTA_allows": 29.6,
+        "DEN_allows": 20.2,
+        "league_game_spread": 8.8,
+        "minutes_missing": {
+          "DEN": 0.037,
+          "UTA": 0.149
+        },
+        "last_ten": {
+          "DEN": 23.8,
+          "UTA": 25.1
+        },
+        "lean": {
+          "season": 0.41,
+          "last_ten": 0.108,
+          "home_court": -0.055,
+          "rest": 0.0
+        },
+        "home_court": "UTA",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "DEN",
+      "result": null,
+      "actual": null
+    }
+  ],
+  "not_made": [
+    {
+      "family": "corner_threes",
+      "statement": "UTA attempts more corner threes than DEN.",
+      "probability": 0.701,
+      "confidence": "strong"
+    },
+    {
+      "family": "pace",
+      "statement": "The game is played faster than the league average of 98.3 possessions per 48 minutes.",
+      "probability": 0.596,
+      "confidence": "lean"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "UTA grabs more offensive rebounds than DEN.",
+      "probability": 0.565,
+      "confidence": "lean"
+    },
+    {
+      "family": "paint",
+      "statement": "UTA outscores DEN in the paint.",
+      "probability": 0.551,
+      "confidence": "lean"
+    },
+    {
+      "family": "fast_break",
+      "statement": "DEN scores more fast break points than UTA.",
+      "probability": 0.536,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "top_unit_margin",
+      "statement": "DEN's most-used five in the game has a better plus-minus than UTA's.",
+      "probability": 0.531,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "rim",
+      "statement": "DEN attempts more shots at the rim than UTA.",
+      "probability": 0.515,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "DEN wins the first quarter.",
+      "probability": 0.504,
+      "confidence": "toss-up"
+    }
+  ]
+}
