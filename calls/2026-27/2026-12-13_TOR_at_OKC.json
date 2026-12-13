@@ -1,0 +1,320 @@
+{
+  "slate_key": "2026-12-13_TOR_at_OKC",
+  "season": "2026-27",
+  "game_date": "2026-12-13",
+  "away": "TOR",
+  "home": "OKC",
+  "model": "calls-v6",
+  "frozen_at": "2026-12-13T14:26:16+00:00",
+  "espn_event_id": "401910099",
+  "tip_utc": "2026-12-13T20:30Z",
+  "national": [],
+  "data_through": "2026-12-12",
+  "record": "public",
+  "minutes_missing": {
+    "TOR": 0.033,
+    "OKC": 0.041
+  },
+  "ruled_out": [
+    {
+      "team": "TOR",
+      "player": "Kawhi Leonard",
+      "share": 0.009
+    },
+    {
+      "team": "TOR",
+      "player": "Trayce Jackson-Davis",
+      "share": 0.024
+    },
+    {
+      "team": "OKC",
+      "player": "Cason Wallace",
+      "share": 0.008
+    },
+    {
+      "team": "OKC",
+      "player": "Chet Holmgren",
+      "share": 0.016
+    },
+    {
+      "team": "OKC",
+      "player": "Jalen Williams",
+      "share": 0.016
+    },
+    {
+      "team": "OKC",
+      "player": "Thomas Sorber",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "TOR": 23,
+    "OKC": 24
+  },
+  "calls": [
+    {
+      "family": "corner_threes",
+      "metric": "corner3_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "TOR",
+      "line": null,
+      "statement": "TOR attempts more corner threes than OKC.",
+      "probability": 0.78,
+      "basis": {
+        "TOR": {
+          "averages": 9.1,
+          "expected": 10.9
+        },
+        "OKC": {
+          "averages": 8.3,
+          "expected": 8.8
+        },
+        "OKC_allows": 13.3,
+        "TOR_allows": 7.9,
+        "league_game_spread": 5.2,
+        "minutes_missing": {
+          "TOR": 0.033,
+          "OKC": 0.041
+        },
+        "last_ten": {
+          "TOR": 8.6,
+          "OKC": 9.0
+        },
+        "lean": {
+          "season": 0.456,
+          "last_ten": 0.278,
+          "home_court": -0.019,
+          "rest": 0.0
+        },
+        "home_court": "OKC",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "TOR",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 98.3,
+      "statement": "The game is played slower than the league average of 98.3 possessions per 48 minutes.",
+      "probability": 0.761,
+      "basis": {
+        "TOR": {
+          "pace": 96.7
+        },
+        "OKC": {
+          "pace": 98.2
+        },
+        "expected": 97.1,
+        "league_average": 98.3,
+        "league_game_spread": 4.4,
+        "minutes_missing": {
+          "TOR": 0.033,
+          "OKC": 0.041
+        },
+        "last_ten": {
+          "TOR": 93.7,
+          "OKC": 97.8
+        },
+        "lean": {
+          "season": 0.194,
+          "last_ten": 0.414,
+          "home_court": -0.0,
+          "rest": -0.0
+        },
+        "home_court": "OKC",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": null,
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "TOR",
+      "line": null,
+      "statement": "TOR records more assists than OKC.",
+      "probability": 0.744,
+      "basis": {
+        "TOR": {
+          "averages": 28.5,
+          "expected": 26.9
+        },
+        "OKC": {
+          "averages": 23.2,
+          "expected": 24.6
+        },
+        "OKC_allows": 25.8,
+        "TOR_allows": 24.5,
+        "league_game_spread": 7.0,
+        "minutes_missing": {
+          "TOR": 0.033,
+          "OKC": 0.041
+        },
+        "last_ten": {
+          "TOR": 29.1,
+          "OKC": 23.8
+        },
+        "lean": {
+          "season": 0.497,
+          "last_ten": 0.226,
+          "home_court": -0.093,
+          "rest": 0.0
+        },
+        "home_court": "OKC",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "TOR",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "rim",
+      "metric": "at_rim_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "OKC",
+      "line": null,
+      "statement": "OKC attempts more shots at the rim than TOR.",
+      "probability": 0.7,
+      "basis": {
+        "TOR": {
+          "averages": 24.7,
+          "expected": 24.1
+        },
+        "OKC": {
+          "averages": 27.3,
+          "expected": 25.3
+        },
+        "OKC_allows": 23.4,
+        "TOR_allows": 24.4,
+        "league_game_spread": 8.2,
+        "minutes_missing": {
+          "TOR": 0.033,
+          "OKC": 0.041
+        },
+        "last_ten": {
+          "TOR": 21.8,
+          "OKC": 30.7
+        },
+        "lean": {
+          "season": 0.19,
+          "last_ten": 0.204,
+          "home_court": 0.092,
+          "rest": -0.0
+        },
+        "home_court": "OKC",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "OKC",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "OKC",
+      "line": null,
+      "statement": "OKC attempts more free throws than TOR.",
+      "probability": 0.627,
+      "basis": {
+        "TOR": {
+          "averages": 24.6,
+          "expected": 23.2
+        },
+        "OKC": {
+          "averages": 21.0,
+          "expected": 24.5
+        },
+        "OKC_allows": 21.2,
+        "TOR_allows": 28.4,
+        "league_game_spread": 8.8,
+        "minutes_missing": {
+          "TOR": 0.033,
+          "OKC": 0.041
+        },
+        "last_ten": {
+          "TOR": 22.7,
+          "OKC": 19.2
+        },
+        "lean": {
+          "season": 0.161,
+          "last_ten": 0.081,
+          "home_court": 0.055,
+          "rest": -0.0
+        },
+        "home_court": "OKC",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "TOR",
+      "result": null,
+      "actual": null
+    }
+  ],
+  "not_made": [
+    {
+      "family": "threes",
+      "statement": "TOR attempts more threes than OKC.",
+      "probability": 0.779,
+      "confidence": "strong"
+    },
+    {
+      "family": "paint",
+      "statement": "OKC outscores TOR in the paint.",
+      "probability": 0.678,
+      "confidence": "strong"
+    },
+    {
+      "family": "mid_range",
+      "statement": "TOR attempts more mid-range shots than OKC.",
+      "probability": 0.622,
+      "confidence": "lean"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "TOR grabs more offensive rebounds than OKC.",
+      "probability": 0.617,
+      "confidence": "lean"
+    },
+    {
+      "family": "fast_break",
+      "statement": "TOR scores more fast break points than OKC.",
+      "probability": 0.607,
+      "confidence": "lean"
+    },
+    {
+      "family": "turnovers",
+      "statement": "TOR commits fewer turnovers than OKC.",
+      "probability": 0.584,
+      "confidence": "lean"
+    },
+    {
+      "family": "top_unit_margin",
+      "statement": "OKC's most-used five in the game has a better plus-minus than TOR's.",
+      "probability": 0.555,
+      "confidence": "lean"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "OKC wins the first quarter.",
+      "probability": 0.516,
+      "confidence": "toss-up"
+    }
+  ]
+}

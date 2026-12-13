@@ -108,8 +108,11 @@
       },
       "confidence": "strong",
       "simple_pick": "ATL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "ATL": 25,
+        "POR": 19
+      }
     },
     {
       "family": "rim",
@@ -151,8 +154,11 @@
       },
       "confidence": "strong",
       "simple_pick": "ATL",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "ATL": 28,
+        "POR": 25
+      }
     },
     {
       "family": "pace",
@@ -192,8 +198,8 @@
       },
       "confidence": "strong",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": 101.0
     },
     {
       "family": "turnovers",
@@ -235,8 +241,11 @@
       },
       "confidence": "strong",
       "simple_pick": "ATL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "ATL": 13,
+        "POR": 18
+      }
     },
     {
       "family": "threes",
@@ -278,8 +287,11 @@
       },
       "confidence": "strong",
       "simple_pick": "POR",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "ATL": 40,
+        "POR": 46
+      }
     }
   ],
   "not_made": [
@@ -331,5 +343,10 @@
       "probability": 0.518,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-13T14:26:12+00:00",
+  "final_score": {
+    "ATL": 121,
+    "POR": 114
+  }
 }

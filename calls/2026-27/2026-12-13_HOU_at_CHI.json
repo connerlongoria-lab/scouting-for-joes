@@ -1,0 +1,302 @@
+{
+  "slate_key": "2026-12-13_HOU_at_CHI",
+  "season": "2026-27",
+  "game_date": "2026-12-13",
+  "away": "HOU",
+  "home": "CHI",
+  "model": "calls-v6",
+  "frozen_at": "2026-12-13T14:26:19+00:00",
+  "espn_event_id": "401910101",
+  "tip_utc": "2026-12-13T23:00Z",
+  "national": [],
+  "data_through": "2026-12-12",
+  "record": "public",
+  "minutes_missing": {
+    "HOU": 0.0,
+    "CHI": 0.129
+  },
+  "ruled_out": [
+    {
+      "team": "CHI",
+      "player": "Caleb Wilson",
+      "share": 0.055
+    },
+    {
+      "team": "CHI",
+      "player": "Norman Powell",
+      "share": 0.074
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "HOU": 24,
+    "CHI": 23
+  },
+  "calls": [
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "CHI",
+      "line": null,
+      "statement": "CHI attempts more threes than HOU.",
+      "probability": 0.806,
+      "basis": {
+        "HOU": {
+          "averages": 33.5,
+          "expected": 35.5
+        },
+        "CHI": {
+          "averages": 41.2,
+          "expected": 38.5
+        },
+        "CHI_allows": 35.5,
+        "HOU_allows": 37.0,
+        "league_game_spread": 9.7,
+        "minutes_missing": {
+          "HOU": 0.0,
+          "CHI": 0.129
+        },
+        "last_ten": {
+          "HOU": 32.4,
+          "CHI": 41.6
+        },
+        "lean": {
+          "season": 0.3,
+          "last_ten": 0.41,
+          "home_court": 0.028,
+          "rest": -0.0
+        },
+        "home_court": "CHI",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "CHI",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "mid_range",
+      "metric": "mid_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "HOU",
+      "line": null,
+      "statement": "HOU attempts more mid-range shots than CHI.",
+      "probability": 0.696,
+      "basis": {
+        "HOU": {
+          "averages": 27.4,
+          "expected": 25.5
+        },
+        "CHI": {
+          "averages": 17.1,
+          "expected": 24.1
+        },
+        "CHI_allows": 22.9,
+        "HOU_allows": 28.6,
+        "league_game_spread": 9.1,
+        "minutes_missing": {
+          "HOU": 0.0,
+          "CHI": 0.129
+        },
+        "last_ten": {
+          "HOU": 25.7,
+          "CHI": 17.1
+        },
+        "lean": {
+          "season": 0.211,
+          "last_ten": 0.074,
+          "home_court": 0.156,
+          "rest": 0.0
+        },
+        "home_court": "CHI",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "HOU",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "HOU",
+      "line": null,
+      "statement": "HOU outscores CHI in the paint.",
+      "probability": 0.665,
+      "basis": {
+        "HOU": {
+          "averages": 49.8,
+          "expected": 50.3
+        },
+        "CHI": {
+          "averages": 47.7,
+          "expected": 47.4
+        },
+        "CHI_allows": 54.9,
+        "HOU_allows": 47.7,
+        "league_game_spread": 12.8,
+        "minutes_missing": {
+          "HOU": 0.0,
+          "CHI": 0.129
+        },
+        "last_ten": {
+          "HOU": 52.2,
+          "CHI": 45.2
+        },
+        "lean": {
+          "season": 0.227,
+          "last_ten": 0.217,
+          "home_court": -0.052,
+          "rest": 0.0
+        },
+        "home_court": "CHI",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "HOU",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "HOU",
+      "line": null,
+      "statement": "HOU attempts more free throws than CHI.",
+      "probability": 0.661,
+      "basis": {
+        "HOU": {
+          "averages": 25.8,
+          "expected": 25.2
+        },
+        "CHI": {
+          "averages": 24.7,
+          "expected": 23.3
+        },
+        "CHI_allows": 25.9,
+        "HOU_allows": 21.3,
+        "league_game_spread": 8.8,
+        "minutes_missing": {
+          "HOU": 0.0,
+          "CHI": 0.129
+        },
+        "last_ten": {
+          "HOU": 26.0,
+          "CHI": 19.3
+        },
+        "lean": {
+          "season": 0.253,
+          "last_ten": 0.184,
+          "home_court": -0.055,
+          "rest": 0.0
+        },
+        "home_court": "CHI",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "HOU",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "top_unit_margin",
+      "metric": "top_unit_margin",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "HOU",
+      "line": null,
+      "statement": "HOU's most-used five in the game has a better plus-minus than CHI's.",
+      "probability": 0.635,
+      "basis": {
+        "HOU": {
+          "averages": 3.2,
+          "expected": 3.6
+        },
+        "CHI": {
+          "averages": -3.6,
+          "expected": -0.1
+        },
+        "CHI_allows": 7.3,
+        "HOU_allows": 1.9,
+        "league_game_spread": 14.7,
+        "minutes_missing": {
+          "HOU": 0.0,
+          "CHI": 0.129
+        },
+        "last_ten": {
+          "HOU": 3.6,
+          "CHI": -5.6
+        },
+        "lean": {
+          "season": 0.328,
+          "last_ten": 0.119,
+          "home_court": -0.106,
+          "rest": 0.0
+        },
+        "home_court": "CHI",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "HOU",
+      "result": null,
+      "actual": null
+    }
+  ],
+  "not_made": [
+    {
+      "family": "pace",
+      "statement": "The game is played slower than the league average of 98.3 possessions per 48 minutes.",
+      "probability": 0.628,
+      "confidence": "lean"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "HOU grabs more offensive rebounds than CHI.",
+      "probability": 0.612,
+      "confidence": "lean"
+    },
+    {
+      "family": "rim",
+      "statement": "HOU attempts more shots at the rim than CHI.",
+      "probability": 0.609,
+      "confidence": "lean"
+    },
+    {
+      "family": "assists",
+      "statement": "HOU records more assists than CHI.",
+      "probability": 0.597,
+      "confidence": "lean"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "HOU wins the first quarter.",
+      "probability": 0.586,
+      "confidence": "lean"
+    },
+    {
+      "family": "fast_break",
+      "statement": "HOU scores more fast break points than CHI.",
+      "probability": 0.576,
+      "confidence": "lean"
+    },
+    {
+      "family": "corner_threes",
+      "statement": "CHI attempts more corner threes than HOU.",
+      "probability": 0.575,
+      "confidence": "lean"
+    },
+    {
+      "family": "turnovers",
+      "statement": "CHI commits fewer turnovers than HOU.",
+      "probability": 0.519,
+      "confidence": "toss-up"
+    }
+  ]
+}

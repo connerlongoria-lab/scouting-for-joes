@@ -88,8 +88,11 @@
       },
       "confidence": "strong",
       "simple_pick": "PHX",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "MIN": 29,
+        "PHX": 40
+      }
     },
     {
       "family": "paint",
@@ -131,8 +134,11 @@
       },
       "confidence": "strong",
       "simple_pick": "MIN",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "MIN": 44,
+        "PHX": 54
+      }
     },
     {
       "family": "offensive_boards",
@@ -174,8 +180,11 @@
       },
       "confidence": "lean",
       "simple_pick": "MIN",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "MIN": 12,
+        "PHX": 8
+      }
     },
     {
       "family": "free_throws",
@@ -217,8 +226,11 @@
       },
       "confidence": "lean",
       "simple_pick": "MIN",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "MIN": 28,
+        "PHX": 25
+      }
     },
     {
       "family": "top_unit_margin",
@@ -260,8 +272,11 @@
       },
       "confidence": "lean",
       "simple_pick": "MIN",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "MIN": 4,
+        "PHX": -3
+      }
     }
   ],
   "not_made": [
@@ -313,5 +328,10 @@
       "probability": 0.501,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-13T14:26:12+00:00",
+  "final_score": {
+    "MIN": 131,
+    "PHX": 119
+  }
 }

@@ -83,8 +83,11 @@
       },
       "confidence": "strong",
       "simple_pick": "DEN",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "DEN": 10,
+        "UTA": 20
+      }
     },
     {
       "family": "mid_range",
@@ -126,8 +129,11 @@
       },
       "confidence": "strong",
       "simple_pick": "UTA",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "DEN": 33,
+        "UTA": 30
+      }
     },
     {
       "family": "threes",
@@ -169,8 +175,11 @@
       },
       "confidence": "strong",
       "simple_pick": "UTA",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "DEN": 37,
+        "UTA": 42
+      }
     },
     {
       "family": "assists",
@@ -212,8 +221,11 @@
       },
       "confidence": "strong",
       "simple_pick": "DEN",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "DEN": 37,
+        "UTA": 33
+      }
     },
     {
       "family": "free_throws",
@@ -255,8 +267,11 @@
       },
       "confidence": "strong",
       "simple_pick": "DEN",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "DEN": 29,
+        "UTA": 24
+      }
     }
   ],
   "not_made": [
@@ -308,5 +323,10 @@
       "probability": 0.504,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-13T14:26:12+00:00",
+  "final_score": {
+    "DEN": 137,
+    "UTA": 123
+  }
 }

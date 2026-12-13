@@ -1,0 +1,327 @@
+{
+  "slate_key": "2026-12-13_DET_at_IND",
+  "season": "2026-27",
+  "game_date": "2026-12-13",
+  "away": "DET",
+  "home": "IND",
+  "model": "calls-v6",
+  "frozen_at": "2026-12-13T14:26:18+00:00",
+  "espn_event_id": "401910100",
+  "tip_utc": "2026-12-13T22:00Z",
+  "national": [],
+  "data_through": "2026-12-12",
+  "record": "public",
+  "minutes_missing": {
+    "DET": 0.272,
+    "IND": 0.079
+  },
+  "ruled_out": [
+    {
+      "team": "DET",
+      "player": "Cade Cunningham",
+      "share": 0.094
+    },
+    {
+      "team": "DET",
+      "player": "Jalen Duren",
+      "share": 0.007
+    },
+    {
+      "team": "DET",
+      "player": "Javonte Green",
+      "share": 0.073
+    },
+    {
+      "team": "DET",
+      "player": "Paul Reed",
+      "share": 0.095
+    },
+    {
+      "team": "DET",
+      "player": "Taurean Prince",
+      "share": 0.004
+    },
+    {
+      "team": "IND",
+      "player": "Ben Sheppard",
+      "share": 0.002
+    },
+    {
+      "team": "IND",
+      "player": "Quenton Jackson",
+      "share": 0.077
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "DET": 23,
+    "IND": 24
+  },
+  "calls": [
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "DET",
+      "line": null,
+      "statement": "DET attempts more threes than IND.",
+      "probability": 0.682,
+      "basis": {
+        "DET": {
+          "averages": 36.6,
+          "expected": 37.7
+        },
+        "IND": {
+          "averages": 35.2,
+          "expected": 36.2
+        },
+        "IND_allows": 38.6,
+        "DET_allows": 35.1,
+        "league_game_spread": 9.7,
+        "minutes_missing": {
+          "DET": 0.272,
+          "IND": 0.079
+        },
+        "last_ten": {
+          "DET": 37.4,
+          "IND": 33.9
+        },
+        "lean": {
+          "season": 0.149,
+          "last_ten": 0.284,
+          "home_court": -0.028,
+          "rest": 0.0
+        },
+        "home_court": "IND",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "DET",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "DET",
+      "line": null,
+      "statement": "DET commits fewer turnovers than IND.",
+      "probability": 0.616,
+      "basis": {
+        "DET": {
+          "averages": 13.8,
+          "expected": 14.7
+        },
+        "IND": {
+          "averages": 13.9,
+          "expected": 15.4
+        },
+        "IND_allows": 14.7,
+        "DET_allows": 17.9,
+        "league_game_spread": 5.0,
+        "minutes_missing": {
+          "DET": 0.272,
+          "IND": 0.079
+        },
+        "last_ten": {
+          "DET": 13.6,
+          "IND": 13.0
+        },
+        "lean": {
+          "season": 0.203,
+          "last_ten": 0.081,
+          "home_court": -0.006,
+          "rest": 0.0
+        },
+        "home_court": "IND",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "DET",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "IND",
+      "line": null,
+      "statement": "IND outscores DET in the paint.",
+      "probability": 0.609,
+      "basis": {
+        "DET": {
+          "averages": 46.4,
+          "expected": 46.7
+        },
+        "IND": {
+          "averages": 51.5,
+          "expected": 48.1
+        },
+        "IND_allows": 46.8,
+        "DET_allows": 45.8,
+        "league_game_spread": 12.8,
+        "minutes_missing": {
+          "DET": 0.272,
+          "IND": 0.079
+        },
+        "last_ten": {
+          "DET": 44.2,
+          "IND": 52.0
+        },
+        "lean": {
+          "season": 0.106,
+          "last_ten": 0.097,
+          "home_court": 0.052,
+          "rest": -0.0
+        },
+        "home_court": "IND",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "IND",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "IND",
+      "line": null,
+      "statement": "IND attempts more free throws than DET.",
+      "probability": 0.594,
+      "basis": {
+        "DET": {
+          "averages": 22.7,
+          "expected": 23.1
+        },
+        "IND": {
+          "averages": 23.8,
+          "expected": 23.8
+        },
+        "IND_allows": 22.2,
+        "DET_allows": 23.6,
+        "league_game_spread": 8.8,
+        "minutes_missing": {
+          "DET": 0.272,
+          "IND": 0.079
+        },
+        "last_ten": {
+          "DET": 20.2,
+          "IND": 23.5
+        },
+        "lean": {
+          "season": 0.096,
+          "last_ten": 0.068,
+          "home_court": 0.055,
+          "rest": -0.0
+        },
+        "home_court": "IND",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "IND",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "offensive_boards",
+      "metric": "oreb",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "IND",
+      "line": null,
+      "statement": "IND grabs more offensive rebounds than DET.",
+      "probability": 0.556,
+      "basis": {
+        "DET": {
+          "averages": 11.2,
+          "expected": 11.4
+        },
+        "IND": {
+          "averages": 10.3,
+          "expected": 11.7
+        },
+        "IND_allows": 11.0,
+        "DET_allows": 13.1,
+        "league_game_spread": 5.7,
+        "minutes_missing": {
+          "DET": 0.272,
+          "IND": 0.079
+        },
+        "last_ten": {
+          "DET": 9.9,
+          "IND": 11.2
+        },
+        "lean": {
+          "season": 0.054,
+          "last_ten": 0.103,
+          "home_court": -0.022,
+          "rest": -0.0
+        },
+        "home_court": "IND",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "DET",
+      "result": null,
+      "actual": null
+    }
+  ],
+  "not_made": [
+    {
+      "family": "rim",
+      "statement": "IND attempts more shots at the rim than DET.",
+      "probability": 0.558,
+      "confidence": "lean"
+    },
+    {
+      "family": "top_unit_margin",
+      "statement": "IND's most-used five in the game has a better plus-minus than DET's.",
+      "probability": 0.534,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "assists",
+      "statement": "DET records more assists than IND.",
+      "probability": 0.533,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "IND wins the first quarter.",
+      "probability": 0.532,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "corner_threes",
+      "statement": "IND attempts more corner threes than DET.",
+      "probability": 0.52,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "mid_range",
+      "statement": "IND attempts more mid-range shots than DET.",
+      "probability": 0.517,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "fast_break",
+      "statement": "DET scores more fast break points than IND.",
+      "probability": 0.515,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "pace",
+      "statement": "The game is played slower than the league average of 98.3 possessions per 48 minutes.",
+      "probability": 0.512,
+      "confidence": "toss-up"
+    }
+  ]
+}
