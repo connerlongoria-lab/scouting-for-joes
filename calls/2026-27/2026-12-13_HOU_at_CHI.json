@@ -73,8 +73,11 @@
       },
       "confidence": "strong",
       "simple_pick": "CHI",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "HOU": 29,
+        "CHI": 40
+      }
     },
     {
       "family": "mid_range",
@@ -116,8 +119,11 @@
       },
       "confidence": "strong",
       "simple_pick": "HOU",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "HOU": 23,
+        "CHI": 13
+      }
     },
     {
       "family": "paint",
@@ -159,8 +165,11 @@
       },
       "confidence": "strong",
       "simple_pick": "HOU",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "HOU": 72,
+        "CHI": 58
+      }
     },
     {
       "family": "free_throws",
@@ -202,8 +211,11 @@
       },
       "confidence": "strong",
       "simple_pick": "HOU",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "HOU": 14,
+        "CHI": 13
+      }
     },
     {
       "family": "top_unit_margin",
@@ -245,8 +257,11 @@
       },
       "confidence": "lean",
       "simple_pick": "HOU",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "HOU": 11,
+        "CHI": 7
+      }
     }
   ],
   "not_made": [
@@ -298,5 +313,10 @@
       "probability": 0.519,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-14T15:36:24+00:00",
+  "final_score": {
+    "HOU": 107,
+    "CHI": 115
+  }
 }
