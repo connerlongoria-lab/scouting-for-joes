@@ -336,8 +336,8 @@
       },
       "confidence": "strong",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": 93.5
     },
     {
       "family": "turnovers",
@@ -529,8 +529,11 @@
       },
       "confidence": "strong",
       "simple_pick": "DET",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "BKN": 7,
+        "DET": 12
+      }
     }
   ],
   "not_made": [
@@ -583,7 +586,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-15T06:39:16+00:00",
+  "graded_at": "2026-12-15T10:22:01+00:00",
   "final_score": {
     "BKN": 108,
     "DET": 106

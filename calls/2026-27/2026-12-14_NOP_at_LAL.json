@@ -372,8 +372,11 @@
       },
       "confidence": "strong",
       "simple_pick": "NOP",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "NOP": 33,
+        "LAL": 38
+      }
     },
     {
       "family": "top_unit_margin",
@@ -417,8 +420,11 @@
       },
       "confidence": "strong",
       "simple_pick": "LAL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "NOP": -5,
+        "LAL": 6
+      }
     },
     {
       "family": "first_quarter",
@@ -567,7 +573,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-15T06:39:16+00:00",
+  "graded_at": "2026-12-15T10:22:01+00:00",
   "final_score": {
     "NOP": 103,
     "LAL": 111
