@@ -431,8 +431,11 @@
       },
       "confidence": "strong",
       "simple_pick": "ORL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "PHI": 32,
+        "ORL": 41
+      }
     },
     {
       "family": "turnovers",
@@ -474,8 +477,11 @@
       },
       "confidence": "strong",
       "simple_pick": "PHI",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "PHI": 14,
+        "ORL": 17
+      }
     },
     {
       "family": "paint",
@@ -517,8 +523,11 @@
       },
       "confidence": "lean",
       "simple_pick": "PHI",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "PHI": 46,
+        "ORL": 54
+      }
     }
   ],
   "not_made": [
@@ -570,5 +579,10 @@
       "probability": 0.518,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-15T06:39:16+00:00",
+  "final_score": {
+    "PHI": 101,
+    "ORL": 133
+  }
 }

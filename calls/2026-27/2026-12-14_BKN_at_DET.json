@@ -382,8 +382,11 @@
       },
       "confidence": "strong",
       "simple_pick": "DET",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "BKN": 15,
+        "DET": 20
+      }
     },
     {
       "family": "assists",
@@ -428,8 +431,11 @@
       },
       "confidence": "strong",
       "simple_pick": "DET",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "BKN": 21,
+        "DET": 26
+      }
     },
     {
       "family": "fast_break",
@@ -474,8 +480,11 @@
       },
       "confidence": "strong",
       "simple_pick": "DET",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "BKN": 11,
+        "DET": 15
+      }
     },
     {
       "family": "rim",
@@ -573,5 +582,10 @@
       "probability": 0.504,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-15T06:39:16+00:00",
+  "final_score": {
+    "BKN": 108,
+    "DET": 106
+  }
 }
