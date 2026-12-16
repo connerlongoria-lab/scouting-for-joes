@@ -470,8 +470,11 @@
       },
       "confidence": "lean",
       "simple_pick": "SAS",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "SAS": 12,
+        "CLE": 5
+      }
     },
     {
       "family": "turnovers",
@@ -570,7 +573,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-16T04:19:52+00:00",
+  "graded_at": "2026-12-16T12:21:09+00:00",
   "final_score": {
     "SAS": 117,
     "CLE": 113

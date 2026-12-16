@@ -332,8 +332,11 @@
       },
       "confidence": "strong",
       "simple_pick": "DEN",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "DEN": 31,
+        "POR": 11
+      }
     },
     {
       "family": "threes",
@@ -375,8 +378,11 @@
       },
       "confidence": "strong",
       "simple_pick": "POR",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "DEN": 24,
+        "POR": 41
+      }
     },
     {
       "family": "turnovers",
@@ -418,8 +424,11 @@
       },
       "confidence": "strong",
       "simple_pick": "DEN",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "DEN": 16,
+        "POR": 18
+      }
     },
     {
       "family": "rim",
@@ -461,8 +470,11 @@
       },
       "confidence": "strong",
       "simple_pick": "POR",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "DEN": 20,
+        "POR": 31
+      }
     },
     {
       "family": "offensive_boards",
@@ -504,8 +516,11 @@
       },
       "confidence": "strong",
       "simple_pick": "POR",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "DEN": 6,
+        "POR": 15
+      }
     }
   ],
   "not_made": [
@@ -557,5 +572,10 @@
       "probability": 0.504,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-16T12:21:09+00:00",
+  "final_score": {
+    "DEN": 120,
+    "POR": 111
+  }
 }
