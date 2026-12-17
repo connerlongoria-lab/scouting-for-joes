@@ -509,8 +509,11 @@
       },
       "confidence": "strong",
       "simple_pick": "DAL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "DAL": 20,
+        "BKN": 16
+      }
     }
   ],
   "not_made": [
@@ -563,7 +566,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-17T07:14:31+00:00",
+  "graded_at": "2026-12-17T10:59:47+00:00",
   "final_score": {
     "DAL": 124,
     "BKN": 118

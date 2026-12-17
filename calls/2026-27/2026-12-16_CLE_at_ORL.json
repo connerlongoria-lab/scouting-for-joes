@@ -385,8 +385,11 @@
       },
       "confidence": "strong",
       "simple_pick": "ORL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "CLE": 10,
+        "ORL": 18
+      }
     },
     {
       "family": "pace",
@@ -428,8 +431,8 @@
       },
       "confidence": "lean",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": 95.0
     },
     {
       "family": "fast_break",
@@ -578,7 +581,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-17T07:14:31+00:00",
+  "graded_at": "2026-12-17T10:59:47+00:00",
   "final_score": {
     "CLE": 130,
     "ORL": 112

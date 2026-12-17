@@ -371,8 +371,11 @@
       },
       "confidence": "strong",
       "simple_pick": "UTA",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "UTA": 36,
+        "CHI": 21
+      }
     },
     {
       "family": "pace",
@@ -412,8 +415,8 @@
       },
       "confidence": "strong",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": 102.0
     },
     {
       "family": "paint",
@@ -558,7 +561,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-17T07:14:31+00:00",
+  "graded_at": "2026-12-17T10:59:47+00:00",
   "final_score": {
     "UTA": 96,
     "CHI": 131

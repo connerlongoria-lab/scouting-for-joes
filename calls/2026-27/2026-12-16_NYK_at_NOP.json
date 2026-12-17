@@ -330,8 +330,11 @@
       },
       "confidence": "strong",
       "simple_pick": "NOP",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "NYK": 28,
+        "NOP": 27
+      }
     },
     {
       "family": "threes",
@@ -511,8 +514,11 @@
       },
       "confidence": "lean",
       "simple_pick": "NYK",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "NYK": 12,
+        "NOP": 19
+      }
     }
   ],
   "not_made": [
@@ -565,7 +571,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-17T07:14:31+00:00",
+  "graded_at": "2026-12-17T10:59:47+00:00",
   "final_score": {
     "NYK": 114,
     "NOP": 113

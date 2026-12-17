@@ -350,8 +350,11 @@
       },
       "confidence": "strong",
       "simple_pick": "PHX",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "PHX": 44,
+        "DET": 27
+      }
     },
     {
       "family": "pace",
@@ -391,8 +394,8 @@
       },
       "confidence": "strong",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": 95.0
     },
     {
       "family": "rim",
@@ -434,8 +437,11 @@
       },
       "confidence": "strong",
       "simple_pick": "DET",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "PHX": 19,
+        "DET": 21
+      }
     },
     {
       "family": "assists",
@@ -580,7 +586,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-17T07:14:31+00:00",
+  "graded_at": "2026-12-17T10:59:47+00:00",
   "final_score": {
     "PHX": 120,
     "DET": 108

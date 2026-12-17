@@ -320,8 +320,8 @@
       },
       "confidence": "strong",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": 103.5
     },
     {
       "family": "assists",
@@ -501,8 +501,11 @@
       },
       "confidence": "lean",
       "simple_pick": "BOS",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "WAS": -5,
+        "BOS": 7
+      }
     }
   ],
   "not_made": [
@@ -555,7 +558,7 @@
       "confidence": "lean"
     }
   ],
-  "graded_at": "2026-12-17T07:14:31+00:00",
+  "graded_at": "2026-12-17T10:59:47+00:00",
   "final_score": {
     "WAS": 114,
     "BOS": 119
