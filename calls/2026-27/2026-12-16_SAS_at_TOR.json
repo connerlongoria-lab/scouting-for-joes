@@ -387,8 +387,11 @@
       },
       "confidence": "strong",
       "simple_pick": "SAS",
-      "result": null,
-      "actual": null
+      "result": "push",
+      "actual": {
+        "SAS": 25,
+        "TOR": 25
+      }
     },
     {
       "family": "pace",
@@ -475,8 +478,11 @@
       },
       "confidence": "strong",
       "simple_pick": "SAS",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "SAS": 15,
+        "TOR": 29
+      }
     },
     {
       "family": "turnovers",
@@ -520,8 +526,11 @@
       },
       "confidence": "lean",
       "simple_pick": "SAS",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "SAS": 15,
+        "TOR": 16
+      }
     }
   ],
   "not_made": [
@@ -573,5 +582,10 @@
       "probability": 0.501,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-17T07:14:31+00:00",
+  "final_score": {
+    "SAS": 106,
+    "TOR": 93
+  }
 }

@@ -325,8 +325,11 @@
       },
       "confidence": "strong",
       "simple_pick": "CHI",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "UTA": 35,
+        "CHI": 38
+      }
     },
     {
       "family": "mid_range",
@@ -452,8 +455,11 @@
       },
       "confidence": "strong",
       "simple_pick": "CHI",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "UTA": 46,
+        "CHI": 58
+      }
     },
     {
       "family": "fast_break",
@@ -495,8 +501,11 @@
       },
       "confidence": "lean",
       "simple_pick": "CHI",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "UTA": 6,
+        "CHI": 32
+      }
     }
   ],
   "not_made": [
@@ -548,5 +557,10 @@
       "probability": 0.506,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-17T07:14:31+00:00",
+  "final_score": {
+    "UTA": 96,
+    "CHI": 131
+  }
 }

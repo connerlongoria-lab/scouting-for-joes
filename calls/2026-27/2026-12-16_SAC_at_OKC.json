@@ -330,8 +330,11 @@
       },
       "confidence": "strong",
       "simple_pick": "OKC",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "SAC": 46,
+        "OKC": 64
+      }
     },
     {
       "family": "turnovers",
@@ -373,8 +376,11 @@
       },
       "confidence": "strong",
       "simple_pick": "OKC",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "SAC": 19,
+        "OKC": 13
+      }
     },
     {
       "family": "first_quarter",
@@ -416,8 +422,11 @@
       },
       "confidence": "lean",
       "simple_pick": "OKC",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "SAC": 25,
+        "OKC": 26
+      }
     },
     {
       "family": "free_throws",
@@ -459,8 +468,11 @@
       },
       "confidence": "lean",
       "simple_pick": "SAC",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "SAC": 17,
+        "OKC": 27
+      }
     },
     {
       "family": "threes",
@@ -502,8 +514,11 @@
       },
       "confidence": "lean",
       "simple_pick": "SAC",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "SAC": 34,
+        "OKC": 35
+      }
     }
   ],
   "not_made": [
@@ -555,5 +570,10 @@
       "probability": 0.506,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-17T07:14:31+00:00",
+  "final_score": {
+    "SAC": 102,
+    "OKC": 113
+  }
 }

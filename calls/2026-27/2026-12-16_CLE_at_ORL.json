@@ -337,8 +337,11 @@
       },
       "confidence": "strong",
       "simple_pick": "ORL",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "CLE": 28,
+        "ORL": 25
+      }
     },
     {
       "family": "corner_threes",
@@ -470,8 +473,11 @@
       },
       "confidence": "lean",
       "simple_pick": "CLE",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "CLE": 13,
+        "ORL": 14
+      }
     },
     {
       "family": "offensive_boards",
@@ -515,8 +521,11 @@
       },
       "confidence": "lean",
       "simple_pick": "ORL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "CLE": 11,
+        "ORL": 13
+      }
     }
   ],
   "not_made": [
@@ -568,5 +577,10 @@
       "probability": 0.505,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-17T07:14:31+00:00",
+  "final_score": {
+    "CLE": 130,
+    "ORL": 112
+  }
 }

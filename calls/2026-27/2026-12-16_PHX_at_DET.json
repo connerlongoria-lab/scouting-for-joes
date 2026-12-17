@@ -477,8 +477,11 @@
       },
       "confidence": "strong",
       "simple_pick": "DET",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "PHX": 27,
+        "DET": 30
+      }
     },
     {
       "family": "fast_break",
@@ -520,8 +523,11 @@
       },
       "confidence": "strong",
       "simple_pick": "DET",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "PHX": 18,
+        "DET": 7
+      }
     }
   ],
   "not_made": [
@@ -573,5 +579,10 @@
       "probability": 0.526,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-17T07:14:31+00:00",
+  "final_score": {
+    "PHX": 120,
+    "DET": 108
+  }
 }

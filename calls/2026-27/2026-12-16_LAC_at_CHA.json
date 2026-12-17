@@ -366,8 +366,11 @@
       },
       "confidence": "strong",
       "simple_pick": "CHA",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "LAC": 38,
+        "CHA": 37
+      }
     },
     {
       "family": "offensive_boards",
@@ -409,8 +412,11 @@
       },
       "confidence": "strong",
       "simple_pick": "CHA",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "LAC": 11,
+        "CHA": 16
+      }
     },
     {
       "family": "mid_range",
@@ -548,5 +554,10 @@
       "probability": 0.508,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-17T07:14:31+00:00",
+  "final_score": {
+    "LAC": 86,
+    "CHA": 109
+  }
 }

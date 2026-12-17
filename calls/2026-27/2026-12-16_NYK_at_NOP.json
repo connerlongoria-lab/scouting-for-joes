@@ -373,8 +373,11 @@
       },
       "confidence": "strong",
       "simple_pick": "NYK",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "NYK": 41,
+        "NOP": 34
+      }
     },
     {
       "family": "free_throws",
@@ -416,8 +419,11 @@
       },
       "confidence": "strong",
       "simple_pick": "NOP",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "NYK": 28,
+        "NOP": 31
+      }
     },
     {
       "family": "assists",
@@ -459,8 +465,11 @@
       },
       "confidence": "strong",
       "simple_pick": "NYK",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "NYK": 27,
+        "NOP": 19
+      }
     },
     {
       "family": "mid_range",
@@ -555,5 +564,10 @@
       "probability": 0.505,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-17T07:14:31+00:00",
+  "final_score": {
+    "NYK": 114,
+    "NOP": 113
+  }
 }

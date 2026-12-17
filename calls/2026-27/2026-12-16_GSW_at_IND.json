@@ -335,8 +335,11 @@
       },
       "confidence": "strong",
       "simple_pick": "IND",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "GSW": 9,
+        "IND": 22
+      }
     },
     {
       "family": "rim",
@@ -421,8 +424,11 @@
       },
       "confidence": "strong",
       "simple_pick": "GSW",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "GSW": 40,
+        "IND": 33
+      }
     },
     {
       "family": "turnovers",
@@ -464,8 +470,11 @@
       },
       "confidence": "strong",
       "simple_pick": "IND",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "GSW": 17,
+        "IND": 20
+      }
     },
     {
       "family": "top_unit_margin",
@@ -560,5 +569,10 @@
       "probability": 0.501,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-17T07:14:31+00:00",
+  "final_score": {
+    "GSW": 106,
+    "IND": 129
+  }
 }

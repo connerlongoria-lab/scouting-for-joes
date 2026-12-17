@@ -315,8 +315,11 @@
       },
       "confidence": "strong",
       "simple_pick": "HOU",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "MIL": 26,
+        "HOU": 33
+      }
     },
     {
       "family": "free_throws",
@@ -358,8 +361,11 @@
       },
       "confidence": "strong",
       "simple_pick": "HOU",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "MIL": 27,
+        "HOU": 32
+      }
     },
     {
       "family": "rim",
@@ -444,8 +450,11 @@
       },
       "confidence": "lean",
       "simple_pick": "HOU",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "MIL": 18,
+        "HOU": 17
+      }
     },
     {
       "family": "fast_break",
@@ -487,8 +496,11 @@
       },
       "confidence": "lean",
       "simple_pick": "HOU",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "MIL": 16,
+        "HOU": 32
+      }
     }
   ],
   "not_made": [
@@ -540,5 +552,10 @@
       "probability": 0.524,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-17T07:14:31+00:00",
+  "final_score": {
+    "MIL": 111,
+    "HOU": 122
+  }
 }
