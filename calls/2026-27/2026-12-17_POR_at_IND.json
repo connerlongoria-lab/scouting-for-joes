@@ -395,8 +395,11 @@
       },
       "confidence": "strong",
       "simple_pick": "IND",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "POR": 21,
+        "IND": 38
+      }
     },
     {
       "family": "pace",
@@ -438,8 +441,8 @@
       },
       "confidence": "strong",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": 94.5
     },
     {
       "family": "turnovers",
@@ -588,7 +591,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-18T06:32:01+00:00",
+  "graded_at": "2026-12-18T10:33:29+00:00",
   "final_score": {
     "POR": 108,
     "IND": 100

@@ -349,8 +349,11 @@
       },
       "confidence": "strong",
       "simple_pick": "DAL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "DAL": 6,
+        "PHI": 7
+      }
     },
     {
       "family": "paint",
@@ -440,8 +443,8 @@
       },
       "confidence": "lean",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": 92.0
     },
     {
       "family": "fast_break",
@@ -590,7 +593,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-18T06:32:01+00:00",
+  "graded_at": "2026-12-18T10:33:29+00:00",
   "final_score": {
     "DAL": 108,
     "PHI": 111

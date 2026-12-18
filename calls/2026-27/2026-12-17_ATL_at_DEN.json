@@ -517,8 +517,8 @@
       },
       "confidence": "lean",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": 105.5
     }
   ],
   "not_made": [
@@ -571,7 +571,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-18T06:32:01+00:00",
+  "graded_at": "2026-12-18T10:33:29+00:00",
   "final_score": {
     "ATL": 122,
     "DEN": 115
