@@ -335,8 +335,11 @@
       },
       "confidence": "strong",
       "simple_pick": "ATL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "ATL": 47,
+        "DEN": 36
+      }
     },
     {
       "family": "offensive_boards",
@@ -378,8 +381,11 @@
       },
       "confidence": "strong",
       "simple_pick": "ATL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "ATL": 18,
+        "DEN": 8
+      }
     },
     {
       "family": "free_throws",
@@ -421,8 +427,11 @@
       },
       "confidence": "strong",
       "simple_pick": "DEN",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "ATL": 28,
+        "DEN": 21
+      }
     },
     {
       "family": "fast_break",
@@ -464,8 +473,11 @@
       },
       "confidence": "strong",
       "simple_pick": "ATL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "ATL": 28,
+        "DEN": 14
+      }
     },
     {
       "family": "pace",
@@ -558,5 +570,10 @@
       "probability": 0.504,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-18T06:32:01+00:00",
+  "final_score": {
+    "ATL": 122,
+    "DEN": 115
+  }
 }
