@@ -422,8 +422,11 @@
       },
       "confidence": "strong",
       "simple_pick": "DET",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "CLE": 41,
+        "DET": 44
+      }
     },
     {
       "family": "turnovers",
@@ -568,7 +571,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-19T06:10:09+00:00",
+  "graded_at": "2026-12-19T10:00:16+00:00",
   "final_score": {
     "CLE": 109,
     "DET": 118

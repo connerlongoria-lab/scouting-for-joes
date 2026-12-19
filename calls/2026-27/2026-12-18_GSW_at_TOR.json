@@ -332,8 +332,11 @@
       },
       "confidence": "strong",
       "simple_pick": "TOR",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "GSW": 22,
+        "TOR": 24
+      }
     },
     {
       "family": "fast_break",
@@ -570,7 +573,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-19T06:10:09+00:00",
+  "graded_at": "2026-12-19T10:00:16+00:00",
   "final_score": {
     "GSW": 112,
     "TOR": 115

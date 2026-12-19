@@ -325,8 +325,11 @@
       },
       "confidence": "strong",
       "simple_pick": "MIN",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "LAL": 4,
+        "MIN": 7
+      }
     },
     {
       "family": "assists",
@@ -414,8 +417,11 @@
       },
       "confidence": "strong",
       "simple_pick": "MIN",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "LAL": 26,
+        "MIN": 39
+      }
     },
     {
       "family": "mid_range",
@@ -457,8 +463,11 @@
       },
       "confidence": "lean",
       "simple_pick": "MIN",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "LAL": 15,
+        "MIN": 25
+      }
     },
     {
       "family": "pace",
@@ -498,8 +507,8 @@
       },
       "confidence": "lean",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": 97.0
     }
   ],
   "not_made": [
@@ -552,7 +561,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-19T06:10:09+00:00",
+  "graded_at": "2026-12-19T10:00:16+00:00",
   "final_score": {
     "LAL": 131,
     "MIN": 116

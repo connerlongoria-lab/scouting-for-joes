@@ -371,8 +371,11 @@
       },
       "confidence": "strong",
       "simple_pick": "SAS",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "CHI": 3,
+        "SAS": -4
+      }
     },
     {
       "family": "free_throws",
@@ -563,7 +566,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-19T06:10:09+00:00",
+  "graded_at": "2026-12-19T10:00:16+00:00",
   "final_score": {
     "CHI": 111,
     "SAS": 107

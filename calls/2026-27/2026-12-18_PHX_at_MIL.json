@@ -340,8 +340,11 @@
       },
       "confidence": "strong",
       "simple_pick": "PHX",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "PHX": 30,
+        "MIL": 25
+      }
     },
     {
       "family": "turnovers",
@@ -429,8 +432,11 @@
       },
       "confidence": "lean",
       "simple_pick": "MIL",
-      "result": null,
-      "actual": null
+      "result": "push",
+      "actual": {
+        "PHX": -4,
+        "MIL": -4
+      }
     },
     {
       "family": "threes",
@@ -516,8 +522,8 @@
       },
       "confidence": "lean",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": 102.0
     }
   ],
   "not_made": [
@@ -570,7 +576,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-19T06:10:09+00:00",
+  "graded_at": "2026-12-19T10:00:16+00:00",
   "final_score": {
     "PHX": 119,
     "MIL": 113

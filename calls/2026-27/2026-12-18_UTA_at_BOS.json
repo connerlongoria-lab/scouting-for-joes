@@ -412,8 +412,11 @@
       },
       "confidence": "strong",
       "simple_pick": "BOS",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "UTA": -11,
+        "BOS": -10
+      }
     },
     {
       "family": "fast_break",
@@ -501,8 +504,11 @@
       },
       "confidence": "lean",
       "simple_pick": "BOS",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "UTA": 13,
+        "BOS": 16
+      }
     }
   ],
   "not_made": [
@@ -555,7 +561,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-19T06:10:09+00:00",
+  "graded_at": "2026-12-19T10:00:16+00:00",
   "final_score": {
     "UTA": 129,
     "BOS": 144

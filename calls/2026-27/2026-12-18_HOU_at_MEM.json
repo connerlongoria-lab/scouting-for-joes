@@ -318,8 +318,8 @@
       },
       "confidence": "strong",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": 95.0
     },
     {
       "family": "threes",
@@ -407,8 +407,11 @@
       },
       "confidence": "strong",
       "simple_pick": "HOU",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "HOU": 30,
+        "MEM": 21
+      }
     },
     {
       "family": "free_throws",
@@ -496,8 +499,11 @@
       },
       "confidence": "lean",
       "simple_pick": "MEM",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "HOU": 26,
+        "MEM": 19
+      }
     }
   ],
   "not_made": [
@@ -550,7 +556,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-19T06:10:09+00:00",
+  "graded_at": "2026-12-19T10:00:16+00:00",
   "final_score": {
     "HOU": 131,
     "MEM": 104
