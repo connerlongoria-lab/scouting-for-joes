@@ -383,8 +383,11 @@
       },
       "confidence": "strong",
       "simple_pick": "PHX",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "PHX": 22,
+        "MIL": 14
+      }
     },
     {
       "family": "top_unit_margin",
@@ -469,8 +472,11 @@
       },
       "confidence": "lean",
       "simple_pick": "MIL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "PHX": 28,
+        "MIL": 38
+      }
     },
     {
       "family": "pace",
@@ -563,5 +569,10 @@
       "probability": 0.508,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-19T06:10:09+00:00",
+  "final_score": {
+    "PHX": 119,
+    "MIL": 113
+  }
 }

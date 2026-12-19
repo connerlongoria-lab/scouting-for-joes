@@ -320,8 +320,11 @@
       },
       "confidence": "strong",
       "simple_pick": "BOS",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "UTA": 20,
+        "BOS": 7
+      }
     },
     {
       "family": "first_quarter",
@@ -363,8 +366,11 @@
       },
       "confidence": "strong",
       "simple_pick": "BOS",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "UTA": 23,
+        "BOS": 29
+      }
     },
     {
       "family": "top_unit_margin",
@@ -449,8 +455,11 @@
       },
       "confidence": "strong",
       "simple_pick": "BOS",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "UTA": 6,
+        "BOS": 13
+      }
     },
     {
       "family": "corner_threes",
@@ -545,5 +554,10 @@
       "probability": 0.525,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-19T06:10:09+00:00",
+  "final_score": {
+    "UTA": 129,
+    "BOS": 144
+  }
 }

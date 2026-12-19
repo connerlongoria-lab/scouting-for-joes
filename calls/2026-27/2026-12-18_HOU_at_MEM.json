@@ -361,8 +361,11 @@
       },
       "confidence": "strong",
       "simple_pick": "MEM",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "HOU": 33,
+        "MEM": 36
+      }
     },
     {
       "family": "rim",
@@ -447,8 +450,11 @@
       },
       "confidence": "strong",
       "simple_pick": "HOU",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "HOU": 27,
+        "MEM": 33
+      }
     },
     {
       "family": "mid_range",
@@ -543,5 +549,10 @@
       "probability": 0.527,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-19T06:10:09+00:00",
+  "final_score": {
+    "HOU": 131,
+    "MEM": 104
+  }
 }

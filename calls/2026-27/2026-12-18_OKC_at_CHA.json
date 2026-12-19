@@ -340,8 +340,11 @@
       },
       "confidence": "strong",
       "simple_pick": "CHA",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "OKC": 39,
+        "CHA": 50
+      }
     },
     {
       "family": "pace",
@@ -467,8 +470,11 @@
       },
       "confidence": "strong",
       "simple_pick": "OKC",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "OKC": 54,
+        "CHA": 38
+      }
     },
     {
       "family": "turnovers",
@@ -510,8 +516,11 @@
       },
       "confidence": "strong",
       "simple_pick": "OKC",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "OKC": 8,
+        "CHA": 18
+      }
     }
   ],
   "not_made": [
@@ -563,5 +572,10 @@
       "probability": 0.508,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-19T06:10:09+00:00",
+  "final_score": {
+    "OKC": 109,
+    "CHA": 121
+  }
 }

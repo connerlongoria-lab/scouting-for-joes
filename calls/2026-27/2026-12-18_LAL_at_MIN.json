@@ -368,8 +368,11 @@
       },
       "confidence": "strong",
       "simple_pick": "MIN",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "LAL": 32,
+        "MIN": 30
+      }
     },
     {
       "family": "rim",
@@ -548,5 +551,10 @@
       "probability": 0.51,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-19T06:10:09+00:00",
+  "final_score": {
+    "LAL": 131,
+    "MIN": 116
+  }
 }

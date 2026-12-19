@@ -368,8 +368,11 @@
       },
       "confidence": "strong",
       "simple_pick": "NOP",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "SAC": 27,
+        "NOP": 38
+      }
     },
     {
       "family": "pace",
@@ -452,8 +455,11 @@
       },
       "confidence": "strong",
       "simple_pick": "NOP",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "SAC": 13,
+        "NOP": 9
+      }
     },
     {
       "family": "threes",
@@ -495,8 +501,11 @@
       },
       "confidence": "lean",
       "simple_pick": "SAC",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "SAC": 34,
+        "NOP": 35
+      }
     }
   ],
   "not_made": [
@@ -548,5 +557,10 @@
       "probability": 0.502,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-19T06:10:09+00:00",
+  "final_score": {
+    "SAC": 123,
+    "NOP": 112
+  }
 }

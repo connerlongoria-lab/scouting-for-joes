@@ -375,8 +375,11 @@
       },
       "confidence": "strong",
       "simple_pick": "TOR",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "GSW": 12,
+        "TOR": 13
+      }
     },
     {
       "family": "turnovers",
@@ -418,8 +421,11 @@
       },
       "confidence": "strong",
       "simple_pick": "TOR",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "GSW": 18,
+        "TOR": 12
+      }
     },
     {
       "family": "assists",
@@ -461,8 +467,11 @@
       },
       "confidence": "strong",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "GSW": 36,
+        "TOR": 31
+      }
     },
     {
       "family": "paint",
@@ -504,8 +513,11 @@
       },
       "confidence": "strong",
       "simple_pick": "TOR",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "GSW": 58,
+        "TOR": 52
+      }
     }
   ],
   "not_made": [
@@ -557,5 +569,10 @@
       "probability": 0.504,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-19T06:10:09+00:00",
+  "final_score": {
+    "GSW": 112,
+    "TOR": 115
+  }
 }
