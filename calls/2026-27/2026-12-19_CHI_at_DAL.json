@@ -337,8 +337,11 @@
       },
       "confidence": "strong",
       "simple_pick": "DAL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "CHI": 42,
+        "DAL": 78
+      }
     },
     {
       "family": "threes",
@@ -382,8 +385,11 @@
       },
       "confidence": "strong",
       "simple_pick": "CHI",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "CHI": 37,
+        "DAL": 25
+      }
     },
     {
       "family": "mid_range",
@@ -472,8 +478,11 @@
       },
       "confidence": "strong",
       "simple_pick": "DAL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "CHI": 5,
+        "DAL": 16
+      }
     },
     {
       "family": "top_unit_margin",
@@ -570,5 +579,10 @@
       "probability": 0.548,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-20T06:14:45+00:00",
+  "final_score": {
+    "CHI": 107,
+    "DAL": 128
+  }
 }

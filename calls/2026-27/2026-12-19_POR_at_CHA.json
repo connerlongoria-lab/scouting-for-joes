@@ -425,8 +425,11 @@
       },
       "confidence": "lean",
       "simple_pick": "CHA",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "POR": 20,
+        "CHA": 8
+      }
     },
     {
       "family": "assists",
@@ -470,8 +473,11 @@
       },
       "confidence": "lean",
       "simple_pick": "POR",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "POR": 31,
+        "CHA": 23
+      }
     },
     {
       "family": "paint",
@@ -515,8 +521,11 @@
       },
       "confidence": "lean",
       "simple_pick": "POR",
-      "result": null,
-      "actual": null
+      "result": "push",
+      "actual": {
+        "POR": 46,
+        "CHA": 46
+      }
     }
   ],
   "not_made": [
@@ -568,5 +577,10 @@
       "probability": 0.518,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-20T06:14:45+00:00",
+  "final_score": {
+    "POR": 119,
+    "CHA": 108
+  }
 }
