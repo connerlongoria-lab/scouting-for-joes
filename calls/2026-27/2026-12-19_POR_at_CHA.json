@@ -335,8 +335,8 @@
       },
       "confidence": "strong",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": 90.1
     },
     {
       "family": "mid_range",
@@ -380,8 +380,11 @@
       },
       "confidence": "strong",
       "simple_pick": "CHA",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "POR": 15,
+        "CHA": 28
+      }
     },
     {
       "family": "offensive_boards",
@@ -578,7 +581,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-20T06:14:45+00:00",
+  "graded_at": "2026-12-20T10:06:41+00:00",
   "final_score": {
     "POR": 119,
     "CHA": 108

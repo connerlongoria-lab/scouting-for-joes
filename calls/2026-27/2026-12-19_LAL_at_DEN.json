@@ -511,8 +511,11 @@
       },
       "confidence": "lean",
       "simple_pick": "DEN",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "LAL": 22,
+        "DEN": 30
+      }
     }
   ],
   "not_made": [
@@ -565,7 +568,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-20T06:14:45+00:00",
+  "graded_at": "2026-12-20T10:06:41+00:00",
   "final_score": {
     "LAL": 114,
     "DEN": 106
