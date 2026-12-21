@@ -318,8 +318,8 @@
       },
       "confidence": "strong",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": 96.5
     },
     {
       "family": "mid_range",
@@ -361,8 +361,11 @@
       },
       "confidence": "strong",
       "simple_pick": "TOR",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "HOU": 24,
+        "TOR": 20
+      }
     },
     {
       "family": "turnovers",
@@ -450,8 +453,11 @@
       },
       "confidence": "lean",
       "simple_pick": "HOU",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "HOU": 28,
+        "TOR": 29
+      }
     },
     {
       "family": "free_throws",
@@ -550,7 +556,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-21T07:14:00+00:00",
+  "graded_at": "2026-12-21T11:45:14+00:00",
   "final_score": {
     "HOU": 106,
     "TOR": 108

@@ -369,8 +369,8 @@
       },
       "confidence": "strong",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": 99.0
     },
     {
       "family": "mid_range",
@@ -412,8 +412,11 @@
       },
       "confidence": "strong",
       "simple_pick": "WAS",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "WAS": 20,
+        "BKN": 22
+      }
     },
     {
       "family": "assists",
@@ -558,7 +561,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-21T07:14:00+00:00",
+  "graded_at": "2026-12-21T11:45:14+00:00",
   "final_score": {
     "WAS": 102,
     "BKN": 105

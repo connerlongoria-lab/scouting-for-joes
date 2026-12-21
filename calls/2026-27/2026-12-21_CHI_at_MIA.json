@@ -1,0 +1,557 @@
+{
+  "slate_key": "2026-12-21_CHI_at_MIA",
+  "season": "2026-27",
+  "game_date": "2026-12-21",
+  "away": "CHI",
+  "home": "MIA",
+  "model": "calls-v6",
+  "frozen_at": "2026-12-21T11:45:23+00:00",
+  "espn_event_id": "401910163",
+  "tip_utc": "2026-12-22T00:30Z",
+  "national": [],
+  "data_through": "2026-12-20",
+  "record": "public",
+  "minutes_missing": {
+    "CHI": 0.136,
+    "MIA": 0.093
+  },
+  "ruled_out": [
+    {
+      "team": "CHI",
+      "player": "Caleb Wilson",
+      "share": 0.045
+    },
+    {
+      "team": "CHI",
+      "player": "Jalen Smith",
+      "share": 0.091
+    },
+    {
+      "team": "MIA",
+      "player": "Andrew Wiggins",
+      "share": 0.093
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "CHI": 28,
+    "MIA": 28
+  },
+  "inputs": {
+    "last_game": {
+      "CHI": "2026-12-19",
+      "MIA": "2026-12-20"
+    },
+    "battles": [
+      {
+        "battle": "threes",
+        "stat": "fg3a",
+        "away_games": 28,
+        "away_average": 40.464285714285715,
+        "away_allows": 35.142857142857146,
+        "home_games": 28,
+        "home_average": 40.464285714285715,
+        "home_allows": 38.92857142857143,
+        "league_average": 37.54599056603774,
+        "league_spread": 9.659491970283268,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 38.7,
+        "away_last_ten_allows": 33.3,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 40.8,
+        "home_last_ten_allows": 38.1
+      },
+      {
+        "battle": "paint",
+        "stat": "pts_paint",
+        "away_games": 28,
+        "away_average": 48.642857142857146,
+        "away_allows": 55.5,
+        "home_games": 28,
+        "home_average": 47.714285714285715,
+        "home_allows": 46.42857142857143,
+        "league_average": 46.785377358490564,
+        "league_spread": 12.883273983122576,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 47.0,
+        "away_last_ten_allows": 55.6,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 46.2,
+        "home_last_ten_allows": 46.8
+      },
+      {
+        "battle": "turnovers",
+        "stat": "turnovers",
+        "away_games": 28,
+        "away_average": 16.25,
+        "away_allows": 15.071428571428571,
+        "home_games": 28,
+        "home_average": 14.607142857142858,
+        "home_allows": 16.285714285714285,
+        "league_average": 15.081367924528301,
+        "league_spread": 5.00648929539803,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 15.9,
+        "away_last_ten_allows": 15.0,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 15.5,
+        "home_last_ten_allows": 16.6
+      },
+      {
+        "battle": "offensive_boards",
+        "stat": "oreb",
+        "away_games": 28,
+        "away_average": 11.464285714285714,
+        "away_allows": 13.107142857142858,
+        "home_games": 28,
+        "home_average": 11.214285714285714,
+        "home_allows": 11.928571428571429,
+        "league_average": 11.887971698113208,
+        "league_spread": 5.6990647340572655,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 9.9,
+        "away_last_ten_allows": 11.8,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 12.1,
+        "home_last_ten_allows": 12.3
+      },
+      {
+        "battle": "free_throws",
+        "stat": "fta",
+        "away_games": 28,
+        "away_average": 23.964285714285715,
+        "away_allows": 25.428571428571427,
+        "home_games": 28,
+        "home_average": 28.428571428571427,
+        "home_allows": 22.392857142857142,
+        "league_average": 23.99764150943396,
+        "league_spread": 8.984572898980542,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 21.0,
+        "away_last_ten_allows": 22.3,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 28.0,
+        "home_last_ten_allows": 19.2
+      },
+      {
+        "battle": "fast_break",
+        "stat": "pts_fast_break",
+        "away_games": 28,
+        "away_average": 14.464285714285714,
+        "away_allows": 16.285714285714285,
+        "home_games": 28,
+        "home_average": 14.928571428571429,
+        "home_allows": 12.785714285714286,
+        "league_average": 13.790094339622641,
+        "league_spread": 8.972475292189399,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 14.4,
+        "away_last_ten_allows": 11.8,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 13.2,
+        "home_last_ten_allows": 11.9
+      },
+      {
+        "battle": "first_quarter",
+        "stat": "q1_pts",
+        "away_games": 28,
+        "away_average": 27.607142857142858,
+        "away_allows": 29.821428571428573,
+        "home_games": 28,
+        "home_average": 31.892857142857142,
+        "home_allows": 27.642857142857142,
+        "league_average": 28.047169811320753,
+        "league_spread": 8.999016081596693,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 27.1,
+        "away_last_ten_allows": 29.0,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 32.4,
+        "home_last_ten_allows": 25.8
+      },
+      {
+        "battle": "assists",
+        "stat": "ast",
+        "away_games": 28,
+        "away_average": 27.928571428571427,
+        "away_allows": 27.571428571428573,
+        "home_games": 28,
+        "home_average": 29.071428571428573,
+        "home_allows": 27.857142857142858,
+        "league_average": 26.31132075471698,
+        "league_spread": 6.973385058460039,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 27.0,
+        "away_last_ten_allows": 26.5,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 29.0,
+        "home_last_ten_allows": 26.2
+      },
+      {
+        "battle": "rim",
+        "stat": "at_rim_fga",
+        "away_games": 28,
+        "away_average": 30.571428571428573,
+        "away_allows": 32.714285714285715,
+        "home_games": 28,
+        "home_average": 24.321428571428573,
+        "home_allows": 23.857142857142858,
+        "league_average": 24.247619047619047,
+        "league_spread": 8.01518225638687,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 28.2,
+        "away_last_ten_allows": 30.1,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 24.5,
+        "home_last_ten_allows": 24.7
+      },
+      {
+        "battle": "corner_threes",
+        "stat": "corner3_fga",
+        "away_games": 28,
+        "away_average": 11.785714285714286,
+        "away_allows": 10.321428571428571,
+        "home_games": 28,
+        "home_average": 12.357142857142858,
+        "home_allows": 10.607142857142858,
+        "league_average": 10.089285714285714,
+        "league_spread": 5.14602036779344,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 10.9,
+        "away_last_ten_allows": 9.8,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 12.4,
+        "home_last_ten_allows": 11.3
+      },
+      {
+        "battle": "mid_range",
+        "stat": "mid_fga",
+        "away_games": 28,
+        "away_average": 17.321428571428573,
+        "away_allows": 23.571428571428573,
+        "home_games": 28,
+        "home_average": 23.321428571428573,
+        "home_allows": 27.035714285714285,
+        "league_average": 25.707142857142856,
+        "league_spread": 9.237432270190927,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 18.1,
+        "away_last_ten_allows": 25.4,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 21.8,
+        "home_last_ten_allows": 28.5
+      },
+      {
+        "battle": "top_unit_margin",
+        "stat": "top_unit_margin",
+        "away_games": 28,
+        "away_average": -2.5357142857142856,
+        "away_allows": 6.714285714285714,
+        "home_games": 28,
+        "home_average": 3.9285714285714284,
+        "home_allows": -1.3571428571428572,
+        "league_average": 0.9773809523809524,
+        "league_spread": 14.629064739787907,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": -1.7,
+        "away_last_ten_allows": 8.6,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 7.0,
+        "home_last_ten_allows": -3.2
+      },
+      {
+        "battle": "pace",
+        "stat": "pace",
+        "away_games": 28,
+        "away_average": 100.27785714285714,
+        "away_allows": null,
+        "home_games": 28,
+        "home_average": 100.4475,
+        "home_allows": null,
+        "league_average": 98.17838443396226,
+        "league_spread": 4.331365065357862,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 98.1,
+        "away_last_ten_allows": null,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 99.7,
+        "home_last_ten_allows": null
+      }
+    ]
+  },
+  "calls": [
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "FASTER",
+      "line": 98.2,
+      "statement": "The game is played faster than the league average of 98.2 possessions per 48 minutes.",
+      "probability": 0.754,
+      "basis": {
+        "CHI": {
+          "pace": 100.3
+        },
+        "MIA": {
+          "pace": 100.4
+        },
+        "expected": 101.0,
+        "league_average": 98.2,
+        "league_game_spread": 4.3,
+        "minutes_missing": {
+          "CHI": 0.136,
+          "MIA": 0.093
+        },
+        "last_ten": {
+          "CHI": 98.1,
+          "MIA": 99.7
+        },
+        "lean": {
+          "season": 0.482,
+          "last_ten": 0.108,
+          "home_court": 0.0,
+          "rest": 0.0
+        },
+        "home_court": "MIA",
+        "back_to_back": [
+          "MIA"
+        ]
+      },
+      "confidence": "strong",
+      "simple_pick": null,
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIA",
+      "line": null,
+      "statement": "MIA attempts more free throws than CHI.",
+      "probability": 0.701,
+      "basis": {
+        "CHI": {
+          "averages": 24.0,
+          "expected": 23.5
+        },
+        "MIA": {
+          "averages": 28.4,
+          "expected": 25.9
+        },
+        "MIA_allows": 22.4,
+        "CHI_allows": 25.4,
+        "league_game_spread": 9.0,
+        "minutes_missing": {
+          "CHI": 0.136,
+          "MIA": 0.093
+        },
+        "last_ten": {
+          "CHI": 21.0,
+          "MIA": 28.0
+        },
+        "lean": {
+          "season": 0.319,
+          "last_ten": 0.173,
+          "home_court": 0.055,
+          "rest": -0.064
+        },
+        "home_court": "MIA",
+        "back_to_back": [
+          "MIA"
+        ]
+      },
+      "confidence": "strong",
+      "simple_pick": "MIA",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "top_unit_margin",
+      "metric": "top_unit_margin",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIA",
+      "line": null,
+      "statement": "MIA's most-used five in the game has a better plus-minus than CHI's.",
+      "probability": 0.698,
+      "basis": {
+        "CHI": {
+          "averages": -2.5,
+          "expected": -0.9
+        },
+        "MIA": {
+          "averages": 3.9,
+          "expected": 3.8
+        },
+        "MIA_allows": -1.4,
+        "CHI_allows": 6.7,
+        "league_game_spread": 14.6,
+        "minutes_missing": {
+          "CHI": 0.136,
+          "MIA": 0.093
+        },
+        "last_ten": {
+          "CHI": -1.7,
+          "MIA": 7.0
+        },
+        "lean": {
+          "season": 0.415,
+          "last_ten": 0.155,
+          "home_court": 0.106,
+          "rest": -0.163
+        },
+        "home_court": "MIA",
+        "back_to_back": [
+          "MIA"
+        ]
+      },
+      "confidence": "strong",
+      "simple_pick": "MIA",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIA",
+      "line": null,
+      "statement": "MIA outscores CHI in the paint.",
+      "probability": 0.642,
+      "basis": {
+        "CHI": {
+          "averages": 48.6,
+          "expected": 47.3
+        },
+        "MIA": {
+          "averages": 47.7,
+          "expected": 49.9
+        },
+        "MIA_allows": 46.4,
+        "CHI_allows": 55.5,
+        "league_game_spread": 12.9,
+        "minutes_missing": {
+          "CHI": 0.136,
+          "MIA": 0.093
+        },
+        "last_ten": {
+          "CHI": 47.0,
+          "MIA": 46.2
+        },
+        "lean": {
+          "season": 0.202,
+          "last_ten": 0.177,
+          "home_court": 0.052,
+          "rest": -0.096
+        },
+        "home_court": "MIA",
+        "back_to_back": [
+          "MIA"
+        ]
+      },
+      "confidence": "lean",
+      "simple_pick": "CHI",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "MIA",
+      "line": null,
+      "statement": "MIA commits fewer turnovers than CHI.",
+      "probability": 0.629,
+      "basis": {
+        "CHI": {
+          "averages": 16.2,
+          "expected": 15.9
+        },
+        "MIA": {
+          "averages": 14.6,
+          "expected": 14.9
+        },
+        "MIA_allows": 16.3,
+        "CHI_allows": 15.1,
+        "league_game_spread": 5.0,
+        "minutes_missing": {
+          "CHI": 0.136,
+          "MIA": 0.093
+        },
+        "last_ten": {
+          "CHI": 15.9,
+          "MIA": 15.5
+        },
+        "lean": {
+          "season": 0.247,
+          "last_ten": 0.063,
+          "home_court": 0.006,
+          "rest": -0.005
+        },
+        "home_court": "MIA",
+        "back_to_back": [
+          "MIA"
+        ]
+      },
+      "confidence": "lean",
+      "simple_pick": "MIA",
+      "result": null,
+      "actual": null
+    }
+  ],
+  "not_made": [
+    {
+      "family": "first_quarter",
+      "statement": "MIA wins the first quarter.",
+      "probability": 0.618,
+      "confidence": "lean"
+    },
+    {
+      "family": "threes",
+      "statement": "CHI attempts more threes than MIA.",
+      "probability": 0.591,
+      "confidence": "lean"
+    },
+    {
+      "family": "rim",
+      "statement": "MIA attempts more shots at the rim than CHI.",
+      "probability": 0.569,
+      "confidence": "lean"
+    },
+    {
+      "family": "mid_range",
+      "statement": "MIA attempts more mid-range shots than CHI.",
+      "probability": 0.545,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "assists",
+      "statement": "MIA records more assists than CHI.",
+      "probability": 0.541,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "MIA grabs more offensive rebounds than CHI.",
+      "probability": 0.53,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "fast_break",
+      "statement": "MIA scores more fast break points than CHI.",
+      "probability": 0.525,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "corner_threes",
+      "statement": "CHI attempts more corner threes than MIA.",
+      "probability": 0.512,
+      "confidence": "toss-up"
+    }
+  ]
+}

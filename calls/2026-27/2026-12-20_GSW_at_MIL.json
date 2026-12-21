@@ -318,8 +318,8 @@
       },
       "confidence": "lean",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": 99.0
     },
     {
       "family": "first_quarter",
@@ -499,8 +499,11 @@
       },
       "confidence": "lean",
       "simple_pick": "MIL",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "GSW": 2,
+        "MIL": -18
+      }
     }
   ],
   "not_made": [
@@ -553,7 +556,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-21T07:14:00+00:00",
+  "graded_at": "2026-12-21T11:45:14+00:00",
   "final_score": {
     "GSW": 116,
     "MIL": 101

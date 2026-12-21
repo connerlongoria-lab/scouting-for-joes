@@ -496,8 +496,11 @@
       },
       "confidence": "strong",
       "simple_pick": "OKC",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "OKC": 31,
+        "ATL": 21
+      }
     },
     {
       "family": "first_quarter",
@@ -598,7 +601,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-21T07:14:00+00:00",
+  "graded_at": "2026-12-21T11:45:14+00:00",
   "final_score": {
     "OKC": 120,
     "ATL": 110

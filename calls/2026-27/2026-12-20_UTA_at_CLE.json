@@ -318,8 +318,8 @@
       },
       "confidence": "strong",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": 100.0
     },
     {
       "family": "rim",
@@ -361,8 +361,11 @@
       },
       "confidence": "strong",
       "simple_pick": "CLE",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "UTA": 21,
+        "CLE": 24
+      }
     },
     {
       "family": "fast_break",
@@ -450,8 +453,11 @@
       },
       "confidence": "lean",
       "simple_pick": "UTA",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "UTA": 31,
+        "CLE": 19
+      }
     },
     {
       "family": "turnovers",
@@ -550,7 +556,7 @@
       "confidence": "lean"
     }
   ],
-  "graded_at": "2026-12-21T07:14:00+00:00",
+  "graded_at": "2026-12-21T11:45:14+00:00",
   "final_score": {
     "UTA": 115,
     "CLE": 119

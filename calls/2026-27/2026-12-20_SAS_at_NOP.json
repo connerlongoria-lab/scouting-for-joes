@@ -427,8 +427,11 @@
       },
       "confidence": "strong",
       "simple_pick": "SAS",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "SAS": 21,
+        "NOP": 31
+      }
     },
     {
       "family": "rim",
@@ -470,8 +473,11 @@
       },
       "confidence": "lean",
       "simple_pick": "NOP",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "SAS": 30,
+        "NOP": 35
+      }
     },
     {
       "family": "pace",
@@ -511,8 +517,8 @@
       },
       "confidence": "lean",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": 96.0
     }
   ],
   "not_made": [
@@ -565,7 +571,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-21T07:14:00+00:00",
+  "graded_at": "2026-12-21T11:45:14+00:00",
   "final_score": {
     "SAS": 109,
     "NOP": 96
