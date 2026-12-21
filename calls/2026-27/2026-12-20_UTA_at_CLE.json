@@ -404,8 +404,11 @@
       },
       "confidence": "lean",
       "simple_pick": "CLE",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "UTA": 15,
+        "CLE": 12
+      }
     },
     {
       "family": "mid_range",
@@ -490,8 +493,11 @@
       },
       "confidence": "lean",
       "simple_pick": "CLE",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "UTA": 15,
+        "CLE": 14
+      }
     }
   ],
   "not_made": [
@@ -543,5 +549,10 @@
       "probability": 0.559,
       "confidence": "lean"
     }
-  ]
+  ],
+  "graded_at": "2026-12-21T07:14:00+00:00",
+  "final_score": {
+    "UTA": 115,
+    "CLE": 119
+  }
 }

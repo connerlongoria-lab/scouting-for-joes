@@ -325,8 +325,11 @@
       },
       "confidence": "strong",
       "simple_pick": "BKN",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "WAS": 33,
+        "BKN": 38
+      }
     },
     {
       "family": "pace",
@@ -452,8 +455,11 @@
       },
       "confidence": "strong",
       "simple_pick": "BKN",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "WAS": 22,
+        "BKN": 27
+      }
     },
     {
       "family": "paint",
@@ -495,8 +501,11 @@
       },
       "confidence": "strong",
       "simple_pick": "WAS",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "WAS": 40,
+        "BKN": 36
+      }
     }
   ],
   "not_made": [
@@ -548,5 +557,10 @@
       "probability": 0.536,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-21T07:14:00+00:00",
+  "final_score": {
+    "WAS": 102,
+    "BKN": 105
+  }
 }

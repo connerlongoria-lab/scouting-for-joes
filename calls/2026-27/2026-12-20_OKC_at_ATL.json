@@ -352,8 +352,11 @@
       },
       "confidence": "strong",
       "simple_pick": "ATL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "OKC": 21,
+        "ATL": 48
+      }
     },
     {
       "family": "paint",
@@ -397,8 +400,11 @@
       },
       "confidence": "strong",
       "simple_pick": "OKC",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "OKC": 46,
+        "ATL": 50
+      }
     },
     {
       "family": "assists",
@@ -442,8 +448,11 @@
       },
       "confidence": "strong",
       "simple_pick": "ATL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "OKC": 23,
+        "ATL": 28
+      }
     },
     {
       "family": "mid_range",
@@ -532,8 +541,11 @@
       },
       "confidence": "lean",
       "simple_pick": "OKC",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "OKC": 29,
+        "ATL": 24
+      }
     }
   ],
   "not_made": [
@@ -585,5 +597,10 @@
       "probability": 0.505,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-21T07:14:00+00:00",
+  "final_score": {
+    "OKC": 120,
+    "ATL": 110
+  }
 }

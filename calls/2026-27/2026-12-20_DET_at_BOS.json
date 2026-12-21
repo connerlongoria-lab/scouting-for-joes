@@ -366,8 +366,11 @@
       },
       "confidence": "strong",
       "simple_pick": "BOS",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "DET": 37,
+        "BOS": 33
+      }
     },
     {
       "family": "fast_break",
@@ -409,8 +412,11 @@
       },
       "confidence": "strong",
       "simple_pick": "DET",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "DET": 13,
+        "BOS": 10
+      }
     },
     {
       "family": "top_unit_margin",
@@ -548,5 +554,10 @@
       "probability": 0.515,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-21T07:14:00+00:00",
+  "final_score": {
+    "DET": 115,
+    "BOS": 118
+  }
 }

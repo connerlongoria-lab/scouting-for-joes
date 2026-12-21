@@ -404,8 +404,11 @@
       },
       "confidence": "lean",
       "simple_pick": "TOR",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "HOU": 19,
+        "TOR": 13
+      }
     },
     {
       "family": "rim",
@@ -490,8 +493,11 @@
       },
       "confidence": "lean",
       "simple_pick": "TOR",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "HOU": 19,
+        "TOR": 25
+      }
     }
   ],
   "not_made": [
@@ -543,5 +549,10 @@
       "probability": 0.507,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-21T07:14:00+00:00",
+  "final_score": {
+    "HOU": 106,
+    "TOR": 108
+  }
 }

@@ -335,8 +335,11 @@
       },
       "confidence": "strong",
       "simple_pick": "SAS",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "SAS": 40,
+        "NOP": 24
+      }
     },
     {
       "family": "assists",
@@ -378,8 +381,11 @@
       },
       "confidence": "strong",
       "simple_pick": "SAS",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "SAS": 27,
+        "NOP": 19
+      }
     },
     {
       "family": "mid_range",
@@ -558,5 +564,10 @@
       "probability": 0.513,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-21T07:14:00+00:00",
+  "final_score": {
+    "SAS": 109,
+    "NOP": 96
+  }
 }

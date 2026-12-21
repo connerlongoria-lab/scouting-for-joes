@@ -361,8 +361,11 @@
       },
       "confidence": "lean",
       "simple_pick": "GSW",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "GSW": 21,
+        "MIL": 25
+      }
     },
     {
       "family": "free_throws",
@@ -404,8 +407,11 @@
       },
       "confidence": "lean",
       "simple_pick": "GSW",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "GSW": 27,
+        "MIL": 17
+      }
     },
     {
       "family": "offensive_boards",
@@ -447,8 +453,11 @@
       },
       "confidence": "lean",
       "simple_pick": "GSW",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "GSW": 12,
+        "MIL": 13
+      }
     },
     {
       "family": "top_unit_margin",
@@ -543,5 +552,10 @@
       "probability": 0.502,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-21T07:14:00+00:00",
+  "final_score": {
+    "GSW": 116,
+    "MIL": 101
+  }
 }

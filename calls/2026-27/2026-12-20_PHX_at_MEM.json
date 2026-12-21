@@ -429,8 +429,11 @@
       },
       "confidence": "lean",
       "simple_pick": "MEM",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "PHX": 18,
+        "MEM": 17
+      }
     },
     {
       "family": "mid_range",
@@ -515,8 +518,11 @@
       },
       "confidence": "lean",
       "simple_pick": "PHX",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "PHX": 12,
+        "MEM": 19
+      }
     }
   ],
   "not_made": [
@@ -568,5 +574,10 @@
       "probability": 0.524,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-21T07:14:00+00:00",
+  "final_score": {
+    "PHX": 105,
+    "MEM": 96
+  }
 }

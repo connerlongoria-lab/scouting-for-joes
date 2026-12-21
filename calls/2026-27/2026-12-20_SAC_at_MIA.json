@@ -358,8 +358,11 @@
       },
       "confidence": "strong",
       "simple_pick": "MIA",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "SAC": 15,
+        "MIA": 37
+      }
     },
     {
       "family": "pace",
@@ -442,8 +445,11 @@
       },
       "confidence": "strong",
       "simple_pick": "MIA",
-      "result": null,
-      "actual": null
+      "result": "push",
+      "actual": {
+        "SAC": 12,
+        "MIA": 12
+      }
     },
     {
       "family": "first_quarter",
@@ -485,8 +491,11 @@
       },
       "confidence": "strong",
       "simple_pick": "MIA",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "SAC": 23,
+        "MIA": 36
+      }
     }
   ],
   "not_made": [
@@ -538,5 +547,10 @@
       "probability": 0.539,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-21T07:14:00+00:00",
+  "final_score": {
+    "SAC": 107,
+    "MIA": 119
+  }
 }
