@@ -377,8 +377,11 @@
       },
       "confidence": "strong",
       "simple_pick": "IND",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "IND": 29,
+        "LAL": 25
+      }
     },
     {
       "family": "first_quarter",
@@ -470,8 +473,11 @@
       },
       "confidence": "lean",
       "simple_pick": "LAL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "IND": -12,
+        "LAL": 13
+      }
     },
     {
       "family": "pace",
@@ -513,8 +519,8 @@
       },
       "confidence": "lean",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": 96.0
     }
   ],
   "not_made": [
@@ -567,7 +573,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-22T07:31:28+00:00",
+  "graded_at": "2026-12-22T11:28:42+00:00",
   "final_score": {
     "IND": 108,
     "LAL": 109

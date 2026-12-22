@@ -342,8 +342,11 @@
       },
       "confidence": "strong",
       "simple_pick": "ORL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "SAC": 7,
+        "ORL": 11
+      }
     },
     {
       "family": "mid_range",
@@ -387,8 +390,11 @@
       },
       "confidence": "strong",
       "simple_pick": "SAC",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "SAC": 42,
+        "ORL": 20
+      }
     },
     {
       "family": "assists",
@@ -585,7 +591,7 @@
       "confidence": "lean"
     }
   ],
-  "graded_at": "2026-12-22T07:31:28+00:00",
+  "graded_at": "2026-12-22T11:28:42+00:00",
   "final_score": {
     "SAC": 103,
     "ORL": 136

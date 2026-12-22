@@ -320,8 +320,8 @@
       },
       "confidence": "strong",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": 107.0
     },
     {
       "family": "free_throws",
@@ -413,8 +413,11 @@
       },
       "confidence": "strong",
       "simple_pick": "MIA",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "CHI": 0,
+        "MIA": -9
+      }
     },
     {
       "family": "paint",
@@ -563,7 +566,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-22T07:31:28+00:00",
+  "graded_at": "2026-12-22T11:28:42+00:00",
   "final_score": {
     "CHI": 122,
     "MIA": 128

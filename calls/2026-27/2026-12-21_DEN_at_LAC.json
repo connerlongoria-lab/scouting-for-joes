@@ -428,8 +428,11 @@
       },
       "confidence": "strong",
       "simple_pick": "DEN",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "DEN": 26,
+        "LAC": 23
+      }
     },
     {
       "family": "free_throws",
@@ -521,8 +524,11 @@
       },
       "confidence": "lean",
       "simple_pick": "DEN",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "DEN": 15,
+        "LAC": -15
+      }
     }
   ],
   "not_made": [
@@ -575,7 +581,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-22T07:31:28+00:00",
+  "graded_at": "2026-12-22T11:28:42+00:00",
   "final_score": {
     "DEN": 126,
     "LAC": 88

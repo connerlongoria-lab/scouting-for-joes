@@ -343,8 +343,11 @@
       },
       "confidence": "strong",
       "simple_pick": "NOP",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "MEM": 34,
+        "NOP": 35
+      }
     },
     {
       "family": "threes",
@@ -593,7 +596,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-22T07:31:28+00:00",
+  "graded_at": "2026-12-22T11:28:42+00:00",
   "final_score": {
     "MEM": 102,
     "NOP": 90
