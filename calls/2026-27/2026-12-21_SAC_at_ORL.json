@@ -432,8 +432,11 @@
       },
       "confidence": "strong",
       "simple_pick": "ORL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "SAC": 25,
+        "ORL": 32
+      }
     },
     {
       "family": "first_quarter",
@@ -477,8 +480,11 @@
       },
       "confidence": "strong",
       "simple_pick": "ORL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "SAC": 24,
+        "ORL": 38
+      }
     },
     {
       "family": "paint",
@@ -522,8 +528,11 @@
       },
       "confidence": "strong",
       "simple_pick": "SAC",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "SAC": 54,
+        "ORL": 46
+      }
     }
   ],
   "not_made": [
@@ -575,5 +584,10 @@
       "probability": 0.55,
       "confidence": "lean"
     }
-  ]
+  ],
+  "graded_at": "2026-12-22T07:31:28+00:00",
+  "final_score": {
+    "SAC": 103,
+    "ORL": 136
+  }
 }

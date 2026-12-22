@@ -505,8 +505,11 @@
       },
       "confidence": "lean",
       "simple_pick": "POR",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "POR": 12,
+        "BKN": 9
+      }
     }
   ],
   "not_made": [
@@ -558,5 +561,10 @@
       "probability": 0.509,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-22T07:31:28+00:00",
+  "final_score": {
+    "POR": 95,
+    "BKN": 112
+  }
 }

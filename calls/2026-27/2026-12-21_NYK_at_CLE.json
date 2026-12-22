@@ -384,8 +384,11 @@
       },
       "confidence": "strong",
       "simple_pick": "NYK",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "NYK": 26,
+        "CLE": 30
+      }
     },
     {
       "family": "fast_break",
@@ -429,8 +432,11 @@
       },
       "confidence": "lean",
       "simple_pick": "CLE",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "NYK": 15,
+        "CLE": 9
+      }
     },
     {
       "family": "pace",
@@ -570,5 +576,10 @@
       "probability": 0.502,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-22T07:31:28+00:00",
+  "final_score": {
+    "NYK": 100,
+    "CLE": 107
+  }
 }

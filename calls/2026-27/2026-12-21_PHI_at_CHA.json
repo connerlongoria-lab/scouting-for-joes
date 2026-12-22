@@ -404,8 +404,11 @@
       },
       "confidence": "strong",
       "simple_pick": "CHA",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "PHI": 33,
+        "CHA": 35
+      }
     },
     {
       "family": "turnovers",
@@ -447,8 +450,11 @@
       },
       "confidence": "strong",
       "simple_pick": "PHI",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "PHI": 9,
+        "CHA": 22
+      }
     },
     {
       "family": "offensive_boards",
@@ -490,8 +496,11 @@
       },
       "confidence": "strong",
       "simple_pick": "CHA",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "PHI": 6,
+        "CHA": 14
+      }
     }
   ],
   "not_made": [
@@ -543,5 +552,10 @@
       "probability": 0.502,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-22T07:31:28+00:00",
+  "final_score": {
+    "PHI": 96,
+    "CHA": 107
+  }
 }

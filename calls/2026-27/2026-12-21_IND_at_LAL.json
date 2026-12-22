@@ -329,8 +329,11 @@
       },
       "confidence": "strong",
       "simple_pick": "LAL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "IND": 38,
+        "LAL": 39
+      }
     },
     {
       "family": "mid_range",
@@ -419,8 +422,11 @@
       },
       "confidence": "strong",
       "simple_pick": "LAL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "IND": 20,
+        "LAL": 32
+      }
     },
     {
       "family": "top_unit_margin",
@@ -560,5 +566,10 @@
       "probability": 0.532,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-22T07:31:28+00:00",
+  "final_score": {
+    "IND": 108,
+    "LAL": 109
+  }
 }

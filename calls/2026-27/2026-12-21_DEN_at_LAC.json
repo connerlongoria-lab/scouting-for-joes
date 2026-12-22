@@ -332,8 +332,11 @@
       },
       "confidence": "strong",
       "simple_pick": "LAC",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "DEN": 36,
+        "LAC": 39
+      }
     },
     {
       "family": "paint",
@@ -377,8 +380,11 @@
       },
       "confidence": "strong",
       "simple_pick": "DEN",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "DEN": 58,
+        "LAC": 32
+      }
     },
     {
       "family": "mid_range",
@@ -467,8 +473,11 @@
       },
       "confidence": "lean",
       "simple_pick": "DEN",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "DEN": 26,
+        "LAC": 23
+      }
     },
     {
       "family": "top_unit_margin",
@@ -565,5 +574,10 @@
       "probability": 0.508,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-22T07:31:28+00:00",
+  "final_score": {
+    "DEN": 126,
+    "LAC": 88
+  }
 }

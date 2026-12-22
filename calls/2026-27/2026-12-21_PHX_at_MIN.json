@@ -437,8 +437,11 @@
       },
       "confidence": "strong",
       "simple_pick": "MIN",
-      "result": null,
-      "actual": null
+      "result": "push",
+      "actual": {
+        "PHX": 25,
+        "MIN": 25
+      }
     },
     {
       "family": "rim",
@@ -527,8 +530,11 @@
       },
       "confidence": "strong",
       "simple_pick": "MIN",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "PHX": 14,
+        "MIN": 19
+      }
     }
   ],
   "not_made": [
@@ -580,5 +586,10 @@
       "probability": 0.503,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-22T07:31:28+00:00",
+  "final_score": {
+    "PHX": 119,
+    "MIN": 113
+  }
 }
