@@ -342,8 +342,11 @@
       },
       "confidence": "strong",
       "simple_pick": "DET",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "DET": 42,
+        "OKC": 22
+      }
     },
     {
       "family": "mid_range",
@@ -469,8 +472,11 @@
       },
       "confidence": "strong",
       "simple_pick": "OKC",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "DET": 46,
+        "OKC": 54
+      }
     },
     {
       "family": "assists",
@@ -512,8 +518,11 @@
       },
       "confidence": "strong",
       "simple_pick": "DET",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "DET": 36,
+        "OKC": 24
+      }
     }
   ],
   "not_made": [
@@ -565,5 +574,10 @@
       "probability": 0.53,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-23T07:14:12+00:00",
+  "final_score": {
+    "DET": 127,
+    "OKC": 117
+  }
 }

@@ -80,7 +80,7 @@
       },
       "confidence": "strong",
       "simple_pick": "SAS",
-      "result": null,
+      "result": "void",
       "actual": null
     },
     {
@@ -121,7 +121,7 @@
       },
       "confidence": "strong",
       "simple_pick": null,
-      "result": null,
+      "result": "void",
       "actual": null
     },
     {
@@ -164,7 +164,7 @@
       },
       "confidence": "strong",
       "simple_pick": "SAS",
-      "result": null,
+      "result": "void",
       "actual": null
     },
     {
@@ -207,7 +207,7 @@
       },
       "confidence": "strong",
       "simple_pick": "SAS",
-      "result": null,
+      "result": "void",
       "actual": null
     },
     {
@@ -250,7 +250,7 @@
       },
       "confidence": "lean",
       "simple_pick": "SAS",
-      "result": null,
+      "result": "void",
       "actual": null
     }
   ],
@@ -303,5 +303,7 @@
       "probability": 0.501,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-22T21:19:06+00:00",
+  "void_reason": "game not in the regular-season game log 3+ days after its date"
 }

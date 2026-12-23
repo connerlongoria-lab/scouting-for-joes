@@ -337,8 +337,11 @@
       },
       "confidence": "strong",
       "simple_pick": "GSW",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "DAL": 41,
+        "GSW": 39
+      }
     },
     {
       "family": "paint",
@@ -380,8 +383,11 @@
       },
       "confidence": "strong",
       "simple_pick": "DAL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "DAL": 56,
+        "GSW": 54
+      }
     },
     {
       "family": "mid_range",
@@ -466,8 +472,11 @@
       },
       "confidence": "strong",
       "simple_pick": "DAL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "DAL": 14,
+        "GSW": 7
+      }
     },
     {
       "family": "turnovers",
@@ -509,8 +518,11 @@
       },
       "confidence": "strong",
       "simple_pick": "DAL",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "DAL": 16,
+        "GSW": 10
+      }
     }
   ],
   "not_made": [
@@ -562,5 +574,10 @@
       "probability": 0.501,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-23T07:14:12+00:00",
+  "final_score": {
+    "DAL": 128,
+    "GSW": 118
+  }
 }
