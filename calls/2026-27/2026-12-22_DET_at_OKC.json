@@ -388,8 +388,11 @@
       },
       "confidence": "strong",
       "simple_pick": "OKC",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "DET": 20,
+        "OKC": 32
+      }
     },
     {
       "family": "pace",
@@ -429,8 +432,8 @@
       },
       "confidence": "strong",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": 93.0
     },
     {
       "family": "paint",
@@ -575,7 +578,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-23T07:14:12+00:00",
+  "graded_at": "2026-12-23T11:25:38+00:00",
   "final_score": {
     "DET": 127,
     "OKC": 117

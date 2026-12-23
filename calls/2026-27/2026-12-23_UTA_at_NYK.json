@@ -1,0 +1,564 @@
+{
+  "slate_key": "2026-12-23_UTA_at_NYK",
+  "season": "2026-27",
+  "game_date": "2026-12-23",
+  "away": "UTA",
+  "home": "NYK",
+  "model": "calls-v6",
+  "frozen_at": "2026-12-23T11:25:49+00:00",
+  "espn_event_id": "401910178",
+  "tip_utc": "2026-12-24T00:30Z",
+  "national": [],
+  "data_through": "2026-12-22",
+  "record": "public",
+  "minutes_missing": {
+    "UTA": 0.169,
+    "NYK": 0.207
+  },
+  "ruled_out": [
+    {
+      "team": "UTA",
+      "player": "Darryn Peterson",
+      "share": 0.114
+    },
+    {
+      "team": "UTA",
+      "player": "Josh Green",
+      "share": 0.055
+    },
+    {
+      "team": "NYK",
+      "player": "Jordan Clarkson",
+      "share": 0.018
+    },
+    {
+      "team": "NYK",
+      "player": "Landry Shamet",
+      "share": 0.11
+    },
+    {
+      "team": "NYK",
+      "player": "Miles McBride",
+      "share": 0.054
+    },
+    {
+      "team": "NYK",
+      "player": "Mohamed Diawara",
+      "share": 0.026
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "UTA": 30,
+    "NYK": 29
+  },
+  "inputs": {
+    "last_game": {
+      "UTA": "2026-12-20",
+      "NYK": "2026-12-21"
+    },
+    "battles": [
+      {
+        "battle": "threes",
+        "stat": "fg3a",
+        "away_games": 30,
+        "away_average": 37.1,
+        "away_allows": 37.5,
+        "home_games": 29,
+        "home_average": 40.37931034482759,
+        "home_allows": 39.827586206896555,
+        "league_average": 37.53203661327231,
+        "league_spread": 9.608725511558333,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 36.3,
+        "away_last_ten_allows": 41.7,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 41.9,
+        "home_last_ten_allows": 43.3
+      },
+      {
+        "battle": "paint",
+        "stat": "pts_paint",
+        "away_games": 30,
+        "away_average": 45.4,
+        "away_allows": 46.53333333333333,
+        "home_games": 29,
+        "home_average": 39.58620689655172,
+        "home_allows": 41.724137931034484,
+        "league_average": 46.74828375286041,
+        "league_spread": 12.870666899487826,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 47.4,
+        "away_last_ten_allows": 45.6,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 40.0,
+        "home_last_ten_allows": 41.0
+      },
+      {
+        "battle": "turnovers",
+        "stat": "turnovers",
+        "away_games": 30,
+        "away_average": 17.4,
+        "away_allows": 13.7,
+        "home_games": 29,
+        "home_average": 13.862068965517242,
+        "home_allows": 13.241379310344827,
+        "league_average": 15.076659038901601,
+        "league_spread": 5.043453788510259,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 17.8,
+        "away_last_ten_allows": 14.4,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 12.2,
+        "home_last_ten_allows": 13.5
+      },
+      {
+        "battle": "offensive_boards",
+        "stat": "oreb",
+        "away_games": 30,
+        "away_average": 11.0,
+        "away_allows": 11.366666666666667,
+        "home_games": 29,
+        "home_average": 11.586206896551724,
+        "home_allows": 10.793103448275861,
+        "league_average": 11.876430205949656,
+        "league_spread": 5.671818963533424,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 9.5,
+        "away_last_ten_allows": 11.8,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 9.6,
+        "home_last_ten_allows": 11.8
+      },
+      {
+        "battle": "free_throws",
+        "stat": "fta",
+        "away_games": 30,
+        "away_average": 24.733333333333334,
+        "away_allows": 28.566666666666666,
+        "home_games": 29,
+        "home_average": 20.310344827586206,
+        "home_allows": 23.379310344827587,
+        "league_average": 23.993135011441648,
+        "league_spread": 8.918878390951258,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 25.9,
+        "away_last_ten_allows": 26.0,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 19.5,
+        "home_last_ten_allows": 25.1
+      },
+      {
+        "battle": "fast_break",
+        "stat": "pts_fast_break",
+        "away_games": 30,
+        "away_average": 10.366666666666667,
+        "away_allows": 17.666666666666668,
+        "home_games": 29,
+        "home_average": 11.586206896551724,
+        "home_allows": 11.724137931034482,
+        "league_average": 13.756292906178489,
+        "league_spread": 8.931584175065959,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 11.2,
+        "away_last_ten_allows": 19.6,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 11.8,
+        "home_last_ten_allows": 10.0
+      },
+      {
+        "battle": "first_quarter",
+        "stat": "q1_pts",
+        "away_games": 30,
+        "away_average": 27.766666666666666,
+        "away_allows": 29.166666666666668,
+        "home_games": 29,
+        "home_average": 27.413793103448278,
+        "home_allows": 27.862068965517242,
+        "league_average": 28.068649885583525,
+        "league_spread": 8.998154322648833,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 27.7,
+        "away_last_ten_allows": 31.0,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 27.4,
+        "home_last_ten_allows": 30.3
+      },
+      {
+        "battle": "assists",
+        "stat": "ast",
+        "away_games": 30,
+        "away_average": 26.6,
+        "away_allows": 25.633333333333333,
+        "home_games": 29,
+        "home_average": 26.862068965517242,
+        "home_allows": 25.103448275862068,
+        "league_average": 26.331807780320368,
+        "league_spread": 6.981894437953515,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 29.7,
+        "away_last_ten_allows": 28.8,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 26.3,
+        "home_last_ten_allows": 27.0
+      },
+      {
+        "battle": "rim",
+        "stat": "at_rim_fga",
+        "away_games": 30,
+        "away_average": 17.333333333333332,
+        "away_allows": 20.7,
+        "home_games": 29,
+        "home_average": 23.620689655172413,
+        "home_allows": 24.344827586206897,
+        "league_average": 24.22632794457275,
+        "league_spread": 7.974525915928484,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 18.5,
+        "away_last_ten_allows": 20.4,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 20.9,
+        "home_last_ten_allows": 23.5
+      },
+      {
+        "battle": "corner_threes",
+        "stat": "corner3_fga",
+        "away_games": 30,
+        "away_average": 10.466666666666667,
+        "away_allows": 8.3,
+        "home_games": 29,
+        "home_average": 11.620689655172415,
+        "home_allows": 11.655172413793103,
+        "league_average": 10.090069284064665,
+        "league_spread": 5.139892713843995,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 9.6,
+        "away_last_ten_allows": 9.8,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 12.4,
+        "home_last_ten_allows": 12.9
+      },
+      {
+        "battle": "mid_range",
+        "stat": "mid_fga",
+        "away_games": 30,
+        "away_average": 31.266666666666666,
+        "away_allows": 30.166666666666668,
+        "home_games": 29,
+        "home_average": 23.620689655172413,
+        "home_allows": 21.379310344827587,
+        "league_average": 25.712471131639724,
+        "league_spread": 9.276111403738447,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 30.9,
+        "away_last_ten_allows": 28.0,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 24.8,
+        "home_last_ten_allows": 18.9
+      },
+      {
+        "battle": "top_unit_margin",
+        "stat": "top_unit_margin",
+        "away_games": 30,
+        "away_average": 0.5666666666666667,
+        "away_allows": 0.7,
+        "home_games": 29,
+        "home_average": 1.9655172413793103,
+        "home_allows": -0.5862068965517241,
+        "league_average": 1.0034642032332564,
+        "league_spread": 14.64706169117107,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 0.9,
+        "away_last_ten_allows": -1.0,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 3.7,
+        "home_last_ten_allows": -0.1
+      },
+      {
+        "battle": "pace",
+        "stat": "pace",
+        "away_games": 30,
+        "away_average": 100.15733333333333,
+        "away_allows": null,
+        "home_games": 29,
+        "home_average": 95.11,
+        "home_allows": null,
+        "league_average": 98.17651029748284,
+        "league_spread": 4.335794307620007,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 102.3,
+        "away_last_ten_allows": null,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 95.6,
+        "home_last_ten_allows": null
+      }
+    ]
+  },
+  "calls": [
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "NYK",
+      "line": null,
+      "statement": "NYK scores more fast break points than UTA.",
+      "probability": 0.724,
+      "basis": {
+        "UTA": {
+          "averages": 10.4,
+          "expected": 12.1
+        },
+        "NYK": {
+          "averages": 11.6,
+          "expected": 14.3
+        },
+        "NYK_allows": 11.7,
+        "UTA_allows": 17.7,
+        "league_game_spread": 8.9,
+        "minutes_missing": {
+          "UTA": 0.169,
+          "NYK": 0.207
+        },
+        "last_ten": {
+          "UTA": 11.2,
+          "NYK": 11.8
+        },
+        "lean": {
+          "season": 0.318,
+          "last_ten": 0.183,
+          "home_court": 0.073,
+          "rest": -0.0
+        },
+        "home_court": "NYK",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "NYK",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "NYK",
+      "line": null,
+      "statement": "NYK commits fewer turnovers than UTA.",
+      "probability": 0.663,
+      "basis": {
+        "UTA": {
+          "averages": 17.4,
+          "expected": 15.3
+        },
+        "NYK": {
+          "averages": 13.9,
+          "expected": 14.3
+        },
+        "NYK_allows": 13.2,
+        "UTA_allows": 13.7,
+        "league_game_spread": 5.0,
+        "minutes_missing": {
+          "UTA": 0.169,
+          "NYK": 0.207
+        },
+        "last_ten": {
+          "UTA": 17.8,
+          "NYK": 12.2
+        },
+        "lean": {
+          "season": 0.254,
+          "last_ten": 0.135,
+          "home_court": 0.006,
+          "rest": -0.0
+        },
+        "home_court": "NYK",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "NYK",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "NYK",
+      "line": null,
+      "statement": "NYK attempts more threes than UTA.",
+      "probability": 0.593,
+      "basis": {
+        "UTA": {
+          "averages": 37.1,
+          "expected": 38.1
+        },
+        "NYK": {
+          "averages": 40.4,
+          "expected": 38.4
+        },
+        "NYK_allows": 39.8,
+        "UTA_allows": 37.5,
+        "league_game_spread": 9.6,
+        "minutes_missing": {
+          "UTA": 0.169,
+          "NYK": 0.207
+        },
+        "last_ten": {
+          "UTA": 36.3,
+          "NYK": 41.9
+        },
+        "lean": {
+          "season": 0.029,
+          "last_ten": 0.143,
+          "home_court": 0.028,
+          "rest": -0.0
+        },
+        "home_court": "NYK",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "NYK",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "rim",
+      "metric": "at_rim_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "NYK",
+      "line": null,
+      "statement": "NYK attempts more shots at the rim than UTA.",
+      "probability": 0.591,
+      "basis": {
+        "UTA": {
+          "averages": 17.3,
+          "expected": 22.1
+        },
+        "NYK": {
+          "averages": 23.6,
+          "expected": 22.9
+        },
+        "NYK_allows": 24.3,
+        "UTA_allows": 20.7,
+        "league_game_spread": 8.0,
+        "minutes_missing": {
+          "UTA": 0.169,
+          "NYK": 0.207
+        },
+        "last_ten": {
+          "UTA": 18.5,
+          "NYK": 20.9
+        },
+        "lean": {
+          "season": 0.136,
+          "last_ten": -0.014,
+          "home_court": 0.092,
+          "rest": -0.0
+        },
+        "home_court": "NYK",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "NYK",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "top_unit_margin",
+      "metric": "top_unit_margin",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "NYK",
+      "line": null,
+      "statement": "NYK's most-used five in the game has a better plus-minus than UTA's.",
+      "probability": 0.575,
+      "basis": {
+        "UTA": {
+          "averages": 0.6,
+          "expected": 0.4
+        },
+        "NYK": {
+          "averages": 2.0,
+          "expected": 1.2
+        },
+        "NYK_allows": -0.6,
+        "UTA_allows": 0.7,
+        "league_game_spread": 14.6,
+        "minutes_missing": {
+          "UTA": 0.169,
+          "NYK": 0.207
+        },
+        "last_ten": {
+          "UTA": 0.9,
+          "NYK": 3.7
+        },
+        "lean": {
+          "season": 0.07,
+          "last_ten": 0.012,
+          "home_court": 0.106,
+          "rest": -0.0
+        },
+        "home_court": "NYK",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "NYK",
+      "result": null,
+      "actual": null
+    }
+  ],
+  "not_made": [
+    {
+      "family": "corner_threes",
+      "statement": "UTA attempts more corner threes than NYK.",
+      "probability": 0.563,
+      "confidence": "lean"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "NYK wins the first quarter.",
+      "probability": 0.557,
+      "confidence": "lean"
+    },
+    {
+      "family": "assists",
+      "statement": "NYK records more assists than UTA.",
+      "probability": 0.546,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "NYK grabs more offensive rebounds than UTA.",
+      "probability": 0.524,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "mid_range",
+      "statement": "UTA attempts more mid-range shots than NYK.",
+      "probability": 0.517,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "paint",
+      "statement": "UTA outscores NYK in the paint.",
+      "probability": 0.512,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "pace",
+      "statement": "The game is played faster than the league average of 98.2 possessions per 48 minutes.",
+      "probability": 0.505,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "free_throws",
+      "statement": "NYK attempts more free throws than UTA.",
+      "probability": 0.504,
+      "confidence": "toss-up"
+    }
+  ]
+}

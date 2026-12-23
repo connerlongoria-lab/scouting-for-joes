@@ -1,0 +1,579 @@
+{
+  "slate_key": "2026-12-23_OKC_at_NOP",
+  "season": "2026-27",
+  "game_date": "2026-12-23",
+  "away": "OKC",
+  "home": "NOP",
+  "model": "calls-v6",
+  "frozen_at": "2026-12-23T11:25:56+00:00",
+  "espn_event_id": "401910182",
+  "tip_utc": "2026-12-24T01:00Z",
+  "national": [],
+  "data_through": "2026-12-22",
+  "record": "public",
+  "minutes_missing": {
+    "OKC": 0.209,
+    "NOP": 0.067
+  },
+  "ruled_out": [
+    {
+      "team": "OKC",
+      "player": "Ajay Mitchell",
+      "share": 0.104
+    },
+    {
+      "team": "OKC",
+      "player": "Alex Caruso",
+      "share": 0.062
+    },
+    {
+      "team": "OKC",
+      "player": "Jalen Williams",
+      "share": 0.014
+    },
+    {
+      "team": "OKC",
+      "player": "Jaylin Williams",
+      "share": 0.03
+    },
+    {
+      "team": "OKC",
+      "player": "Thomas Sorber",
+      "share": null
+    },
+    {
+      "team": "NOP",
+      "player": "Bennedict Mathurin",
+      "share": 0.025
+    },
+    {
+      "team": "NOP",
+      "player": "Karlo Matkovic",
+      "share": 0.042
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "OKC": 29,
+    "NOP": 31
+  },
+  "inputs": {
+    "last_game": {
+      "OKC": "2026-12-22",
+      "NOP": "2026-12-21"
+    },
+    "battles": [
+      {
+        "battle": "threes",
+        "stat": "fg3a",
+        "away_games": 29,
+        "away_average": 32.03448275862069,
+        "away_allows": 42.6551724137931,
+        "home_games": 31,
+        "home_average": 30.677419354838708,
+        "home_allows": 39.38709677419355,
+        "league_average": 37.53203661327231,
+        "league_spread": 9.608725511558333,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 31.4,
+        "away_last_ten_allows": 42.4,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 31.3,
+        "home_last_ten_allows": 38.6
+      },
+      {
+        "battle": "paint",
+        "stat": "pts_paint",
+        "away_games": 29,
+        "away_average": 51.93103448275862,
+        "away_allows": 40.689655172413794,
+        "home_games": 31,
+        "home_average": 52.45161290322581,
+        "home_allows": 50.12903225806452,
+        "league_average": 46.74828375286041,
+        "league_spread": 12.870666899487826,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 53.2,
+        "away_last_ten_allows": 42.6,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 49.8,
+        "home_last_ten_allows": 49.6
+      },
+      {
+        "battle": "turnovers",
+        "stat": "turnovers",
+        "away_games": 29,
+        "away_average": 12.551724137931034,
+        "away_allows": 14.482758620689655,
+        "home_games": 31,
+        "home_average": 15.225806451612904,
+        "home_allows": 16.032258064516128,
+        "league_average": 15.076659038901601,
+        "league_spread": 5.043453788510259,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 12.5,
+        "away_last_ten_allows": 14.5,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 14.3,
+        "home_last_ten_allows": 16.6
+      },
+      {
+        "battle": "offensive_boards",
+        "stat": "oreb",
+        "away_games": 29,
+        "away_average": 12.206896551724139,
+        "away_allows": 12.689655172413794,
+        "home_games": 31,
+        "home_average": 12.0,
+        "home_allows": 12.35483870967742,
+        "league_average": 11.876430205949656,
+        "league_spread": 5.671818963533424,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 14.0,
+        "away_last_ten_allows": 13.0,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 11.7,
+        "home_last_ten_allows": 13.5
+      },
+      {
+        "battle": "free_throws",
+        "stat": "fta",
+        "away_games": 29,
+        "away_average": 21.93103448275862,
+        "away_allows": 20.75862068965517,
+        "home_games": 31,
+        "home_average": 30.06451612903226,
+        "home_allows": 28.258064516129032,
+        "league_average": 23.993135011441648,
+        "league_spread": 8.918878390951258,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 22.5,
+        "away_last_ten_allows": 19.9,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 28.9,
+        "home_last_ten_allows": 25.9
+      },
+      {
+        "battle": "fast_break",
+        "stat": "pts_fast_break",
+        "away_games": 29,
+        "away_average": 10.793103448275861,
+        "away_allows": 12.551724137931034,
+        "home_games": 31,
+        "home_average": 15.96774193548387,
+        "home_allows": 16.35483870967742,
+        "league_average": 13.756292906178489,
+        "league_spread": 8.931584175065959,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 9.4,
+        "away_last_ten_allows": 10.7,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 11.7,
+        "home_last_ten_allows": 17.6
+      },
+      {
+        "battle": "first_quarter",
+        "stat": "q1_pts",
+        "away_games": 29,
+        "away_average": 28.896551724137932,
+        "away_allows": 28.24137931034483,
+        "home_games": 31,
+        "home_average": 28.258064516129032,
+        "home_allows": 28.903225806451612,
+        "league_average": 28.068649885583525,
+        "league_spread": 8.998154322648833,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 29.8,
+        "away_last_ten_allows": 28.5,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 27.2,
+        "home_last_ten_allows": 27.9
+      },
+      {
+        "battle": "assists",
+        "stat": "ast",
+        "away_games": 29,
+        "away_average": 23.24137931034483,
+        "away_allows": 26.310344827586206,
+        "home_games": 31,
+        "home_average": 23.0,
+        "home_allows": 27.322580645161292,
+        "league_average": 26.331807780320368,
+        "league_spread": 6.981894437953515,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 23.5,
+        "away_last_ten_allows": 27.7,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 22.0,
+        "home_last_ten_allows": 25.8
+      },
+      {
+        "battle": "rim",
+        "stat": "at_rim_fga",
+        "away_games": 29,
+        "away_average": 27.25,
+        "away_allows": 23.107142857142858,
+        "home_games": 31,
+        "home_average": 33.58064516129032,
+        "home_allows": 26.870967741935484,
+        "league_average": 24.22632794457275,
+        "league_spread": 7.974525915928484,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 27.6,
+        "away_last_ten_allows": 20.7,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 32.1,
+        "home_last_ten_allows": 30.5
+      },
+      {
+        "battle": "corner_threes",
+        "stat": "corner3_fga",
+        "away_games": 29,
+        "away_average": 8.0,
+        "away_allows": 12.642857142857142,
+        "home_games": 31,
+        "home_average": 7.451612903225806,
+        "home_allows": 10.806451612903226,
+        "league_average": 10.090069284064665,
+        "league_spread": 5.139892713843995,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 7.8,
+        "away_last_ten_allows": 11.6,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 8.1,
+        "home_last_ten_allows": 9.9
+      },
+      {
+        "battle": "mid_range",
+        "stat": "mid_fga",
+        "away_games": 29,
+        "away_average": 31.392857142857142,
+        "away_allows": 23.321428571428573,
+        "home_games": 31,
+        "home_average": 23.64516129032258,
+        "home_allows": 21.70967741935484,
+        "league_average": 25.712471131639724,
+        "league_spread": 9.276111403738447,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 30.0,
+        "away_last_ten_allows": 24.1,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 24.3,
+        "home_last_ten_allows": 19.6
+      },
+      {
+        "battle": "top_unit_margin",
+        "stat": "top_unit_margin",
+        "away_games": 29,
+        "away_average": 1.8928571428571428,
+        "away_allows": 0.6428571428571429,
+        "home_games": 31,
+        "home_average": -0.8709677419354839,
+        "home_allows": 3.5806451612903225,
+        "league_average": 1.0034642032332564,
+        "league_spread": 14.64706169117107,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 4.3,
+        "away_last_ten_allows": -0.7,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 0.6,
+        "home_last_ten_allows": 5.3
+      },
+      {
+        "battle": "pace",
+        "stat": "pace",
+        "away_games": 29,
+        "away_average": 97.55172413793103,
+        "away_allows": null,
+        "home_games": 31,
+        "home_average": 99.92548387096774,
+        "home_allows": null,
+        "league_average": 98.17651029748284,
+        "league_spread": 4.335794307620007,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 94.6,
+        "away_last_ten_allows": null,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 99.119,
+        "home_last_ten_allows": null
+      }
+    ]
+  },
+  "calls": [
+    {
+      "family": "mid_range",
+      "metric": "mid_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "OKC",
+      "line": null,
+      "statement": "OKC attempts more mid-range shots than NOP.",
+      "probability": 0.722,
+      "basis": {
+        "OKC": {
+          "averages": 31.4,
+          "expected": 26.0
+        },
+        "NOP": {
+          "averages": 23.6,
+          "expected": 24.3
+        },
+        "NOP_allows": 21.7,
+        "OKC_allows": 23.3,
+        "league_game_spread": 9.3,
+        "minutes_missing": {
+          "OKC": 0.209,
+          "NOP": 0.067
+        },
+        "last_ten": {
+          "OKC": 30.0,
+          "NOP": 24.3
+        },
+        "lean": {
+          "season": 0.256,
+          "last_ten": 0.009,
+          "home_court": 0.156,
+          "rest": 0.084
+        },
+        "home_court": "NOP",
+        "back_to_back": [
+          "OKC"
+        ]
+      },
+      "confidence": "strong",
+      "simple_pick": "OKC",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "corner_threes",
+      "metric": "corner3_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "NOP",
+      "line": null,
+      "statement": "NOP attempts more corner threes than OKC.",
+      "probability": 0.62,
+      "basis": {
+        "OKC": {
+          "averages": 8.0,
+          "expected": 9.7
+        },
+        "NOP": {
+          "averages": 7.5,
+          "expected": 9.9
+        },
+        "NOP_allows": 10.8,
+        "OKC_allows": 12.6,
+        "league_game_spread": 5.1,
+        "minutes_missing": {
+          "OKC": 0.209,
+          "NOP": 0.067
+        },
+        "last_ten": {
+          "OKC": 7.8,
+          "NOP": 8.1
+        },
+        "lean": {
+          "season": 0.041,
+          "last_ten": 0.07,
+          "home_court": 0.019,
+          "rest": 0.154
+        },
+        "home_court": "NOP",
+        "back_to_back": [
+          "OKC"
+        ]
+      },
+      "confidence": "lean",
+      "simple_pick": "OKC",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "OKC",
+      "line": null,
+      "statement": "OKC outscores NOP in the paint.",
+      "probability": 0.618,
+      "basis": {
+        "OKC": {
+          "averages": 51.9,
+          "expected": 49.5
+        },
+        "NOP": {
+          "averages": 52.5,
+          "expected": 47.0
+        },
+        "NOP_allows": 50.1,
+        "OKC_allows": 40.7,
+        "league_game_spread": 12.9,
+        "minutes_missing": {
+          "OKC": 0.209,
+          "NOP": 0.067
+        },
+        "last_ten": {
+          "OKC": 53.2,
+          "NOP": 49.8
+        },
+        "lean": {
+          "season": 0.193,
+          "last_ten": 0.211,
+          "home_court": -0.052,
+          "rest": -0.075
+        },
+        "home_court": "NOP",
+        "back_to_back": [
+          "OKC"
+        ]
+      },
+      "confidence": "lean",
+      "simple_pick": "NOP",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "fast_break",
+      "metric": "pts_fast_break",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "NOP",
+      "line": null,
+      "statement": "NOP scores more fast break points than OKC.",
+      "probability": 0.565,
+      "basis": {
+        "OKC": {
+          "averages": 10.8,
+          "expected": 13.8
+        },
+        "NOP": {
+          "averages": 16.0,
+          "expected": 14.2
+        },
+        "NOP_allows": 16.4,
+        "OKC_allows": 12.6,
+        "league_game_spread": 8.9,
+        "minutes_missing": {
+          "OKC": 0.209,
+          "NOP": 0.067
+        },
+        "last_ten": {
+          "OKC": 9.4,
+          "NOP": 11.7
+        },
+        "lean": {
+          "season": 0.054,
+          "last_ten": -0.097,
+          "home_court": 0.073,
+          "rest": 0.127
+        },
+        "home_court": "NOP",
+        "back_to_back": [
+          "OKC"
+        ]
+      },
+      "confidence": "lean",
+      "simple_pick": "NOP",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "NOP",
+      "line": null,
+      "statement": "NOP records more assists than OKC.",
+      "probability": 0.558,
+      "basis": {
+        "OKC": {
+          "averages": 23.2,
+          "expected": 25.8
+        },
+        "NOP": {
+          "averages": 23.0,
+          "expected": 25.2
+        },
+        "NOP_allows": 27.3,
+        "OKC_allows": 26.3,
+        "league_game_spread": 7.0,
+        "minutes_missing": {
+          "OKC": 0.209,
+          "NOP": 0.067
+        },
+        "last_ten": {
+          "OKC": 23.5,
+          "NOP": 22.0
+        },
+        "lean": {
+          "season": -0.139,
+          "last_ten": -0.005,
+          "home_court": 0.093,
+          "rest": 0.192
+        },
+        "home_court": "NOP",
+        "back_to_back": [
+          "OKC"
+        ]
+      },
+      "confidence": "lean",
+      "simple_pick": "OKC",
+      "result": null,
+      "actual": null
+    }
+  ],
+  "not_made": [
+    {
+      "family": "rim",
+      "statement": "NOP attempts more shots at the rim than OKC.",
+      "probability": 0.592,
+      "confidence": "lean"
+    },
+    {
+      "family": "threes",
+      "statement": "NOP attempts more threes than OKC.",
+      "probability": 0.587,
+      "confidence": "lean"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "NOP wins the first quarter.",
+      "probability": 0.546,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "free_throws",
+      "statement": "NOP attempts more free throws than OKC.",
+      "probability": 0.54,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "top_unit_margin",
+      "statement": "OKC's most-used five in the game has a better plus-minus than NOP's.",
+      "probability": 0.529,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "OKC grabs more offensive rebounds than NOP.",
+      "probability": 0.523,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "pace",
+      "statement": "The game is played slower than the league average of 98.2 possessions per 48 minutes.",
+      "probability": 0.512,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "turnovers",
+      "statement": "OKC commits fewer turnovers than NOP.",
+      "probability": 0.5,
+      "confidence": "toss-up"
+    }
+  ]
+}

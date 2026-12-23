@@ -335,8 +335,11 @@
       },
       "confidence": "strong",
       "simple_pick": "TOR",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "TOR": 37,
+        "WAS": 30
+      }
     },
     {
       "family": "assists",
@@ -422,8 +425,8 @@
       },
       "confidence": "strong",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": 97.0
     },
     {
       "family": "offensive_boards",
@@ -568,7 +571,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-23T07:14:12+00:00",
+  "graded_at": "2026-12-23T11:25:38+00:00",
   "final_score": {
     "TOR": 102,
     "WAS": 109

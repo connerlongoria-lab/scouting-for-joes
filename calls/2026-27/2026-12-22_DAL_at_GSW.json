@@ -429,8 +429,11 @@
       },
       "confidence": "strong",
       "simple_pick": "DAL",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "DAL": 37,
+        "GSW": 50
+      }
     },
     {
       "family": "fast_break",
@@ -575,7 +578,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-23T07:14:12+00:00",
+  "graded_at": "2026-12-23T11:25:38+00:00",
   "final_score": {
     "DAL": 128,
     "GSW": 118
