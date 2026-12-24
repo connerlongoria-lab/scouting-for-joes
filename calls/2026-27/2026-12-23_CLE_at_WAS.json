@@ -327,8 +327,11 @@
       },
       "confidence": "strong",
       "simple_pick": "CLE",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "CLE": 37,
+        "WAS": 36
+      }
     },
     {
       "family": "mid_range",
@@ -417,8 +420,11 @@
       },
       "confidence": "lean",
       "simple_pick": "CLE",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "CLE": 10,
+        "WAS": 5
+      }
     },
     {
       "family": "rim",
@@ -507,8 +513,11 @@
       },
       "confidence": "lean",
       "simple_pick": "CLE",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "CLE": 32,
+        "WAS": 26
+      }
     }
   ],
   "not_made": [
@@ -560,5 +569,10 @@
       "probability": 0.504,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-24T07:23:51+00:00",
+  "final_score": {
+    "CLE": 125,
+    "WAS": 112
+  }
 }

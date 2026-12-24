@@ -368,8 +368,11 @@
       },
       "confidence": "strong",
       "simple_pick": "HOU",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "HOU": 26,
+        "PHI": 20
+      }
     },
     {
       "family": "paint",
@@ -411,8 +414,11 @@
       },
       "confidence": "strong",
       "simple_pick": "HOU",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "HOU": 44,
+        "PHI": 40
+      }
     },
     {
       "family": "offensive_boards",
@@ -454,8 +460,11 @@
       },
       "confidence": "lean",
       "simple_pick": "HOU",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "HOU": 12,
+        "PHI": 8
+      }
     },
     {
       "family": "turnovers",
@@ -497,8 +506,11 @@
       },
       "confidence": "lean",
       "simple_pick": "PHI",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "HOU": 19,
+        "PHI": 13
+      }
     }
   ],
   "not_made": [
@@ -550,5 +562,10 @@
       "probability": 0.501,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-24T07:23:51+00:00",
+  "final_score": {
+    "HOU": 124,
+    "PHI": 97
+  }
 }

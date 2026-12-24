@@ -406,8 +406,11 @@
       },
       "confidence": "strong",
       "simple_pick": "BOS",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "POR": 17,
+        "BOS": 19
+      }
     },
     {
       "family": "rim",
@@ -545,5 +548,10 @@
       "probability": 0.509,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-24T07:23:51+00:00",
+  "final_score": {
+    "POR": 104,
+    "BOS": 107
+  }
 }

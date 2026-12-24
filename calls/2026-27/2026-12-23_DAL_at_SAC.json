@@ -342,8 +342,11 @@
       },
       "confidence": "strong",
       "simple_pick": "DAL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "DAL": 38,
+        "SAC": 16
+      }
     },
     {
       "family": "paint",
@@ -387,8 +390,11 @@
       },
       "confidence": "strong",
       "simple_pick": "DAL",
-      "result": null,
-      "actual": null
+      "result": "push",
+      "actual": {
+        "DAL": 54,
+        "SAC": 54
+      }
     },
     {
       "family": "turnovers",
@@ -432,8 +438,11 @@
       },
       "confidence": "lean",
       "simple_pick": "DAL",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "DAL": 20,
+        "SAC": 17
+      }
     },
     {
       "family": "corner_threes",
@@ -573,5 +582,10 @@
       "probability": 0.512,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-24T07:23:51+00:00",
+  "final_score": {
+    "DAL": 117,
+    "SAC": 111
+  }
 }

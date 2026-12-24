@@ -352,8 +352,11 @@
       },
       "confidence": "lean",
       "simple_pick": "LAC",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "GSW": 22,
+        "LAC": 30
+      }
     },
     {
       "family": "offensive_boards",
@@ -397,8 +400,11 @@
       },
       "confidence": "lean",
       "simple_pick": "GSW",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "GSW": 16,
+        "LAC": 10
+      }
     },
     {
       "family": "fast_break",
@@ -442,8 +448,11 @@
       },
       "confidence": "lean",
       "simple_pick": "LAC",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "GSW": 2,
+        "LAC": 19
+      }
     },
     {
       "family": "threes",
@@ -487,8 +496,11 @@
       },
       "confidence": "lean",
       "simple_pick": "GSW",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "GSW": 52,
+        "LAC": 43
+      }
     },
     {
       "family": "paint",
@@ -532,8 +544,11 @@
       },
       "confidence": "lean",
       "simple_pick": "GSW",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "GSW": 42,
+        "LAC": 32
+      }
     }
   ],
   "not_made": [
@@ -585,5 +600,10 @@
       "probability": 0.501,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-24T07:23:51+00:00",
+  "final_score": {
+    "GSW": 109,
+    "LAC": 114
+  }
 }

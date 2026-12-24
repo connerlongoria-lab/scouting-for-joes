@@ -356,8 +356,11 @@
       },
       "confidence": "strong",
       "simple_pick": "MIA",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "CHI": 25,
+        "MIA": 23
+      }
     },
     {
       "family": "top_unit_margin",
@@ -442,8 +445,11 @@
       },
       "confidence": "strong",
       "simple_pick": "MIA",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "CHI": 26,
+        "MIA": 24
+      }
     },
     {
       "family": "paint",
@@ -485,8 +491,11 @@
       },
       "confidence": "strong",
       "simple_pick": "CHI",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "CHI": 54,
+        "MIA": 42
+      }
     }
   ],
   "not_made": [
@@ -538,5 +547,10 @@
       "probability": 0.501,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-24T07:23:51+00:00",
+  "final_score": {
+    "CHI": 143,
+    "MIA": 110
+  }
 }

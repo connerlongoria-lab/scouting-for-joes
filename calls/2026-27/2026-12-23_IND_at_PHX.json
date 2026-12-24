@@ -373,8 +373,11 @@
       },
       "confidence": "lean",
       "simple_pick": "IND",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "IND": 27,
+        "PHX": 14
+      }
     },
     {
       "family": "threes",
@@ -416,8 +419,11 @@
       },
       "confidence": "lean",
       "simple_pick": "IND",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "IND": 25,
+        "PHX": 26
+      }
     },
     {
       "family": "first_quarter",
@@ -459,8 +465,11 @@
       },
       "confidence": "toss-up",
       "simple_pick": "IND",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "IND": 20,
+        "PHX": 35
+      }
     },
     {
       "family": "fast_break",
@@ -502,8 +511,11 @@
       },
       "confidence": "toss-up",
       "simple_pick": "IND",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "IND": 13,
+        "PHX": 7
+      }
     }
   ],
   "not_made": [
@@ -555,5 +567,10 @@
       "probability": 0.516,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-24T07:23:51+00:00",
+  "final_score": {
+    "IND": 111,
+    "PHX": 82
+  }
 }

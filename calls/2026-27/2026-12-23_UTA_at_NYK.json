@@ -335,8 +335,11 @@
       },
       "confidence": "strong",
       "simple_pick": "NYK",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "UTA": 12,
+        "NYK": 17
+      }
     },
     {
       "family": "turnovers",
@@ -378,8 +381,11 @@
       },
       "confidence": "strong",
       "simple_pick": "NYK",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "UTA": 16,
+        "NYK": 15
+      }
     },
     {
       "family": "threes",
@@ -421,8 +427,11 @@
       },
       "confidence": "lean",
       "simple_pick": "NYK",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "UTA": 46,
+        "NYK": 44
+      }
     },
     {
       "family": "rim",
@@ -560,5 +569,10 @@
       "probability": 0.504,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-24T07:23:51+00:00",
+  "final_score": {
+    "UTA": 127,
+    "NYK": 114
+  }
 }

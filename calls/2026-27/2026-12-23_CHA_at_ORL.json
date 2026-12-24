@@ -381,8 +381,11 @@
       },
       "confidence": "strong",
       "simple_pick": "CHA",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "CHA": 36,
+        "ORL": 41
+      }
     },
     {
       "family": "paint",
@@ -424,8 +427,11 @@
       },
       "confidence": "lean",
       "simple_pick": "ORL",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "CHA": 42,
+        "ORL": 40
+      }
     },
     {
       "family": "assists",
@@ -467,8 +473,11 @@
       },
       "confidence": "lean",
       "simple_pick": "ORL",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "CHA": 32,
+        "ORL": 28
+      }
     },
     {
       "family": "fast_break",
@@ -510,8 +519,11 @@
       },
       "confidence": "lean",
       "simple_pick": "ORL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "CHA": 6,
+        "ORL": 12
+      }
     }
   ],
   "not_made": [
@@ -563,5 +575,10 @@
       "probability": 0.505,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-24T07:23:51+00:00",
+  "final_score": {
+    "CHA": 129,
+    "ORL": 114
+  }
 }

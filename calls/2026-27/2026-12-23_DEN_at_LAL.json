@@ -355,8 +355,11 @@
       },
       "confidence": "strong",
       "simple_pick": "LAL",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "DEN": 47,
+        "LAL": 39
+      }
     },
     {
       "family": "fast_break",
@@ -398,8 +401,11 @@
       },
       "confidence": "strong",
       "simple_pick": "LAL",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "DEN": 24,
+        "LAL": 18
+      }
     },
     {
       "family": "pace",
@@ -535,5 +541,10 @@
       "probability": 0.52,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-24T07:23:51+00:00",
+  "final_score": {
+    "DEN": 132,
+    "LAL": 110
+  }
 }

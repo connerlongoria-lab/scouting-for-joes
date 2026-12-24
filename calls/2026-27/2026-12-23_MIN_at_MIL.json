@@ -381,8 +381,11 @@
       },
       "confidence": "lean",
       "simple_pick": "MIN",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "MIN": 66,
+        "MIL": 52
+      }
     },
     {
       "family": "fast_break",
@@ -424,8 +427,11 @@
       },
       "confidence": "lean",
       "simple_pick": "MIN",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "MIN": 13,
+        "MIL": 4
+      }
     },
     {
       "family": "assists",
@@ -467,8 +473,11 @@
       },
       "confidence": "lean",
       "simple_pick": "MIN",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "MIN": 26,
+        "MIL": 21
+      }
     },
     {
       "family": "corner_threes",
@@ -563,5 +572,10 @@
       "probability": 0.504,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-24T07:23:51+00:00",
+  "final_score": {
+    "MIN": 104,
+    "MIL": 96
+  }
 }
