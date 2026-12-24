@@ -312,8 +312,11 @@
       },
       "confidence": "strong",
       "simple_pick": "DEN",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "DEN": 25,
+        "LAL": 26
+      }
     },
     {
       "family": "threes",
@@ -445,8 +448,8 @@
       },
       "confidence": "strong",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": 101.5
     },
     {
       "family": "top_unit_margin",
@@ -488,8 +491,11 @@
       },
       "confidence": "lean",
       "simple_pick": "LAL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "DEN": -4,
+        "LAL": 5
+      }
     }
   ],
   "not_made": [
@@ -542,7 +548,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-24T07:23:51+00:00",
+  "graded_at": "2026-12-24T11:26:20+00:00",
   "final_score": {
     "DEN": 132,
     "LAL": 110

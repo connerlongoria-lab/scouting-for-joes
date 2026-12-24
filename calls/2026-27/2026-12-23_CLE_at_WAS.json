@@ -375,8 +375,11 @@
       },
       "confidence": "lean",
       "simple_pick": "WAS",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "CLE": 24,
+        "WAS": 29
+      }
     },
     {
       "family": "offensive_boards",
@@ -468,8 +471,11 @@
       },
       "confidence": "lean",
       "simple_pick": "CLE",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "CLE": 22,
+        "WAS": 19
+      }
     },
     {
       "family": "assists",
@@ -570,7 +576,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-24T07:23:51+00:00",
+  "graded_at": "2026-12-24T11:26:20+00:00",
   "final_score": {
     "CLE": 125,
     "WAS": 112

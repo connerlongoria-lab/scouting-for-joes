@@ -342,8 +342,11 @@
       },
       "confidence": "strong",
       "simple_pick": "OKC",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "OKC": 23,
+        "NOP": 28
+      }
     },
     {
       "family": "corner_threes",
@@ -387,8 +390,11 @@
       },
       "confidence": "lean",
       "simple_pick": "OKC",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "OKC": 4,
+        "NOP": 10
+      }
     },
     {
       "family": "paint",
@@ -585,7 +591,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-24T07:23:51+00:00",
+  "graded_at": "2026-12-24T11:26:20+00:00",
   "final_score": {
     "OKC": 108,
     "NOP": 98

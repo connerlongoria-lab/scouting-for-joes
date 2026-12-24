@@ -338,8 +338,8 @@
       },
       "confidence": "strong",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": 96.0
     },
     {
       "family": "paint",
@@ -519,8 +519,11 @@
       },
       "confidence": "lean",
       "simple_pick": "MIL",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "MIN": 8,
+        "MIL": 10
+      }
     }
   ],
   "not_made": [
@@ -573,7 +576,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-24T07:23:51+00:00",
+  "graded_at": "2026-12-24T11:26:20+00:00",
   "final_score": {
     "MIN": 104,
     "MIL": 96

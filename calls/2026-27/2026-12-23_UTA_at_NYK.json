@@ -473,8 +473,11 @@
       },
       "confidence": "lean",
       "simple_pick": "NYK",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "UTA": 23,
+        "NYK": 16
+      }
     },
     {
       "family": "top_unit_margin",
@@ -516,8 +519,11 @@
       },
       "confidence": "lean",
       "simple_pick": "NYK",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "UTA": -7,
+        "NYK": 4
+      }
     }
   ],
   "not_made": [
@@ -570,7 +576,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-24T07:23:51+00:00",
+  "graded_at": "2026-12-24T11:26:20+00:00",
   "final_score": {
     "UTA": 127,
     "NYK": 114

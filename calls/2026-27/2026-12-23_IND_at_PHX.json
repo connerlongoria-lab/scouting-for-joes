@@ -330,8 +330,11 @@
       },
       "confidence": "lean",
       "simple_pick": "IND",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "IND": 24,
+        "PHX": 25
+      }
     },
     {
       "family": "assists",
@@ -568,7 +571,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-24T07:23:51+00:00",
+  "graded_at": "2026-12-24T11:26:20+00:00",
   "final_score": {
     "IND": 111,
     "PHX": 82

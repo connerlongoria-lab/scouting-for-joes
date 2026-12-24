@@ -337,8 +337,11 @@
       },
       "confidence": "strong",
       "simple_pick": "TOR",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "TOR": 18,
+        "MEM": 11
+      }
     },
     {
       "family": "turnovers",
@@ -428,8 +431,8 @@
       },
       "confidence": "strong",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": 96.5
     },
     {
       "family": "top_unit_margin",
@@ -473,8 +476,11 @@
       },
       "confidence": "lean",
       "simple_pick": "MEM",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "TOR": -8,
+        "MEM": 11
+      }
     },
     {
       "family": "fast_break",
@@ -575,7 +581,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-24T07:23:51+00:00",
+  "graded_at": "2026-12-24T11:26:20+00:00",
   "final_score": {
     "TOR": 104,
     "MEM": 141

@@ -486,8 +486,11 @@
       },
       "confidence": "lean",
       "simple_pick": "DAL",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "DAL": 5,
+        "SAC": 3
+      }
     },
     {
       "family": "pace",
@@ -529,8 +532,8 @@
       },
       "confidence": "lean",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": 96.0
     }
   ],
   "not_made": [
@@ -583,7 +586,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-24T07:23:51+00:00",
+  "graded_at": "2026-12-24T11:26:20+00:00",
   "final_score": {
     "DAL": 117,
     "SAC": 111
