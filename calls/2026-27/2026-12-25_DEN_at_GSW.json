@@ -343,8 +343,11 @@
       },
       "confidence": "strong",
       "simple_pick": "GSW",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "DEN": 35,
+        "GSW": 41
+      }
     },
     {
       "family": "mid_range",
@@ -429,8 +432,11 @@
       },
       "confidence": "strong",
       "simple_pick": "GSW",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "DEN": 19,
+        "GSW": 16
+      }
     },
     {
       "family": "pace",
@@ -513,8 +519,11 @@
       },
       "confidence": "lean",
       "simple_pick": "DEN",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "DEN": 15,
+        "GSW": 20
+      }
     }
   ],
   "not_made": [
@@ -566,5 +575,10 @@
       "probability": 0.51,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-26T07:14:23+00:00",
+  "final_score": {
+    "DEN": 116,
+    "GSW": 108
+  }
 }

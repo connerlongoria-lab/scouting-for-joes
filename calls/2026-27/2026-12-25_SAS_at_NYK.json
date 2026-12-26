@@ -384,8 +384,11 @@
       },
       "confidence": "strong",
       "simple_pick": "SAS",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "SAS": 33,
+        "NYK": 17
+      }
     },
     {
       "family": "mid_range",
@@ -513,8 +516,11 @@
       },
       "confidence": "lean",
       "simple_pick": "SAS",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "SAS": 14,
+        "NYK": 15
+      }
     }
   ],
   "not_made": [
@@ -566,5 +572,10 @@
       "probability": 0.501,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-26T07:14:23+00:00",
+  "final_score": {
+    "SAS": 93,
+    "NYK": 91
+  }
 }

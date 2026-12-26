@@ -396,8 +396,11 @@
       },
       "confidence": "strong",
       "simple_pick": "MIN",
-      "result": null,
-      "actual": null
+      "result": "push",
+      "actual": {
+        "OKC": 34,
+        "MIN": 34
+      }
     },
     {
       "family": "assists",
@@ -439,8 +442,11 @@
       },
       "confidence": "strong",
       "simple_pick": "MIN",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "OKC": 26,
+        "MIN": 27
+      }
     },
     {
       "family": "paint",
@@ -482,8 +488,11 @@
       },
       "confidence": "lean",
       "simple_pick": "OKC",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "OKC": 44,
+        "MIN": 46
+      }
     },
     {
       "family": "fast_break",
@@ -525,8 +534,11 @@
       },
       "confidence": "lean",
       "simple_pick": "MIN",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "OKC": 20,
+        "MIN": 13
+      }
     }
   ],
   "not_made": [
@@ -578,5 +590,10 @@
       "probability": 0.511,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-26T07:14:23+00:00",
+  "final_score": {
+    "OKC": 114,
+    "MIN": 107
+  }
 }
