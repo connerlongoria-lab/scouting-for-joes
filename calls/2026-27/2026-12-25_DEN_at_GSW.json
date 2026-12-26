@@ -389,8 +389,11 @@
       },
       "confidence": "strong",
       "simple_pick": "DEN",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "DEN": 44,
+        "GSW": 38
+      }
     },
     {
       "family": "offensive_boards",
@@ -476,8 +479,8 @@
       },
       "confidence": "strong",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": 95.5
     },
     {
       "family": "turnovers",
@@ -576,7 +579,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-26T07:14:23+00:00",
+  "graded_at": "2026-12-26T10:56:30+00:00",
   "final_score": {
     "DEN": 116,
     "GSW": 108

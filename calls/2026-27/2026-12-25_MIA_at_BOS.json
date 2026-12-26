@@ -313,8 +313,11 @@
       },
       "confidence": "strong",
       "simple_pick": "BOS",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "MIA": 27,
+        "BOS": 31
+      }
     },
     {
       "family": "corner_threes",
@@ -356,8 +359,11 @@
       },
       "confidence": "strong",
       "simple_pick": "MIA",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "MIA": 11,
+        "BOS": 15
+      }
     },
     {
       "family": "free_throws",
@@ -443,8 +449,8 @@
       },
       "confidence": "strong",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": 100.0
     },
     {
       "family": "fast_break",
@@ -543,7 +549,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-26T07:14:23+00:00",
+  "graded_at": "2026-12-26T10:56:30+00:00",
   "final_score": {
     "MIA": 85,
     "BOS": 131

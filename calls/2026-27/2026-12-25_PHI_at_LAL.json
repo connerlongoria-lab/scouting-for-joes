@@ -323,8 +323,11 @@
       },
       "confidence": "strong",
       "simple_pick": "PHI",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "PHI": 28,
+        "LAL": 19
+      }
     },
     {
       "family": "threes",
@@ -458,8 +461,11 @@
       },
       "confidence": "strong",
       "simple_pick": "LAL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "PHI": -11,
+        "LAL": 19
+      }
     },
     {
       "family": "turnovers",
@@ -558,7 +564,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-26T07:14:23+00:00",
+  "graded_at": "2026-12-26T10:56:30+00:00",
   "final_score": {
     "PHI": 126,
     "LAL": 104

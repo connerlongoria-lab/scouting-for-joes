@@ -353,8 +353,11 @@
       },
       "confidence": "strong",
       "simple_pick": "OKC",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "OKC": 29,
+        "MIN": 22
+      }
     },
     {
       "family": "threes",
@@ -591,7 +594,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-26T07:14:23+00:00",
+  "graded_at": "2026-12-26T10:56:30+00:00",
   "final_score": {
     "OKC": 114,
     "MIN": 107
