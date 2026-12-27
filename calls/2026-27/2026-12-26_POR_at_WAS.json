@@ -381,8 +381,11 @@
       },
       "confidence": "strong",
       "simple_pick": "WAS",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "POR": 24,
+        "WAS": 22
+      }
     },
     {
       "family": "offensive_boards",
@@ -573,7 +576,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-27T07:08:09+00:00",
+  "graded_at": "2026-12-27T11:07:09+00:00",
   "final_score": {
     "POR": 113,
     "WAS": 123

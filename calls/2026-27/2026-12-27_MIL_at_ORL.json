@@ -1,0 +1,577 @@
+{
+  "slate_key": "2026-12-27_MIL_at_ORL",
+  "season": "2026-27",
+  "game_date": "2026-12-27",
+  "away": "MIL",
+  "home": "ORL",
+  "model": "calls-v6",
+  "frozen_at": "2026-12-27T11:07:17+00:00",
+  "espn_event_id": "401910199",
+  "tip_utc": "2026-12-27T23:00Z",
+  "national": [],
+  "data_through": "2026-12-26",
+  "record": "public",
+  "minutes_missing": {
+    "MIL": 0.247,
+    "ORL": 0.188
+  },
+  "ruled_out": [
+    {
+      "team": "MIL",
+      "player": "Caris LeVert",
+      "share": 0.016
+    },
+    {
+      "team": "MIL",
+      "player": "Jaime Jaquez Jr.",
+      "share": 0.086
+    },
+    {
+      "team": "MIL",
+      "player": "Kyle Kuzma",
+      "share": 0.094
+    },
+    {
+      "team": "MIL",
+      "player": "Ousmane Dieng",
+      "share": 0.051
+    },
+    {
+      "team": "ORL",
+      "player": "Franz Wagner",
+      "share": 0.113
+    },
+    {
+      "team": "ORL",
+      "player": "Goga Bitadze",
+      "share": 0.065
+    },
+    {
+      "team": "ORL",
+      "player": "Paolo Banchero",
+      "share": 0.009
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "MIL": 32,
+    "ORL": 30
+  },
+  "inputs": {
+    "last_game": {
+      "MIL": "2026-12-23",
+      "ORL": "2026-12-26"
+    },
+    "battles": [
+      {
+        "battle": "threes",
+        "stat": "fg3a",
+        "away_games": 32,
+        "away_average": 42.1875,
+        "away_allows": 40.90625,
+        "home_games": 30,
+        "home_average": 39.3,
+        "home_allows": 36.7,
+        "league_average": 37.51182795698925,
+        "league_spread": 9.61766405042657,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 41.2,
+        "away_last_ten_allows": 38.1,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 38.6,
+        "home_last_ten_allows": 37.2
+      },
+      {
+        "battle": "paint",
+        "stat": "pts_paint",
+        "away_games": 32,
+        "away_average": 44.125,
+        "away_allows": 48.1875,
+        "home_games": 30,
+        "home_average": 43.06666666666667,
+        "home_allows": 41.93333333333333,
+        "league_average": 46.651612903225804,
+        "league_spread": 13.003270268471669,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 43.0,
+        "away_last_ten_allows": 54.2,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 42.0,
+        "home_last_ten_allows": 44.0
+      },
+      {
+        "battle": "turnovers",
+        "stat": "turnovers",
+        "away_games": 32,
+        "away_average": 15.84375,
+        "away_allows": 13.53125,
+        "home_games": 30,
+        "home_average": 15.833333333333334,
+        "home_allows": 14.1,
+        "league_average": 15.072043010752688,
+        "league_spread": 5.007421832866815,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 15.1,
+        "away_last_ten_allows": 14.2,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 15.2,
+        "home_last_ten_allows": 13.4
+      },
+      {
+        "battle": "offensive_boards",
+        "stat": "oreb",
+        "away_games": 32,
+        "away_average": 12.625,
+        "away_allows": 13.09375,
+        "home_games": 30,
+        "home_average": 11.966666666666667,
+        "home_allows": 10.233333333333333,
+        "league_average": 11.886021505376345,
+        "league_spread": 5.7189278391766205,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 11.5,
+        "away_last_ten_allows": 12.2,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 13.2,
+        "home_last_ten_allows": 10.8
+      },
+      {
+        "battle": "free_throws",
+        "stat": "fta",
+        "away_games": 32,
+        "away_average": 20.78125,
+        "away_allows": 25.875,
+        "home_games": 30,
+        "home_average": 22.466666666666665,
+        "home_allows": 23.933333333333334,
+        "league_average": 24.037634408602152,
+        "league_spread": 8.973708757796434,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 18.9,
+        "away_last_ten_allows": 25.1,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 25.2,
+        "home_last_ten_allows": 23.2
+      },
+      {
+        "battle": "fast_break",
+        "stat": "pts_fast_break",
+        "away_games": 32,
+        "away_average": 12.8125,
+        "away_allows": 15.59375,
+        "home_games": 30,
+        "home_average": 11.833333333333334,
+        "home_allows": 12.366666666666667,
+        "league_average": 13.69247311827957,
+        "league_spread": 8.986534598521269,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 11.4,
+        "away_last_ten_allows": 18.2,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 12.0,
+        "home_last_ten_allows": 10.6
+      },
+      {
+        "battle": "first_quarter",
+        "stat": "q1_pts",
+        "away_games": 32,
+        "away_average": 25.5625,
+        "away_allows": 26.90625,
+        "home_games": 30,
+        "home_average": 26.866666666666667,
+        "home_allows": 26.066666666666666,
+        "league_average": 28.09032258064516,
+        "league_spread": 8.961345047435874,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 24.7,
+        "away_last_ten_allows": 28.4,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 26.6,
+        "home_last_ten_allows": 25.6
+      },
+      {
+        "battle": "assists",
+        "stat": "ast",
+        "away_games": 32,
+        "away_average": 25.375,
+        "away_allows": 28.40625,
+        "home_games": 30,
+        "home_average": 26.433333333333334,
+        "home_allows": 26.2,
+        "league_average": 26.295698924731184,
+        "league_spread": 6.973268966999201,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 25.4,
+        "away_last_ten_allows": 30.2,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 25.7,
+        "home_last_ten_allows": 25.6
+      },
+      {
+        "battle": "rim",
+        "stat": "at_rim_fga",
+        "away_games": 32,
+        "away_average": 24.90625,
+        "away_allows": 26.6875,
+        "home_games": 30,
+        "home_average": 19.8,
+        "home_allows": 20.033333333333335,
+        "league_average": 24.18804347826087,
+        "league_spread": 7.921953353823307,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 24.0,
+        "away_last_ten_allows": 24.9,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 23.7,
+        "home_last_ten_allows": 21.1
+      },
+      {
+        "battle": "corner_threes",
+        "stat": "corner3_fga",
+        "away_games": 32,
+        "away_average": 11.53125,
+        "away_allows": 10.875,
+        "home_games": 30,
+        "home_average": 12.233333333333333,
+        "home_allows": 10.133333333333333,
+        "league_average": 10.064130434782609,
+        "league_spread": 5.15884779334989,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 11.1,
+        "away_last_ten_allows": 9.0,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 12.6,
+        "home_last_ten_allows": 10.2
+      },
+      {
+        "battle": "mid_range",
+        "stat": "mid_fga",
+        "away_games": 32,
+        "away_average": 22.0625,
+        "away_allows": 22.875,
+        "home_games": 30,
+        "home_average": 25.666666666666668,
+        "home_allows": 28.033333333333335,
+        "league_average": 25.66304347826087,
+        "league_spread": 9.1368509729474,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 24.1,
+        "away_last_ten_allows": 25.7,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 22.1,
+        "home_last_ten_allows": 27.7
+      },
+      {
+        "battle": "top_unit_margin",
+        "stat": "top_unit_margin",
+        "away_games": 32,
+        "away_average": -1.3125,
+        "away_allows": 1.84375,
+        "home_games": 30,
+        "home_average": 1.4333333333333333,
+        "home_allows": 1.5666666666666667,
+        "league_average": 1.001086956521739,
+        "league_spread": 14.873642621474351,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": -6.7,
+        "away_last_ten_allows": 6.4,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 3.2,
+        "home_last_ten_allows": -0.1
+      },
+      {
+        "battle": "pace",
+        "stat": "pace",
+        "away_games": 32,
+        "away_average": 99.46875,
+        "away_allows": null,
+        "home_games": 30,
+        "home_average": 95.69066666666666,
+        "home_allows": null,
+        "league_average": 98.05914870689655,
+        "league_spread": 4.316874028688625,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 98.6,
+        "away_last_ten_allows": null,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 95.2,
+        "home_last_ten_allows": null
+      }
+    ]
+  },
+  "calls": [
+    {
+      "family": "pace",
+      "metric": "pace",
+      "kind": "over_under",
+      "higher_wins": true,
+      "pick": "SLOWER",
+      "line": 98.1,
+      "statement": "The game is played slower than the league average of 98.1 possessions per 48 minutes.",
+      "probability": 0.63,
+      "basis": {
+        "MIL": {
+          "pace": 99.5
+        },
+        "ORL": {
+          "pace": 95.7
+        },
+        "expected": 97.4,
+        "league_average": 98.1,
+        "league_game_spread": 4.3,
+        "minutes_missing": {
+          "MIL": 0.247,
+          "ORL": 0.188
+        },
+        "last_ten": {
+          "MIL": 98.6,
+          "ORL": 95.2
+        },
+        "lean": {
+          "season": 0.115,
+          "last_ten": 0.17,
+          "home_court": -0.0,
+          "rest": -0.0
+        },
+        "home_court": "ORL",
+        "back_to_back": [
+          "ORL"
+        ]
+      },
+      "confidence": "lean",
+      "simple_pick": null,
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "assists",
+      "metric": "ast",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "ORL",
+      "line": null,
+      "statement": "ORL records more assists than MIL.",
+      "probability": 0.615,
+      "basis": {
+        "MIL": {
+          "averages": 25.4,
+          "expected": 26.0
+        },
+        "ORL": {
+          "averages": 26.4,
+          "expected": 26.9
+        },
+        "ORL_allows": 26.2,
+        "MIL_allows": 28.4,
+        "league_game_spread": 7.0,
+        "minutes_missing": {
+          "MIL": 0.247,
+          "ORL": 0.188
+        },
+        "last_ten": {
+          "MIL": 25.4,
+          "ORL": 25.7
+        },
+        "lean": {
+          "season": 0.211,
+          "last_ten": 0.088,
+          "home_court": 0.093,
+          "rest": -0.11
+        },
+        "home_court": "ORL",
+        "back_to_back": [
+          "ORL"
+        ]
+      },
+      "confidence": "lean",
+      "simple_pick": "ORL",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "paint",
+      "metric": "pts_paint",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "ORL",
+      "line": null,
+      "statement": "ORL outscores MIL in the paint.",
+      "probability": 0.605,
+      "basis": {
+        "MIL": {
+          "averages": 44.1,
+          "expected": 44.5
+        },
+        "ORL": {
+          "averages": 43.1,
+          "expected": 46.0
+        },
+        "ORL_allows": 41.9,
+        "MIL_allows": 48.2,
+        "league_game_spread": 13.0,
+        "minutes_missing": {
+          "MIL": 0.247,
+          "ORL": 0.188
+        },
+        "last_ten": {
+          "MIL": 43.0,
+          "ORL": 42.0
+        },
+        "lean": {
+          "season": 0.116,
+          "last_ten": 0.173,
+          "home_court": 0.052,
+          "rest": -0.096
+        },
+        "home_court": "ORL",
+        "back_to_back": [
+          "ORL"
+        ]
+      },
+      "confidence": "lean",
+      "simple_pick": "MIL",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "ORL",
+      "line": null,
+      "statement": "ORL attempts more free throws than MIL.",
+      "probability": 0.604,
+      "basis": {
+        "MIL": {
+          "averages": 20.8,
+          "expected": 23.1
+        },
+        "ORL": {
+          "averages": 22.5,
+          "expected": 24.1
+        },
+        "ORL_allows": 23.9,
+        "MIL_allows": 25.9,
+        "league_game_spread": 9.0,
+        "minutes_missing": {
+          "MIL": 0.247,
+          "ORL": 0.188
+        },
+        "last_ten": {
+          "MIL": 18.9,
+          "ORL": 25.2
+        },
+        "lean": {
+          "season": 0.131,
+          "last_ten": 0.12,
+          "home_court": 0.055,
+          "rest": -0.064
+        },
+        "home_court": "ORL",
+        "back_to_back": [
+          "ORL"
+        ]
+      },
+      "confidence": "lean",
+      "simple_pick": "ORL",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "mid_range",
+      "metric": "mid_fga",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "MIL",
+      "line": null,
+      "statement": "MIL attempts more mid-range shots than ORL.",
+      "probability": 0.594,
+      "basis": {
+        "MIL": {
+          "averages": 22.1,
+          "expected": 25.4
+        },
+        "ORL": {
+          "averages": 25.7,
+          "expected": 24.9
+        },
+        "ORL_allows": 28.0,
+        "MIL_allows": 22.9,
+        "league_game_spread": 9.1,
+        "minutes_missing": {
+          "MIL": 0.247,
+          "ORL": 0.188
+        },
+        "last_ten": {
+          "MIL": 24.1,
+          "ORL": 22.1
+        },
+        "lean": {
+          "season": 0.075,
+          "last_ten": 0.106,
+          "home_court": 0.156,
+          "rest": -0.132
+        },
+        "home_court": "ORL",
+        "back_to_back": [
+          "ORL"
+        ]
+      },
+      "confidence": "lean",
+      "simple_pick": "ORL",
+      "result": null,
+      "actual": null
+    }
+  ],
+  "not_made": [
+    {
+      "family": "offensive_boards",
+      "statement": "ORL grabs more offensive rebounds than MIL.",
+      "probability": 0.577,
+      "confidence": "lean"
+    },
+    {
+      "family": "rim",
+      "statement": "ORL attempts more shots at the rim than MIL.",
+      "probability": 0.559,
+      "confidence": "lean"
+    },
+    {
+      "family": "fast_break",
+      "statement": "ORL scores more fast break points than MIL.",
+      "probability": 0.551,
+      "confidence": "lean"
+    },
+    {
+      "family": "top_unit_margin",
+      "statement": "ORL's most-used five in the game has a better plus-minus than MIL's.",
+      "probability": 0.549,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "corner_threes",
+      "statement": "ORL attempts more corner threes than MIL.",
+      "probability": 0.527,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "first_quarter",
+      "statement": "ORL wins the first quarter.",
+      "probability": 0.512,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "threes",
+      "statement": "ORL attempts more threes than MIL.",
+      "probability": 0.504,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "turnovers",
+      "statement": "ORL commits fewer turnovers than MIL.",
+      "probability": 0.504,
+      "confidence": "toss-up"
+    }
+  ]
+}

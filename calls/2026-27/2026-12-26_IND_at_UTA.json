@@ -328,8 +328,8 @@
       },
       "confidence": "strong",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": 96.5
     },
     {
       "family": "turnovers",
@@ -463,8 +463,11 @@
       },
       "confidence": "lean",
       "simple_pick": "UTA",
-      "result": null,
-      "actual": null
+      "result": "push",
+      "actual": {
+        "IND": 40,
+        "UTA": 40
+      }
     },
     {
       "family": "rim",
@@ -506,8 +509,11 @@
       },
       "confidence": "lean",
       "simple_pick": "IND",
-      "result": null,
-      "actual": null
+      "result": "push",
+      "actual": {
+        "IND": 12,
+        "UTA": 12
+      }
     }
   ],
   "not_made": [
@@ -560,7 +566,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-27T07:08:09+00:00",
+  "graded_at": "2026-12-27T11:07:09+00:00",
   "final_score": {
     "IND": 118,
     "UTA": 114

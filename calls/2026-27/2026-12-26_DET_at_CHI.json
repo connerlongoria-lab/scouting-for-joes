@@ -376,8 +376,11 @@
       },
       "confidence": "lean",
       "simple_pick": "CHI",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "DET": 25,
+        "CHI": 34
+      }
     },
     {
       "family": "fast_break",
@@ -568,7 +571,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-27T07:08:09+00:00",
+  "graded_at": "2026-12-27T11:07:09+00:00",
   "final_score": {
     "DET": 115,
     "CHI": 106

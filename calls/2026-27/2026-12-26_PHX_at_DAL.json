@@ -388,8 +388,11 @@
       },
       "confidence": "strong",
       "simple_pick": "PHX",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "PHX": 25,
+        "DAL": 24
+      }
     },
     {
       "family": "fast_break",
@@ -475,8 +478,8 @@
       },
       "confidence": "lean",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": 92.0
     },
     {
       "family": "corner_threes",
@@ -518,8 +521,11 @@
       },
       "confidence": "lean",
       "simple_pick": "PHX",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "PHX": 8,
+        "DAL": 6
+      }
     }
   ],
   "not_made": [
@@ -572,7 +578,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-27T07:08:09+00:00",
+  "graded_at": "2026-12-27T11:07:09+00:00",
   "final_score": {
     "PHX": 109,
     "DAL": 117

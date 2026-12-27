@@ -343,8 +343,8 @@
       },
       "confidence": "strong",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": 91.5
     },
     {
       "family": "turnovers",
@@ -581,7 +581,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-27T07:08:09+00:00",
+  "graded_at": "2026-12-27T11:07:09+00:00",
   "final_score": {
     "CHA": 111,
     "ATL": 107
