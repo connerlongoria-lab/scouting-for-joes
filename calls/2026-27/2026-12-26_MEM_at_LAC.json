@@ -345,8 +345,11 @@
       },
       "confidence": "strong",
       "simple_pick": "MEM",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "MEM": 66,
+        "LAC": 42
+      }
     },
     {
       "family": "offensive_boards",
@@ -388,8 +391,11 @@
       },
       "confidence": "lean",
       "simple_pick": "MEM",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "MEM": 6,
+        "LAC": 16
+      }
     },
     {
       "family": "fast_break",
@@ -431,8 +437,11 @@
       },
       "confidence": "lean",
       "simple_pick": "MEM",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "MEM": 12,
+        "LAC": 8
+      }
     },
     {
       "family": "assists",
@@ -474,8 +483,11 @@
       },
       "confidence": "lean",
       "simple_pick": "MEM",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "MEM": 31,
+        "LAC": 20
+      }
     },
     {
       "family": "top_unit_margin",
@@ -570,5 +582,10 @@
       "probability": 0.506,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-27T07:08:09+00:00",
+  "final_score": {
+    "MEM": 122,
+    "LAC": 100
+  }
 }

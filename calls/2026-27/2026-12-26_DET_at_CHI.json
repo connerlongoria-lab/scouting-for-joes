@@ -330,8 +330,11 @@
       },
       "confidence": "strong",
       "simple_pick": "DET",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "DET": 7,
+        "CHI": 14
+      }
     },
     {
       "family": "rim",
@@ -416,8 +419,11 @@
       },
       "confidence": "lean",
       "simple_pick": "DET",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "DET": 17,
+        "CHI": 16
+      }
     },
     {
       "family": "assists",
@@ -459,8 +465,11 @@
       },
       "confidence": "lean",
       "simple_pick": "CHI",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "DET": 30,
+        "CHI": 27
+      }
     },
     {
       "family": "threes",
@@ -502,8 +511,11 @@
       },
       "confidence": "lean",
       "simple_pick": "CHI",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "DET": 35,
+        "CHI": 27
+      }
     }
   ],
   "not_made": [
@@ -555,5 +567,10 @@
       "probability": 0.504,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-27T07:08:09+00:00",
+  "final_score": {
+    "DET": 115,
+    "CHI": 106
+  }
 }

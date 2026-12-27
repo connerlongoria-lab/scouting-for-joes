@@ -429,8 +429,11 @@
       },
       "confidence": "strong",
       "simple_pick": "TOR",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "TOR": 17,
+        "ORL": 24
+      }
     },
     {
       "family": "threes",
@@ -472,8 +475,11 @@
       },
       "confidence": "lean",
       "simple_pick": "ORL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "TOR": 31,
+        "ORL": 43
+      }
     },
     {
       "family": "rim",
@@ -568,5 +574,10 @@
       "probability": 0.513,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-27T07:08:09+00:00",
+  "final_score": {
+    "TOR": 84,
+    "ORL": 94
+  }
 }

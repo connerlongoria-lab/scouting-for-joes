@@ -320,8 +320,11 @@
       },
       "confidence": "strong",
       "simple_pick": "BKN",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "NOP": 20,
+        "BKN": 45
+      }
     },
     {
       "family": "rim",
@@ -449,8 +452,11 @@
       },
       "confidence": "strong",
       "simple_pick": "NOP",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "NOP": 12,
+        "BKN": 15
+      }
     },
     {
       "family": "assists",
@@ -492,8 +498,11 @@
       },
       "confidence": "strong",
       "simple_pick": "BKN",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "NOP": 15,
+        "BKN": 24
+      }
     }
   ],
   "not_made": [
@@ -545,5 +554,10 @@
       "probability": 0.534,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-27T07:08:09+00:00",
+  "final_score": {
+    "NOP": 110,
+    "BKN": 113
+  }
 }

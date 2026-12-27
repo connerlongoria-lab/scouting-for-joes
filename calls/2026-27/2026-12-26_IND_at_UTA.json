@@ -371,8 +371,11 @@
       },
       "confidence": "strong",
       "simple_pick": "IND",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "IND": 15,
+        "UTA": 11
+      }
     },
     {
       "family": "fast_break",
@@ -414,8 +417,11 @@
       },
       "confidence": "strong",
       "simple_pick": "IND",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "IND": 13,
+        "UTA": 0
+      }
     },
     {
       "family": "mid_range",
@@ -553,5 +559,10 @@
       "probability": 0.501,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-27T07:08:09+00:00",
+  "final_score": {
+    "IND": 118,
+    "UTA": 114
+  }
 }
