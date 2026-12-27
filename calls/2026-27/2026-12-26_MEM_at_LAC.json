@@ -529,8 +529,11 @@
       },
       "confidence": "lean",
       "simple_pick": "MEM",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "MEM": 10,
+        "LAC": 5
+      }
     }
   ],
   "not_made": [
@@ -583,7 +586,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-27T11:07:09+00:00",
+  "graded_at": "2026-12-27T16:11:12+00:00",
   "final_score": {
     "MEM": 122,
     "LAC": 100
