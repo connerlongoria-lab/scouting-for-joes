@@ -330,8 +330,11 @@
       },
       "confidence": "strong",
       "simple_pick": "HOU",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "OKC": 22,
+        "HOU": 19
+      }
     },
     {
       "family": "mid_range",
@@ -500,8 +503,11 @@
       },
       "confidence": "lean",
       "simple_pick": "HOU",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "OKC": 31,
+        "HOU": 27
+      }
     }
   ],
   "not_made": [
@@ -553,5 +559,10 @@
       "probability": 0.523,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-28T08:03:54+00:00",
+  "final_score": {
+    "OKC": 119,
+    "HOU": 102
+  }
 }

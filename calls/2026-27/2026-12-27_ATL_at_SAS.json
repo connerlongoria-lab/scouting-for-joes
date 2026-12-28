@@ -437,8 +437,11 @@
       },
       "confidence": "strong",
       "simple_pick": "SAS",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "ATL": 27,
+        "SAS": 24
+      }
     },
     {
       "family": "first_quarter",
@@ -482,8 +485,11 @@
       },
       "confidence": "strong",
       "simple_pick": "SAS",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "ATL": 19,
+        "SAS": 28
+      }
     },
     {
       "family": "rim",
@@ -580,5 +586,10 @@
       "probability": 0.511,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-28T08:03:54+00:00",
+  "final_score": {
+    "ATL": 96,
+    "SAS": 132
+  }
 }

@@ -345,8 +345,11 @@
       },
       "confidence": "strong",
       "simple_pick": "MIN",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "MIN": 19,
+        "GSW": 24
+      }
     },
     {
       "family": "corner_threes",
@@ -515,8 +518,11 @@
       },
       "confidence": "lean",
       "simple_pick": "MIN",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "MIN": 16,
+        "GSW": 33
+      }
     }
   ],
   "not_made": [
@@ -568,5 +574,10 @@
       "probability": 0.503,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-28T08:03:54+00:00",
+  "final_score": {
+    "MIN": 104,
+    "GSW": 105
+  }
 }

@@ -370,8 +370,11 @@
       },
       "confidence": "strong",
       "simple_pick": "NYK",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "BKN": 32,
+        "NYK": 46
+      }
     },
     {
       "family": "threes",
@@ -415,8 +418,11 @@
       },
       "confidence": "strong",
       "simple_pick": "BKN",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "BKN": 47,
+        "NYK": 40
+      }
     },
     {
       "family": "fast_break",
@@ -460,8 +466,11 @@
       },
       "confidence": "strong",
       "simple_pick": "NYK",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "BKN": 10,
+        "NYK": 21
+      }
     },
     {
       "family": "assists",
@@ -505,8 +514,11 @@
       },
       "confidence": "strong",
       "simple_pick": "NYK",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "BKN": 26,
+        "NYK": 28
+      }
     }
   ],
   "not_made": [
@@ -558,5 +570,10 @@
       "probability": 0.504,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-28T08:03:54+00:00",
+  "final_score": {
+    "BKN": 106,
+    "NYK": 115
+  }
 }

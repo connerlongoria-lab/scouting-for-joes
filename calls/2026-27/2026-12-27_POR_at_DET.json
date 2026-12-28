@@ -338,8 +338,11 @@
       },
       "confidence": "strong",
       "simple_pick": "DET",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "POR": 24,
+        "DET": 15
+      }
     },
     {
       "family": "offensive_boards",
@@ -384,8 +387,11 @@
       },
       "confidence": "strong",
       "simple_pick": "POR",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "POR": 10,
+        "DET": 15
+      }
     },
     {
       "family": "corner_threes",
@@ -476,8 +482,11 @@
       },
       "confidence": "strong",
       "simple_pick": "DET",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "POR": 23,
+        "DET": 29
+      }
     },
     {
       "family": "mid_range",
@@ -575,5 +584,10 @@
       "probability": 0.52,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-28T08:03:54+00:00",
+  "final_score": {
+    "POR": 97,
+    "DET": 104
+  }
 }

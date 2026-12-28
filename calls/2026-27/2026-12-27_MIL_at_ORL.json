@@ -385,8 +385,11 @@
       },
       "confidence": "lean",
       "simple_pick": "ORL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "MIL": 23,
+        "ORL": 28
+      }
     },
     {
       "family": "paint",
@@ -430,8 +433,11 @@
       },
       "confidence": "lean",
       "simple_pick": "MIL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "MIL": 36,
+        "ORL": 50
+      }
     },
     {
       "family": "free_throws",
@@ -475,8 +481,11 @@
       },
       "confidence": "lean",
       "simple_pick": "ORL",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "MIL": 26,
+        "ORL": 21
+      }
     },
     {
       "family": "mid_range",
@@ -573,5 +582,10 @@
       "probability": 0.504,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-28T08:03:54+00:00",
+  "final_score": {
+    "MIL": 92,
+    "ORL": 113
+  }
 }

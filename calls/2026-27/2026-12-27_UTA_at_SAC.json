@@ -337,8 +337,11 @@
       },
       "confidence": "strong",
       "simple_pick": "SAC",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "UTA": 9,
+        "SAC": 22
+      }
     },
     {
       "family": "pace",
@@ -515,8 +518,11 @@
       },
       "confidence": "lean",
       "simple_pick": "UTA",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "UTA": 19,
+        "SAC": 29
+      }
     }
   ],
   "not_made": [
@@ -568,5 +574,10 @@
       "probability": 0.502,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-28T08:03:54+00:00",
+  "final_score": {
+    "UTA": 122,
+    "SAC": 117
+  }
 }
