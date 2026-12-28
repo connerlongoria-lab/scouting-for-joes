@@ -325,8 +325,8 @@
       },
       "confidence": "strong",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": 92.5
     },
     {
       "family": "paint",
@@ -571,7 +571,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-28T08:03:54+00:00",
+  "graded_at": "2026-12-28T12:59:50+00:00",
   "final_score": {
     "BKN": 106,
     "NYK": 115

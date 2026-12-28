@@ -335,8 +335,8 @@
       },
       "confidence": "strong",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": 99.0
     },
     {
       "family": "first_quarter",
@@ -524,8 +524,11 @@
       },
       "confidence": "lean",
       "simple_pick": "DEN",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "IND": 0,
+        "DEN": 15
+      }
     }
   ],
   "not_made": [
@@ -578,7 +581,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-28T08:03:54+00:00",
+  "graded_at": "2026-12-28T12:59:50+00:00",
   "final_score": {
     "IND": 102,
     "DEN": 125

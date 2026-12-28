@@ -332,8 +332,11 @@
       },
       "confidence": "strong",
       "simple_pick": "WAS",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "WAS": 30,
+        "CLE": 31
+      }
     },
     {
       "family": "threes",
@@ -473,8 +476,11 @@
       },
       "confidence": "strong",
       "simple_pick": "CLE",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "WAS": 17,
+        "CLE": 23
+      }
     },
     {
       "family": "offensive_boards",
@@ -575,7 +581,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-28T08:03:54+00:00",
+  "graded_at": "2026-12-28T12:59:50+00:00",
   "final_score": {
     "WAS": 104,
     "CLE": 123

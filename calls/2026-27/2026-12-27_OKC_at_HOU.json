@@ -376,8 +376,11 @@
       },
       "confidence": "strong",
       "simple_pick": "OKC",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "OKC": 35,
+        "HOU": 31
+      }
     },
     {
       "family": "pace",
@@ -417,8 +420,8 @@
       },
       "confidence": "strong",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": 95.0
     },
     {
       "family": "corner_threes",
@@ -460,8 +463,11 @@
       },
       "confidence": "strong",
       "simple_pick": "HOU",
-      "result": null,
-      "actual": null
+      "result": "push",
+      "actual": {
+        "OKC": 8,
+        "HOU": 8
+      }
     },
     {
       "family": "first_quarter",
@@ -560,7 +566,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-28T08:03:54+00:00",
+  "graded_at": "2026-12-28T12:59:50+00:00",
   "final_score": {
     "OKC": 119,
     "HOU": 102

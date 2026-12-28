@@ -436,8 +436,11 @@
       },
       "confidence": "strong",
       "simple_pick": "POR",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "POR": 15,
+        "DET": 16
+      }
     },
     {
       "family": "assists",
@@ -531,8 +534,11 @@
       },
       "confidence": "strong",
       "simple_pick": "DET",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "POR": 12,
+        "DET": 26
+      }
     }
   ],
   "not_made": [
@@ -585,7 +591,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-28T08:03:54+00:00",
+  "graded_at": "2026-12-28T12:59:50+00:00",
   "final_score": {
     "POR": 97,
     "DET": 104

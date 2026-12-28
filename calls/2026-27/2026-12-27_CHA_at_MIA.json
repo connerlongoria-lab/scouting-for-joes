@@ -310,8 +310,8 @@
       },
       "confidence": "strong",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": 93.0
     },
     {
       "family": "turnovers",
@@ -556,7 +556,7 @@
       "confidence": "lean"
     }
   ],
-  "graded_at": "2026-12-28T08:03:54+00:00",
+  "graded_at": "2026-12-28T12:59:50+00:00",
   "final_score": {
     "CHA": 129,
     "MIA": 123
