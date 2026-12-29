@@ -412,8 +412,11 @@
       },
       "confidence": "strong",
       "simple_pick": "NOP",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "NOP": 36,
+        "TOR": 30
+      }
     },
     {
       "family": "fast_break",
@@ -558,7 +561,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-29T08:17:34+00:00",
+  "graded_at": "2026-12-29T12:25:46+00:00",
   "final_score": {
     "NOP": 95,
     "TOR": 108

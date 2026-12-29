@@ -393,8 +393,8 @@
       },
       "confidence": "strong",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": 95.5
     },
     {
       "family": "turnovers",
@@ -534,8 +534,11 @@
       },
       "confidence": "lean",
       "simple_pick": "PHX",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "GSW": 37,
+        "PHX": 35
+      }
     }
   ],
   "not_made": [
@@ -588,7 +591,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-29T08:17:34+00:00",
+  "graded_at": "2026-12-29T12:25:46+00:00",
   "final_score": {
     "GSW": 107,
     "PHX": 110

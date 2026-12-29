@@ -348,8 +348,8 @@
       },
       "confidence": "strong",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": 102.0
     },
     {
       "family": "mid_range",
@@ -394,8 +394,11 @@
       },
       "confidence": "strong",
       "simple_pick": "DEN",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "MIN": 28,
+        "DEN": 35
+      }
     },
     {
       "family": "offensive_boards",
@@ -489,8 +492,11 @@
       },
       "confidence": "strong",
       "simple_pick": "MIN",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "MIN": 13,
+        "DEN": 8
+      }
     },
     {
       "family": "turnovers",
@@ -592,7 +598,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-29T08:17:34+00:00",
+  "graded_at": "2026-12-29T12:25:46+00:00",
   "final_score": {
     "MIN": 113,
     "DEN": 101

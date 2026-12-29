@@ -367,8 +367,11 @@
       },
       "confidence": "strong",
       "simple_pick": "BOS",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "CLE": -4,
+        "BOS": 0
+      }
     },
     {
       "family": "first_quarter",
@@ -565,7 +568,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-29T08:17:34+00:00",
+  "graded_at": "2026-12-29T12:25:46+00:00",
   "final_score": {
     "CLE": 120,
     "BOS": 134
