@@ -319,8 +319,11 @@
       },
       "confidence": "strong",
       "simple_pick": "BOS",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "CLE": 24,
+        "BOS": 33
+      }
     },
     {
       "family": "top_unit_margin",
@@ -409,8 +412,11 @@
       },
       "confidence": "strong",
       "simple_pick": "BOS",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "CLE": 26,
+        "BOS": 31
+      }
     },
     {
       "family": "threes",
@@ -454,8 +460,11 @@
       },
       "confidence": "lean",
       "simple_pick": "BOS",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "CLE": 45,
+        "BOS": 51
+      }
     },
     {
       "family": "turnovers",
@@ -499,8 +508,11 @@
       },
       "confidence": "lean",
       "simple_pick": "CLE",
-      "result": null,
-      "actual": null
+      "result": "push",
+      "actual": {
+        "CLE": 13,
+        "BOS": 13
+      }
     }
   ],
   "not_made": [
@@ -552,5 +564,10 @@
       "probability": 0.509,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-29T08:17:34+00:00",
+  "final_score": {
+    "CLE": 120,
+    "BOS": 134
+  }
 }

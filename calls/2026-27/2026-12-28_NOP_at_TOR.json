@@ -320,8 +320,11 @@
       },
       "confidence": "strong",
       "simple_pick": "TOR",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "NOP": 21,
+        "TOR": 27
+      }
     },
     {
       "family": "threes",
@@ -363,8 +366,11 @@
       },
       "confidence": "strong",
       "simple_pick": "TOR",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "NOP": 23,
+        "TOR": 36
+      }
     },
     {
       "family": "rim",
@@ -449,8 +455,11 @@
       },
       "confidence": "lean",
       "simple_pick": "NOP",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "NOP": 16,
+        "TOR": 33
+      }
     },
     {
       "family": "offensive_boards",
@@ -492,8 +501,11 @@
       },
       "confidence": "lean",
       "simple_pick": "TOR",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "NOP": 9,
+        "TOR": 15
+      }
     }
   ],
   "not_made": [
@@ -545,5 +557,10 @@
       "probability": 0.528,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-29T08:17:34+00:00",
+  "final_score": {
+    "NOP": 95,
+    "TOR": 108
+  }
 }
