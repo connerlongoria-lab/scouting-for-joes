@@ -424,8 +424,11 @@
       },
       "confidence": "strong",
       "simple_pick": "DAL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "MIA": 22,
+        "DAL": 30
+      }
     },
     {
       "family": "pace",
@@ -465,8 +468,8 @@
       },
       "confidence": "strong",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": 93.5
     },
     {
       "family": "free_throws",
@@ -565,7 +568,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-30T11:49:16+00:00",
+  "graded_at": "2026-12-30T17:00:14+00:00",
   "final_score": {
     "MIA": 99,
     "DAL": 115
