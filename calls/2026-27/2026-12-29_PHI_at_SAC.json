@@ -417,8 +417,11 @@
       },
       "confidence": "lean",
       "simple_pick": "SAC",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "PHI": 20,
+        "SAC": 36
+      }
     },
     {
       "family": "rim",
@@ -460,8 +463,11 @@
       },
       "confidence": "lean",
       "simple_pick": "PHI",
-      "result": null,
-      "actual": null
+      "result": "push",
+      "actual": {
+        "PHI": 28,
+        "SAC": 28
+      }
     },
     {
       "family": "offensive_boards",
@@ -560,7 +566,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-30T07:53:10+00:00",
+  "graded_at": "2026-12-30T11:49:16+00:00",
   "final_score": {
     "PHI": 128,
     "SAC": 85

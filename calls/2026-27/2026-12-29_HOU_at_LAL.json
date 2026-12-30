@@ -404,8 +404,11 @@
       },
       "confidence": "strong",
       "simple_pick": "HOU",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "HOU": 21,
+        "LAL": 20
+      }
     },
     {
       "family": "rim",
@@ -447,8 +450,11 @@
       },
       "confidence": "lean",
       "simple_pick": "HOU",
-      "result": null,
-      "actual": null
+      "result": "push",
+      "actual": {
+        "HOU": 23,
+        "LAL": 23
+      }
     },
     {
       "family": "top_unit_margin",
@@ -490,8 +496,11 @@
       },
       "confidence": "lean",
       "simple_pick": "LAL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "HOU": -15,
+        "LAL": 14
+      }
     }
   ],
   "not_made": [
@@ -544,7 +553,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-30T07:53:10+00:00",
+  "graded_at": "2026-12-30T11:49:16+00:00",
   "final_score": {
     "HOU": 113,
     "LAL": 131

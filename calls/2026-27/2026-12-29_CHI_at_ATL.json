@@ -328,8 +328,8 @@
       },
       "confidence": "strong",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": 107.0
     },
     {
       "family": "fast_break",
@@ -463,8 +463,11 @@
       },
       "confidence": "lean",
       "simple_pick": "ATL",
-      "result": null,
-      "actual": null
+      "result": "push",
+      "actual": {
+        "CHI": 23,
+        "ATL": 23
+      }
     },
     {
       "family": "turnovers",
@@ -563,7 +566,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-30T07:53:10+00:00",
+  "graded_at": "2026-12-30T11:49:16+00:00",
   "final_score": {
     "CHI": 111,
     "ATL": 112

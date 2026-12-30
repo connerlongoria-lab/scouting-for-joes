@@ -437,8 +437,11 @@
       },
       "confidence": "strong",
       "simple_pick": "OKC",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "MIL": -9,
+        "OKC": 8
+      }
     },
     {
       "family": "mid_range",
@@ -480,8 +483,11 @@
       },
       "confidence": "strong",
       "simple_pick": "OKC",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "MIL": 24,
+        "OKC": 32
+      }
     },
     {
       "family": "free_throws",
@@ -580,7 +586,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-30T07:53:10+00:00",
+  "graded_at": "2026-12-30T11:49:16+00:00",
   "final_score": {
     "MIL": 104,
     "OKC": 116

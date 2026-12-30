@@ -343,8 +343,8 @@
       },
       "confidence": "strong",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": 90.0
     },
     {
       "family": "turnovers",
@@ -524,8 +524,11 @@
       },
       "confidence": "lean",
       "simple_pick": "ORL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "ORL": 30,
+        "CHA": 28
+      }
     }
   ],
   "not_made": [
@@ -578,7 +581,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-30T07:53:10+00:00",
+  "graded_at": "2026-12-30T11:49:16+00:00",
   "final_score": {
     "ORL": 79,
     "CHA": 102
