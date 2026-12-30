@@ -454,8 +454,11 @@
       },
       "confidence": "lean",
       "simple_pick": "POR",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "BKN": 15,
+        "POR": 26
+      }
     },
     {
       "family": "pace",
@@ -548,5 +551,10 @@
       "probability": 0.508,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-30T07:53:10+00:00",
+  "final_score": {
+    "BKN": 118,
+    "POR": 132
+  }
 }

@@ -325,8 +325,11 @@
       },
       "confidence": "strong",
       "simple_pick": "PHI",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "PHI": 7,
+        "SAC": 19
+      }
     },
     {
       "family": "free_throws",
@@ -368,8 +371,11 @@
       },
       "confidence": "strong",
       "simple_pick": "PHI",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "PHI": 28,
+        "SAC": 18
+      }
     },
     {
       "family": "mid_range",
@@ -497,8 +503,11 @@
       },
       "confidence": "lean",
       "simple_pick": "SAC",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "PHI": 7,
+        "SAC": 16
+      }
     }
   ],
   "not_made": [
@@ -550,5 +559,10 @@
       "probability": 0.505,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-30T07:53:10+00:00",
+  "final_score": {
+    "PHI": 128,
+    "SAC": 85
+  }
 }

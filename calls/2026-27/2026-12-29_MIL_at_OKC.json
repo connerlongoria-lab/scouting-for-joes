@@ -345,8 +345,11 @@
       },
       "confidence": "strong",
       "simple_pick": "OKC",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "MIL": 34,
+        "OKC": 42
+      }
     },
     {
       "family": "threes",
@@ -388,8 +391,11 @@
       },
       "confidence": "strong",
       "simple_pick": "MIL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "MIL": 41,
+        "OKC": 31
+      }
     },
     {
       "family": "top_unit_margin",
@@ -517,8 +523,11 @@
       },
       "confidence": "strong",
       "simple_pick": "OKC",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "MIL": 19,
+        "OKC": 22
+      }
     }
   ],
   "not_made": [
@@ -570,5 +579,10 @@
       "probability": 0.516,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-30T07:53:10+00:00",
+  "final_score": {
+    "MIL": 104,
+    "OKC": 116
+  }
 }

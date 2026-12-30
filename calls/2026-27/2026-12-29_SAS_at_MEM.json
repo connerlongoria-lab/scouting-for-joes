@@ -330,8 +330,11 @@
       },
       "confidence": "strong",
       "simple_pick": "SAS",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "SAS": 9,
+        "MEM": 5
+      }
     },
     {
       "family": "corner_threes",
@@ -457,8 +460,11 @@
       },
       "confidence": "lean",
       "simple_pick": "SAS",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "SAS": 23,
+        "MEM": 35
+      }
     },
     {
       "family": "rim",
@@ -553,5 +559,10 @@
       "probability": 0.5,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-30T07:53:10+00:00",
+  "final_score": {
+    "SAS": 123,
+    "MEM": 104
+  }
 }

@@ -332,8 +332,11 @@
       },
       "confidence": "strong",
       "simple_pick": "MIA",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "MIA": 37,
+        "DAL": 30
+      }
     },
     {
       "family": "paint",
@@ -375,8 +378,11 @@
       },
       "confidence": "strong",
       "simple_pick": "DAL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "MIA": 28,
+        "DAL": 42
+      }
     },
     {
       "family": "mid_range",
@@ -502,8 +508,11 @@
       },
       "confidence": "lean",
       "simple_pick": "MIA",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "MIA": 22,
+        "DAL": 27
+      }
     }
   ],
   "not_made": [
@@ -555,5 +564,10 @@
       "probability": 0.514,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-30T07:53:10+00:00",
+  "final_score": {
+    "MIA": 99,
+    "DAL": 115
+  }
 }

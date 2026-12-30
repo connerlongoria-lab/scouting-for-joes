@@ -371,8 +371,11 @@
       },
       "confidence": "strong",
       "simple_pick": "ATL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "CHI": 18,
+        "ATL": 24
+      }
     },
     {
       "family": "paint",
@@ -414,8 +417,11 @@
       },
       "confidence": "strong",
       "simple_pick": "ATL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "CHI": 44,
+        "ATL": 50
+      }
     },
     {
       "family": "mid_range",
@@ -500,8 +506,11 @@
       },
       "confidence": "lean",
       "simple_pick": "ATL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "CHI": 21,
+        "ATL": 14
+      }
     }
   ],
   "not_made": [
@@ -553,5 +562,10 @@
       "probability": 0.503,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-30T07:53:10+00:00",
+  "final_score": {
+    "CHI": 111,
+    "ATL": 112
+  }
 }

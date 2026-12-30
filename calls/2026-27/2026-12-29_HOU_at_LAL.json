@@ -312,8 +312,11 @@
       },
       "confidence": "strong",
       "simple_pick": "HOU",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "HOU": 27,
+        "LAL": 32
+      }
     },
     {
       "family": "threes",
@@ -355,8 +358,11 @@
       },
       "confidence": "strong",
       "simple_pick": "LAL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "HOU": 35,
+        "LAL": 40
+      }
     },
     {
       "family": "mid_range",
@@ -537,5 +543,10 @@
       "probability": 0.514,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-30T07:53:10+00:00",
+  "final_score": {
+    "HOU": 113,
+    "LAL": 131
+  }
 }

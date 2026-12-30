@@ -386,8 +386,11 @@
       },
       "confidence": "lean",
       "simple_pick": "ORL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "ORL": 13,
+        "CHA": 16
+      }
     },
     {
       "family": "paint",
@@ -429,8 +432,11 @@
       },
       "confidence": "lean",
       "simple_pick": "ORL",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "ORL": 44,
+        "CHA": 48
+      }
     },
     {
       "family": "threes",
@@ -472,8 +478,11 @@
       },
       "confidence": "lean",
       "simple_pick": "CHA",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "ORL": 32,
+        "CHA": 33
+      }
     },
     {
       "family": "mid_range",
@@ -568,5 +577,10 @@
       "probability": 0.502,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-30T07:53:10+00:00",
+  "final_score": {
+    "ORL": 79,
+    "CHA": 102
+  }
 }

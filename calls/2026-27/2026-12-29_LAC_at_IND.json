@@ -335,8 +335,11 @@
       },
       "confidence": "strong",
       "simple_pick": "IND",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "LAC": 44,
+        "IND": 54
+      }
     },
     {
       "family": "assists",
@@ -378,8 +381,11 @@
       },
       "confidence": "strong",
       "simple_pick": "IND",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "LAC": 24,
+        "IND": 32
+      }
     },
     {
       "family": "top_unit_margin",
@@ -464,8 +470,11 @@
       },
       "confidence": "lean",
       "simple_pick": "LAC",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "LAC": 11,
+        "IND": 18
+      }
     },
     {
       "family": "pace",
@@ -558,5 +567,10 @@
       "probability": 0.507,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-30T07:53:10+00:00",
+  "final_score": {
+    "LAC": 118,
+    "IND": 120
+  }
 }
