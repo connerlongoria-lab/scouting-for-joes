@@ -402,8 +402,11 @@
       },
       "confidence": "strong",
       "simple_pick": "BOS",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "BOS": 28,
+        "CHI": 26
+      }
     },
     {
       "family": "pace",
@@ -490,8 +493,11 @@
       },
       "confidence": "lean",
       "simple_pick": "BOS",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "BOS": 17,
+        "CHI": 19
+      }
     }
   ],
   "not_made": [
@@ -543,5 +549,10 @@
       "probability": 0.509,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-31T07:56:07+00:00",
+  "final_score": {
+    "BOS": 115,
+    "CHI": 100
+  }
 }

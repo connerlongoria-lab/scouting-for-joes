@@ -329,8 +329,11 @@
       },
       "confidence": "strong",
       "simple_pick": "GSW",
-      "result": null,
-      "actual": null
+      "result": "push",
+      "actual": {
+        "HOU": 38,
+        "GSW": 38
+      }
     },
     {
       "family": "mid_range",
@@ -507,8 +510,11 @@
       },
       "confidence": "lean",
       "simple_pick": "HOU",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "HOU": 27,
+        "GSW": 24
+      }
     }
   ],
   "not_made": [
@@ -560,5 +566,10 @@
       "probability": 0.508,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2026-12-31T07:56:07+00:00",
+  "final_score": {
+    "HOU": 105,
+    "GSW": 106
+  }
 }
