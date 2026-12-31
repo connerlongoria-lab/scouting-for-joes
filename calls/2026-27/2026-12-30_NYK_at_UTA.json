@@ -376,8 +376,11 @@
       },
       "confidence": "strong",
       "simple_pick": "UTA",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "NYK": 38,
+        "UTA": 26
+      }
     },
     {
       "family": "turnovers",
@@ -465,8 +468,11 @@
       },
       "confidence": "lean",
       "simple_pick": "NYK",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "NYK": 10,
+        "UTA": 17
+      }
     },
     {
       "family": "pace",
@@ -506,8 +512,8 @@
       },
       "confidence": "lean",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "push",
+      "actual": 98.0
     }
   ],
   "not_made": [
@@ -560,7 +566,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-31T07:56:07+00:00",
+  "graded_at": "2026-12-31T12:15:09+00:00",
   "final_score": {
     "NYK": 115,
     "UTA": 111

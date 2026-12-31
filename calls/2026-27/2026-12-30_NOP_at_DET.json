@@ -417,8 +417,11 @@
       },
       "confidence": "strong",
       "simple_pick": "DET",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "NOP": 31,
+        "DET": 23
+      }
     },
     {
       "family": "fast_break",
@@ -506,8 +509,11 @@
       },
       "confidence": "lean",
       "simple_pick": "DET",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "NOP": -17,
+        "DET": 15
+      }
     }
   ],
   "not_made": [
@@ -560,7 +566,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-31T07:56:07+00:00",
+  "graded_at": "2026-12-31T12:15:09+00:00",
   "final_score": {
     "NOP": 97,
     "DET": 115

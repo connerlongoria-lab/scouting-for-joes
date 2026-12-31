@@ -470,8 +470,11 @@
       },
       "confidence": "strong",
       "simple_pick": "TOR",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "WAS": 23,
+        "TOR": 26
+      }
     },
     {
       "family": "threes",
@@ -570,7 +573,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-31T07:56:07+00:00",
+  "graded_at": "2026-12-31T12:15:09+00:00",
   "final_score": {
     "WAS": 100,
     "TOR": 113

@@ -377,8 +377,11 @@
       },
       "confidence": "strong",
       "simple_pick": "HOU",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "HOU": 27,
+        "GSW": 39
+      }
     },
     {
       "family": "rim",
@@ -422,8 +425,11 @@
       },
       "confidence": "lean",
       "simple_pick": "HOU",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "HOU": 28,
+        "GSW": 14
+      }
     },
     {
       "family": "pace",
@@ -465,8 +471,8 @@
       },
       "confidence": "lean",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": 95.0
     },
     {
       "family": "free_throws",
@@ -567,7 +573,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-31T07:56:07+00:00",
+  "graded_at": "2026-12-31T12:15:09+00:00",
   "final_score": {
     "HOU": 105,
     "GSW": 106

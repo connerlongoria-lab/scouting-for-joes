@@ -312,8 +312,11 @@
       },
       "confidence": "strong",
       "simple_pick": "BOS",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "BOS": 17,
+        "CHI": 18
+      }
     },
     {
       "family": "top_unit_margin",
@@ -357,8 +360,11 @@
       },
       "confidence": "strong",
       "simple_pick": "BOS",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "BOS": -8,
+        "CHI": 11
+      }
     },
     {
       "family": "first_quarter",
@@ -448,8 +454,8 @@
       },
       "confidence": "lean",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": 93.5
     },
     {
       "family": "offensive_boards",
@@ -550,7 +556,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2026-12-31T07:56:07+00:00",
+  "graded_at": "2026-12-31T12:15:09+00:00",
   "final_score": {
     "BOS": 115,
     "CHI": 100
