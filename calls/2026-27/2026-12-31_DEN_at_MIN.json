@@ -352,8 +352,11 @@
       },
       "confidence": "strong",
       "simple_pick": "DEN",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "DEN": 36,
+        "MIN": 22
+      }
     },
     {
       "family": "pace",
@@ -393,8 +396,8 @@
       },
       "confidence": "strong",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": 102.0
     },
     {
       "family": "turnovers",
@@ -482,8 +485,11 @@
       },
       "confidence": "strong",
       "simple_pick": "MIN",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "DEN": 5,
+        "MIN": 16
+      }
     },
     {
       "family": "rim",
@@ -525,8 +531,11 @@
       },
       "confidence": "strong",
       "simple_pick": "MIN",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "DEN": 22,
+        "MIN": 43
+      }
     }
   ],
   "not_made": [
@@ -579,7 +588,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2027-01-01T08:11:22+00:00",
+  "graded_at": "2027-01-01T12:43:40+00:00",
   "final_score": {
     "DEN": 123,
     "MIN": 114

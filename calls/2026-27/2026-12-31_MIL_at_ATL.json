@@ -532,8 +532,8 @@
       },
       "confidence": "lean",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "push",
+      "actual": 98.0
     }
   ],
   "not_made": [
@@ -586,7 +586,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2027-01-01T08:11:22+00:00",
+  "graded_at": "2027-01-01T12:43:40+00:00",
   "final_score": {
     "MIL": 111,
     "ATL": 128

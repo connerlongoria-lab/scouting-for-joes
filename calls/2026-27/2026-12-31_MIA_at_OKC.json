@@ -330,8 +330,11 @@
       },
       "confidence": "strong",
       "simple_pick": "OKC",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "MIA": 26,
+        "OKC": 27
+      }
     },
     {
       "family": "threes",
@@ -568,7 +571,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2027-01-01T08:11:22+00:00",
+  "graded_at": "2027-01-01T12:43:40+00:00",
   "final_score": {
     "MIA": 109,
     "OKC": 114

@@ -354,8 +354,11 @@
       },
       "confidence": "strong",
       "simple_pick": "LAL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "LAL": 19,
+        "NOP": -20
+      }
     },
     {
       "family": "mid_range",
@@ -399,8 +402,11 @@
       },
       "confidence": "strong",
       "simple_pick": "NOP",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "LAL": 15,
+        "NOP": 16
+      }
     },
     {
       "family": "rim",
@@ -444,8 +450,11 @@
       },
       "confidence": "strong",
       "simple_pick": "NOP",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "LAL": 29,
+        "NOP": 47
+      }
     },
     {
       "family": "first_quarter",
@@ -546,7 +555,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2027-01-01T08:11:22+00:00",
+  "graded_at": "2027-01-01T12:43:40+00:00",
   "final_score": {
     "LAL": 116,
     "NOP": 111

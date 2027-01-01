@@ -333,8 +333,8 @@
       },
       "confidence": "strong",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": 89.5
     },
     {
       "family": "threes",
@@ -428,8 +428,11 @@
       },
       "confidence": "lean",
       "simple_pick": "NYK",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "NYK": 8,
+        "PHX": 9
+      }
     },
     {
       "family": "turnovers",
@@ -580,7 +583,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2027-01-01T08:11:22+00:00",
+  "graded_at": "2027-01-01T12:43:40+00:00",
   "final_score": {
     "NYK": 102,
     "PHX": 121

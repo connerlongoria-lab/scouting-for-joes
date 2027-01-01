@@ -376,8 +376,11 @@
       },
       "confidence": "strong",
       "simple_pick": "CLE",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "LAC": -1,
+        "CLE": 21
+      }
     },
     {
       "family": "mid_range",
@@ -419,8 +422,11 @@
       },
       "confidence": "strong",
       "simple_pick": "LAC",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "LAC": 18,
+        "CLE": 19
+      }
     },
     {
       "family": "pace",
@@ -460,8 +466,8 @@
       },
       "confidence": "lean",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": 99.0
     },
     {
       "family": "first_quarter",
@@ -560,7 +566,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2027-01-01T08:11:22+00:00",
+  "graded_at": "2027-01-01T12:43:40+00:00",
   "final_score": {
     "LAC": 123,
     "CLE": 135
