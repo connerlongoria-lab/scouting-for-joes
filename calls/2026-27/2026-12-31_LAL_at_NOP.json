@@ -306,8 +306,11 @@
       },
       "confidence": "strong",
       "simple_pick": "LAL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "LAL": 39,
+        "NOP": 25
+      }
     },
     {
       "family": "top_unit_margin",
@@ -486,8 +489,11 @@
       },
       "confidence": "strong",
       "simple_pick": "LAL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "LAL": 32,
+        "NOP": 28
+      }
     }
   ],
   "not_made": [
@@ -539,5 +545,10 @@
       "probability": 0.509,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2027-01-01T08:11:22+00:00",
+  "final_score": {
+    "LAL": 116,
+    "NOP": 111
+  }
 }

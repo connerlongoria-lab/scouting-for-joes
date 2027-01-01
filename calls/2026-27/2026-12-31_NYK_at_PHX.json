@@ -379,8 +379,11 @@
       },
       "confidence": "lean",
       "simple_pick": "NYK",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "NYK": 31,
+        "PHX": 43
+      }
     },
     {
       "family": "top_unit_margin",
@@ -471,8 +474,11 @@
       },
       "confidence": "lean",
       "simple_pick": "NYK",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "NYK": 13,
+        "PHX": 12
+      }
     },
     {
       "family": "paint",
@@ -517,8 +523,11 @@
       },
       "confidence": "lean",
       "simple_pick": "PHX",
-      "result": null,
-      "actual": null
+      "result": "push",
+      "actual": {
+        "NYK": 44,
+        "PHX": 44
+      }
     }
   ],
   "not_made": [
@@ -570,5 +579,10 @@
       "probability": 0.502,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2027-01-01T08:11:22+00:00",
+  "final_score": {
+    "NYK": 102,
+    "PHX": 121
+  }
 }

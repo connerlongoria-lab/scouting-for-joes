@@ -373,8 +373,11 @@
       },
       "confidence": "strong",
       "simple_pick": "MIA",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "MIA": 33,
+        "OKC": 39
+      }
     },
     {
       "family": "paint",
@@ -416,8 +419,11 @@
       },
       "confidence": "strong",
       "simple_pick": "OKC",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "MIA": 28,
+        "OKC": 34
+      }
     },
     {
       "family": "free_throws",
@@ -459,8 +465,11 @@
       },
       "confidence": "lean",
       "simple_pick": "MIA",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "MIA": 30,
+        "OKC": 28
+      }
     },
     {
       "family": "assists",
@@ -502,8 +511,11 @@
       },
       "confidence": "lean",
       "simple_pick": "MIA",
-      "result": null,
-      "actual": null
+      "result": "push",
+      "actual": {
+        "MIA": 24,
+        "OKC": 24
+      }
     }
   ],
   "not_made": [
@@ -555,5 +567,10 @@
       "probability": 0.504,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2027-01-01T08:11:22+00:00",
+  "final_score": {
+    "MIA": 109,
+    "OKC": 114
+  }
 }

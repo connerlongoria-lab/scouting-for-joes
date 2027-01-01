@@ -330,8 +330,11 @@
       },
       "confidence": "strong",
       "simple_pick": "CLE",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "LAC": 52,
+        "CLE": 72
+      }
     },
     {
       "family": "top_unit_margin",
@@ -500,8 +503,11 @@
       },
       "confidence": "lean",
       "simple_pick": "CLE",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "LAC": 24,
+        "CLE": 35
+      }
     }
   ],
   "not_made": [
@@ -553,5 +559,10 @@
       "probability": 0.508,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2027-01-01T08:11:22+00:00",
+  "final_score": {
+    "LAC": 123,
+    "CLE": 135
+  }
 }

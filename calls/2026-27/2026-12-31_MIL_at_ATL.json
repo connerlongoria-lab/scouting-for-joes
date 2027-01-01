@@ -350,8 +350,11 @@
       },
       "confidence": "strong",
       "simple_pick": "ATL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "MIL": 9,
+        "ATL": 16
+      }
     },
     {
       "family": "paint",
@@ -393,8 +396,11 @@
       },
       "confidence": "strong",
       "simple_pick": "ATL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "MIL": 38,
+        "ATL": 54
+      }
     },
     {
       "family": "turnovers",
@@ -436,8 +442,11 @@
       },
       "confidence": "strong",
       "simple_pick": "ATL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "MIL": 14,
+        "ATL": 9
+      }
     },
     {
       "family": "assists",
@@ -479,8 +488,11 @@
       },
       "confidence": "strong",
       "simple_pick": "ATL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "MIL": 30,
+        "ATL": 34
+      }
     },
     {
       "family": "pace",
@@ -573,5 +585,10 @@
       "probability": 0.523,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2027-01-01T08:11:22+00:00",
+  "final_score": {
+    "MIL": 111,
+    "ATL": 128
+  }
 }

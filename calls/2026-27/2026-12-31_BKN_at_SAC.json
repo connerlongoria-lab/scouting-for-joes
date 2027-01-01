@@ -330,8 +330,11 @@
       },
       "confidence": "strong",
       "simple_pick": "BKN",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "BKN": 52,
+        "SAC": 27
+      }
     },
     {
       "family": "paint",
@@ -373,8 +376,11 @@
       },
       "confidence": "strong",
       "simple_pick": "SAC",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "BKN": 42,
+        "SAC": 52
+      }
     },
     {
       "family": "fast_break",
@@ -416,8 +422,11 @@
       },
       "confidence": "strong",
       "simple_pick": "SAC",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "BKN": 19,
+        "SAC": 14
+      }
     },
     {
       "family": "mid_range",
@@ -553,5 +562,10 @@
       "probability": 0.516,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2027-01-01T08:11:22+00:00",
+  "final_score": {
+    "BKN": 129,
+    "SAC": 105
+  }
 }
