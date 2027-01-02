@@ -1,0 +1,564 @@
+{
+  "slate_key": "2027-01-02_SAC_at_PHX",
+  "season": "2026-27",
+  "game_date": "2027-01-02",
+  "away": "SAC",
+  "home": "PHX",
+  "model": "calls-v6",
+  "frozen_at": "2027-01-02T11:24:50+00:00",
+  "espn_event_id": "401910249",
+  "tip_utc": "2027-01-03T02:00Z",
+  "national": [],
+  "data_through": "2027-01-01",
+  "record": "public",
+  "minutes_missing": {
+    "SAC": 0.074,
+    "PHX": 0.104
+  },
+  "ruled_out": [
+    {
+      "team": "SAC",
+      "player": "Ben Simmons",
+      "share": null
+    },
+    {
+      "team": "SAC",
+      "player": "Gabe Vincent",
+      "share": 0.022
+    },
+    {
+      "team": "SAC",
+      "player": "Leaky Black",
+      "share": 0.052
+    },
+    {
+      "team": "PHX",
+      "player": "Dillon Brooks",
+      "share": 0.096
+    },
+    {
+      "team": "PHX",
+      "player": "Koa Peat",
+      "share": 0.008
+    },
+    {
+      "team": "PHX",
+      "player": "Mark Williams",
+      "share": null
+    }
+  ],
+  "injuries_checked": true,
+  "games_in_sample": {
+    "SAC": 32,
+    "PHX": 34
+  },
+  "inputs": {
+    "last_game": {
+      "SAC": "2026-12-31",
+      "PHX": "2026-12-31"
+    },
+    "battles": [
+      {
+        "battle": "threes",
+        "stat": "fg3a",
+        "away_games": 32,
+        "away_average": 33.84375,
+        "away_allows": 37.9375,
+        "home_games": 34,
+        "home_average": 35.05882352941177,
+        "home_allows": 34.794117647058826,
+        "league_average": 37.483365949119374,
+        "league_spread": 9.631201336140636,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 31.2,
+        "away_last_ten_allows": 37.7,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 34.2,
+        "home_last_ten_allows": 32.0
+      },
+      {
+        "battle": "paint",
+        "stat": "pts_paint",
+        "away_games": 32,
+        "away_average": 46.9375,
+        "away_allows": 50.1875,
+        "home_games": 34,
+        "home_average": 44.94117647058823,
+        "home_allows": 47.64705882352941,
+        "league_average": 46.51272015655577,
+        "league_spread": 12.99257680023067,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 49.4,
+        "away_last_ten_allows": 48.6,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 44.4,
+        "home_last_ten_allows": 47.0
+      },
+      {
+        "battle": "turnovers",
+        "stat": "turnovers",
+        "away_games": 32,
+        "away_average": 16.375,
+        "away_allows": 13.5625,
+        "home_games": 34,
+        "home_average": 14.029411764705882,
+        "home_allows": 15.735294117647058,
+        "league_average": 14.947162426614481,
+        "league_spread": 5.047861039824207,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 15.7,
+        "away_last_ten_allows": 12.2,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 13.4,
+        "home_last_ten_allows": 15.6
+      },
+      {
+        "battle": "offensive_boards",
+        "stat": "oreb",
+        "away_games": 32,
+        "away_average": 11.65625,
+        "away_allows": 11.1875,
+        "home_games": 34,
+        "home_average": 11.705882352941176,
+        "home_allows": 12.970588235294118,
+        "league_average": 11.817025440313111,
+        "league_spread": 5.631692884066969,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 12.9,
+        "away_last_ten_allows": 10.7,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 12.1,
+        "home_last_ten_allows": 11.2
+      },
+      {
+        "battle": "free_throws",
+        "stat": "fta",
+        "away_games": 32,
+        "away_average": 21.8125,
+        "away_allows": 27.625,
+        "home_games": 34,
+        "home_average": 22.205882352941178,
+        "home_allows": 24.764705882352942,
+        "league_average": 24.043052837573384,
+        "league_spread": 8.77781014994079,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 22.4,
+        "away_last_ten_allows": 31.3,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 23.1,
+        "home_last_ten_allows": 23.5
+      },
+      {
+        "battle": "fast_break",
+        "stat": "pts_fast_break",
+        "away_games": 32,
+        "away_average": 14.78125,
+        "away_allows": 15.75,
+        "home_games": 34,
+        "home_average": 12.147058823529411,
+        "home_allows": 12.911764705882353,
+        "league_average": 13.701565557729941,
+        "league_spread": 8.893867633866412,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 16.9,
+        "away_last_ten_allows": 15.9,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 11.5,
+        "home_last_ten_allows": 11.4
+      },
+      {
+        "battle": "first_quarter",
+        "stat": "q1_pts",
+        "away_games": 32,
+        "away_average": 25.59375,
+        "away_allows": 30.3125,
+        "home_games": 34,
+        "home_average": 27.764705882352942,
+        "home_allows": 28.235294117647058,
+        "league_average": 28.09393346379648,
+        "league_spread": 9.017341004171042,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 24.3,
+        "away_last_ten_allows": 30.1,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 28.4,
+        "home_last_ten_allows": 26.4
+      },
+      {
+        "battle": "assists",
+        "stat": "ast",
+        "away_games": 32,
+        "away_average": 24.3125,
+        "away_allows": 27.15625,
+        "home_games": 34,
+        "home_average": 25.08823529411765,
+        "home_allows": 25.705882352941178,
+        "league_average": 26.3160469667319,
+        "league_spread": 6.954025602928854,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 23.3,
+        "away_last_ten_allows": 27.1,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 22.5,
+        "home_last_ten_allows": 24.5
+      },
+      {
+        "battle": "rim",
+        "stat": "at_rim_fga",
+        "away_games": 32,
+        "away_average": 20.28125,
+        "away_allows": 19.4375,
+        "home_games": 34,
+        "home_average": 20.41176470588235,
+        "home_allows": 23.264705882352942,
+        "league_average": 24.039447731755423,
+        "league_spread": 7.860330631137574,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 28.1,
+        "away_last_ten_allows": 25.8,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 20.9,
+        "home_last_ten_allows": 22.8
+      },
+      {
+        "battle": "corner_threes",
+        "stat": "corner3_fga",
+        "away_games": 32,
+        "away_average": 6.90625,
+        "away_allows": 9.40625,
+        "home_games": 34,
+        "home_average": 9.352941176470589,
+        "home_allows": 8.764705882352942,
+        "league_average": 10.106508875739644,
+        "league_spread": 5.196247412011017,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 5.8,
+        "away_last_ten_allows": 9.9,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 8.3,
+        "home_last_ten_allows": 7.5
+      },
+      {
+        "battle": "mid_range",
+        "stat": "mid_fga",
+        "away_games": 32,
+        "away_average": 33.59375,
+        "away_allows": 29.90625,
+        "home_games": 34,
+        "home_average": 32.029411764705884,
+        "home_allows": 28.235294117647058,
+        "league_average": 25.72879684418146,
+        "league_spread": 9.034867197223813,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 30.6,
+        "away_last_ten_allows": 24.2,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 31.4,
+        "home_last_ten_allows": 28.4
+      },
+      {
+        "battle": "top_unit_margin",
+        "stat": "top_unit_margin",
+        "away_games": 32,
+        "away_average": -2.03125,
+        "away_allows": 5.875,
+        "home_games": 34,
+        "home_average": -1.2058823529411764,
+        "home_allows": 2.9411764705882355,
+        "league_average": 0.9842209072978304,
+        "league_spread": 15.373340085678548,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": -4.8,
+        "away_last_ten_allows": 7.5,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 3.4,
+        "home_last_ten_allows": 1.3
+      },
+      {
+        "battle": "pace",
+        "stat": "pace",
+        "away_games": 32,
+        "away_average": 99.15625,
+        "away_allows": null,
+        "home_games": 34,
+        "home_average": 96.7535294117647,
+        "home_allows": null,
+        "league_average": 97.92944227005871,
+        "league_spread": 4.318342141956107,
+        "away_last_ten_games": 10,
+        "away_last_ten_average": 99.3,
+        "away_last_ten_allows": null,
+        "home_last_ten_games": 10,
+        "home_last_ten_average": 95.2,
+        "home_last_ten_allows": null
+      }
+    ]
+  },
+  "calls": [
+    {
+      "family": "turnovers",
+      "metric": "turnovers",
+      "kind": "head_to_head",
+      "higher_wins": false,
+      "pick": "PHX",
+      "line": null,
+      "statement": "PHX commits fewer turnovers than SAC.",
+      "probability": 0.739,
+      "basis": {
+        "SAC": {
+          "averages": 16.4,
+          "expected": 15.7
+        },
+        "PHX": {
+          "averages": 14.0,
+          "expected": 14.1
+        },
+        "PHX_allows": 15.7,
+        "SAC_allows": 13.6,
+        "league_game_spread": 5.0,
+        "minutes_missing": {
+          "SAC": 0.074,
+          "PHX": 0.104
+        },
+        "last_ten": {
+          "SAC": 15.7,
+          "PHX": 13.4
+        },
+        "lean": {
+          "season": 0.414,
+          "last_ten": 0.183,
+          "home_court": 0.006,
+          "rest": -0.0
+        },
+        "home_court": "PHX",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "PHX",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "threes",
+      "metric": "fg3a",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "PHX",
+      "line": null,
+      "statement": "PHX attempts more threes than SAC.",
+      "probability": 0.729,
+      "basis": {
+        "SAC": {
+          "averages": 33.8,
+          "expected": 35.3
+        },
+        "PHX": {
+          "averages": 35.1,
+          "expected": 36.8
+        },
+        "PHX_allows": 34.8,
+        "SAC_allows": 37.9,
+        "league_game_spread": 9.6,
+        "minutes_missing": {
+          "SAC": 0.074,
+          "PHX": 0.104
+        },
+        "last_ten": {
+          "SAC": 31.2,
+          "PHX": 34.2
+        },
+        "lean": {
+          "season": 0.157,
+          "last_ten": 0.337,
+          "home_court": 0.028,
+          "rest": -0.0
+        },
+        "home_court": "PHX",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "PHX",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "free_throws",
+      "metric": "fta",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "PHX",
+      "line": null,
+      "statement": "PHX attempts more free throws than SAC.",
+      "probability": 0.653,
+      "basis": {
+        "SAC": {
+          "averages": 21.8,
+          "expected": 23.5
+        },
+        "PHX": {
+          "averages": 22.2,
+          "expected": 24.7
+        },
+        "PHX_allows": 24.8,
+        "SAC_allows": 27.6,
+        "league_game_spread": 8.8,
+        "minutes_missing": {
+          "SAC": 0.074,
+          "PHX": 0.104
+        },
+        "last_ten": {
+          "SAC": 22.4,
+          "PHX": 23.1
+        },
+        "lean": {
+          "season": 0.153,
+          "last_ten": 0.153,
+          "home_court": 0.055,
+          "rest": -0.0
+        },
+        "home_court": "PHX",
+        "back_to_back": []
+      },
+      "confidence": "strong",
+      "simple_pick": "PHX",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "first_quarter",
+      "metric": "q1_pts",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "PHX",
+      "line": null,
+      "statement": "PHX wins the first quarter.",
+      "probability": 0.638,
+      "basis": {
+        "SAC": {
+          "averages": 25.6,
+          "expected": 27.3
+        },
+        "PHX": {
+          "averages": 27.8,
+          "expected": 28.8
+        },
+        "PHX_allows": 28.2,
+        "SAC_allows": 30.3,
+        "league_game_spread": 9.0,
+        "minutes_missing": {
+          "SAC": 0.074,
+          "PHX": 0.104
+        },
+        "last_ten": {
+          "SAC": 24.3,
+          "PHX": 28.4
+        },
+        "lean": {
+          "season": 0.275,
+          "last_ten": -0.013,
+          "home_court": 0.087,
+          "rest": -0.0
+        },
+        "home_court": "PHX",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "PHX",
+      "result": null,
+      "actual": null
+    },
+    {
+      "family": "top_unit_margin",
+      "metric": "top_unit_margin",
+      "kind": "head_to_head",
+      "higher_wins": true,
+      "pick": "PHX",
+      "line": null,
+      "statement": "PHX's most-used five in the game has a better plus-minus than SAC's.",
+      "probability": 0.629,
+      "basis": {
+        "SAC": {
+          "averages": -2.0,
+          "expected": 0.6
+        },
+        "PHX": {
+          "averages": -1.2,
+          "expected": 2.0
+        },
+        "PHX_allows": 2.9,
+        "SAC_allows": 5.9,
+        "league_game_spread": 15.4,
+        "minutes_missing": {
+          "SAC": 0.074,
+          "PHX": 0.104
+        },
+        "last_ten": {
+          "SAC": -4.8,
+          "PHX": 3.4
+        },
+        "lean": {
+          "season": 0.114,
+          "last_ten": 0.108,
+          "home_court": 0.106,
+          "rest": -0.0
+        },
+        "home_court": "PHX",
+        "back_to_back": []
+      },
+      "confidence": "lean",
+      "simple_pick": "PHX",
+      "result": null,
+      "actual": null
+    }
+  ],
+  "not_made": [
+    {
+      "family": "corner_threes",
+      "statement": "PHX attempts more corner threes than SAC.",
+      "probability": 0.703,
+      "confidence": "strong"
+    },
+    {
+      "family": "assists",
+      "statement": "PHX records more assists than SAC.",
+      "probability": 0.627,
+      "confidence": "lean"
+    },
+    {
+      "family": "mid_range",
+      "statement": "SAC attempts more mid-range shots than PHX.",
+      "probability": 0.618,
+      "confidence": "lean"
+    },
+    {
+      "family": "rim",
+      "statement": "SAC attempts more shots at the rim than PHX.",
+      "probability": 0.599,
+      "confidence": "lean"
+    },
+    {
+      "family": "offensive_boards",
+      "statement": "SAC grabs more offensive rebounds than PHX.",
+      "probability": 0.58,
+      "confidence": "lean"
+    },
+    {
+      "family": "pace",
+      "statement": "The game is played slower than the league average of 97.9 possessions per 48 minutes.",
+      "probability": 0.538,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "fast_break",
+      "statement": "PHX scores more fast break points than SAC.",
+      "probability": 0.527,
+      "confidence": "toss-up"
+    },
+    {
+      "family": "paint",
+      "statement": "SAC outscores PHX in the paint.",
+      "probability": 0.504,
+      "confidence": "toss-up"
+    }
+  ]
+}

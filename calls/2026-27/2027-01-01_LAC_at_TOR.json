@@ -524,8 +524,11 @@
       },
       "confidence": "strong",
       "simple_pick": "TOR",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "LAC": 23,
+        "TOR": 12
+      }
     }
   ],
   "not_made": [
@@ -578,7 +581,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2027-01-02T07:43:00+00:00",
+  "graded_at": "2027-01-02T11:24:35+00:00",
   "final_score": {
     "LAC": 95,
     "TOR": 130

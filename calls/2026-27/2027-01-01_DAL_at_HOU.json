@@ -317,8 +317,11 @@
       },
       "confidence": "strong",
       "simple_pick": "DAL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "DAL": 27,
+        "HOU": 18
+      }
     },
     {
       "family": "corner_threes",
@@ -360,8 +363,11 @@
       },
       "confidence": "strong",
       "simple_pick": "HOU",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "DAL": 5,
+        "HOU": 8
+      }
     },
     {
       "family": "pace",
@@ -401,8 +407,8 @@
       },
       "confidence": "strong",
       "simple_pick": null,
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": 93.0
     },
     {
       "family": "rim",
@@ -444,8 +450,11 @@
       },
       "confidence": "strong",
       "simple_pick": "HOU",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "DAL": 30,
+        "HOU": 26
+      }
     },
     {
       "family": "assists",
@@ -544,7 +553,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2027-01-02T07:43:00+00:00",
+  "graded_at": "2027-01-02T11:24:35+00:00",
   "final_score": {
     "DAL": 114,
     "HOU": 104

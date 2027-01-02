@@ -471,8 +471,11 @@
       },
       "confidence": "strong",
       "simple_pick": "PHI",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "PHI": 31,
+        "MIL": 21
+      }
     },
     {
       "family": "free_throws",
@@ -573,7 +576,7 @@
       "confidence": "toss-up"
     }
   ],
-  "graded_at": "2027-01-02T07:43:00+00:00",
+  "graded_at": "2027-01-02T11:24:35+00:00",
   "final_score": {
     "PHI": 113,
     "MIL": 101
