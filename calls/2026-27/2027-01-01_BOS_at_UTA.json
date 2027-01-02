@@ -325,8 +325,11 @@
       },
       "confidence": "strong",
       "simple_pick": "BOS",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "BOS": 15,
+        "UTA": 11
+      }
     },
     {
       "family": "corner_threes",
@@ -495,8 +498,11 @@
       },
       "confidence": "lean",
       "simple_pick": "BOS",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "BOS": 35,
+        "UTA": 28
+      }
     }
   ],
   "not_made": [
@@ -548,5 +554,10 @@
       "probability": 0.508,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2027-01-02T07:43:00+00:00",
+  "final_score": {
+    "BOS": 121,
+    "UTA": 107
+  }
 }

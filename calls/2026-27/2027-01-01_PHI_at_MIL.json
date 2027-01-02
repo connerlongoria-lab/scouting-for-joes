@@ -327,8 +327,11 @@
       },
       "confidence": "strong",
       "simple_pick": "PHI",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "PHI": 10,
+        "MIL": 12
+      }
     },
     {
       "family": "threes",
@@ -372,8 +375,11 @@
       },
       "confidence": "strong",
       "simple_pick": "MIL",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "PHI": 28,
+        "MIL": 44
+      }
     },
     {
       "family": "fast_break",
@@ -417,8 +423,11 @@
       },
       "confidence": "strong",
       "simple_pick": "PHI",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "PHI": 11,
+        "MIL": 12
+      }
     },
     {
       "family": "mid_range",
@@ -507,8 +516,11 @@
       },
       "confidence": "strong",
       "simple_pick": "PHI",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "PHI": 29,
+        "MIL": 22
+      }
     }
   ],
   "not_made": [
@@ -560,5 +572,10 @@
       "probability": 0.53,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2027-01-02T07:43:00+00:00",
+  "final_score": {
+    "PHI": 113,
+    "MIL": 101
+  }
 }

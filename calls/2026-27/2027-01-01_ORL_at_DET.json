@@ -390,8 +390,11 @@
       },
       "confidence": "strong",
       "simple_pick": "DET",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "ORL": 28,
+        "DET": 34
+      }
     },
     {
       "family": "turnovers",
@@ -435,8 +438,11 @@
       },
       "confidence": "strong",
       "simple_pick": "DET",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "ORL": 12,
+        "DET": 7
+      }
     },
     {
       "family": "fast_break",
@@ -480,8 +486,11 @@
       },
       "confidence": "strong",
       "simple_pick": "DET",
-      "result": null,
-      "actual": null
+      "result": "hit",
+      "actual": {
+        "ORL": 4,
+        "DET": 11
+      }
     },
     {
       "family": "offensive_boards",
@@ -525,8 +534,11 @@
       },
       "confidence": "lean",
       "simple_pick": "ORL",
-      "result": null,
-      "actual": null
+      "result": "miss",
+      "actual": {
+        "ORL": 8,
+        "DET": 11
+      }
     }
   ],
   "not_made": [
@@ -578,5 +590,10 @@
       "probability": 0.546,
       "confidence": "toss-up"
     }
-  ]
+  ],
+  "graded_at": "2027-01-02T07:43:00+00:00",
+  "final_score": {
+    "ORL": 104,
+    "DET": 119
+  }
 }
